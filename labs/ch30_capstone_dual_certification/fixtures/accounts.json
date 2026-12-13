@@ -1,0 +1,91 @@
+{
+ "segment": "DCB member savings, branch region R-N",
+ "opening_date": "2027-03-31",
+ "closing_date": "2027-04-30",
+ "definitions": {
+  "DCB-SMS-v1": {
+   "min_tenure_months": 12,
+   "cap_cu": null,
+   "status": "superseded 2027-03-31"
+  },
+  "DCB-SMS-v2": {
+   "min_tenure_months": 12,
+   "cap_cu": 50000,
+   "status": "effective 2027-04-01",
+   "change": "only the portion of each member balance up to 50,000 CU counts"
+  }
+ },
+ "accounts": [
+  {
+   "member": "M-01",
+   "tenure_months_at_open": 30,
+   "open_cu": 42000,
+   "close_cu": 44500,
+   "event": null
+  },
+  {
+   "member": "M-02",
+   "tenure_months_at_open": 18,
+   "open_cu": 61000,
+   "close_cu": 63000,
+   "event": null
+  },
+  {
+   "member": "M-03",
+   "tenure_months_at_open": 11,
+   "open_cu": 25000,
+   "close_cu": 27000,
+   "event": null
+  },
+  {
+   "member": "M-04",
+   "tenure_months_at_open": 48,
+   "open_cu": 80000,
+   "close_cu": 0,
+   "event": "closed 2027-04-19"
+  },
+  {
+   "member": "M-05",
+   "tenure_months_at_open": 6,
+   "open_cu": 15000,
+   "close_cu": 16000,
+   "event": null
+  },
+  {
+   "member": "M-06",
+   "tenure_months_at_open": 24,
+   "open_cu": 38000,
+   "close_cu": 35000,
+   "event": null
+  },
+  {
+   "member": "M-07",
+   "tenure_months_at_open": 11,
+   "open_cu": 70000,
+   "close_cu": 72000,
+   "event": null
+  },
+  {
+   "member": "M-08",
+   "tenure_months_at_open": 60,
+   "open_cu": 55000,
+   "close_cu": 49000,
+   "event": null
+  },
+  {
+   "member": "M-09",
+   "tenure_months_at_open": null,
+   "open_cu": 0,
+   "close_cu": 20000,
+   "event": "opened 2027-04-08"
+  },
+  {
+   "member": "M-10",
+   "tenure_months_at_open": 36,
+   "open_cu": 12000,
+   "close_cu": 12500,
+   "event": null
+  }
+ ],
+ "tool_configured_definition": "DCB-SMS-v1"
+}

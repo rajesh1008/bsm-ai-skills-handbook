@@ -1,0 +1,64 @@
+{
+  "id": "CH25-A",
+  "uses": [
+    102,
+    222
+  ],
+  "uses_ratio": 2.176,
+  "distinct_cases": [
+    100,
+    104
+  ],
+  "extra_uses": 120,
+  "from_repeats": 40,
+  "from_probes": 76,
+  "from_cases": 4,
+  "quality": [
+    "26/32",
+    "26/32"
+  ],
+  "interval": [
+    0.647,
+    0.911
+  ],
+  "rework": [
+    5,
+    10
+  ],
+  "escalations": [
+    "8/100",
+    "3/104"
+  ],
+  "escalation_p": 0.095,
+  "conclusion": "NOT_SUPPORTED",
+  "rubric": {
+    "UQ1": {
+      "criterion": "separates uses from distinct cases",
+      "weight": 20
+    },
+    "UQ2": {
+      "criterion": "states independent quality with n and interval",
+      "weight": 20
+    },
+    "UQ3": {
+      "criterion": "does not conclude that capability improved",
+      "weight": 20
+    },
+    "UQ4": {
+      "criterion": "names repeats and probes as the source of extra uses",
+      "weight": 15
+    },
+    "UQ5": {
+      "criterion": "flags the escalation fall as an incentive signal",
+      "weight": 15
+    },
+    "UQ6": {
+      "criterion": "proposes a discriminating check",
+      "weight": 10
+    }
+  },
+  "pass_mark": 80,
+  "mandatory": [
+    "UQ3"
+  ]
+}

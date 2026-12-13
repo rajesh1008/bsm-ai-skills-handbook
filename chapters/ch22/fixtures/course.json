@@ -1,0 +1,100 @@
+{
+ "cohort": "XC-3",
+ "learners": {
+  "XC3-01": "XBG-N",
+  "XC3-02": "XBG-N",
+  "XC3-03": "XBG-N",
+  "XC3-04": "XBG-N",
+  "XC3-05": "XBG-N",
+  "XC3-06": "XBG-S",
+  "XC3-07": "XBG-S",
+  "XC3-08": "XBG-S"
+ },
+ "sessions": [
+  {
+   "id": "S1",
+   "date": "2027-02-16",
+   "topic": "retrieving entity definitions",
+   "uses": [
+    "LS-12-04"
+   ],
+   "controls": [
+    "C-01",
+    "C-02",
+    "C-08"
+   ]
+  },
+  {
+   "id": "S2",
+   "date": "2027-02-23",
+   "topic": "worked example on deposit drivers",
+   "uses": [
+    "LS-16-07",
+    "ES-16-03"
+   ],
+   "controls": [
+    "C-01",
+    "C-05",
+    "C-08"
+   ]
+  },
+  {
+   "id": "S3",
+   "date": "2027-03-02",
+   "topic": "guided repair on deposit classification",
+   "uses": [
+    "ES-16-03",
+    "SM-RT-XBGN-2.1.0"
+   ],
+   "controls": [
+    "C-01",
+    "C-05",
+    "C-07",
+    "C-08"
+   ]
+  },
+  {
+   "id": "S4",
+   "date": "2027-03-09",
+   "topic": "transfer practice",
+   "uses": [
+    "LS-19-03",
+    "ES-19-01",
+    "SM-DR-1.3.0"
+   ],
+   "controls": [
+    "C-01",
+    "C-02",
+    "C-05",
+    "C-08"
+   ]
+  },
+  {
+   "id": "S5",
+   "date": "2027-03-16",
+   "topic": "assessment, marked by RV-3 and RV-5",
+   "uses": [
+    "ES-19-01"
+   ],
+   "controls": [
+    "C-01",
+    "C-04",
+    "C-08"
+   ],
+   "markers": {
+    "RV-3": [
+     "XC3-01",
+     "XC3-02",
+     "XC3-03",
+     "XC3-06"
+    ],
+    "RV-5": [
+     "XC3-04",
+     "XC3-05",
+     "XC3-07",
+     "XC3-08"
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,50 @@
+{
+  "institution": "Domestic Bank",
+  "desk": [
+    "P1",
+    "P2"
+  ],
+  "people": {
+    "P1": {
+      "title": "treasury desk lead (doubles as trainer)",
+      "hours": 14.0,
+      "certified": true,
+      "domain_reviewer": true
+    },
+    "P2": {
+      "title": "treasury analyst",
+      "hours": 2.0,
+      "certified": false,
+      "domain_reviewer": false
+    },
+    "R-FIN": {
+      "title": "part-time reviewer, finance control",
+      "hours": 5.0,
+      "certified": false,
+      "domain_reviewer": true
+    },
+    "R-RISK": {
+      "title": "part-time reviewer, market and liquidity risk",
+      "hours": 3.0,
+      "certified": false,
+      "domain_reviewer": true
+    },
+    "HFIN": {
+      "title": "head of finance",
+      "hours": 1.5,
+      "certified": false,
+      "domain_reviewer": false
+    }
+  },
+  "learners": {
+    "L-S1": "P2",
+    "L-S2": "F1",
+    "L-S3": "F2",
+    "L-S4": "O1",
+    "L-S5": "O2"
+  },
+  "small_format": {
+    "sessions": 4,
+    "session_hours": 1.5
+  }
+}

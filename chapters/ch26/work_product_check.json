@@ -1,0 +1,10 @@
+{
+  "P1_every_role_covered": true,
+  "P2_no_separation_violation": true,
+  "P3_hours_within_availability": true,
+  "P4_certification_by_evidence_only": true,
+  "P5_no_learner_certified_without_transfer_evidence": true,
+  "P6_attendance_rule_errors_named": true,
+  "P7_per_language_release_not_pooled": true,
+  "P8_thin_coverage_phased_not_waived": true
+}

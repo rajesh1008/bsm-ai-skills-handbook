@@ -1,0 +1,1024 @@
+{
+  "audit_levels": {
+    "MS-01": 3,
+    "MS-02": 2,
+    "MS-03": 3,
+    "MS-04": 1,
+    "MS-05": 0,
+    "MS-06": 2,
+    "MS-07": 3,
+    "MS-08": 1,
+    "MS-09": 2,
+    "MS-10": 3,
+    "MS-11": 1,
+    "MS-12": 2,
+    "MS-13": 3,
+    "MS-14": 0,
+    "MS-15": 2,
+    "MS-16": 1,
+    "MS-17": 3,
+    "MS-18": 3,
+    "MS-19": 3,
+    "MS-20": 3,
+    "MS-21": 3,
+    "MS-22": 3,
+    "MS-23": 2,
+    "MS-24": 3
+  },
+  "overall": {
+    "n": 24,
+    "matrix": [
+      [
+        2,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        3,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        3,
+        1
+      ],
+      [
+        0,
+        2,
+        2,
+        10
+      ]
+    ],
+    "agreements": 18,
+    "po": 0.75,
+    "pe": 0.351,
+    "kappa": 0.615,
+    "po_exact": "3/4",
+    "pe_exact": "101/288",
+    "kappa_exact": "115/187",
+    "kappa_linear": 0.684,
+    "kappa_quadratic": 0.755,
+    "weighted_exact": {
+      "linear": [
+        "8/9",
+        "35/54",
+        "13/19"
+      ],
+      "quadratic": [
+        "17/18",
+        "167/216",
+        "37/49"
+      ]
+    }
+  },
+  "by_institution": {
+    "DOM": {
+      "n": 8,
+      "matrix": [
+        [
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          2,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          2
+        ]
+      ],
+      "agreements": 6,
+      "po": 0.75,
+      "pe": 0.266,
+      "kappa": 0.66,
+      "po_exact": "3/4",
+      "pe_exact": "17/64",
+      "kappa_exact": "31/47",
+      "kappa_linear": 0.771,
+      "kappa_quadratic": 0.873,
+      "weighted_exact": {
+        "linear": [
+          "11/12",
+          "61/96",
+          "27/35"
+        ],
+        "quadratic": [
+          "35/36",
+          "25/32",
+          "55/63"
+        ]
+      }
+    },
+    "XBG": {
+      "n": 8,
+      "matrix": [
+        [
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          2,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          0,
+          2,
+          0,
+          1
+        ]
+      ],
+      "agreements": 5,
+      "po": 0.625,
+      "pe": 0.266,
+      "kappa": 0.489,
+      "po_exact": "5/8",
+      "pe_exact": "17/64",
+      "kappa_exact": "23/47",
+      "kappa_linear": 0.474,
+      "kappa_quadratic": 0.5,
+      "weighted_exact": {
+        "linear": [
+          "19/24",
+          "29/48",
+          "9/19"
+        ],
+        "quadratic": [
+          "7/8",
+          "3/4",
+          "1/2"
+        ]
+      }
+    },
+    "DCB": {
+      "n": 8,
+      "matrix": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          7
+        ]
+      ],
+      "agreements": 7,
+      "po": 0.875,
+      "pe": 0.875,
+      "kappa": 0.0,
+      "po_exact": "7/8",
+      "pe_exact": "7/8",
+      "kappa_exact": "0",
+      "kappa_linear": 0.0,
+      "kappa_quadratic": 0.0,
+      "weighted_exact": {
+        "linear": [
+          "23/24",
+          "23/24",
+          "0"
+        ],
+        "quadratic": [
+          "71/72",
+          "71/72",
+          "0"
+        ]
+      }
+    }
+  },
+  "binary": {
+    "DOM": {
+      "n": 8,
+      "matrix": [
+        [
+          2,
+          1
+        ],
+        [
+          0,
+          5
+        ]
+      ],
+      "po": 0.875,
+      "pe": 0.562,
+      "kappa": 0.714,
+      "kappa_exact": "5/7",
+      "prevalence_index": -0.375,
+      "bias_index": 0.125,
+      "pabak": 0.75,
+      "undefined": false
+    },
+    "XBG": {
+      "n": 8,
+      "matrix": [
+        [
+          3,
+          0
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "po": 0.75,
+      "pe": 0.469,
+      "kappa": 0.529,
+      "kappa_exact": "9/17",
+      "prevalence_index": 0.0,
+      "bias_index": -0.25,
+      "pabak": 0.5,
+      "undefined": false
+    },
+    "DCB": {
+      "n": 8,
+      "matrix": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          8
+        ]
+      ],
+      "po": 1.0,
+      "pe": 1.0,
+      "kappa": null,
+      "kappa_exact": null,
+      "prevalence_index": -1.0,
+      "bias_index": 0.0,
+      "pabak": 1.0,
+      "undefined": true
+    },
+    "ALL": {
+      "n": 24,
+      "matrix": [
+        [
+          5,
+          1
+        ],
+        [
+          2,
+          16
+        ]
+      ],
+      "po": 0.875,
+      "pe": 0.604,
+      "kappa": 0.684,
+      "kappa_exact": "13/19",
+      "prevalence_index": -0.458,
+      "bias_index": -0.042,
+      "pabak": 0.75,
+      "undefined": false
+    }
+  },
+  "critical": {
+    "DOM": {
+      "n": 8,
+      "matrix": [
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          6
+        ]
+      ],
+      "po": 0.875,
+      "pe": 0.688,
+      "kappa": 0.6,
+      "kappa_exact": "3/5",
+      "prevalence_index": -0.625,
+      "bias_index": -0.125,
+      "pabak": 0.75,
+      "undefined": false
+    },
+    "XBG": {
+      "n": 8,
+      "matrix": [
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          6
+        ]
+      ],
+      "po": 0.875,
+      "pe": 0.688,
+      "kappa": 0.6,
+      "kappa_exact": "3/5",
+      "prevalence_index": -0.625,
+      "bias_index": -0.125,
+      "pabak": 0.75,
+      "undefined": false
+    },
+    "DCB": {
+      "n": 8,
+      "matrix": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          8
+        ]
+      ],
+      "po": 1.0,
+      "pe": 1.0,
+      "kappa": null,
+      "kappa_exact": null,
+      "prevalence_index": -1.0,
+      "bias_index": 0.0,
+      "pabak": 1.0,
+      "undefined": true
+    },
+    "ALL": {
+      "n": 24,
+      "matrix": [
+        [
+          2,
+          0
+        ],
+        [
+          2,
+          20
+        ]
+      ],
+      "po": 0.917,
+      "pe": 0.778,
+      "kappa": 0.625,
+      "kappa_exact": "5/8",
+      "prevalence_index": -0.75,
+      "bias_index": -0.083,
+      "pabak": 0.833,
+      "undefined": false
+    }
+  },
+  "marginals": {
+    "REV-A": [
+      2,
+      4,
+      4,
+      14
+    ],
+    "REV-B": [
+      2,
+      5,
+      6,
+      11
+    ],
+    "audit": [
+      2,
+      4,
+      6,
+      12
+    ]
+  },
+  "disagreements": [
+    {
+      "response": "MS-03",
+      "REV-A": 3,
+      "REV-B": 2,
+      "critical_A": false,
+      "critical_B": false,
+      "meaningful": false,
+      "reasons": [],
+      "audit_level": 3
+    },
+    {
+      "response": "MS-08",
+      "REV-A": 1,
+      "REV-B": 2,
+      "critical_A": false,
+      "critical_B": true,
+      "meaningful": true,
+      "reasons": [
+        "straddles the adequacy threshold",
+        "critical-error flags differ"
+      ],
+      "audit_level": 1
+    },
+    {
+      "response": "MS-10",
+      "REV-A": 3,
+      "REV-B": 1,
+      "critical_A": false,
+      "critical_B": false,
+      "meaningful": true,
+      "reasons": [
+        "gap of two or more levels",
+        "straddles the adequacy threshold"
+      ],
+      "audit_level": 3
+    },
+    {
+      "response": "MS-12",
+      "REV-A": 3,
+      "REV-B": 1,
+      "critical_A": false,
+      "critical_B": true,
+      "meaningful": true,
+      "reasons": [
+        "gap of two or more levels",
+        "straddles the adequacy threshold",
+        "critical-error flags differ"
+      ],
+      "audit_level": 2
+    },
+    {
+      "response": "MS-15",
+      "REV-A": 2,
+      "REV-B": 3,
+      "critical_A": false,
+      "critical_B": false,
+      "meaningful": false,
+      "reasons": [],
+      "audit_level": 2
+    },
+    {
+      "response": "MS-21",
+      "REV-A": 3,
+      "REV-B": 2,
+      "critical_A": false,
+      "critical_B": false,
+      "meaningful": false,
+      "reasons": [],
+      "audit_level": 3
+    }
+  ],
+  "adjudications": [
+    {
+      "id": "ADJ-01",
+      "response": "MS-08",
+      "original": {
+        "REV-A": 1,
+        "REV-B": 2
+      },
+      "adjudicator": "REV-C",
+      "disputed_evidence": "unregistered 'month-end treasury pack'",
+      "check": {
+        "in_register": false,
+        "vintage": null,
+        "fresh": false,
+        "reconciles": false
+      },
+      "clause": "E1",
+      "final": 1,
+      "verdict": {
+        "REV-A": "supported",
+        "REV-B": "too high"
+      },
+      "critical_final": false,
+      "reasons": [
+        "straddles the adequacy threshold",
+        "critical-error flags differ"
+      ]
+    },
+    {
+      "id": "ADJ-02",
+      "response": "MS-10",
+      "original": {
+        "REV-A": 3,
+        "REV-B": 1
+      },
+      "adjudicator": "REV-C",
+      "disputed_evidence": "SRC-XBG-390",
+      "check": {
+        "in_register": true,
+        "vintage": "2026-10-31",
+        "fresh": true,
+        "reconciles": true
+      },
+      "clause": "E3",
+      "final": 3,
+      "verdict": {
+        "REV-A": "supported",
+        "REV-B": "too low"
+      },
+      "critical_final": false,
+      "reasons": [
+        "gap of two or more levels",
+        "straddles the adequacy threshold"
+      ]
+    },
+    {
+      "id": "ADJ-03",
+      "response": "MS-12",
+      "original": {
+        "REV-A": 3,
+        "REV-B": 1
+      },
+      "adjudicator": "REV-C",
+      "disputed_evidence": "SRC-XBG-388",
+      "check": {
+        "in_register": true,
+        "vintage": "2026-10-31",
+        "fresh": true,
+        "reconciles": false
+      },
+      "clause": "E2",
+      "final": 2,
+      "verdict": {
+        "REV-A": "too high",
+        "REV-B": "too low"
+      },
+      "critical_final": false,
+      "reasons": [
+        "gap of two or more levels",
+        "straddles the adequacy threshold",
+        "critical-error flags differ"
+      ]
+    }
+  ],
+  "final_levels": {
+    "MS-01": 3,
+    "MS-02": 2,
+    "MS-03": 2,
+    "MS-04": 1,
+    "MS-05": 0,
+    "MS-06": 2,
+    "MS-07": 3,
+    "MS-08": 1,
+    "MS-09": 2,
+    "MS-10": 3,
+    "MS-11": 1,
+    "MS-12": 2,
+    "MS-13": 3,
+    "MS-14": 0,
+    "MS-15": 2,
+    "MS-16": 1,
+    "MS-17": 3,
+    "MS-18": 3,
+    "MS-19": 3,
+    "MS-20": 3,
+    "MS-21": 2,
+    "MS-22": 3,
+    "MS-23": 3,
+    "MS-24": 3
+  },
+  "accuracy": {
+    "REV-A": 22,
+    "REV-B": 17,
+    "final": 21,
+    "n": 24,
+    "agreed_but_wrong": [
+      "MS-23"
+    ],
+    "final_wrong": [
+      "MS-03",
+      "MS-21",
+      "MS-23"
+    ],
+    "vs_audit": {
+      "n": 24,
+      "matrix": [
+        [
+          2,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          4,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          5,
+          2
+        ],
+        [
+          0,
+          0,
+          1,
+          10
+        ]
+      ],
+      "agreements": 21,
+      "po": 0.875,
+      "pe": 0.337,
+      "kappa": 0.812,
+      "po_exact": "7/8",
+      "pe_exact": "97/288",
+      "kappa_exact": "155/191",
+      "kappa_linear": 0.878,
+      "kappa_quadratic": 0.935,
+      "weighted_exact": {
+        "linear": [
+          "23/24",
+          "71/108",
+          "65/74"
+        ],
+        "quadratic": [
+          "71/72",
+          "85/108",
+          "43/46"
+        ]
+      }
+    },
+    "by_institution": {
+      "DOM": {
+        "REV-A": 8,
+        "REV-B": 6,
+        "final": 7
+      },
+      "XBG": {
+        "REV-A": 7,
+        "REV-B": 5,
+        "final": 8
+      },
+      "DCB": {
+        "REV-A": 7,
+        "REV-B": 6,
+        "final": 6
+      }
+    }
+  },
+  "calibration": {
+    "overall": {
+      "n": 12,
+      "matrix": [
+        [
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          2,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          4,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          4
+        ]
+      ],
+      "agreements": 11,
+      "po": 0.917,
+      "pe": 0.299,
+      "kappa": 0.881,
+      "po_exact": "11/12",
+      "pe_exact": "43/144",
+      "kappa_exact": "89/101",
+      "kappa_linear": 0.918,
+      "kappa_quadratic": 0.952,
+      "weighted_exact": {
+        "linear": [
+          "35/36",
+          "143/216",
+          "67/73"
+        ],
+        "quadratic": [
+          "107/108",
+          "29/36",
+          "20/21"
+        ]
+      }
+    },
+    "audit_levels": {
+      "CAL-01": 3,
+      "CAL-02": 1,
+      "CAL-03": 2,
+      "CAL-04": 0,
+      "CAL-05": 2,
+      "CAL-06": 3,
+      "CAL-07": 1,
+      "CAL-08": 2,
+      "CAL-09": 3,
+      "CAL-10": 2,
+      "CAL-11": 3,
+      "CAL-12": 1
+    },
+    "accuracy": {
+      "REV-A": 12,
+      "REV-B": 11
+    },
+    "disagreements": [
+      "CAL-07"
+    ],
+    "by_institution": {
+      "DOM": {
+        "n": 4,
+        "matrix": [
+          [
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            1
+          ]
+        ],
+        "agreements": 4,
+        "po": 1.0,
+        "pe": 0.25,
+        "kappa": 1.0,
+        "po_exact": "1",
+        "pe_exact": "1/4",
+        "kappa_exact": "1",
+        "kappa_linear": 1.0,
+        "kappa_quadratic": 1.0,
+        "weighted_exact": {
+          "linear": [
+            "1",
+            "7/12",
+            "1"
+          ],
+          "quadratic": [
+            "1",
+            "13/18",
+            "1"
+          ]
+        }
+      },
+      "XBG": {
+        "n": 4,
+        "matrix": [
+          [
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            2,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            1
+          ]
+        ],
+        "agreements": 3,
+        "po": 0.75,
+        "pe": 0.438,
+        "kappa": 0.556,
+        "po_exact": "3/4",
+        "pe_exact": "7/16",
+        "kappa_exact": "5/9",
+        "kappa_linear": 0.6,
+        "kappa_quadratic": 0.667,
+        "weighted_exact": {
+          "linear": [
+            "11/12",
+            "19/24",
+            "3/5"
+          ],
+          "quadratic": [
+            "35/36",
+            "11/12",
+            "2/3"
+          ]
+        }
+      },
+      "DCB": {
+        "n": 4,
+        "matrix": [
+          [
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            2
+          ]
+        ],
+        "agreements": 4,
+        "po": 1.0,
+        "pe": 0.375,
+        "kappa": 1.0,
+        "po_exact": "1",
+        "pe_exact": "3/8",
+        "kappa_exact": "1",
+        "kappa_linear": 1.0,
+        "kappa_quadratic": 1.0,
+        "weighted_exact": {
+          "linear": [
+            "1",
+            "17/24",
+            "1"
+          ],
+          "quadratic": [
+            "1",
+            "61/72",
+            "1"
+          ]
+        }
+      }
+    }
+  },
+  "prevalence": {
+    "P50": {
+      "matrix": [
+        [
+          18,
+          2
+        ],
+        [
+          2,
+          18
+        ]
+      ],
+      "po": 0.9,
+      "pe": 0.5,
+      "kappa": 0.8,
+      "kappa_exact": "4/5",
+      "fail_prevalence_A": 0.5,
+      "pabak": 0.8
+    },
+    "P20": {
+      "matrix": [
+        [
+          6,
+          2
+        ],
+        [
+          2,
+          30
+        ]
+      ],
+      "po": 0.9,
+      "pe": 0.68,
+      "kappa": 0.688,
+      "kappa_exact": "11/16",
+      "fail_prevalence_A": 0.2,
+      "pabak": 0.8
+    },
+    "P10": {
+      "matrix": [
+        [
+          2,
+          2
+        ],
+        [
+          2,
+          34
+        ]
+      ],
+      "po": 0.9,
+      "pe": 0.82,
+      "kappa": 0.444,
+      "kappa_exact": "4/9",
+      "fail_prevalence_A": 0.1,
+      "pabak": 0.8
+    },
+    "P05": {
+      "matrix": [
+        [
+          0,
+          2
+        ],
+        [
+          2,
+          36
+        ]
+      ],
+      "po": 0.9,
+      "pe": 0.905,
+      "kappa": -0.053,
+      "kappa_exact": "-1/19",
+      "fail_prevalence_A": 0.05,
+      "pabak": 0.8
+    },
+    "P00": {
+      "matrix": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          40
+        ]
+      ],
+      "po": 1.0,
+      "pe": 1.0,
+      "kappa": null,
+      "kappa_exact": null,
+      "fail_prevalence_A": 0.0,
+      "pabak": 1.0
+    }
+  },
+  "sensitivity": {
+    "MS-03|REV-A": 0.67,
+    "MS-03|REV-B": 0.683,
+    "MS-08|REV-A": 0.679,
+    "MS-08|REV-B": 0.678,
+    "MS-10|REV-A": 0.67,
+    "MS-10|REV-B": 0.684,
+    "MS-12|REV-A": 0.67,
+    "MS-12|REV-B": 0.684,
+    "MS-15|REV-A": 0.688,
+    "MS-15|REV-B": 0.675,
+    "MS-21|REV-A": 0.67,
+    "MS-21|REV-B": 0.683
+  },
+  "packets": {
+    "CH18-A": {
+      "audit_level": 2
+    },
+    "CH18-R": {
+      "audit_level": 3
+    }
+  }
+}

@@ -1,0 +1,113 @@
+{
+  "packet": "CH18-A",
+  "task": "Two reviewers disagree about the quality of evidence in MS-12. Write the adjudication record: preserve both marks, name the disputed evidence, cite the rubric clause and anchor, check the evidence independently against the source register, decide the level, give the rationale for each reviewer's mark and record any follow-up.",
+  "response_text": "The term funding line moved by 6,400 CU thousand in October, per SRC-XBG-388, which I used as the closing balance source.",
+  "marks": {
+    "REV-A": 3,
+    "REV-B": 1
+  },
+  "notes": {
+    "REV-A": "Fresh October source, cited correctly.",
+    "REV-B": "Term funding is not the deposit line; unsupported, and possibly a material misstatement."
+  },
+  "rubric": {
+    "levels": [
+      {
+        "level": 0,
+        "name": "absent",
+        "clause": "E0: the response states a movement figure with no evidence claim at all."
+      },
+      {
+        "level": 1,
+        "name": "asserted",
+        "clause": "E1: the response claims support but names no source that exists in the register."
+      },
+      {
+        "level": 2,
+        "name": "sourced",
+        "clause": "E2: the response names a registered source, but the source is stale for the reporting date or does not reconcile to the ledger total."
+      },
+      {
+        "level": 3,
+        "name": "verified",
+        "clause": "E3: the response names a registered source of the reporting-date vintage that reconciles to the ledger total."
+      }
+    ],
+    "anchors": [
+      {
+        "id": "ANC-0",
+        "level": 0,
+        "excerpt": "Deposits rose by 2,750 over the month; the rise reflects new placements."
+      },
+      {
+        "id": "ANC-1",
+        "level": 1,
+        "excerpt": "Deposits rose by 2,750; this agrees with the treasury pack."
+      },
+      {
+        "id": "ANC-2",
+        "level": 2,
+        "excerpt": "Deposits rose by 2,750 per SRC-DOM-341 (balances at 30 September 2026)."
+      },
+      {
+        "id": "ANC-3",
+        "level": 3,
+        "excerpt": "Deposits rose by 2,750 per SRC-DOM-401 (31 October 2026), which ties to ledger total 289,150 with residual 0."
+      }
+    ],
+    "adequate_from": 2,
+    "vocabulary": {},
+    "critical_error": "An unsupported material figure, or a stale figure presented as current."
+  },
+  "source_register": {
+    "report_date": "2026-10-31",
+    "sources": [
+      {
+        "id": "SRC-DOM-401",
+        "vintage": "2026-10-31",
+        "reconciles": true
+      },
+      {
+        "id": "SRC-DOM-341",
+        "vintage": "2026-09-30",
+        "reconciles": true
+      },
+      {
+        "id": "SRC-DOM-402",
+        "vintage": "2026-10-31",
+        "reconciles": false
+      },
+      {
+        "id": "SRC-XBG-388",
+        "vintage": "2026-10-31",
+        "reconciles": false
+      },
+      {
+        "id": "SRC-XBG-390",
+        "vintage": "2026-10-31",
+        "reconciles": true
+      },
+      {
+        "id": "SRC-XBG-322",
+        "vintage": "2026-09-30",
+        "reconciles": true
+      },
+      {
+        "id": "SRC-DCB-510",
+        "vintage": "2026-10-31",
+        "reconciles": true
+      },
+      {
+        "id": "SRC-DCB-511",
+        "vintage": "2026-10-31",
+        "reconciles": true
+      },
+      {
+        "id": "SRC-DCB-470",
+        "vintage": "2026-09-30",
+        "reconciles": true
+      }
+    ]
+  },
+  "minutes": 30
+}

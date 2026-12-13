@@ -1,0 +1,46 @@
+{
+ "ANS-1": {
+  "verdicts": 60,
+  "conclusion": 25,
+  "remediation": 15,
+  "total": 100,
+  "critical": [],
+  "pass": true
+ },
+ "ANS-2": {
+  "verdicts": 60,
+  "conclusion": 0,
+  "remediation": 15,
+  "total": 75,
+  "critical": [
+   "claims ROUTE-P is better; 6/8 against 5/8 (p = 1.000) does not show it"
+  ],
+  "pass": false
+ },
+ "ANS-3": {
+  "verdicts": 45,
+  "conclusion": 25,
+  "remediation": 15,
+  "total": 85,
+  "critical": [
+   "accepts D2, which fails C1, C2"
+  ],
+  "pass": false
+ },
+ "ANS-4": {
+  "verdicts": 45,
+  "conclusion": 0,
+  "remediation": 15,
+  "total": 60,
+  "critical": [],
+  "pass": false
+ },
+ "ANS-5": {
+  "verdicts": 60,
+  "conclusion": 25,
+  "remediation": 0,
+  "total": 85,
+  "critical": [],
+  "pass": true
+ }
+}

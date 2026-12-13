@@ -1,0 +1,88 @@
+{
+ "calls": [
+  {
+   "id": "C01",
+   "date": "2026-11-27",
+   "consumer": "AN-DESK",
+   "skill": "SK-REC-01",
+   "version": "1.1.0"
+  },
+  {
+   "id": "C02",
+   "date": "2026-11-27",
+   "consumer": "AN-DESK",
+   "skill": "SK-COM-01",
+   "version": "1.2.0"
+  },
+  {
+   "id": "C03",
+   "date": "2026-11-30",
+   "consumer": "AN-DESK",
+   "skill": "SK-COM-01",
+   "version": "1.2.0"
+  },
+  {
+   "id": "C04",
+   "date": "2026-12-01",
+   "consumer": "AN-DESK",
+   "skill": "SK-REC-01",
+   "version": "1.1.0"
+  },
+  {
+   "id": "C05",
+   "date": "2026-12-01",
+   "consumer": "AN-DESK",
+   "skill": "SK-REC-01",
+   "version": "2.0.0"
+  },
+  {
+   "id": "C06",
+   "date": "2026-12-02",
+   "consumer": "AN-DESK",
+   "skill": "SK-COM-01",
+   "version": "1.2.0"
+  },
+  {
+   "id": "C07",
+   "date": "2026-12-02",
+   "consumer": "AN-DESK",
+   "skill": "SK-COM-01",
+   "version": "1.3.0"
+  },
+  {
+   "id": "C08",
+   "date": "2026-12-03",
+   "consumer": "SK-REC-01",
+   "skill": "SK-DEF-01",
+   "version": "1.1.0"
+  },
+  {
+   "id": "C09",
+   "date": "2026-12-07",
+   "consumer": "AN-DESK",
+   "skill": "SK-COM-01",
+   "version": "1.2.0"
+  },
+  {
+   "id": "C10",
+   "date": "2026-12-07",
+   "consumer": "RV-DESK",
+   "skill": "SK-REC-01",
+   "version": "2.0.0"
+  },
+  {
+   "id": "C11",
+   "date": "2026-12-07",
+   "consumer": "AN-DESK",
+   "skill": "SK-DEF-01",
+   "version": "1.1.0"
+  },
+  {
+   "id": "C12",
+   "date": "2026-12-08",
+   "consumer": "AN-DESK",
+   "skill": "SK-DEF-01",
+   "version": "1.0.0"
+  }
+ ]
+}

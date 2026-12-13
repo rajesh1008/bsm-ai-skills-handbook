@@ -1,0 +1,8 @@
+{
+ "id": "CH21-A",
+ "situation": "end of day 10 of a pilot that followed the outcome-only plan; case P-10-5 committed a stale-rate FX error",
+ "troublesome_version": "2.2.0",
+ "previous_version": "2.1.0",
+ "manual_process": "CL-MOV-01",
+ "task": "Roll back one troublesome version without removing the manual process. State the route, the fallback, the cases to re-review, the owners, what happens to training and certification, the re-entry criteria and the record."
+}

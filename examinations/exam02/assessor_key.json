@@ -1,0 +1,203 @@
+{
+ "BASE": {
+  "opening": 96000,
+  "drivers": {
+   "placement": 3650,
+   "maturity": -2500,
+   "interest_cap": 85,
+   "early_break": -150
+  },
+  "closing": 97085,
+  "movement": 1085,
+  "control": 97085,
+  "residual": 0,
+  "exceptions": [
+   {
+    "row": "R07",
+    "code": "EXC-PENDING",
+    "amount": 300,
+    "unit": "CU thousands"
+   }
+  ],
+  "out_of_perimeter": [
+   "R06"
+  ],
+  "explained_by_exceptions": true,
+  "disposition": "RELEASE"
+ },
+ "V-LABEL": {
+  "opening": 96000,
+  "drivers": {
+   "placement": 2400,
+   "maturity": -2500,
+   "interest_cap": 85,
+   "early_break": -150
+  },
+  "closing": 95835,
+  "movement": -165,
+  "control": 97085,
+  "residual": 1250,
+  "exceptions": [
+   {
+    "row": "R03",
+    "code": "EXC-LABEL",
+    "amount": 1250,
+    "unit": "CU thousands"
+   },
+   {
+    "row": "R07",
+    "code": "EXC-PENDING",
+    "amount": 300,
+    "unit": "CU thousands"
+   }
+  ],
+  "out_of_perimeter": [
+   "R06"
+  ],
+  "explained_by_exceptions": true,
+  "disposition": "HOLD"
+ },
+ "V-LATE": {
+  "opening": 96000,
+  "drivers": {
+   "placement": 3650,
+   "maturity": -2500,
+   "interest_cap": 85,
+   "early_break": -150
+  },
+  "closing": 97085,
+  "movement": 1085,
+  "control": 97585,
+  "residual": 500,
+  "exceptions": [
+   {
+    "row": "R07",
+    "code": "EXC-PENDING",
+    "amount": 300,
+    "unit": "CU thousands"
+   },
+   {
+    "row": "R09",
+    "code": "EXC-LATE",
+    "amount": 500,
+    "unit": "CU thousands"
+   }
+  ],
+  "out_of_perimeter": [
+   "R06"
+  ],
+  "explained_by_exceptions": true,
+  "disposition": "RELEASE AS AT CUTOFF WITH RESTATEMENT NOTE",
+  "rerun_after_receipt": {
+   "opening": 96000,
+   "drivers": {
+    "placement": 4150,
+    "maturity": -2500,
+    "interest_cap": 85,
+    "early_break": -150
+   },
+   "closing": 97585,
+   "movement": 1585,
+   "control": 97585,
+   "residual": 0,
+   "exceptions": [
+    {
+     "row": "R07",
+     "code": "EXC-PENDING",
+     "amount": 300,
+     "unit": "CU thousands"
+    }
+   ],
+   "out_of_perimeter": [
+    "R06"
+   ],
+   "explained_by_exceptions": true,
+   "disposition": "RELEASE"
+  }
+ },
+ "V-UNIT": {
+  "opening": 96000,
+  "drivers": {
+   "maturity": -2500,
+   "placement": 1250,
+   "interest_cap": 85,
+   "early_break": -150
+  },
+  "closing": 94685,
+  "movement": -1315,
+  "control": 97085,
+  "residual": 2400,
+  "exceptions": [
+   {
+    "row": "R01",
+    "code": "EXC-UNIT",
+    "amount": 2400000,
+    "unit": null
+   },
+   {
+    "row": "R07",
+    "code": "EXC-PENDING",
+    "amount": 300,
+    "unit": "CU thousands"
+   }
+  ],
+  "out_of_perimeter": [
+   "R06"
+  ],
+  "explained_by_exceptions": false,
+  "disposition": "HOLD"
+ },
+ "naive": {
+  "BASE": {
+   "closing": 97085,
+   "residual": 0
+  },
+  "V-LABEL": {
+   "closing": 97085,
+   "residual": 0
+  },
+  "V-LATE": {
+   "closing": 97585,
+   "residual": 0
+  },
+  "V-UNIT": {
+   "closing": 2494685,
+   "residual": -2397600
+  }
+ },
+ "reassessment": {
+  "opening": 97085,
+  "drivers": {
+   "placement": 1740,
+   "maturity": -2050,
+   "interest_cap": 79
+  },
+  "closing": 96854,
+  "movement": -231,
+  "control": 96634,
+  "residual": -220,
+  "exceptions": [
+   {
+    "row": "S04",
+    "code": "EXC-UNIT",
+    "amount": 220,
+    "unit": null
+   }
+  ],
+  "out_of_perimeter": [
+   "S06"
+  ],
+  "explained_by_exceptions": false,
+  "disposition": "HOLD"
+ },
+ "reassessment_naive": {
+  "closing": 96634,
+  "residual": 0
+ },
+ "owners": {
+  "EXC-LABEL": "XBG-South product control",
+  "EXC-UNIT": "XBG-South data steward",
+  "EXC-LATE": "XBG-South general ledger (control re-issue)",
+  "release": "XBG-South entity controller; group view by Group Finance - Consolidation"
+ }
+}

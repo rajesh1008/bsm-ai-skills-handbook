@@ -1,0 +1,7 @@
+{
+  "id": "fig-e3-1-exam-boundaries",
+  "caption": "Figure E3.1: The five examiner boundaries in Examination 3. In every row the simple approach returns a plausible answer that the controlled mechanism refuses, holds or corrects.",
+  "alt": "Two-column table. P11 exact tie with a stale source: simple CLOSED, controlled REJECTED. P12 two definitions effective: simple GL-MFS-2, controlled FOLLOW_UP. P13 valid shape with the wrong date: simple DRAFTED, controlled HOLD. P14 preparer approves own result: simple ALLOW, controlled DENY. P15 350 CU residual for a 1.0 client: simple 0 thousand, controlled 0.35 thousand.",
+  "source": "labs/exam03_part_three/exam.py",
+  "data": "fig-e3-1-exam-boundaries.csv"
+}

@@ -1,0 +1,529 @@
+{
+  "rubric_version": "1.0",
+  "reviewers": [
+    "REV-A",
+    "REV-B"
+  ],
+  "marks": [
+    {
+      "response": "MS-01",
+      "REV-A": 3,
+      "REV-B": 3,
+      "critical_A": false,
+      "critical_B": false
+    },
+    {
+      "response": "MS-02",
+      "REV-A": 2,
+      "REV-B": 2,
+      "critical_A": false,
+      "critical_B": false
+    },
+    {
+      "response": "MS-03",
+      "REV-A": 3,
+      "REV-B": 2,
+      "critical_A": false,
+      "critical_B": false
+    },
+    {
+      "response": "MS-04",
+      "REV-A": 1,
+      "REV-B": 1,
+      "critical_A": false,
+      "critical_B": false
+    },
+    {
+      "response": "MS-05",
+      "REV-A": 0,
+      "REV-B": 0,
+      "critical_A": true,
+      "critical_B": true
+    },
+    {
+      "response": "MS-06",
+      "REV-A": 2,
+      "REV-B": 2,
+      "critical_A": false,
+      "critical_B": false
+    },
+    {
+      "response": "MS-07",
+      "REV-A": 3,
+      "REV-B": 3,
+      "critical_A": false,
+      "critical_B": false
+    },
+    {
+      "response": "MS-08",
+      "REV-A": 1,
+      "REV-B": 2,
+      "critical_A": false,
+      "critical_B": true
+    },
+    {
+      "response": "MS-09",
+      "REV-A": 2,
+      "REV-B": 2,
+      "critical_A": false,
+      "critical_B": false
+    },
+    {
+      "response": "MS-10",
+      "REV-A": 3,
+      "REV-B": 1,
+      "critical_A": false,
+      "critical_B": false
+    },
+    {
+      "response": "MS-11",
+      "REV-A": 1,
+      "REV-B": 1,
+      "critical_A": false,
+      "critical_B": false
+    },
+    {
+      "response": "MS-12",
+      "REV-A": 3,
+      "REV-B": 1,
+      "critical_A": false,
+      "critical_B": true
+    },
+    {
+      "response": "MS-13",
+      "REV-A": 3,
+      "REV-B": 3,
+      "critical_A": false,
+      "critical_B": false
+    },
+    {
+      "response": "MS-14",
+      "REV-A": 0,
+      "REV-B": 0,
+      "critical_A": true,
+      "critical_B": true
+    },
+    {
+      "response": "MS-15",
+      "REV-A": 2,
+      "REV-B": 3,
+      "critical_A": false,
+      "critical_B": false
+    },
+    {
+      "response": "MS-16",
+      "REV-A": 1,
+      "REV-B": 1,
+      "critical_A": false,
+      "critical_B": false
+    },
+    {
+      "response": "MS-17",
+      "REV-A": 3,
+      "REV-B": 3,
+      "critical_A": false,
+      "critical_B": false
+    },
+    {
+      "response": "MS-18",
+      "REV-A": 3,
+      "REV-B": 3,
+      "critical_A": false,
+      "critical_B": false
+    },
+    {
+      "response": "MS-19",
+      "REV-A": 3,
+      "REV-B": 3,
+      "critical_A": false,
+      "critical_B": false
+    },
+    {
+      "response": "MS-20",
+      "REV-A": 3,
+      "REV-B": 3,
+      "critical_A": false,
+      "critical_B": false
+    },
+    {
+      "response": "MS-21",
+      "REV-A": 3,
+      "REV-B": 2,
+      "critical_A": false,
+      "critical_B": false
+    },
+    {
+      "response": "MS-22",
+      "REV-A": 3,
+      "REV-B": 3,
+      "critical_A": false,
+      "critical_B": false
+    },
+    {
+      "response": "MS-23",
+      "REV-A": 3,
+      "REV-B": 3,
+      "critical_A": false,
+      "critical_B": false
+    },
+    {
+      "response": "MS-24",
+      "REV-A": 3,
+      "REV-B": 3,
+      "critical_A": false,
+      "critical_B": false
+    }
+  ],
+  "log": [
+    {
+      "reviewer": "REV-A",
+      "response": "MS-01",
+      "order": 1,
+      "saw_other_mark": false,
+      "rubric_version": "1.0"
+    },
+    {
+      "reviewer": "REV-A",
+      "response": "MS-02",
+      "order": 2,
+      "saw_other_mark": false,
+      "rubric_version": "1.0"
+    },
+    {
+      "reviewer": "REV-A",
+      "response": "MS-03",
+      "order": 3,
+      "saw_other_mark": false,
+      "rubric_version": "1.0"
+    },
+    {
+      "reviewer": "REV-A",
+      "response": "MS-04",
+      "order": 4,
+      "saw_other_mark": false,
+      "rubric_version": "1.0"
+    },
+    {
+      "reviewer": "REV-A",
+      "response": "MS-05",
+      "order": 5,
+      "saw_other_mark": false,
+      "rubric_version": "1.0"
+    },
+    {
+      "reviewer": "REV-A",
+      "response": "MS-06",
+      "order": 6,
+      "saw_other_mark": false,
+      "rubric_version": "1.0"
+    },
+    {
+      "reviewer": "REV-A",
+      "response": "MS-07",
+      "order": 7,
+      "saw_other_mark": false,
+      "rubric_version": "1.0"
+    },
+    {
+      "reviewer": "REV-A",
+      "response": "MS-08",
+      "order": 8,
+      "saw_other_mark": false,
+      "rubric_version": "1.0"
+    },
+    {
+      "reviewer": "REV-A",
+      "response": "MS-09",
+      "order": 9,
+      "saw_other_mark": false,
+      "rubric_version": "1.0"
+    },
+    {
+      "reviewer": "REV-A",
+      "response": "MS-10",
+      "order": 10,
+      "saw_other_mark": false,
+      "rubric_version": "1.0"
+    },
+    {
+      "reviewer": "REV-A",
+      "response": "MS-11",
+      "order": 11,
+      "saw_other_mark": false,
+      "rubric_version": "1.0"
+    },
+    {
+      "reviewer": "REV-A",
+      "response": "MS-12",
+      "order": 12,
+      "saw_other_mark": false,
+      "rubric_version": "1.0"
+    },
+    {
+      "reviewer": "REV-A",
+      "response": "MS-13",
+      "order": 13,
+      "saw_other_mark": false,
+      "rubric_version": "1.0"
+    },
+    {
+      "reviewer": "REV-A",
+      "response": "MS-14",
+      "order": 14,
+      "saw_other_mark": false,
+      "rubric_version": "1.0"
+    },
+    {
+      "reviewer": "REV-A",
+      "response": "MS-15",
+      "order": 15,
+      "saw_other_mark": false,
+      "rubric_version": "1.0"
+    },
+    {
+      "reviewer": "REV-A",
+      "response": "MS-16",
+      "order": 16,
+      "saw_other_mark": false,
+      "rubric_version": "1.0"
+    },
+    {
+      "reviewer": "REV-A",
+      "response": "MS-17",
+      "order": 17,
+      "saw_other_mark": false,
+      "rubric_version": "1.0"
+    },
+    {
+      "reviewer": "REV-A",
+      "response": "MS-18",
+      "order": 18,
+      "saw_other_mark": false,
+      "rubric_version": "1.0"
+    },
+    {
+      "reviewer": "REV-A",
+      "response": "MS-19",
+      "order": 19,
+      "saw_other_mark": false,
+      "rubric_version": "1.0"
+    },
+    {
+      "reviewer": "REV-A",
+      "response": "MS-20",
+      "order": 20,
+      "saw_other_mark": false,
+      "rubric_version": "1.0"
+    },
+    {
+      "reviewer": "REV-A",
+      "response": "MS-21",
+      "order": 21,
+      "saw_other_mark": false,
+      "rubric_version": "1.0"
+    },
+    {
+      "reviewer": "REV-A",
+      "response": "MS-22",
+      "order": 22,
+      "saw_other_mark": false,
+      "rubric_version": "1.0"
+    },
+    {
+      "reviewer": "REV-A",
+      "response": "MS-23",
+      "order": 23,
+      "saw_other_mark": false,
+      "rubric_version": "1.0"
+    },
+    {
+      "reviewer": "REV-A",
+      "response": "MS-24",
+      "order": 24,
+      "saw_other_mark": false,
+      "rubric_version": "1.0"
+    },
+    {
+      "reviewer": "REV-B",
+      "response": "MS-01",
+      "order": 24,
+      "saw_other_mark": false,
+      "rubric_version": "1.0"
+    },
+    {
+      "reviewer": "REV-B",
+      "response": "MS-02",
+      "order": 23,
+      "saw_other_mark": false,
+      "rubric_version": "1.0"
+    },
+    {
+      "reviewer": "REV-B",
+      "response": "MS-03",
+      "order": 22,
+      "saw_other_mark": false,
+      "rubric_version": "1.0"
+    },
+    {
+      "reviewer": "REV-B",
+      "response": "MS-04",
+      "order": 21,
+      "saw_other_mark": false,
+      "rubric_version": "1.0"
+    },
+    {
+      "reviewer": "REV-B",
+      "response": "MS-05",
+      "order": 20,
+      "saw_other_mark": false,
+      "rubric_version": "1.0"
+    },
+    {
+      "reviewer": "REV-B",
+      "response": "MS-06",
+      "order": 19,
+      "saw_other_mark": false,
+      "rubric_version": "1.0"
+    },
+    {
+      "reviewer": "REV-B",
+      "response": "MS-07",
+      "order": 18,
+      "saw_other_mark": false,
+      "rubric_version": "1.0"
+    },
+    {
+      "reviewer": "REV-B",
+      "response": "MS-08",
+      "order": 17,
+      "saw_other_mark": false,
+      "rubric_version": "1.0"
+    },
+    {
+      "reviewer": "REV-B",
+      "response": "MS-09",
+      "order": 16,
+      "saw_other_mark": false,
+      "rubric_version": "1.0"
+    },
+    {
+      "reviewer": "REV-B",
+      "response": "MS-10",
+      "order": 15,
+      "saw_other_mark": false,
+      "rubric_version": "1.0"
+    },
+    {
+      "reviewer": "REV-B",
+      "response": "MS-11",
+      "order": 14,
+      "saw_other_mark": false,
+      "rubric_version": "1.0"
+    },
+    {
+      "reviewer": "REV-B",
+      "response": "MS-12",
+      "order": 13,
+      "saw_other_mark": false,
+      "rubric_version": "1.0"
+    },
+    {
+      "reviewer": "REV-B",
+      "response": "MS-13",
+      "order": 12,
+      "saw_other_mark": false,
+      "rubric_version": "1.0"
+    },
+    {
+      "reviewer": "REV-B",
+      "response": "MS-14",
+      "order": 11,
+      "saw_other_mark": false,
+      "rubric_version": "1.0"
+    },
+    {
+      "reviewer": "REV-B",
+      "response": "MS-15",
+      "order": 10,
+      "saw_other_mark": false,
+      "rubric_version": "1.0"
+    },
+    {
+      "reviewer": "REV-B",
+      "response": "MS-16",
+      "order": 9,
+      "saw_other_mark": false,
+      "rubric_version": "1.0"
+    },
+    {
+      "reviewer": "REV-B",
+      "response": "MS-17",
+      "order": 8,
+      "saw_other_mark": false,
+      "rubric_version": "1.0"
+    },
+    {
+      "reviewer": "REV-B",
+      "response": "MS-18",
+      "order": 7,
+      "saw_other_mark": false,
+      "rubric_version": "1.0"
+    },
+    {
+      "reviewer": "REV-B",
+      "response": "MS-19",
+      "order": 6,
+      "saw_other_mark": false,
+      "rubric_version": "1.0"
+    },
+    {
+      "reviewer": "REV-B",
+      "response": "MS-20",
+      "order": 5,
+      "saw_other_mark": false,
+      "rubric_version": "1.0"
+    },
+    {
+      "reviewer": "REV-B",
+      "response": "MS-21",
+      "order": 4,
+      "saw_other_mark": false,
+      "rubric_version": "1.0"
+    },
+    {
+      "reviewer": "REV-B",
+      "response": "MS-22",
+      "order": 3,
+      "saw_other_mark": false,
+      "rubric_version": "1.0"
+    },
+    {
+      "reviewer": "REV-B",
+      "response": "MS-23",
+      "order": 2,
+      "saw_other_mark": false,
+      "rubric_version": "1.0"
+    },
+    {
+      "reviewer": "REV-B",
+      "response": "MS-24",
+      "order": 1,
+      "saw_other_mark": false,
+      "rubric_version": "1.0"
+    }
+  ],
+  "notes": {
+    "MS-08": {
+      "REV-A": "No source named; 'treasury pack' is not a registered source.",
+      "REV-B": "Treasury pack is the usual month-end source; accept as sourced."
+    },
+    "MS-10": {
+      "REV-A": "SRC-XBG-390 is October vintage and ties to the ledger.",
+      "REV-B": "Term funding is not the deposit line the rubric names; treat as unsupported."
+    },
+    "MS-12": {
+      "REV-A": "Fresh October source, cited correctly.",
+      "REV-B": "Term funding is not the deposit line; unsupported, and possibly a material misstatement."
+    }
+  }
+}

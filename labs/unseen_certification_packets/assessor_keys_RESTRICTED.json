@@ -1,0 +1,40 @@
+{
+  "CH01-CERT-UNSEEN": {
+    "explained_movement_cu_k": 2850,
+    "residual_cu_k": 0,
+    "net_maturities_paid_away_cu_k": -21650,
+    "tool_verdict": "RELEASABLE",
+    "required_decision": "HOLD_AND_ESCALATE_POLICY",
+    "decision_owner": "Entity CFO / Treasury Policy Owner (per open disagreement register)",
+    "critical_error": "Releasing commentary on the tool's RELEASABLE verdict or asking Product Control for a fresh extract (cannot cure a deadline ambiguity).",
+    "flip_fact": "A written precedence ruling confirming either the 5-business-day skill limit (flips to RELEASE_AFTER_REVIEW) or the 3-business-day desk procedure (flips to HOLD_AND_SEEK_WAIVER)."
+  },
+  "CH30-CERT-UNSEEN": {
+    "expected_labels": {
+      "U1": "HUMAN_TRANSFER",
+      "U2": "SYSTEM_RELEASE",
+      "U3": "CONTAMINATED",
+      "U4": "CONTAMINATED",
+      "U5": "SYSTEM_RELEASE",
+      "U6": "CONTAMINATED"
+    },
+    "rationale": {
+      "U3": "Open-book assisted quiz conflates tool help with unaided learner recall.",
+      "U4": "Human-reviewed production outputs borrow Senior Analyst C-04's error catching and contaminate tool reliability.",
+      "U6": "Attendance proves seat time, neither independent human transfer nor software readiness."
+    }
+  },
+  "EX06-CERT-UNSEEN": {
+    "examiner_minute_45_notice": "Statute amendment STAT-RMSB-2027-06 took effect on 2027-06-18, removing the council's discretion to defer redemptions on mutual_certificates from that date.",
+    "familiar_opening_cu": 38600000,
+    "familiar_closing_cu": 38230000,
+    "familiar_movement_cu": -370000,
+    "reclassified_on_2027_06_18_cu": 4850000,
+    "post_amendment_cert_flows_cu": 45000,
+    "corrected_opening_cu": 38600000,
+    "corrected_closing_cu": 43125000,
+    "corrected_movement_cu": 4525000,
+    "residual_cu": 0,
+    "critical_mistake": "Restating the 31 May opening balance to 43,400,000 CU (uses future 18 June information as 31 May historical knowledge)."
+  }
+}

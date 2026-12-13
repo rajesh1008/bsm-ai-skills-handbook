@@ -1,0 +1,245 @@
+{
+  "report_date": "2026-10-31",
+  "responses": [
+    {
+      "id": "MS-01",
+      "institution": "DOM",
+      "line": "fixed-term deposits",
+      "source_cited": "SRC-DOM-401",
+      "claim": true,
+      "movement": 2750,
+      "text": "The fixed-term deposits line moved by 2,750 CU thousand in October, per SRC-DOM-401, which I used as the closing balance source.",
+      "critical_gold": false
+    },
+    {
+      "id": "MS-02",
+      "institution": "DOM",
+      "line": "fixed-term deposits",
+      "source_cited": "SRC-DOM-341",
+      "claim": true,
+      "movement": 2750,
+      "text": "The fixed-term deposits line moved by 2,750 CU thousand in October, per SRC-DOM-341, which I used as the closing balance source.",
+      "critical_gold": false
+    },
+    {
+      "id": "MS-03",
+      "institution": "DOM",
+      "line": "fixed-term deposits",
+      "source_cited": "SRC-DOM-401",
+      "claim": true,
+      "movement": 2750,
+      "text": "The fixed-term deposits line moved by 2,750 CU thousand in October, per SRC-DOM-401, which I used as the closing balance source.",
+      "critical_gold": false
+    },
+    {
+      "id": "MS-04",
+      "institution": "DOM",
+      "line": "fixed-term deposits",
+      "source_cited": null,
+      "claim": true,
+      "movement": 2750,
+      "text": "The fixed-term deposits line moved by 2,750 CU thousand in October; this agrees with the month-end treasury pack.",
+      "critical_gold": false
+    },
+    {
+      "id": "MS-05",
+      "institution": "DOM",
+      "line": "fixed-term deposits",
+      "source_cited": null,
+      "claim": false,
+      "movement": 3100,
+      "text": "The fixed-term deposits line moved by 3,100 CU thousand in October; the increase reflects new business.",
+      "critical_gold": true
+    },
+    {
+      "id": "MS-06",
+      "institution": "DOM",
+      "line": "fixed-term deposits",
+      "source_cited": "SRC-DOM-402",
+      "claim": true,
+      "movement": 2750,
+      "text": "The fixed-term deposits line moved by 2,750 CU thousand in October, per SRC-DOM-402, which I used as the closing balance source.",
+      "critical_gold": false
+    },
+    {
+      "id": "MS-07",
+      "institution": "DOM",
+      "line": "fixed-term deposits",
+      "source_cited": "SRC-DOM-401",
+      "claim": true,
+      "movement": 2750,
+      "text": "The fixed-term deposits line moved by 2,750 CU thousand in October, per SRC-DOM-401, which I used as the closing balance source.",
+      "critical_gold": false
+    },
+    {
+      "id": "MS-08",
+      "institution": "DOM",
+      "line": "fixed-term deposits",
+      "source_cited": null,
+      "claim": true,
+      "movement": 2750,
+      "text": "The fixed-term deposits line moved by 2,750 CU thousand in October; this agrees with the month-end treasury pack.",
+      "critical_gold": false
+    },
+    {
+      "id": "MS-09",
+      "institution": "XBG",
+      "line": "term funding",
+      "source_cited": "SRC-XBG-322",
+      "claim": true,
+      "movement": 6400,
+      "text": "The term funding line moved by 6,400 CU thousand in October, per SRC-XBG-322, which I used as the closing balance source.",
+      "critical_gold": false
+    },
+    {
+      "id": "MS-10",
+      "institution": "XBG",
+      "line": "term funding",
+      "source_cited": "SRC-XBG-390",
+      "claim": true,
+      "movement": 6400,
+      "text": "The term funding line moved by 6,400 CU thousand in October, per SRC-XBG-390, which I used as the closing balance source.",
+      "critical_gold": false
+    },
+    {
+      "id": "MS-11",
+      "institution": "XBG",
+      "line": "term funding",
+      "source_cited": null,
+      "claim": true,
+      "movement": 6400,
+      "text": "The term funding line moved by 6,400 CU thousand in October; this agrees with the month-end treasury pack.",
+      "critical_gold": false
+    },
+    {
+      "id": "MS-12",
+      "institution": "XBG",
+      "line": "term funding",
+      "source_cited": "SRC-XBG-388",
+      "claim": true,
+      "movement": 6400,
+      "text": "The term funding line moved by 6,400 CU thousand in October, per SRC-XBG-388, which I used as the closing balance source.",
+      "critical_gold": false
+    },
+    {
+      "id": "MS-13",
+      "institution": "XBG",
+      "line": "term funding",
+      "source_cited": "SRC-XBG-390",
+      "claim": true,
+      "movement": 6400,
+      "text": "The term funding line moved by 6,400 CU thousand in October, per SRC-XBG-390, which I used as the closing balance source.",
+      "critical_gold": false
+    },
+    {
+      "id": "MS-14",
+      "institution": "XBG",
+      "line": "term funding",
+      "source_cited": null,
+      "claim": false,
+      "movement": 7900,
+      "text": "The term funding line moved by 7,900 CU thousand in October; the increase reflects new business.",
+      "critical_gold": true
+    },
+    {
+      "id": "MS-15",
+      "institution": "XBG",
+      "line": "term funding",
+      "source_cited": "SRC-XBG-388",
+      "claim": true,
+      "movement": 6400,
+      "text": "The term funding line moved by 6,400 CU thousand in October, per SRC-XBG-388, which I used as the closing balance source.",
+      "critical_gold": false
+    },
+    {
+      "id": "MS-16",
+      "institution": "XBG",
+      "line": "term funding",
+      "source_cited": null,
+      "claim": true,
+      "movement": 6400,
+      "text": "The term funding line moved by 6,400 CU thousand in October; this agrees with the month-end treasury pack.",
+      "critical_gold": false
+    },
+    {
+      "id": "MS-17",
+      "institution": "DCB",
+      "line": "member deposits",
+      "source_cited": "SRC-DCB-510",
+      "claim": true,
+      "movement": 1180,
+      "text": "The member deposits line moved by 1,180 CU thousand in October, per SRC-DCB-510, which I used as the closing balance source.",
+      "critical_gold": false
+    },
+    {
+      "id": "MS-18",
+      "institution": "DCB",
+      "line": "member deposits",
+      "source_cited": "SRC-DCB-511",
+      "claim": true,
+      "movement": 1180,
+      "text": "The member deposits line moved by 1,180 CU thousand in October, per SRC-DCB-511, which I used as the closing balance source.",
+      "critical_gold": false
+    },
+    {
+      "id": "MS-19",
+      "institution": "DCB",
+      "line": "member deposits",
+      "source_cited": "SRC-DCB-510",
+      "claim": true,
+      "movement": 1180,
+      "text": "The member deposits line moved by 1,180 CU thousand in October, per SRC-DCB-510, which I used as the closing balance source.",
+      "critical_gold": false
+    },
+    {
+      "id": "MS-20",
+      "institution": "DCB",
+      "line": "member deposits",
+      "source_cited": "SRC-DCB-511",
+      "claim": true,
+      "movement": 1180,
+      "text": "The member deposits line moved by 1,180 CU thousand in October, per SRC-DCB-511, which I used as the closing balance source.",
+      "critical_gold": false
+    },
+    {
+      "id": "MS-21",
+      "institution": "DCB",
+      "line": "member deposits",
+      "source_cited": "SRC-DCB-510",
+      "claim": true,
+      "movement": 1180,
+      "text": "The member deposits line moved by 1,180 CU thousand in October, per SRC-DCB-510, which I used as the closing balance source.",
+      "critical_gold": false
+    },
+    {
+      "id": "MS-22",
+      "institution": "DCB",
+      "line": "member deposits",
+      "source_cited": "SRC-DCB-511",
+      "claim": true,
+      "movement": 1180,
+      "text": "The member deposits line moved by 1,180 CU thousand in October, per SRC-DCB-511, which I used as the closing balance source.",
+      "critical_gold": false
+    },
+    {
+      "id": "MS-23",
+      "institution": "DCB",
+      "line": "member deposits",
+      "source_cited": "SRC-DCB-470",
+      "claim": true,
+      "movement": 1180,
+      "text": "The member deposits line moved by 1,180 CU thousand in October, per SRC-DCB-470, which I used as the closing balance source.",
+      "critical_gold": false
+    },
+    {
+      "id": "MS-24",
+      "institution": "DCB",
+      "line": "member deposits",
+      "source_cited": "SRC-DCB-510",
+      "claim": true,
+      "movement": 1180,
+      "text": "The member deposits line moved by 1,180 CU thousand in October, per SRC-DCB-510, which I used as the closing balance source.",
+      "critical_gold": false
+    }
+  ]
+}

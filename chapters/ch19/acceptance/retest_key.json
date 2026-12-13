@@ -1,0 +1,25 @@
+{
+  "valid_forms": [
+    "T2",
+    "T4"
+  ],
+  "valid_delays": [
+    35
+  ],
+  "scheduled": 6,
+  "observed": 4,
+  "missing": {
+    "C3-02": "DECLINED",
+    "C3-04": "ABSENT_ON_DAY"
+  },
+  "passes": 3,
+  "pass_rate_observed": 0.75,
+  "pass_rate_bounds": [
+    0.5,
+    0.833
+  ],
+  "baseline_observed": 57.5,
+  "baseline_missing": 35.0,
+  "log_form": "T2",
+  "log_day": 35
+}

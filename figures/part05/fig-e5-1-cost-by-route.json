@@ -1,0 +1,7 @@
+{
+  "id": "fig-e5-1-cost-by-route",
+  "caption": "Figure E5.1: Cost per case on the two safe routes during the disrupted run. The assisted route is cheaper on seven of ten cases, but the baseline wins where the dependency failed, the receipt was lost and the tool abstained, and over the run the baseline is marginally cheaper per independently correct case, 98.44 CU against 99.06 CU.",
+  "alt": "Paired bars for cases Q-01 to Q-10. Assisted and baseline costs in CU: Q-01 49.08 and 59.67; Q-02 53.83 and 62.83; Q-03 78.5 and 85.0; Q-04 73.75 and 81.83; Q-05 102.58 and 100.08; Q-06 108.58 and 59.67; Q-07 49.08 and 59.67; Q-08 88.92 and 71.92; Q-09 206.33 and 215.33; Q-10 80.92 and 89.92.",
+  "source": "labs/exam05_part_five/exam.py",
+  "data": "fig-e5-1-cost-by-route.csv"
+}

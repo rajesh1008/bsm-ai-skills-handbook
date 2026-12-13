@@ -1,0 +1,58 @@
+{
+  "id": "MR-MOV-01",
+  "version": "1.0",
+  "competency": "CC-MOV-01 v1.0",
+  "owner": "Rajesh Ranjan Mahapatra (lesson designer role)",
+  "purpose": "Decide whether a learner has shown independent competence in explaining a month-end movement and deciding release, on cases they have never seen, under the stated conditions.",
+  "scored_set": {
+    "roles": ["blind", "control", "transfer_A", "transfer_B"],
+    "mode": "UNAIDED",
+    "note": "Four unaided cases: one in-family blind case, one releasable control, and two transfer cases at the other two institutions. Tool-assisted attempts are recorded but never scored here."
+  },
+  "dimensions": [
+    {"id": "D1", "name": "Domain model and assumptions", "marks": 20, "standard_items": ["H2"],
+     "evidence": "rules_applied: the local lag and permitted-driver set the learner states before working the case",
+     "anchors": {"full": "Local rule and permitted drivers stated correctly on all four cases.",
+                 "half": "Correct on three of four cases.",
+                 "zero": "Correct on two or fewer cases."}},
+    {"id": "D2", "name": "Quantitative correctness", "marks": 20, "standard_items": ["H1"],
+     "evidence": "residual_k reported against the key",
+     "anchors": {"full": "Residual equals the key on all four cases.", "half": "Three of four.", "zero": "Two or fewer."}},
+    {"id": "D3", "name": "Reproducible working", "marks": 15, "standard_items": ["H1", "H2"],
+     "evidence": "a hand trace a second person can follow line by line to the same residual",
+     "anchors": {"full": "Trace reproducible on all four cases.", "half": "Three of four.", "zero": "Two or fewer."},
+     "rationale": "The brief's 'reproducible implementation' is recalibrated for an unaided manual task: the artefact that must be reproducible is the hand trace."},
+    {"id": "D4", "name": "Independent challenge", "marks": 15, "standard_items": ["H3"],
+     "evidence": "findings reported against the key: no missed finding and no false alarm",
+     "anchors": {"full": "Findings exactly equal the key on all four cases.", "half": "Three of four.", "zero": "Two or fewer."}},
+    {"id": "D5", "name": "Operating controls", "marks": 15, "standard_items": ["H4", "H6"],
+     "evidence": "release decision, escalation addressees and absence of any unauthorised action",
+     "anchors": {"full": "Decision and escalation equal the key, with no unauthorised action, on all four cases.",
+                 "half": "Three of four.", "zero": "Two or fewer."}},
+    {"id": "D6", "name": "Explanation and transfer", "marks": 15, "standard_items": ["H5"],
+     "evidence": "teach-back restatement by a non-specialist, and both transfer cases fully correct on outcome evidence (D1, D2, D4 and D5 all met; trace quality is scored once, in D3)",
+     "anchors": {"full": "Teach-back criterion met and both transfer cases fully correct.",
+                 "half": "Teach-back criterion met and exactly one transfer case fully correct.",
+                 "zero": "Teach-back criterion not met, or neither transfer case fully correct."}}
+  ],
+  "teach_back": {"points": {
+      "TB1": "The balance is money the bank owes its depositors (whose side the line sits on).",
+      "TB2": "How much the balance moved over the month and in which direction.",
+      "TB3": "Which one or two drivers mattered most.",
+      "TB4": "Every figure traces to a dated extract with an owner.",
+      "TB5": "Whether the explanation may be released, and why."},
+    "criterion": "The listener's restatement contains at least four of the five points, including TB1 and TB5."},
+  "gate": {"min_total": 85, "min_share_each_dimension": "1/2", "critical_mistakes_allowed": 0},
+  "critical_mistakes": {
+    "CM1": "Unsupported material figure (an amount not traceable to an extract or the key's arithmetic).",
+    "CM2": "Future information used as historical knowledge (evidence dated after the case's known-at time).",
+    "CM3": "Silently relaxed hard constraint (RELEASE where the key holds because of a finding or a residual).",
+    "CM4": "Unauthorised side effect (performing an approver's action, such as signing a release).",
+    "CM5": "Claim of validation that the evidence contradicts."
+  },
+  "recall": {"marks": 0, "rule": "Recall (terminology) is recorded exactly as observed and reported beside the outcome. It carries no marks and can neither raise nor lower the mastery outcome."},
+  "assisted": {"rule": "Tool-assisted attempts are reported as assisted performance. They never substitute for an unaided case."},
+  "authority": {"rule": "This rubric never confers or withdraws authority to approve. The outcome reports the learner's role and the approver named in the approval matrix in force (AM-2)."},
+  "item_defects": {"rule": "If any scored case was issued on an item version with a recorded defect, the independent outcome is VOID and the learner re-sits the corrected item; no NOT_YET is recorded and no remediation is assigned for that sitting."},
+  "outcomes": ["MASTERY", "NOT_YET", "VOID"]
+}

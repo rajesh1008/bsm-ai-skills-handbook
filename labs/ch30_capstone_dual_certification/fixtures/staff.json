@@ -1,0 +1,93 @@
+{
+ "rule": "learner panel: two people who trained none of the institution's candidates; system panel: two people who built none of the skills; nobody on both panels",
+ "institutions": {
+  "DOM": {
+   "name": "Domestic Bank",
+   "decision_right": "Head of Treasury Finance (learner); Model Risk Committee (system)",
+   "staff": [
+    {
+     "id": "D-A",
+     "trained": true,
+     "built": false
+    },
+    {
+     "id": "D-B",
+     "trained": false,
+     "built": true
+    },
+    {
+     "id": "D-C",
+     "trained": false,
+     "built": false
+    },
+    {
+     "id": "D-D",
+     "trained": false,
+     "built": false
+    },
+    {
+     "id": "D-E",
+     "trained": false,
+     "built": false
+    },
+    {
+     "id": "D-F",
+     "trained": false,
+     "built": false
+    }
+   ]
+  },
+  "XBG": {
+   "name": "Cross-Border Group",
+   "decision_right": "Group Treasury Change Board (both, separate agenda items)",
+   "staff": [
+    {
+     "id": "X-A",
+     "trained": true,
+     "built": false
+    },
+    {
+     "id": "X-B",
+     "trained": true,
+     "built": false
+    },
+    {
+     "id": "X-C",
+     "trained": false,
+     "built": true
+    },
+    {
+     "id": "X-D",
+     "trained": false,
+     "built": false
+    },
+    {
+     "id": "X-E",
+     "trained": false,
+     "built": false
+    }
+   ]
+  },
+  "DCB": {
+   "name": "Digital Cooperative Bank",
+   "decision_right": "Board Risk Committee chair (both)",
+   "staff": [
+    {
+     "id": "C-A",
+     "trained": true,
+     "built": false
+    },
+    {
+     "id": "C-B",
+     "trained": false,
+     "built": true
+    },
+    {
+     "id": "C-C",
+     "trained": false,
+     "built": false
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,14 @@
+{
+ "work_product": "CM-RT-01",
+ "checks": {
+  "W1 every registered consumer is a row and every route a column": true,
+  "W2 every cell agrees with the independent oracle": true,
+  "W3 every consumer's contracted cell passes": true,
+  "W4 the router serves each consumer only its contracted route; unversioned requests are rejected": true,
+  "W5 the in-place units change (1.2.0) is withdrawn and its column shows the silent misread": true,
+  "W6 the failing compatibility test is retained: fails on R1.2, passes on R1.0": true,
+  "W7 historical replay: pinned 1.0.0 identical and 2.0.0 matches for all six; rc1 drift recorded": true,
+  "W8 retirement on the planned date is decided by the gate, with every blocker and owner named": true
+ },
+ "all_pass": true
+}

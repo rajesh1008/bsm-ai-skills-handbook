@@ -1,0 +1,54 @@
+{
+ "retest_id": "R15",
+ "consumer": {
+  "consumer_id": "XBG-SOUTH",
+  "institution": "XBG",
+  "purpose": "southern subsidiary liquidity desk",
+  "vocabulary": {
+   "UNEXPLAINED_RESIDUAL": "unreconciled difference",
+   "movement": "net change"
+  },
+  "owner": "XBG-South treasury lead (U-XBS-02)",
+  "contracted_version": null,
+  "reader": {
+   "assumed_scale": 0,
+   "reads_unit_scale": false,
+   "requires_unit_scale": false,
+   "strict_keys": false,
+   "amount_form": "object"
+  }
+ },
+ "planned_change": {
+  "version": "2.1.0",
+  "added_fields": [
+   "fx_basis"
+  ],
+  "applies_to_major": "2"
+ },
+ "requests": [
+  {
+   "req": "Q1",
+   "caller": "XBG-SOUTH",
+   "contract_version": null,
+   "case_id": "U2"
+  },
+  {
+   "req": "Q2",
+   "caller": "XBG-SOUTH",
+   "contract_version": "2.0",
+   "case_id": "U2"
+  },
+  {
+   "req": "Q3",
+   "caller": "DCB-OFFLINE",
+   "contract_version": "1.0",
+   "case_id": "U3"
+  },
+  {
+   "req": "Q4",
+   "caller": "XBG-SOUTH",
+   "contract_version": "2.1",
+   "case_id": "U2"
+  }
+ ]
+}

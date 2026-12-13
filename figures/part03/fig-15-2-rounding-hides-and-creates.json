@@ -1,0 +1,7 @@
+{
+  "id": "fig-15-2-rounding-hides-and-creates",
+  "caption": "Figure 15.2: The same December evidence at two units. In whole CU, U1 leaves a residual of 400 and U2 and U3 close. With every source rounded to whole thousands, U1 appears to close and U3 shows a residual of one thousand that the exact evidence does not contain.",
+  "alt": "Grouped bars of residuals in whole CU. U1: exact 400 open residual, rounded 0 closed. U2: exact 0 closed, rounded 0 closed. U3: exact 0 closed, rounded 1,000 open residual.",
+  "source": "labs/ch15_versioning/versioning.py",
+  "data": "fig-15-2-rounding-hides-and-creates.csv"
+}

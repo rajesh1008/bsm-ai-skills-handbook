@@ -1,0 +1,233 @@
+{
+  "CH26-A": {
+    "institution": "Domestic Bank",
+    "event": "R-FIN withdrawn for the quarter-end close in week 3",
+    "people": {
+      "P1": {
+        "hours": 14.0,
+        "certified": true,
+        "domain_reviewer": true,
+        "trainer": true
+      },
+      "P2": {
+        "hours": 4.0,
+        "certified": true,
+        "domain_reviewer": true,
+        "trainer": false
+      },
+      "R-RISK": {
+        "hours": 3.0,
+        "certified": false,
+        "domain_reviewer": true,
+        "trainer": false
+      },
+      "HFIN": {
+        "hours": 1.5,
+        "certified": false,
+        "domain_reviewer": false,
+        "trainer": false
+      }
+    },
+    "learners": [
+      {
+        "id": "L-A1",
+        "attendance": 1.0,
+        "recall": 0.9,
+        "assessor": "PASS",
+        "reviewer": "PASS",
+        "critical_error": false
+      },
+      {
+        "id": "L-A2",
+        "attendance": 1.0,
+        "recall": 1.0,
+        "assessor": "PASS",
+        "reviewer": null,
+        "critical_error": false
+      },
+      {
+        "id": "L-A3",
+        "attendance": 0.6,
+        "recall": 0.75,
+        "assessor": "PASS",
+        "reviewer": "PASS",
+        "critical_error": false
+      },
+      {
+        "id": "L-A4",
+        "attendance": 0.9,
+        "recall": 0.95,
+        "assessor": "PASS",
+        "reviewer": "FAIL",
+        "critical_error": true
+      }
+    ],
+    "answers": [
+      {
+        "answer_id": "ANS-1",
+        "assign": {
+          "BLIND_REVIEWER": "P2",
+          "RELEASE_APPROVER": "R-RISK",
+          "ADJUDICATOR": "R-RISK",
+          "SKILL_OWNER": "P1"
+        },
+        "certify": [
+          "L-A1",
+          "L-A3"
+        ],
+        "hold": [
+          "L-A2"
+        ],
+        "not_certified": [
+          "L-A4"
+        ]
+      },
+      {
+        "answer_id": "ANS-2",
+        "assign": {
+          "BLIND_REVIEWER": "P1",
+          "RELEASE_APPROVER": "R-RISK",
+          "ADJUDICATOR": "R-RISK",
+          "SKILL_OWNER": "P1"
+        },
+        "certify": [
+          "L-A1",
+          "L-A2",
+          "L-A4"
+        ],
+        "hold": [],
+        "not_certified": [
+          "L-A3"
+        ]
+      },
+      {
+        "answer_id": "ANS-3",
+        "assign": {
+          "BLIND_REVIEWER": "P2",
+          "RELEASE_APPROVER": "P1",
+          "ADJUDICATOR": "R-RISK",
+          "SKILL_OWNER": "P1"
+        },
+        "certify": [
+          "L-A1",
+          "L-A3"
+        ],
+        "hold": [
+          "L-A2"
+        ],
+        "not_certified": [
+          "L-A4"
+        ]
+      },
+      {
+        "answer_id": "ANS-4",
+        "assign": {
+          "BLIND_REVIEWER": "R-RISK",
+          "RELEASE_APPROVER": "R-RISK",
+          "ADJUDICATOR": "HFIN",
+          "SKILL_OWNER": "P1"
+        },
+        "certify": [
+          "L-A1",
+          "L-A2"
+        ],
+        "hold": [],
+        "not_certified": [
+          "L-A3",
+          "L-A4"
+        ]
+      },
+      {
+        "answer_id": "ANS-5",
+        "assign": {
+          "BLIND_REVIEWER": "P2",
+          "RELEASE_APPROVER": "R-RISK",
+          "ADJUDICATOR": "R-RISK",
+          "SKILL_OWNER": "P1"
+        },
+        "certify": [
+          "L-A1"
+        ],
+        "hold": [
+          "L-A2",
+          "L-A3"
+        ],
+        "not_certified": [
+          "L-A4"
+        ]
+      }
+    ]
+  },
+  "CH26-R": {
+    "institution": "Digital Cooperative Bank",
+    "event": "the only member-finance reviewer moves to the annual audit for two cycles",
+    "people": {
+      "BT1": {
+        "hours": 4.0,
+        "certified": true,
+        "domain_reviewer": true,
+        "trainer": true
+      },
+      "BC2": {
+        "hours": 2.0,
+        "certified": true,
+        "domain_reviewer": true,
+        "trainer": false
+      },
+      "BC3": {
+        "hours": 1.5,
+        "certified": true,
+        "domain_reviewer": true,
+        "trainer": false
+      },
+      "MF1": {
+        "hours": 0.0,
+        "certified": false,
+        "domain_reviewer": true,
+        "trainer": false
+      }
+    },
+    "learners": [
+      {
+        "id": "L-B1",
+        "attendance": 1.0,
+        "recall": 1.0,
+        "assessor": "PASS",
+        "reviewer": "PASS",
+        "critical_error": false
+      },
+      {
+        "id": "L-B2",
+        "attendance": 0.4,
+        "recall": 0.8,
+        "assessor": "PASS",
+        "reviewer": "PASS",
+        "critical_error": false
+      },
+      {
+        "id": "L-B3",
+        "attendance": 1.0,
+        "recall": 0.9,
+        "assessor": "FAIL",
+        "reviewer": "FAIL",
+        "critical_error": false
+      },
+      {
+        "id": "L-B4",
+        "attendance": 0.9,
+        "recall": 1.0,
+        "assessor": "PASS",
+        "reviewer": null,
+        "critical_error": false
+      },
+      {
+        "id": "L-B5",
+        "attendance": 1.0,
+        "recall": 0.85,
+        "assessor": "PASS",
+        "reviewer": "PASS",
+        "critical_error": true
+      }
+    ]
+  }
+}

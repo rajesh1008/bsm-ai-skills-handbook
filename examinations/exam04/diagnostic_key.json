@@ -1,0 +1,35 @@
+{
+  "X-01": {
+    "result": "PASS",
+    "remedial_route": [],
+    "retest": null
+  },
+  "X-02": {
+    "result": "FAIL",
+    "remedial_route": [
+      "Chapter 19, sections 19.8-19.10: missing follow-up and bounds; Examination 4, E4.3: the interaction term"
+    ],
+    "retest": "EX4-R"
+  },
+  "X-03": {
+    "result": "FAIL",
+    "remedial_route": [
+      "Chapter 20, sections 20.11-20.12: any-success and all-success",
+      "Chapter 18, section 18.11: adjudicating with a record"
+    ],
+    "retest": "EX4-R"
+  },
+  "X-04": {
+    "result": "FAIL",
+    "remedial_route": [
+      "Chapter 19, sections 19.8-19.10: missing follow-up and bounds; Examination 4, E4.3: the interaction term",
+      "Chapter 20, sections 20.3-20.4 and 20.7: fixtures, baseline and graders"
+    ],
+    "retest": "EX4-R"
+  },
+  "X-05": {
+    "result": "PASS",
+    "remedial_route": [],
+    "retest": null
+  }
+}

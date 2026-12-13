@@ -1,0 +1,7 @@
+{
+  "id": "fig-20-2-error-and-abstention",
+  "caption": "Figure 20.2: Error and abstention on identical held-out tasks. The rules skill commits no wrong result and abstains more, eight times where the task needed completion; the model-assisted route abstains less and commits forty-nine wrong results, forty-five of them critical.",
+  "alt": "Stacked horizontal bars as shares of trials. Human only, 36 trials: 3 critical, 0 other errors, 1 over-abstention, 6 correct abstentions. Rules skill, 72 trials: 0 critical, 0 errors, 8 over-abstentions, 12 correct abstentions. Model-assisted, 216 trials: 45 critical, 4 other errors, 6 over-abstentions, 26 correct abstentions.",
+  "source": "labs/ch20_system_evaluation/harness.py",
+  "data": "fig-20-2-error-and-abstention.csv"
+}

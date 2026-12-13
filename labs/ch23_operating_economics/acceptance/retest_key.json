@@ -1,0 +1,21 @@
+{
+  "id": "CH23-R",
+  "institution": "Digital Cooperative Bank",
+  "claim_hours": 135.0,
+  "gross_analyst_hours_saved": 121.5,
+  "claim_ignores_abstentions": 13.5,
+  "net_hours_saved_all_roles": 43.7,
+  "coaching_h": 10.0,
+  "support_h": 6.0,
+  "net_without_coaching_support": 59.7,
+  "cost_per_correct": {
+    "MANUAL": 224.8,
+    "RULES": 227.21
+  },
+  "reviewer_hours": {
+    "MANUAL": 55.08,
+    "RULES": 37.2
+  },
+  "reviewer_capacity_h": 40.0,
+  "recommendation": "adopt RULES because MANUAL exceeds reviewer capacity, not because of hours saved"
+}

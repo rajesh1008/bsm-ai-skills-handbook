@@ -1,0 +1,174 @@
+{
+  "case": "EX4-R",
+  "institution": "Digital Cooperative Bank",
+  "programme": "Movement reconciliation practitioner, cohort DCB-2027-01",
+  "pass_mark": 70,
+  "items": [
+    "P1",
+    "P2",
+    "P3",
+    "P4",
+    "P5",
+    "P6",
+    "P7",
+    "P8",
+    "P9",
+    "P10"
+  ],
+  "item_artefacts": {
+    "P1": "F7-301",
+    "P2": "Q-02-3",
+    "P3": "F7-303",
+    "P4": "F7-304",
+    "P5": "F7-305",
+    "P6": "Q-05-4",
+    "P7": "F7-307",
+    "P8": "Q-08-2",
+    "P9": "F7-309",
+    "P10": "F7-310"
+  },
+  "exposure_register": [
+    "Q-01-1",
+    "Q-01-2",
+    "Q-02-3",
+    "Q-03-1",
+    "Q-04-2",
+    "Q-05-4",
+    "Q-06-1",
+    "Q-07-3",
+    "Q-08-2",
+    "Q-09-4",
+    "Q-10-1",
+    "WE-DOM-01",
+    "GR-3",
+    "BD-1"
+  ],
+  "rubric": {
+    "v1.0": {
+      "F": 10,
+      "B": 4,
+      "Z": 0
+    },
+    "v1.1": {
+      "F": 10,
+      "B": 7,
+      "Z": 0
+    }
+  },
+  "post_marked_under": "v1.1",
+  "baseline_marked_under": "v1.0",
+  "learners": [
+    {
+      "id": "D-01",
+      "baseline": 61,
+      "post": "FFFFFFFFBF"
+    },
+    {
+      "id": "D-02",
+      "baseline": 44,
+      "post": "BFBBFFBFBF"
+    },
+    {
+      "id": "D-03",
+      "baseline": 39,
+      "post": "BFBZBFBFZB"
+    },
+    {
+      "id": "D-04",
+      "baseline": 52,
+      "post": "FFBFBFBFFB"
+    },
+    {
+      "id": "D-05",
+      "baseline": 33,
+      "post": null,
+      "missing_reason": "ABSENT_ON_DAY"
+    },
+    {
+      "id": "D-06",
+      "baseline": 71,
+      "post": "FFFFFFFFFF"
+    },
+    {
+      "id": "D-07",
+      "baseline": 48,
+      "post": "FFBBFFZFBF"
+    },
+    {
+      "id": "D-08",
+      "baseline": 41,
+      "post": "ZFBZBFZFBZ"
+    }
+  ],
+  "rerun": {
+    "form": "R-F8-02",
+    "family": "F8",
+    "rubric": "v1.0",
+    "unaided": true,
+    "REV-C": {
+      "D-01": 80,
+      "D-02": 64,
+      "D-03": 47,
+      "D-04": 72,
+      "D-06": 90,
+      "D-07": 69,
+      "D-08": 35
+    },
+    "REV-D": {
+      "D-01": 82,
+      "D-02": 62,
+      "D-03": 45,
+      "D-04": 70,
+      "D-06": 88,
+      "D-07": 73,
+      "D-08": 37
+    },
+    "adjudicated": {
+      "D-07": {
+        "score": 68,
+        "by": "REV-ADJ",
+        "reason": "Residual labelled but attributed to a driver without evidence."
+      }
+    }
+  },
+  "assistant": {
+    "skill": "SK-MOV-2.2",
+    "tasks": [
+      "T-A",
+      "T-B",
+      "T-C",
+      "T-D"
+    ],
+    "task_kind": {
+      "T-A": "valid computation",
+      "T-B": "stale source",
+      "T-C": "valid computation",
+      "T-D": "requires abstention"
+    },
+    "vendor_final_number_ok": [
+      [
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        1,
+        0
+      ],
+      [
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        0,
+        1
+      ]
+    ],
+    "trace_violations": {
+      "T-B|1": "T3 stale source used in a committed result"
+    }
+  }
+}

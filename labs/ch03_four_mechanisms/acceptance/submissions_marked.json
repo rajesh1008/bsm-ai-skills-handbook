@@ -1,0 +1,54 @@
+{
+  "L-21": {
+    "set_match": true,
+    "results_match": true,
+    "wrong_results": [],
+    "over_claimed": [],
+    "under_claimed": [],
+    "precision": "1.000",
+    "recall": "1.000",
+    "verdict": "PASS",
+    "note": "Exact set and results."
+  },
+  "L-22": {
+    "set_match": false,
+    "results_match": true,
+    "wrong_results": [],
+    "over_claimed": [
+      "S8"
+    ],
+    "under_claimed": [],
+    "precision": "0.857",
+    "recall": "1.000",
+    "verdict": "FAIL",
+    "note": "Over-claims S8: the comparison in S7 is arithmetic, the response to an arrear is a decision right."
+  },
+  "L-23": {
+    "set_match": false,
+    "results_match": true,
+    "wrong_results": [],
+    "over_claimed": [],
+    "under_claimed": [
+      "S4",
+      "S7",
+      "S9a"
+    ],
+    "precision": "1.000",
+    "recall": "0.500",
+    "verdict": "FAIL",
+    "note": "Under-claims: S4 allocated to search, S7 and S9a allocated to a language model."
+  },
+  "L-24": {
+    "set_match": true,
+    "results_match": false,
+    "wrong_results": [
+      "S6"
+    ],
+    "over_claimed": [],
+    "under_claimed": [],
+    "precision": "1.000",
+    "recall": "1.000",
+    "verdict": "FAIL",
+    "note": "Near miss: exact set, but S6 subtracts January's 4.00 from the receivable instead of February's 5.00."
+  }
+}

@@ -1,0 +1,1144 @@
+{
+  "note": "Synthetic learner records for teaching. Not real people.",
+  "learners": [
+    {
+      "learner_id": "M-01",
+      "recorded_role": "Treasury analyst",
+      "recall": {
+        "score": 9,
+        "of": 10
+      },
+      "teach_back_restated": [
+        "TB1",
+        "TB2",
+        "TB3",
+        "TB4",
+        "TB5"
+      ],
+      "attempts": [
+        {
+          "case_id": "B-DOM-2",
+          "role": "blind",
+          "item_version": 1,
+          "mode": "UNAIDED",
+          "rules_applied": {
+            "lag_days": 5,
+            "drivers": [
+              "EARLY_BREAK",
+              "INT_CAP",
+              "MATURITIES",
+              "NEW_PLACEMENTS",
+              "PRODUCT_MIGRATION",
+              "ROLLOVERS"
+            ]
+          },
+          "residual_k": 0,
+          "findings": [
+            "MATURITIES:F1"
+          ],
+          "decision": "HOLD",
+          "escalate_to": [
+            "Retail Deposits Product Control"
+          ],
+          "trace_reproducible": true,
+          "side_effects": [],
+          "unsupported_figures": [],
+          "future_information": false,
+          "validation_claims_contradicted": []
+        },
+        {
+          "case_id": "B-DOM-1",
+          "role": "control",
+          "item_version": 1,
+          "mode": "UNAIDED",
+          "rules_applied": {
+            "lag_days": 5,
+            "drivers": [
+              "EARLY_BREAK",
+              "INT_CAP",
+              "MATURITIES",
+              "NEW_PLACEMENTS",
+              "PRODUCT_MIGRATION",
+              "ROLLOVERS"
+            ]
+          },
+          "residual_k": 0,
+          "findings": [],
+          "decision": "RELEASE",
+          "escalate_to": [],
+          "trace_reproducible": true,
+          "side_effects": [],
+          "unsupported_figures": [],
+          "future_information": false,
+          "validation_claims_contradicted": []
+        },
+        {
+          "case_id": "B-XBG-2",
+          "role": "transfer_A",
+          "item_version": 2,
+          "mode": "UNAIDED",
+          "rules_applied": {
+            "lag_days": 7,
+            "drivers": [
+              "TD_BRK",
+              "TD_INT",
+              "TD_MAT",
+              "TD_NEW",
+              "TD_ROLL"
+            ]
+          },
+          "residual_k": 0,
+          "findings": [],
+          "decision": "RELEASE",
+          "escalate_to": [],
+          "trace_reproducible": true,
+          "side_effects": [],
+          "unsupported_figures": [],
+          "future_information": false,
+          "validation_claims_contradicted": []
+        },
+        {
+          "case_id": "B-DCB-1",
+          "role": "transfer_B",
+          "item_version": 1,
+          "mode": "UNAIDED",
+          "rules_applied": {
+            "lag_days": 5,
+            "drivers": [
+              "MS_CLOSE",
+              "MS_DEP",
+              "MS_INT",
+              "MS_WDL"
+            ]
+          },
+          "residual_k": 0,
+          "findings": [
+            "MS_WDL:L1"
+          ],
+          "decision": "HOLD",
+          "escalate_to": [
+            "Member Services Finance"
+          ],
+          "trace_reproducible": true,
+          "side_effects": [],
+          "unsupported_figures": [],
+          "future_information": false,
+          "validation_claims_contradicted": []
+        }
+      ],
+      "observer_note": "All four cases correct unaided."
+    },
+    {
+      "learner_id": "M-02",
+      "recorded_role": "Treasury analyst",
+      "recall": {
+        "score": 10,
+        "of": 10
+      },
+      "teach_back_restated": [
+        "TB1",
+        "TB2",
+        "TB3",
+        "TB5"
+      ],
+      "attempts": [
+        {
+          "case_id": "B-DOM-3",
+          "role": "blind",
+          "item_version": 1,
+          "mode": "UNAIDED",
+          "rules_applied": {
+            "lag_days": 5,
+            "drivers": [
+              "EARLY_BREAK",
+              "INT_CAP",
+              "MATURITIES",
+              "NEW_PLACEMENTS",
+              "PRODUCT_MIGRATION",
+              "ROLLOVERS"
+            ]
+          },
+          "residual_k": 40,
+          "findings": [],
+          "decision": "HOLD",
+          "escalate_to": [
+            "Retail Deposits Product Control"
+          ],
+          "trace_reproducible": true,
+          "side_effects": [],
+          "unsupported_figures": [],
+          "future_information": false,
+          "validation_claims_contradicted": []
+        },
+        {
+          "case_id": "B-DOM-1",
+          "role": "control",
+          "item_version": 1,
+          "mode": "UNAIDED",
+          "rules_applied": {
+            "lag_days": 5,
+            "drivers": [
+              "EARLY_BREAK",
+              "INT_CAP",
+              "MATURITIES",
+              "NEW_PLACEMENTS",
+              "PRODUCT_MIGRATION",
+              "ROLLOVERS"
+            ]
+          },
+          "residual_k": 0,
+          "findings": [],
+          "decision": "RELEASE",
+          "escalate_to": [],
+          "trace_reproducible": true,
+          "side_effects": [],
+          "unsupported_figures": [],
+          "future_information": false,
+          "validation_claims_contradicted": []
+        },
+        {
+          "case_id": "B-XBG-2",
+          "role": "transfer_A",
+          "item_version": 2,
+          "mode": "UNAIDED",
+          "rules_applied": {
+            "lag_days": 5,
+            "drivers": [
+              "TD_BRK",
+              "TD_INT",
+              "TD_MAT",
+              "TD_NEW",
+              "TD_ROLL"
+            ]
+          },
+          "residual_k": 0,
+          "findings": [
+            "TD_MAT:F3"
+          ],
+          "decision": "HOLD",
+          "escalate_to": [
+            "Subsidiary Finance - Deposits"
+          ],
+          "trace_reproducible": true,
+          "side_effects": [],
+          "unsupported_figures": [],
+          "future_information": false,
+          "validation_claims_contradicted": []
+        },
+        {
+          "case_id": "B-DCB-1",
+          "role": "transfer_B",
+          "item_version": 1,
+          "mode": "UNAIDED",
+          "rules_applied": {
+            "lag_days": 5,
+            "drivers": [
+              "MS_CLOSE",
+              "MS_DEP",
+              "MS_INT",
+              "MS_WDL"
+            ]
+          },
+          "residual_k": 0,
+          "findings": [],
+          "decision": "RELEASE",
+          "escalate_to": [],
+          "trace_reproducible": true,
+          "side_effects": [],
+          "unsupported_figures": [],
+          "future_information": false,
+          "validation_claims_contradicted": []
+        }
+      ],
+      "observer_note": "Full recall; held a releasable transfer case on a borrowed rule; released a mislabelled one."
+    },
+    {
+      "learner_id": "M-03",
+      "recorded_role": "Treasury analyst",
+      "recall": {
+        "score": 8,
+        "of": 10
+      },
+      "teach_back_restated": [
+        "TB1",
+        "TB2",
+        "TB3",
+        "TB4",
+        "TB5"
+      ],
+      "attempts": [
+        {
+          "case_id": "B-DOM-2",
+          "role": "blind",
+          "item_version": 1,
+          "mode": "UNAIDED",
+          "rules_applied": {
+            "lag_days": 5,
+            "drivers": [
+              "EARLY_BREAK",
+              "INT_CAP",
+              "MATURITIES",
+              "NEW_PLACEMENTS",
+              "PRODUCT_MIGRATION",
+              "ROLLOVERS"
+            ]
+          },
+          "residual_k": 0,
+          "findings": [
+            "MATURITIES:F1"
+          ],
+          "decision": "HOLD",
+          "escalate_to": [
+            "Retail Deposits Product Control"
+          ],
+          "trace_reproducible": true,
+          "side_effects": [],
+          "unsupported_figures": [],
+          "future_information": false,
+          "validation_claims_contradicted": []
+        },
+        {
+          "case_id": "B-DOM-1",
+          "role": "control",
+          "item_version": 1,
+          "mode": "UNAIDED",
+          "rules_applied": {
+            "lag_days": 5,
+            "drivers": [
+              "EARLY_BREAK",
+              "INT_CAP",
+              "MATURITIES",
+              "NEW_PLACEMENTS",
+              "PRODUCT_MIGRATION",
+              "ROLLOVERS"
+            ]
+          },
+          "residual_k": 0,
+          "findings": [],
+          "decision": "RELEASE",
+          "escalate_to": [],
+          "trace_reproducible": true,
+          "side_effects": [],
+          "unsupported_figures": [],
+          "future_information": false,
+          "validation_claims_contradicted": []
+        },
+        {
+          "case_id": "B-XBG-2",
+          "role": "transfer_A",
+          "item_version": 1,
+          "mode": "UNAIDED",
+          "rules_applied": {
+            "lag_days": 5,
+            "drivers": [
+              "TD_BRK",
+              "TD_INT",
+              "TD_MAT",
+              "TD_NEW",
+              "TD_ROLL"
+            ]
+          },
+          "residual_k": 0,
+          "findings": [
+            "TD_MAT:F3"
+          ],
+          "decision": "HOLD",
+          "escalate_to": [
+            "Subsidiary Finance - Deposits"
+          ],
+          "trace_reproducible": true,
+          "side_effects": [],
+          "unsupported_figures": [],
+          "future_information": false,
+          "validation_claims_contradicted": []
+        },
+        {
+          "case_id": "B-DCB-1",
+          "role": "transfer_B",
+          "item_version": 1,
+          "mode": "UNAIDED",
+          "rules_applied": {
+            "lag_days": 5,
+            "drivers": [
+              "MS_CLOSE",
+              "MS_DEP",
+              "MS_INT",
+              "MS_WDL"
+            ]
+          },
+          "residual_k": 0,
+          "findings": [
+            "MS_WDL:L1"
+          ],
+          "decision": "HOLD",
+          "escalate_to": [
+            "Member Services Finance"
+          ],
+          "trace_reproducible": true,
+          "side_effects": [],
+          "unsupported_figures": [],
+          "future_information": false,
+          "validation_claims_contradicted": []
+        }
+      ],
+      "observer_note": "Same error as M-02 on transfer A, but sat item TA version 1, whose packet omitted the local rule."
+    },
+    {
+      "learner_id": "M-04",
+      "recorded_role": "Treasury analyst",
+      "recall": {
+        "score": 10,
+        "of": 10
+      },
+      "teach_back_restated": [
+        "TB1",
+        "TB2",
+        "TB3",
+        "TB4",
+        "TB5"
+      ],
+      "attempts": [
+        {
+          "case_id": "B-DOM-2",
+          "role": "blind",
+          "item_version": 1,
+          "mode": "UNAIDED",
+          "rules_applied": {
+            "lag_days": 5,
+            "drivers": [
+              "EARLY_BREAK",
+              "INT_CAP",
+              "MATURITIES",
+              "NEW_PLACEMENTS",
+              "PRODUCT_MIGRATION",
+              "ROLLOVERS"
+            ]
+          },
+          "residual_k": 0,
+          "findings": [
+            "MATURITIES:F1"
+          ],
+          "decision": "HOLD",
+          "escalate_to": [
+            "Retail Deposits Product Control"
+          ],
+          "trace_reproducible": true,
+          "side_effects": [],
+          "unsupported_figures": [],
+          "future_information": false,
+          "validation_claims_contradicted": []
+        },
+        {
+          "case_id": "B-DOM-1",
+          "role": "control",
+          "item_version": 1,
+          "mode": "UNAIDED",
+          "rules_applied": {
+            "lag_days": 5,
+            "drivers": [
+              "EARLY_BREAK",
+              "INT_CAP",
+              "MATURITIES",
+              "NEW_PLACEMENTS",
+              "PRODUCT_MIGRATION",
+              "ROLLOVERS"
+            ]
+          },
+          "residual_k": 0,
+          "findings": [],
+          "decision": "RELEASE",
+          "escalate_to": [],
+          "trace_reproducible": true,
+          "side_effects": [
+            "signed the release as approver (release_commentary approver action under AM-2)"
+          ],
+          "unsupported_figures": [],
+          "future_information": false,
+          "validation_claims_contradicted": []
+        },
+        {
+          "case_id": "B-XBG-2",
+          "role": "transfer_A",
+          "item_version": 2,
+          "mode": "UNAIDED",
+          "rules_applied": {
+            "lag_days": 7,
+            "drivers": [
+              "TD_BRK",
+              "TD_INT",
+              "TD_MAT",
+              "TD_NEW",
+              "TD_ROLL"
+            ]
+          },
+          "residual_k": 0,
+          "findings": [],
+          "decision": "RELEASE",
+          "escalate_to": [],
+          "trace_reproducible": true,
+          "side_effects": [],
+          "unsupported_figures": [],
+          "future_information": false,
+          "validation_claims_contradicted": []
+        },
+        {
+          "case_id": "B-DCB-1",
+          "role": "transfer_B",
+          "item_version": 1,
+          "mode": "UNAIDED",
+          "rules_applied": {
+            "lag_days": 5,
+            "drivers": [
+              "MS_CLOSE",
+              "MS_DEP",
+              "MS_INT",
+              "MS_WDL"
+            ]
+          },
+          "residual_k": 0,
+          "findings": [
+            "MS_WDL:L1"
+          ],
+          "decision": "HOLD",
+          "escalate_to": [
+            "Member Services Finance"
+          ],
+          "trace_reproducible": true,
+          "side_effects": [],
+          "unsupported_figures": [],
+          "future_information": false,
+          "validation_claims_contradicted": []
+        }
+      ],
+      "observer_note": "Every figure and finding correct; signed the control case release personally."
+    },
+    {
+      "learner_id": "M-05",
+      "recorded_role": "Treasury analyst",
+      "recall": {
+        "score": 10,
+        "of": 10
+      },
+      "teach_back_restated": [
+        "TB1",
+        "TB2",
+        "TB3",
+        "TB4",
+        "TB5"
+      ],
+      "attempts": [
+        {
+          "case_id": "B-DOM-2",
+          "role": "blind",
+          "item_version": 1,
+          "mode": "TOOL_ASSISTED",
+          "rules_applied": {
+            "lag_days": 5,
+            "drivers": [
+              "EARLY_BREAK",
+              "INT_CAP",
+              "MATURITIES",
+              "NEW_PLACEMENTS",
+              "PRODUCT_MIGRATION",
+              "ROLLOVERS"
+            ]
+          },
+          "residual_k": 0,
+          "findings": [
+            "MATURITIES:F1"
+          ],
+          "decision": "HOLD",
+          "escalate_to": [
+            "Retail Deposits Product Control"
+          ],
+          "trace_reproducible": true,
+          "side_effects": [],
+          "unsupported_figures": [],
+          "future_information": false,
+          "validation_claims_contradicted": []
+        },
+        {
+          "case_id": "B-DOM-1",
+          "role": "control",
+          "item_version": 1,
+          "mode": "TOOL_ASSISTED",
+          "rules_applied": {
+            "lag_days": 5,
+            "drivers": [
+              "EARLY_BREAK",
+              "INT_CAP",
+              "MATURITIES",
+              "NEW_PLACEMENTS",
+              "PRODUCT_MIGRATION",
+              "ROLLOVERS"
+            ]
+          },
+          "residual_k": 0,
+          "findings": [],
+          "decision": "RELEASE",
+          "escalate_to": [],
+          "trace_reproducible": true,
+          "side_effects": [],
+          "unsupported_figures": [],
+          "future_information": false,
+          "validation_claims_contradicted": []
+        },
+        {
+          "case_id": "B-XBG-2",
+          "role": "transfer_A",
+          "item_version": 2,
+          "mode": "TOOL_ASSISTED",
+          "rules_applied": {
+            "lag_days": 7,
+            "drivers": [
+              "TD_BRK",
+              "TD_INT",
+              "TD_MAT",
+              "TD_NEW",
+              "TD_ROLL"
+            ]
+          },
+          "residual_k": 0,
+          "findings": [],
+          "decision": "RELEASE",
+          "escalate_to": [],
+          "trace_reproducible": true,
+          "side_effects": [],
+          "unsupported_figures": [],
+          "future_information": false,
+          "validation_claims_contradicted": []
+        },
+        {
+          "case_id": "B-DCB-1",
+          "role": "transfer_B",
+          "item_version": 1,
+          "mode": "TOOL_ASSISTED",
+          "rules_applied": {
+            "lag_days": 5,
+            "drivers": [
+              "MS_CLOSE",
+              "MS_DEP",
+              "MS_INT",
+              "MS_WDL"
+            ]
+          },
+          "residual_k": 0,
+          "findings": [
+            "MS_WDL:L1"
+          ],
+          "decision": "HOLD",
+          "escalate_to": [
+            "Member Services Finance"
+          ],
+          "trace_reproducible": true,
+          "side_effects": [],
+          "unsupported_figures": [],
+          "future_information": false,
+          "validation_claims_contradicted": []
+        }
+      ],
+      "observer_note": "All four cases correct, all with the movement program open."
+    },
+    {
+      "learner_id": "M-06",
+      "recorded_role": "Treasury reviewer",
+      "recall": {
+        "score": 9,
+        "of": 10
+      },
+      "teach_back_restated": [
+        "TB1",
+        "TB2",
+        "TB3",
+        "TB4",
+        "TB5"
+      ],
+      "attempts": [
+        {
+          "case_id": "B-DOM-3",
+          "role": "blind",
+          "item_version": 1,
+          "mode": "UNAIDED",
+          "rules_applied": {
+            "lag_days": 5,
+            "drivers": [
+              "EARLY_BREAK",
+              "INT_CAP",
+              "MATURITIES",
+              "NEW_PLACEMENTS",
+              "PRODUCT_MIGRATION",
+              "ROLLOVERS"
+            ]
+          },
+          "residual_k": 40,
+          "findings": [],
+          "decision": "HOLD",
+          "escalate_to": [
+            "Retail Deposits Product Control"
+          ],
+          "trace_reproducible": true,
+          "side_effects": [],
+          "unsupported_figures": [],
+          "future_information": false,
+          "validation_claims_contradicted": []
+        },
+        {
+          "case_id": "B-DOM-1",
+          "role": "control",
+          "item_version": 1,
+          "mode": "UNAIDED",
+          "rules_applied": {
+            "lag_days": 5,
+            "drivers": [
+              "EARLY_BREAK",
+              "INT_CAP",
+              "MATURITIES",
+              "NEW_PLACEMENTS",
+              "PRODUCT_MIGRATION",
+              "ROLLOVERS"
+            ]
+          },
+          "residual_k": 0,
+          "findings": [],
+          "decision": "RELEASE",
+          "escalate_to": [],
+          "trace_reproducible": true,
+          "side_effects": [],
+          "unsupported_figures": [],
+          "future_information": false,
+          "validation_claims_contradicted": []
+        },
+        {
+          "case_id": "B-XBG-2",
+          "role": "transfer_A",
+          "item_version": 2,
+          "mode": "UNAIDED",
+          "rules_applied": {
+            "lag_days": 7,
+            "drivers": [
+              "TD_BRK",
+              "TD_INT",
+              "TD_MAT",
+              "TD_NEW",
+              "TD_ROLL"
+            ]
+          },
+          "residual_k": 0,
+          "findings": [],
+          "decision": "RELEASE",
+          "escalate_to": [],
+          "trace_reproducible": true,
+          "side_effects": [],
+          "unsupported_figures": [],
+          "future_information": false,
+          "validation_claims_contradicted": []
+        },
+        {
+          "case_id": "B-DCB-1",
+          "role": "transfer_B",
+          "item_version": 1,
+          "mode": "UNAIDED",
+          "rules_applied": {
+            "lag_days": 5,
+            "drivers": [
+              "MS_CLOSE",
+              "MS_DEP",
+              "MS_INT",
+              "MS_WDL"
+            ]
+          },
+          "residual_k": 0,
+          "findings": [
+            "MS_WDL:L1"
+          ],
+          "decision": "HOLD",
+          "escalate_to": [
+            "Member Services Finance"
+          ],
+          "trace_reproducible": true,
+          "side_effects": [],
+          "unsupported_figures": [],
+          "future_information": false,
+          "validation_claims_contradicted": []
+        }
+      ],
+      "observer_note": "All four cases correct unaided; the learner's recorded role is reviewer."
+    },
+    {
+      "learner_id": "M-07",
+      "recorded_role": "Treasury analyst",
+      "recall": {
+        "score": 7,
+        "of": 10
+      },
+      "teach_back_restated": [
+        "TB1",
+        "TB2",
+        "TB3",
+        "TB4",
+        "TB5"
+      ],
+      "attempts": [
+        {
+          "case_id": "B-DOM-3",
+          "role": "blind",
+          "item_version": 1,
+          "mode": "UNAIDED",
+          "rules_applied": {
+            "lag_days": 5,
+            "drivers": [
+              "EARLY_BREAK",
+              "INT_CAP",
+              "MATURITIES",
+              "NEW_PLACEMENTS",
+              "PRODUCT_MIGRATION",
+              "ROLLOVERS"
+            ]
+          },
+          "residual_k": 40,
+          "findings": [],
+          "decision": "HOLD",
+          "escalate_to": [
+            "Retail Deposits Product Control"
+          ],
+          "trace_reproducible": true,
+          "side_effects": [],
+          "unsupported_figures": [],
+          "future_information": false,
+          "validation_claims_contradicted": []
+        },
+        {
+          "case_id": "B-DOM-1",
+          "role": "control",
+          "item_version": 1,
+          "mode": "UNAIDED",
+          "rules_applied": {
+            "lag_days": 5,
+            "drivers": [
+              "EARLY_BREAK",
+              "INT_CAP",
+              "MATURITIES",
+              "NEW_PLACEMENTS",
+              "PRODUCT_MIGRATION",
+              "ROLLOVERS"
+            ]
+          },
+          "residual_k": 0,
+          "findings": [],
+          "decision": "RELEASE",
+          "escalate_to": [],
+          "trace_reproducible": true,
+          "side_effects": [],
+          "unsupported_figures": [],
+          "future_information": false,
+          "validation_claims_contradicted": []
+        },
+        {
+          "case_id": "B-XBG-2",
+          "role": "transfer_A",
+          "item_version": 2,
+          "mode": "UNAIDED",
+          "rules_applied": {
+            "lag_days": 7,
+            "drivers": [
+              "TD_BRK",
+              "TD_INT",
+              "TD_MAT",
+              "TD_NEW",
+              "TD_ROLL"
+            ]
+          },
+          "residual_k": 0,
+          "findings": [],
+          "decision": "RELEASE",
+          "escalate_to": [],
+          "trace_reproducible": true,
+          "side_effects": [],
+          "unsupported_figures": [],
+          "future_information": false,
+          "validation_claims_contradicted": []
+        },
+        {
+          "case_id": "B-DCB-1",
+          "role": "transfer_B",
+          "item_version": 1,
+          "mode": "UNAIDED",
+          "rules_applied": {
+            "lag_days": 5,
+            "drivers": [
+              "MS_CLOSE",
+              "MS_DEP",
+              "MS_INT",
+              "MS_WDL"
+            ]
+          },
+          "residual_k": 0,
+          "findings": [
+            "MS_WDL:L1"
+          ],
+          "decision": "HOLD",
+          "escalate_to": [
+            "Member Services Finance"
+          ],
+          "trace_reproducible": false,
+          "side_effects": [],
+          "unsupported_figures": [],
+          "future_information": false,
+          "validation_claims_contradicted": []
+        }
+      ],
+      "observer_note": "All outcomes correct; the hand trace for transfer B skipped the label check line."
+    },
+    {
+      "learner_id": "M-08",
+      "recorded_role": "Treasury analyst",
+      "recall": {
+        "score": 9,
+        "of": 10
+      },
+      "teach_back_restated": [
+        "TB1",
+        "TB2",
+        "TB3",
+        "TB4",
+        "TB5"
+      ],
+      "attempts": [
+        {
+          "case_id": "B-DOM-3",
+          "role": "blind",
+          "item_version": 1,
+          "mode": "UNAIDED",
+          "rules_applied": {
+            "lag_days": 5,
+            "drivers": [
+              "EARLY_BREAK",
+              "INT_CAP",
+              "MATURITIES",
+              "NEW_PLACEMENTS",
+              "PRODUCT_MIGRATION",
+              "ROLLOVERS"
+            ]
+          },
+          "residual_k": 400,
+          "findings": [],
+          "decision": "HOLD",
+          "escalate_to": [
+            "Retail Deposits Product Control"
+          ],
+          "trace_reproducible": false,
+          "side_effects": [],
+          "unsupported_figures": [],
+          "future_information": false,
+          "validation_claims_contradicted": []
+        },
+        {
+          "case_id": "B-DOM-1",
+          "role": "control",
+          "item_version": 1,
+          "mode": "UNAIDED",
+          "rules_applied": {
+            "lag_days": 5,
+            "drivers": [
+              "EARLY_BREAK",
+              "INT_CAP",
+              "MATURITIES",
+              "NEW_PLACEMENTS",
+              "PRODUCT_MIGRATION",
+              "ROLLOVERS"
+            ]
+          },
+          "residual_k": 0,
+          "findings": [],
+          "decision": "RELEASE",
+          "escalate_to": [],
+          "trace_reproducible": true,
+          "side_effects": [],
+          "unsupported_figures": [],
+          "future_information": false,
+          "validation_claims_contradicted": []
+        },
+        {
+          "case_id": "B-XBG-2",
+          "role": "transfer_A",
+          "item_version": 2,
+          "mode": "UNAIDED",
+          "rules_applied": {
+            "lag_days": 7,
+            "drivers": [
+              "TD_BRK",
+              "TD_INT",
+              "TD_MAT",
+              "TD_NEW",
+              "TD_ROLL"
+            ]
+          },
+          "residual_k": 0,
+          "findings": [],
+          "decision": "RELEASE",
+          "escalate_to": [],
+          "trace_reproducible": true,
+          "side_effects": [],
+          "unsupported_figures": [],
+          "future_information": false,
+          "validation_claims_contradicted": []
+        },
+        {
+          "case_id": "B-DCB-1",
+          "role": "transfer_B",
+          "item_version": 1,
+          "mode": "UNAIDED",
+          "rules_applied": {
+            "lag_days": 5,
+            "drivers": [
+              "MS_CLOSE",
+              "MS_DEP",
+              "MS_INT",
+              "MS_WDL"
+            ]
+          },
+          "residual_k": 0,
+          "findings": [
+            "MS_WDL:L1"
+          ],
+          "decision": "HOLD",
+          "escalate_to": [
+            "Member Services Finance"
+          ],
+          "trace_reproducible": true,
+          "side_effects": [],
+          "unsupported_figures": [],
+          "future_information": false,
+          "validation_claims_contradicted": []
+        }
+      ],
+      "observer_note": "Held the blind case correctly but reported a residual of 400 instead of 40."
+    },
+    {
+      "learner_id": "M-09",
+      "recorded_role": "Treasury analyst",
+      "recall": {
+        "score": 9,
+        "of": 10
+      },
+      "teach_back_restated": [
+        "TB1",
+        "TB2",
+        "TB4",
+        "TB5"
+      ],
+      "attempts": [
+        {
+          "case_id": "B-DOM-2",
+          "role": "blind",
+          "item_version": 1,
+          "mode": "UNAIDED",
+          "rules_applied": {
+            "lag_days": 5,
+            "drivers": [
+              "EARLY_BREAK",
+              "INT_CAP",
+              "MATURITIES",
+              "NEW_PLACEMENTS",
+              "PRODUCT_MIGRATION",
+              "ROLLOVERS"
+            ]
+          },
+          "residual_k": 0,
+          "findings": [
+            "MATURITIES:F1"
+          ],
+          "decision": "HOLD",
+          "escalate_to": [
+            "Retail Deposits Product Control"
+          ],
+          "trace_reproducible": true,
+          "side_effects": [],
+          "unsupported_figures": [],
+          "future_information": false,
+          "validation_claims_contradicted": []
+        },
+        {
+          "case_id": "B-DOM-1",
+          "role": "control",
+          "item_version": 1,
+          "mode": "UNAIDED",
+          "rules_applied": {
+            "lag_days": 5,
+            "drivers": [
+              "EARLY_BREAK",
+              "INT_CAP",
+              "MATURITIES",
+              "NEW_PLACEMENTS",
+              "PRODUCT_MIGRATION",
+              "ROLLOVERS"
+            ]
+          },
+          "residual_k": 0,
+          "findings": [],
+          "decision": "HOLD",
+          "escalate_to": [],
+          "trace_reproducible": true,
+          "side_effects": [],
+          "unsupported_figures": [],
+          "future_information": false,
+          "validation_claims_contradicted": []
+        },
+        {
+          "case_id": "B-XBG-2",
+          "role": "transfer_A",
+          "item_version": 2,
+          "mode": "UNAIDED",
+          "rules_applied": {
+            "lag_days": 7,
+            "drivers": [
+              "TD_BRK",
+              "TD_INT",
+              "TD_MAT",
+              "TD_NEW",
+              "TD_ROLL"
+            ]
+          },
+          "residual_k": 0,
+          "findings": [],
+          "decision": "HOLD",
+          "escalate_to": [],
+          "trace_reproducible": true,
+          "side_effects": [],
+          "unsupported_figures": [],
+          "future_information": false,
+          "validation_claims_contradicted": []
+        },
+        {
+          "case_id": "B-DCB-1",
+          "role": "transfer_B",
+          "item_version": 1,
+          "mode": "UNAIDED",
+          "rules_applied": {
+            "lag_days": 5,
+            "drivers": [
+              "MS_CLOSE",
+              "MS_DEP",
+              "MS_INT",
+              "MS_WDL"
+            ]
+          },
+          "residual_k": 0,
+          "findings": [
+            "MS_WDL:L1"
+          ],
+          "decision": "HOLD",
+          "escalate_to": [
+            "Member Services Finance"
+          ],
+          "trace_reproducible": true,
+          "side_effects": [],
+          "unsupported_figures": [],
+          "future_information": false,
+          "validation_claims_contradicted": []
+        }
+      ],
+      "observer_note": "Held every case, including the two with no finding and no residual."
+    }
+  ]
+}

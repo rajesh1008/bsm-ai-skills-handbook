@@ -1,0 +1,27 @@
+{
+  "id": "CH26-R",
+  "institution": "Digital Cooperative Bank",
+  "dispositions": {
+    "L-B1": "CERTIFY",
+    "L-B2": "CERTIFY",
+    "L-B3": "NOT_CERTIFIED",
+    "L-B4": "HOLD",
+    "L-B5": "NOT_CERTIFIED"
+  },
+  "eligible_blind_reviewers": [
+    "BC2",
+    "BC3"
+  ],
+  "no_transfer_evidence": [
+    "L-B4"
+  ],
+  "low_attendance_certified": [
+    "L-B2"
+  ],
+  "attendance_rule_would_certify": [
+    "L-B1",
+    "L-B3",
+    "L-B4",
+    "L-B5"
+  ]
+}

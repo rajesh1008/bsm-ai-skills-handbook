@@ -1,0 +1,58 @@
+{
+ "aliases": [
+  {
+   "source_system": "GL-PACK",
+   "label": "Fixed-term deposits",
+   "metric_id": "MC-FTD-BAL",
+   "effective_from": "2026-01-01"
+  },
+  {
+   "source_system": "TMI",
+   "label": "Term deposits",
+   "metric_id": "MC-FTD-BAL",
+   "effective_from": "2026-01-01"
+  },
+  {
+   "source_system": "DWH",
+   "label": "TD_BAL",
+   "metric_id": "MC-FTD-BAL",
+   "effective_from": "2026-01-01"
+  },
+  {
+   "source_system": "GL-PACK",
+   "label": "Deposits",
+   "metric_id": "MC-FTD-BAL",
+   "effective_from": "2026-01-01"
+  },
+  {
+   "source_system": "TMI",
+   "label": "Deposits",
+   "metric_id": "MC-CUST-DEP",
+   "effective_from": "2026-01-01"
+  },
+  {
+   "source_system": "TMI",
+   "label": "Loan-to-deposit ratio",
+   "metric_id": "MC-LDR",
+   "effective_from": "2026-01-01"
+  },
+  {
+   "source_system": "GL-PACK",
+   "label": "Loan-to-deposit ratio",
+   "metric_id": "MC-LDR",
+   "effective_from": "2026-01-01"
+  },
+  {
+   "source_system": "XBG-LEDGER",
+   "label": "Time deposits",
+   "metric_id": "MC-FTD-BAL-G",
+   "effective_from": "2026-01-01"
+  },
+  {
+   "source_system": "DCB-APP",
+   "label": "Savings",
+   "metric_id": "MC-MSAV-BAL",
+   "effective_from": "2026-01-01"
+  }
+ ]
+}

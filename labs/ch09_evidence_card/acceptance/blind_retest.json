@@ -1,0 +1,80 @@
+{
+ "card": {
+  "card_id": "R1",
+  "claim": "XBG-North time deposits rose by 3,040 CU thousands in October 2026.",
+  "metric_id": "MC-FTD-MOV-G",
+  "metric_version": 2,
+  "value": "3040",
+  "unit": "CU thousands",
+  "period_end": "2026-10-31",
+  "perimeter": "XBG-NORTH",
+  "extracts": {
+   "closing": "EX-XBG-1031-G",
+   "opening": "EX-XBG-0831-L"
+  },
+  "lineage": [
+   {
+    "step": "L1",
+    "inputs": [
+     "EX-XBG-1031-G"
+    ],
+    "operation": "sum",
+    "detail": "TD lines in EX-XBG-1031-G",
+    "output": "-185340"
+   },
+   {
+    "step": "L2",
+    "inputs": [
+     "L1"
+    ],
+    "operation": "sign_flip",
+    "detail": "local ledger records liabilities as negatives",
+    "output": "185340"
+   },
+   {
+    "step": "L3",
+    "inputs": [
+     "EX-XBG-0831-L"
+    ],
+    "operation": "sum",
+    "detail": "TD lines in EX-XBG-0831-L",
+    "output": "-182300"
+   },
+   {
+    "step": "L4",
+    "inputs": [
+     "L3"
+    ],
+    "operation": "sign_flip",
+    "detail": "local ledger records liabilities as negatives",
+    "output": "182300"
+   },
+   {
+    "step": "L5",
+    "inputs": [
+     "L2",
+     "L4"
+    ],
+    "operation": "subtract",
+    "detail": "closing minus opening",
+    "output": "3040"
+   }
+  ],
+  "owner": "Group Finance - Consolidation",
+  "prepared_by": "entity analyst N-04",
+  "checked_by": "entity controller N-01"
+ },
+ "key": {
+  "disposition": "REJECT",
+  "codes": [
+   "E3"
+  ],
+  "value": "3040",
+  "governed": "1440",
+  "governed_extracts": [
+   "EX-XBG-1031-G",
+   "EX-XBG-0930-L"
+  ],
+  "recomputes_from_own_sources": true
+ }
+}

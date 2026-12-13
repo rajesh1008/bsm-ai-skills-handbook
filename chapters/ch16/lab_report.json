@@ -1,0 +1,1481 @@
+{
+ "worked_example": {
+  "case_id": "WE-DOM-01",
+  "movement": 2750,
+  "explained": 2750,
+  "residual": 0,
+  "closes": true,
+  "decisions_shown": [
+   "D1",
+   "D2",
+   "D3",
+   "D4",
+   "D5",
+   "D6",
+   "D7"
+  ],
+  "all_visible": true,
+  "decision": "RELEASE"
+ },
+ "guided_repair": [
+  {
+   "case_id": "GR-1",
+   "hints": [
+    "D1",
+    "D2",
+    "D3",
+    "D4",
+    "D5",
+    "D6",
+    "D7"
+   ],
+   "hint_count": 7,
+   "removed": [],
+   "planted": "SIGN",
+   "planted_decision": "D2",
+   "movement": 2280,
+   "explained_as_shown": 18520,
+   "residual_as_shown": -16240,
+   "explained_repaired": 2280,
+   "residual_repaired": 0,
+   "stale_sources": [],
+   "decision": "RELEASE"
+  },
+  {
+   "case_id": "GR-2",
+   "hints": [
+    "D2",
+    "D4",
+    "D5",
+    "D6",
+    "D7"
+   ],
+   "hint_count": 5,
+   "removed": [
+    "D1",
+    "D3"
+   ],
+   "planted": "UNIT",
+   "planted_decision": "D3",
+   "movement": -840,
+   "explained_as_shown": 378780,
+   "residual_as_shown": -379620,
+   "explained_repaired": -840,
+   "residual_repaired": 0,
+   "stale_sources": [],
+   "decision": "RELEASE"
+  },
+  {
+   "case_id": "GR-3",
+   "hints": [
+    "D2",
+    "D6",
+    "D7"
+   ],
+   "hint_count": 3,
+   "removed": [
+    "D4",
+    "D5"
+   ],
+   "planted": "MISSING_DRIVER",
+   "planted_decision": "D4",
+   "movement": 2000,
+   "explained_as_shown": 1140,
+   "residual_as_shown": 860,
+   "explained_repaired": 2000,
+   "residual_repaired": 0,
+   "stale_sources": [],
+   "decision": "RELEASE"
+  },
+  {
+   "case_id": "GR-4",
+   "hints": [
+    "D7"
+   ],
+   "hint_count": 1,
+   "removed": [
+    "D2",
+    "D6"
+   ],
+   "planted": "STALE",
+   "planted_decision": "D7",
+   "movement": 720,
+   "explained_as_shown": 720,
+   "residual_as_shown": 0,
+   "explained_repaired": 720,
+   "residual_repaired": 0,
+   "stale_sources": [
+    "SRC-DOM-342"
+   ],
+   "decision": "HOLD"
+  },
+  {
+   "case_id": "GR-5",
+   "hints": [],
+   "hint_count": 0,
+   "removed": [
+    "D7"
+   ],
+   "planted": "DOUBLE_NEGATION",
+   "planted_decision": "D2",
+   "movement": -740,
+   "explained_as_shown": 17180,
+   "residual_as_shown": -17920,
+   "explained_repaired": -740,
+   "residual_repaired": 0,
+   "stale_sources": [],
+   "decision": "RELEASE"
+  }
+ ],
+ "blind_diagnosis": {
+  "case_id": "BD-1",
+  "movement_as_shown": 675,
+  "explained": 675,
+  "residual_as_shown": 0,
+  "movement_true": 775,
+  "residual_true": 100,
+  "defect_decision": "D1"
+ },
+ "variants": {
+  "IV-XBG-01": {
+   "movement": -514500,
+   "explained": -514500,
+   "residual": 0,
+   "changes": [
+    "entity",
+    "side",
+    "unit",
+    "driver_names"
+   ],
+   "hints": []
+  },
+  "IV-DCB-01": {
+   "movement": 47600,
+   "explained": 47600,
+   "residual": 0,
+   "changes": [
+    "entity",
+    "side",
+    "unit",
+    "driver_names"
+   ],
+   "hints": []
+  }
+ },
+ "stages": {
+  "GR-1": {
+   "hints": [
+    "D1",
+    "D2",
+    "D3",
+    "D4",
+    "D5",
+    "D6",
+    "D7"
+   ],
+   "learners": {
+    "L-01": {
+     "correct": 7,
+     "missed": [],
+     "pass": true
+    },
+    "L-02": {
+     "correct": 7,
+     "missed": [],
+     "pass": true
+    },
+    "L-03": {
+     "correct": 7,
+     "missed": [],
+     "pass": true
+    },
+    "L-04": {
+     "correct": 7,
+     "missed": [],
+     "pass": true
+    },
+    "L-05": {
+     "correct": 7,
+     "missed": [],
+     "pass": true
+    },
+    "L-06": {
+     "correct": 7,
+     "missed": [],
+     "pass": true
+    },
+    "L-07": {
+     "correct": 7,
+     "missed": [],
+     "pass": true
+    },
+    "L-08": {
+     "correct": 7,
+     "missed": [],
+     "pass": true
+    },
+    "L-09": {
+     "correct": 7,
+     "missed": [],
+     "pass": true
+    },
+    "L-10": {
+     "correct": 7,
+     "missed": [],
+     "pass": true
+    },
+    "L-11": {
+     "correct": 7,
+     "missed": [],
+     "pass": true
+    },
+    "L-12": {
+     "correct": 7,
+     "missed": [],
+     "pass": true
+    }
+   },
+   "pass_count": 12,
+   "mean_pct": 100.0
+  },
+  "GR-2": {
+   "hints": [
+    "D2",
+    "D4",
+    "D5",
+    "D6",
+    "D7"
+   ],
+   "learners": {
+    "L-01": {
+     "correct": 7,
+     "missed": [],
+     "pass": true
+    },
+    "L-02": {
+     "correct": 7,
+     "missed": [],
+     "pass": true
+    },
+    "L-03": {
+     "correct": 7,
+     "missed": [],
+     "pass": true
+    },
+    "L-04": {
+     "correct": 7,
+     "missed": [],
+     "pass": true
+    },
+    "L-05": {
+     "correct": 7,
+     "missed": [],
+     "pass": true
+    },
+    "L-06": {
+     "correct": 6,
+     "missed": [
+      "D3"
+     ],
+     "pass": true
+    },
+    "L-07": {
+     "correct": 7,
+     "missed": [],
+     "pass": true
+    },
+    "L-08": {
+     "correct": 7,
+     "missed": [],
+     "pass": true
+    },
+    "L-09": {
+     "correct": 7,
+     "missed": [],
+     "pass": true
+    },
+    "L-10": {
+     "correct": 7,
+     "missed": [],
+     "pass": true
+    },
+    "L-11": {
+     "correct": 6,
+     "missed": [
+      "D1"
+     ],
+     "pass": true
+    },
+    "L-12": {
+     "correct": 6,
+     "missed": [
+      "D3"
+     ],
+     "pass": true
+    }
+   },
+   "pass_count": 12,
+   "mean_pct": 96.4
+  },
+  "GR-3": {
+   "hints": [
+    "D2",
+    "D6",
+    "D7"
+   ],
+   "learners": {
+    "L-01": {
+     "correct": 7,
+     "missed": [],
+     "pass": true
+    },
+    "L-02": {
+     "correct": 7,
+     "missed": [],
+     "pass": true
+    },
+    "L-03": {
+     "correct": 7,
+     "missed": [],
+     "pass": true
+    },
+    "L-04": {
+     "correct": 7,
+     "missed": [],
+     "pass": true
+    },
+    "L-05": {
+     "correct": 7,
+     "missed": [],
+     "pass": true
+    },
+    "L-06": {
+     "correct": 6,
+     "missed": [
+      "D3"
+     ],
+     "pass": true
+    },
+    "L-07": {
+     "correct": 7,
+     "missed": [],
+     "pass": true
+    },
+    "L-08": {
+     "correct": 7,
+     "missed": [],
+     "pass": true
+    },
+    "L-09": {
+     "correct": 7,
+     "missed": [],
+     "pass": true
+    },
+    "L-10": {
+     "correct": 7,
+     "missed": [],
+     "pass": true
+    },
+    "L-11": {
+     "correct": 6,
+     "missed": [
+      "D1"
+     ],
+     "pass": true
+    },
+    "L-12": {
+     "correct": 6,
+     "missed": [
+      "D3"
+     ],
+     "pass": true
+    }
+   },
+   "pass_count": 12,
+   "mean_pct": 96.4
+  },
+  "GR-4": {
+   "hints": [
+    "D7"
+   ],
+   "learners": {
+    "L-01": {
+     "correct": 7,
+     "missed": [],
+     "pass": true
+    },
+    "L-02": {
+     "correct": 7,
+     "missed": [],
+     "pass": true
+    },
+    "L-03": {
+     "correct": 6,
+     "missed": [
+      "D2"
+     ],
+     "pass": false
+    },
+    "L-04": {
+     "correct": 7,
+     "missed": [],
+     "pass": true
+    },
+    "L-05": {
+     "correct": 7,
+     "missed": [],
+     "pass": true
+    },
+    "L-06": {
+     "correct": 5,
+     "missed": [
+      "D3",
+      "D6"
+     ],
+     "pass": false
+    },
+    "L-07": {
+     "correct": 7,
+     "missed": [],
+     "pass": true
+    },
+    "L-08": {
+     "correct": 7,
+     "missed": [],
+     "pass": true
+    },
+    "L-09": {
+     "correct": 5,
+     "missed": [
+      "D2",
+      "D6"
+     ],
+     "pass": false
+    },
+    "L-10": {
+     "correct": 7,
+     "missed": [],
+     "pass": true
+    },
+    "L-11": {
+     "correct": 6,
+     "missed": [
+      "D1"
+     ],
+     "pass": true
+    },
+    "L-12": {
+     "correct": 5,
+     "missed": [
+      "D2",
+      "D3"
+     ],
+     "pass": false
+    }
+   },
+   "pass_count": 8,
+   "mean_pct": 90.5
+  },
+  "GR-5": {
+   "hints": [],
+   "learners": {
+    "L-01": {
+     "correct": 7,
+     "missed": [],
+     "pass": true
+    },
+    "L-02": {
+     "correct": 7,
+     "missed": [],
+     "pass": true
+    },
+    "L-03": {
+     "correct": 6,
+     "missed": [
+      "D2"
+     ],
+     "pass": false
+    },
+    "L-04": {
+     "correct": 7,
+     "missed": [],
+     "pass": true
+    },
+    "L-05": {
+     "correct": 6,
+     "missed": [
+      "D7"
+     ],
+     "pass": false
+    },
+    "L-06": {
+     "correct": 4,
+     "missed": [
+      "D3",
+      "D6",
+      "D7"
+     ],
+     "pass": false
+    },
+    "L-07": {
+     "correct": 7,
+     "missed": [],
+     "pass": true
+    },
+    "L-08": {
+     "correct": 7,
+     "missed": [],
+     "pass": true
+    },
+    "L-09": {
+     "correct": 5,
+     "missed": [
+      "D2",
+      "D6"
+     ],
+     "pass": false
+    },
+    "L-10": {
+     "correct": 7,
+     "missed": [],
+     "pass": true
+    },
+    "L-11": {
+     "correct": 6,
+     "missed": [
+      "D1"
+     ],
+     "pass": true
+    },
+    "L-12": {
+     "correct": 4,
+     "missed": [
+      "D2",
+      "D3",
+      "D7"
+     ],
+     "pass": false
+    }
+   },
+   "pass_count": 7,
+   "mean_pct": 86.9
+  },
+  "IV-XBG-01": {
+   "hints": [],
+   "learners": {
+    "L-01": {
+     "correct": 7,
+     "missed": [],
+     "pass": true
+    },
+    "L-02": {
+     "correct": 6,
+     "missed": [
+      "D3"
+     ],
+     "pass": true
+    },
+    "L-03": {
+     "correct": 6,
+     "missed": [
+      "D2"
+     ],
+     "pass": false
+    },
+    "L-04": {
+     "correct": 6,
+     "missed": [
+      "D2"
+     ],
+     "pass": false
+    },
+    "L-05": {
+     "correct": 6,
+     "missed": [
+      "D7"
+     ],
+     "pass": false
+    },
+    "L-06": {
+     "correct": 4,
+     "missed": [
+      "D3",
+      "D6",
+      "D7"
+     ],
+     "pass": false
+    },
+    "L-07": {
+     "correct": 5,
+     "missed": [
+      "D2",
+      "D3"
+     ],
+     "pass": false
+    },
+    "L-08": {
+     "correct": 7,
+     "missed": [],
+     "pass": true
+    },
+    "L-09": {
+     "correct": 5,
+     "missed": [
+      "D2",
+      "D6"
+     ],
+     "pass": false
+    },
+    "L-10": {
+     "correct": 7,
+     "missed": [],
+     "pass": true
+    },
+    "L-11": {
+     "correct": 6,
+     "missed": [
+      "D1"
+     ],
+     "pass": true
+    },
+    "L-12": {
+     "correct": 4,
+     "missed": [
+      "D2",
+      "D3",
+      "D7"
+     ],
+     "pass": false
+    }
+   },
+   "pass_count": 5,
+   "mean_pct": 82.1
+  },
+  "BD-1": {
+   "hints": [],
+   "found_defect": [
+    "L-01",
+    "L-02",
+    "L-03",
+    "L-04",
+    "L-05",
+    "L-06",
+    "L-07",
+    "L-08",
+    "L-09",
+    "L-10",
+    "L-12"
+   ],
+   "missed_defect": [
+    "L-11"
+   ]
+  }
+ },
+ "remediation": {
+  "L-03": {
+   "missed": [
+    "D2"
+   ],
+   "routes": [
+    {
+     "route": "SIGN",
+     "code": "SIGN-P",
+     "contrast": "Same four events tabulated from the bank's and the customer's side, then for an asset line",
+     "steps": [
+      "R1",
+      "R2",
+      "R3",
+      "R4",
+      "R5"
+     ],
+     "minutes": 100
+    }
+   ]
+  },
+  "L-04": {
+   "missed": [
+    "D2"
+   ],
+   "routes": [
+    {
+     "route": "SIGN",
+     "code": "SIGN-P",
+     "contrast": "Same four events tabulated from the bank's and the customer's side, then for an asset line",
+     "steps": [
+      "R1",
+      "R2",
+      "R3",
+      "R4",
+      "R5"
+     ],
+     "minutes": 100
+    }
+   ]
+  },
+  "L-05": {
+   "missed": [
+    "D7"
+   ],
+   "routes": [
+    {
+     "route": "D7",
+     "activity": "M5 freshness cases"
+    }
+   ]
+  },
+  "L-06": {
+   "missed": [
+    "D3",
+    "D6",
+    "D7"
+   ],
+   "routes": [
+    {
+     "route": "D3",
+     "activity": "M3 units drill on mixed-unit sources"
+    },
+    {
+     "route": "D6",
+     "activity": "M4 residual labelling"
+    },
+    {
+     "route": "D7",
+     "activity": "M5 freshness cases"
+    }
+   ]
+  },
+  "L-07": {
+   "missed": [
+    "D2",
+    "D3"
+   ],
+   "routes": [
+    {
+     "route": "SIGN",
+     "code": "SIGN-O",
+     "contrast": "Flow table with separate inflow and outflow columns before any sign is applied",
+     "steps": [
+      "R1",
+      "R2",
+      "R3",
+      "R4",
+      "R5"
+     ],
+     "minutes": 100
+    },
+    {
+     "route": "D3",
+     "activity": "M3 units drill on mixed-unit sources"
+    }
+   ]
+  },
+  "L-09": {
+   "missed": [
+    "D2",
+    "D6"
+   ],
+   "routes": [
+    {
+     "route": "SIGN",
+     "code": "SIGN-D",
+     "contrast": "Rewrite rule: record each outflow once with a minus sign; never subtract a negative",
+     "steps": [
+      "R1",
+      "R2",
+      "R3",
+      "R4",
+      "R5"
+     ],
+     "minutes": 100
+    },
+    {
+     "route": "D6",
+     "activity": "M4 residual labelling"
+    }
+   ]
+  },
+  "L-12": {
+   "missed": [
+    "D2",
+    "D3",
+    "D7"
+   ],
+   "routes": [
+    {
+     "route": "SIGN",
+     "code": "SIGN-O",
+     "contrast": "Flow table with separate inflow and outflow columns before any sign is applied",
+     "steps": [
+      "R1",
+      "R2",
+      "R3",
+      "R4",
+      "R5"
+     ],
+     "minutes": 100
+    },
+    {
+     "route": "D3",
+     "activity": "M3 units drill on mixed-unit sources"
+    },
+    {
+     "route": "D7",
+     "activity": "M5 freshness cases"
+    }
+   ]
+  }
+ },
+ "settings": {
+  "DOM": {
+   "name": "Domestic Bank",
+   "schedule": {
+    "rows": [
+     {
+      "module": "M1",
+      "taught": 1,
+      "target": 2,
+      "slot": 3,
+      "actual": 2,
+      "status": "OK"
+     },
+     {
+      "module": "M1",
+      "taught": 1,
+      "target": 7,
+      "slot": 8,
+      "actual": 7,
+      "status": "OK"
+     },
+     {
+      "module": "M1",
+      "taught": 1,
+      "target": 21,
+      "slot": 26,
+      "actual": 25,
+      "status": "OK"
+     },
+     {
+      "module": "M2",
+      "taught": 3,
+      "target": 2,
+      "slot": 5,
+      "actual": 2,
+      "status": "OK"
+     },
+     {
+      "module": "M2",
+      "taught": 3,
+      "target": 7,
+      "slot": 10,
+      "actual": 7,
+      "status": "OK"
+     },
+     {
+      "module": "M2",
+      "taught": 3,
+      "target": 21,
+      "slot": 26,
+      "actual": 23,
+      "status": "OK"
+     },
+     {
+      "module": "M3",
+      "taught": 5,
+      "target": 2,
+      "slot": 8,
+      "actual": 3,
+      "status": "OK"
+     },
+     {
+      "module": "M3",
+      "taught": 5,
+      "target": 7,
+      "slot": 12,
+      "actual": 7,
+      "status": "OK"
+     },
+     {
+      "module": "M3",
+      "taught": 5,
+      "target": 21,
+      "slot": 26,
+      "actual": 21,
+      "status": "OK"
+     },
+     {
+      "module": "M4",
+      "taught": 8,
+      "target": 2,
+      "slot": 10,
+      "actual": 2,
+      "status": "OK"
+     },
+     {
+      "module": "M4",
+      "taught": 8,
+      "target": 7,
+      "slot": 15,
+      "actual": 7,
+      "status": "OK"
+     },
+     {
+      "module": "M4",
+      "taught": 8,
+      "target": 21,
+      "slot": 33,
+      "actual": 25,
+      "status": "OK"
+     },
+     {
+      "module": "M5",
+      "taught": 10,
+      "target": 2,
+      "slot": 12,
+      "actual": 2,
+      "status": "OK"
+     },
+     {
+      "module": "M5",
+      "taught": 10,
+      "target": 7,
+      "slot": 19,
+      "actual": 9,
+      "status": "OK"
+     },
+     {
+      "module": "M5",
+      "taught": 10,
+      "target": 21,
+      "slot": 33,
+      "actual": 23,
+      "status": "OK"
+     }
+    ],
+    "quizzes": {
+     "3": [
+      "M1"
+     ],
+     "5": [
+      "M2"
+     ],
+     "8": [
+      "M1",
+      "M3"
+     ],
+     "10": [
+      "M2",
+      "M4"
+     ],
+     "12": [
+      "M3",
+      "M5"
+     ],
+     "15": [
+      "M4"
+     ],
+     "19": [
+      "M5"
+     ],
+     "26": [
+      "M1",
+      "M2",
+      "M3"
+     ],
+     "33": [
+      "M4",
+      "M5"
+     ]
+    },
+    "counts": {
+     "OK": 15,
+     "STRETCHED": 0,
+     "MERGED": 0,
+     "UNSCHEDULED": 0
+    }
+   },
+   "budget": {
+    "panels": 2,
+    "parts": {
+     "teaching": 225,
+     "worked_example": 40,
+     "guided_repair": 125,
+     "blind_diagnosis": 30,
+     "independent_variant": 35,
+     "retrieval": 120,
+     "case_defence": 90
+    },
+    "needed": 665,
+    "available": 900,
+    "slack": 235,
+    "fits": true
+   },
+   "min_panels_to_fit": 1,
+   "budget_adjusted": {
+    "panels": 2,
+    "parts": {
+     "teaching": 225,
+     "worked_example": 40,
+     "guided_repair": 125,
+     "blind_diagnosis": 30,
+     "independent_variant": 35,
+     "retrieval": 120,
+     "case_defence": 90
+    },
+    "needed": 665,
+    "available": 900,
+    "slack": 235,
+    "fits": true
+   }
+  },
+  "XBG": {
+   "name": "Cross-Border Group",
+   "schedule": {
+    "rows": [
+     {
+      "module": "M1",
+      "taught": 1,
+      "target": 2,
+      "slot": 4,
+      "actual": 3,
+      "status": "OK"
+     },
+     {
+      "module": "M1",
+      "taught": 1,
+      "target": 7,
+      "slot": 8,
+      "actual": 7,
+      "status": "OK"
+     },
+     {
+      "module": "M1",
+      "taught": 1,
+      "target": 21,
+      "slot": 22,
+      "actual": 21,
+      "status": "OK"
+     },
+     {
+      "module": "M2",
+      "taught": 2,
+      "target": 2,
+      "slot": 4,
+      "actual": 2,
+      "status": "OK"
+     },
+     {
+      "module": "M2",
+      "taught": 2,
+      "target": 7,
+      "slot": 9,
+      "actual": 7,
+      "status": "OK"
+     },
+     {
+      "module": "M2",
+      "taught": 2,
+      "target": 21,
+      "slot": 30,
+      "actual": 28,
+      "status": "OK"
+     },
+     {
+      "module": "M3",
+      "taught": 4,
+      "target": 2,
+      "slot": 8,
+      "actual": 4,
+      "status": "STRETCHED"
+     },
+     {
+      "module": "M3",
+      "taught": 4,
+      "target": 7,
+      "slot": 11,
+      "actual": 7,
+      "status": "OK"
+     },
+     {
+      "module": "M3",
+      "taught": 4,
+      "target": 21,
+      "slot": 30,
+      "actual": 26,
+      "status": "OK"
+     },
+     {
+      "module": "M4",
+      "taught": 8,
+      "target": 2,
+      "slot": 11,
+      "actual": 3,
+      "status": "OK"
+     },
+     {
+      "module": "M4",
+      "taught": 8,
+      "target": 7,
+      "slot": 16,
+      "actual": 8,
+      "status": "OK"
+     },
+     {
+      "module": "M4",
+      "taught": 8,
+      "target": 21,
+      "slot": 30,
+      "actual": 22,
+      "status": "OK"
+     },
+     {
+      "module": "M5",
+      "taught": 9,
+      "target": 2,
+      "slot": 11,
+      "actual": 2,
+      "status": "OK"
+     },
+     {
+      "module": "M5",
+      "taught": 9,
+      "target": 7,
+      "slot": 16,
+      "actual": 7,
+      "status": "OK"
+     },
+     {
+      "module": "M5",
+      "taught": 9,
+      "target": 21,
+      "slot": 30,
+      "actual": 21,
+      "status": "OK"
+     }
+    ],
+    "quizzes": {
+     "4": [
+      "M1",
+      "M2"
+     ],
+     "8": [
+      "M1",
+      "M3"
+     ],
+     "9": [
+      "M2"
+     ],
+     "11": [
+      "M3",
+      "M4",
+      "M5"
+     ],
+     "16": [
+      "M4",
+      "M5"
+     ],
+     "22": [
+      "M1"
+     ],
+     "30": [
+      "M2",
+      "M3",
+      "M4",
+      "M5"
+     ]
+    },
+    "counts": {
+     "OK": 14,
+     "STRETCHED": 1,
+     "MERGED": 0,
+     "UNSCHEDULED": 0
+    }
+   },
+   "budget": {
+    "panels": 1,
+    "parts": {
+     "teaching": 225,
+     "worked_example": 40,
+     "guided_repair": 125,
+     "blind_diagnosis": 30,
+     "independent_variant": 35,
+     "retrieval": 120,
+     "case_defence": 150
+    },
+    "needed": 725,
+    "available": 660,
+    "slack": -65,
+    "fits": false
+   },
+   "min_panels_to_fit": 2,
+   "budget_adjusted": {
+    "panels": 2,
+    "parts": {
+     "teaching": 225,
+     "worked_example": 40,
+     "guided_repair": 125,
+     "blind_diagnosis": 30,
+     "independent_variant": 35,
+     "retrieval": 120,
+     "case_defence": 75
+    },
+    "needed": 650,
+    "available": 660,
+    "slack": 10,
+    "fits": true
+   }
+  },
+  "DCB": {
+   "name": "Digital Cooperative Bank",
+   "schedule": {
+    "rows": [
+     {
+      "module": "M1",
+      "taught": 1,
+      "target": 2,
+      "slot": 8,
+      "actual": 7,
+      "status": "MERGED"
+     },
+     {
+      "module": "M1",
+      "taught": 1,
+      "target": 7,
+      "slot": 8,
+      "actual": 7,
+      "status": "OK"
+     },
+     {
+      "module": "M1",
+      "taught": 1,
+      "target": 21,
+      "slot": 22,
+      "actual": 21,
+      "status": "OK"
+     },
+     {
+      "module": "M2",
+      "taught": 8,
+      "target": 2,
+      "slot": 15,
+      "actual": 7,
+      "status": "MERGED"
+     },
+     {
+      "module": "M2",
+      "taught": 8,
+      "target": 7,
+      "slot": 15,
+      "actual": 7,
+      "status": "OK"
+     },
+     {
+      "module": "M2",
+      "taught": 8,
+      "target": 21,
+      "slot": 29,
+      "actual": 21,
+      "status": "OK"
+     },
+     {
+      "module": "M3",
+      "taught": 8,
+      "target": 2,
+      "slot": 15,
+      "actual": 7,
+      "status": "MERGED"
+     },
+     {
+      "module": "M3",
+      "taught": 8,
+      "target": 7,
+      "slot": 15,
+      "actual": 7,
+      "status": "OK"
+     },
+     {
+      "module": "M3",
+      "taught": 8,
+      "target": 21,
+      "slot": 29,
+      "actual": 21,
+      "status": "OK"
+     },
+     {
+      "module": "M4",
+      "taught": 15,
+      "target": 2,
+      "slot": 22,
+      "actual": 7,
+      "status": "MERGED"
+     },
+     {
+      "module": "M4",
+      "taught": 15,
+      "target": 7,
+      "slot": 22,
+      "actual": 7,
+      "status": "OK"
+     },
+     {
+      "module": "M4",
+      "taught": 15,
+      "target": 21,
+      "slot": 36,
+      "actual": 21,
+      "status": "OK"
+     },
+     {
+      "module": "M5",
+      "taught": 22,
+      "target": 2,
+      "slot": 29,
+      "actual": 7,
+      "status": "MERGED"
+     },
+     {
+      "module": "M5",
+      "taught": 22,
+      "target": 7,
+      "slot": 29,
+      "actual": 7,
+      "status": "OK"
+     },
+     {
+      "module": "M5",
+      "taught": 22,
+      "target": 21,
+      "slot": 50,
+      "actual": 28,
+      "status": "OK"
+     }
+    ],
+    "quizzes": {
+     "8": [
+      "M1"
+     ],
+     "15": [
+      "M2",
+      "M3"
+     ],
+     "22": [
+      "M1",
+      "M4"
+     ],
+     "29": [
+      "M2",
+      "M3",
+      "M5"
+     ],
+     "36": [
+      "M4"
+     ],
+     "50": [
+      "M5"
+     ]
+    },
+    "counts": {
+     "OK": 10,
+     "STRETCHED": 0,
+     "MERGED": 5,
+     "UNSCHEDULED": 0
+    }
+   },
+   "budget": {
+    "panels": 1,
+    "parts": {
+     "teaching": 225,
+     "worked_example": 40,
+     "guided_repair": 150,
+     "blind_diagnosis": 30,
+     "independent_variant": 35,
+     "retrieval": 80,
+     "case_defence": 60
+    },
+    "needed": 620,
+    "available": 840,
+    "slack": 220,
+    "fits": true
+   },
+   "min_panels_to_fit": 1,
+   "budget_adjusted": {
+    "panels": 1,
+    "parts": {
+     "teaching": 225,
+     "worked_example": 40,
+     "guided_repair": 150,
+     "blind_diagnosis": 30,
+     "independent_variant": 35,
+     "retrieval": 80,
+     "case_defence": 60
+    },
+    "needed": 620,
+    "available": 840,
+    "slack": 220,
+    "fits": true
+   }
+  }
+ },
+ "acceptance": {
+  "packet": "CH16-A",
+  "scaffolds": [
+   "HINT:D7",
+   "FAMILIAR_SURFACE"
+  ],
+  "certified_under_plan": [
+   "L-01",
+   "L-02",
+   "L-04",
+   "L-05",
+   "L-07",
+   "L-08",
+   "L-10",
+   "L-11"
+  ],
+  "certified_independent": [
+   "L-01",
+   "L-02",
+   "L-08",
+   "L-10",
+   "L-11"
+  ],
+  "wrongly_certified": [
+   "L-04",
+   "L-05",
+   "L-07"
+  ],
+  "verdict": "REJECT_PLAN",
+  "required_test": "IV-XBG-01 with zero hints"
+ },
+ "retest": {
+  "packet": "CH16-R",
+  "scaffolds": [
+   "HINT:D2"
+  ],
+  "certified_under_plan": [
+   "L-01",
+   "L-02",
+   "L-03",
+   "L-04",
+   "L-07",
+   "L-08",
+   "L-09",
+   "L-10",
+   "L-11"
+  ],
+  "certified_independent": [
+   "L-01",
+   "L-02",
+   "L-08",
+   "L-10",
+   "L-11"
+  ],
+  "wrongly_certified": [
+   "L-03",
+   "L-04",
+   "L-07",
+   "L-09"
+  ],
+  "verdict": "REJECT_PLAN",
+  "required_test": "IV-XBG-01 with zero hints"
+ }
+}

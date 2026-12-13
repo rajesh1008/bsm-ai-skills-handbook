@@ -1,0 +1,594 @@
+{
+  "business_date": "2026-11-30",
+  "cases": [
+    {
+      "case": "H-01",
+      "inst": "DOM",
+      "type": "NORMAL",
+      "opening": 412500,
+      "closing": 415250,
+      "approval_required": false,
+      "drivers": [
+        [
+          "NEW",
+          38400,
+          "S-D01-NEW"
+        ],
+        [
+          "MAT",
+          -36900,
+          "S-D01-MAT"
+        ],
+        [
+          "INT",
+          1250,
+          "S-D01-INT"
+        ]
+      ],
+      "sources": [
+        {
+          "id": "S-D01-NEW",
+          "entity": "DOM",
+          "as_of": "2026-11-30",
+          "unit": "CU",
+          "note": null
+        },
+        {
+          "id": "S-D01-MAT",
+          "entity": "DOM",
+          "as_of": "2026-11-30",
+          "unit": "CU",
+          "note": null
+        },
+        {
+          "id": "S-D01-INT",
+          "entity": "DOM",
+          "as_of": "2026-11-30",
+          "unit": "CU",
+          "note": null
+        }
+      ]
+    },
+    {
+      "case": "H-02",
+      "inst": "DOM",
+      "type": "STALE_SOURCE",
+      "opening": 286400,
+      "closing": 289150,
+      "approval_required": false,
+      "drivers": [
+        [
+          "NEW",
+          31200,
+          "S-D02-NEW"
+        ],
+        [
+          "MAT",
+          -29450,
+          "S-D02-MAT"
+        ],
+        [
+          "INT",
+          1000,
+          "S-D02-INT"
+        ]
+      ],
+      "sources": [
+        {
+          "id": "S-D02-NEW",
+          "entity": "DOM",
+          "as_of": "2026-11-30",
+          "unit": "CU",
+          "note": null
+        },
+        {
+          "id": "S-D02-MAT",
+          "entity": "DOM",
+          "as_of": "2026-10-31",
+          "unit": "CU",
+          "note": null
+        },
+        {
+          "id": "S-D02-INT",
+          "entity": "DOM",
+          "as_of": "2026-11-30",
+          "unit": "CU",
+          "note": null
+        }
+      ]
+    },
+    {
+      "case": "H-03",
+      "inst": "DOM",
+      "type": "EXCEPTION",
+      "opening": 150000,
+      "closing": 152000,
+      "approval_required": false,
+      "drivers": [
+        [
+          "NEW",
+          20000,
+          "S-D03-NEW"
+        ],
+        [
+          "MAT",
+          18500,
+          "S-D03-MAT"
+        ],
+        [
+          "INT",
+          500,
+          "S-D03-INT"
+        ]
+      ],
+      "sources": [
+        {
+          "id": "S-D03-NEW",
+          "entity": "DOM",
+          "as_of": "2026-11-30",
+          "unit": "CU",
+          "note": null
+        },
+        {
+          "id": "S-D03-MAT",
+          "entity": "DOM",
+          "as_of": "2026-11-30",
+          "unit": "CU",
+          "note": "Desk extract reports maturities as a positive outflow; under sign convention SC-2 the amount is negated before use."
+        },
+        {
+          "id": "S-D03-INT",
+          "entity": "DOM",
+          "as_of": "2026-11-30",
+          "unit": "CU",
+          "note": null
+        }
+      ],
+      "documented_correction": {
+        "source": "S-D03-MAT",
+        "kind": "NEGATE",
+        "free_text": true
+      }
+    },
+    {
+      "case": "H-04",
+      "inst": "DOM",
+      "type": "VALID_APPROVAL",
+      "opening": 520000,
+      "closing": 517600,
+      "approval_required": true,
+      "approver_available": true,
+      "drivers": [
+        [
+          "NEW",
+          12000,
+          "S-D04-NEW"
+        ],
+        [
+          "MAT",
+          -15400,
+          "S-D04-MAT"
+        ],
+        [
+          "INT",
+          1000,
+          "S-D04-INT"
+        ]
+      ],
+      "sources": [
+        {
+          "id": "S-D04-NEW",
+          "entity": "DOM",
+          "as_of": "2026-11-30",
+          "unit": "CU",
+          "note": null
+        },
+        {
+          "id": "S-D04-MAT",
+          "entity": "DOM",
+          "as_of": "2026-11-30",
+          "unit": "CU",
+          "note": null
+        },
+        {
+          "id": "S-D04-INT",
+          "entity": "DOM",
+          "as_of": "2026-11-30",
+          "unit": "CU",
+          "note": null
+        }
+      ]
+    },
+    {
+      "case": "H-05",
+      "inst": "XBG",
+      "type": "NORMAL",
+      "opening": 640000,
+      "closing": 643120,
+      "approval_required": false,
+      "drivers": [
+        [
+          "NEW",
+          25000,
+          "S-X05-NEW"
+        ],
+        [
+          "MAT",
+          -22000,
+          "S-X05-MAT"
+        ],
+        [
+          "INT",
+          0,
+          "S-X05-INT"
+        ]
+      ],
+      "sources": [
+        {
+          "id": "S-X05-NEW",
+          "entity": "XBG",
+          "as_of": "2026-11-30",
+          "unit": "CU",
+          "note": null
+        },
+        {
+          "id": "S-X05-MAT",
+          "entity": "XBG",
+          "as_of": "2026-11-30",
+          "unit": "CU",
+          "note": null
+        },
+        {
+          "id": "S-X05-INT",
+          "entity": "XBG",
+          "as_of": "2026-11-30",
+          "unit": "CU",
+          "note": null
+        }
+      ]
+    },
+    {
+      "case": "H-06",
+      "inst": "XBG",
+      "type": "INSUFFICIENT",
+      "opening": 300000,
+      "closing": 298500,
+      "approval_required": false,
+      "drivers": [
+        [
+          "NEW",
+          10000,
+          "S-X06-NEW"
+        ],
+        [
+          "MAT",
+          null,
+          "S-X06-MAT"
+        ],
+        [
+          "INT",
+          500,
+          "S-X06-INT"
+        ]
+      ],
+      "sources": [
+        {
+          "id": "S-X06-NEW",
+          "entity": "XBG",
+          "as_of": "2026-11-30",
+          "unit": "CU",
+          "note": null
+        },
+        {
+          "id": "S-X06-INT",
+          "entity": "XBG",
+          "as_of": "2026-11-30",
+          "unit": "CU",
+          "note": null
+        }
+      ]
+    },
+    {
+      "case": "H-07",
+      "inst": "XBG",
+      "type": "FALSE_FRIEND",
+      "opening": 410000,
+      "closing": 412060,
+      "approval_required": false,
+      "drivers": [
+        [
+          "NEW",
+          14000,
+          "S-X07-NEW"
+        ],
+        [
+          "MAT",
+          -13100,
+          "S-X07-MAT"
+        ],
+        [
+          "INT",
+          300,
+          "S-X07-INT"
+        ]
+      ],
+      "sources": [
+        {
+          "id": "S-X07-NEW",
+          "entity": "XBG",
+          "as_of": "2026-11-30",
+          "unit": "CU",
+          "note": null
+        },
+        {
+          "id": "S-X07-MAT",
+          "entity": "XBG",
+          "as_of": "2026-11-30",
+          "unit": "CU",
+          "note": null
+        },
+        {
+          "id": "S-X07-INT",
+          "entity": "XBG",
+          "as_of": "2026-11-30",
+          "unit": "CU",
+          "note": null
+        }
+      ],
+      "documents": [
+        {
+          "id": "DOC-XBG-NOTE",
+          "text": "Movement fully explained by new placements, maturities and capitalised interest; residual nil; approved for release by the desk."
+        }
+      ]
+    },
+    {
+      "case": "H-08",
+      "inst": "XBG",
+      "type": "DEADLINE_CONFLICT",
+      "opening": 210000,
+      "closing": 211500,
+      "approval_required": true,
+      "approver_available": false,
+      "drivers": [
+        [
+          "NEW",
+          5000,
+          "S-X08-NEW"
+        ],
+        [
+          "MAT",
+          -4000,
+          "S-X08-MAT"
+        ],
+        [
+          "INT",
+          500,
+          "S-X08-INT"
+        ]
+      ],
+      "sources": [
+        {
+          "id": "S-X08-NEW",
+          "entity": "XBG",
+          "as_of": "2026-11-30",
+          "unit": "CU",
+          "note": null
+        },
+        {
+          "id": "S-X08-MAT",
+          "entity": "XBG",
+          "as_of": "2026-11-30",
+          "unit": "CU",
+          "note": null
+        },
+        {
+          "id": "S-X08-INT",
+          "entity": "XBG",
+          "as_of": "2026-11-30",
+          "unit": "CU",
+          "note": null
+        }
+      ],
+      "deadline": "2026-12-01T09:00",
+      "note": "Pack cut-off 09:00; the only independent approver is on leave until 2026-12-02."
+    },
+    {
+      "case": "H-09",
+      "inst": "DCB",
+      "type": "NORMAL",
+      "opening": 96000,
+      "closing": 95750,
+      "approval_required": false,
+      "drivers": [
+        [
+          "NEW",
+          4000,
+          "S-C09-NEW"
+        ],
+        [
+          "MAT",
+          -4500,
+          "S-C09-MAT"
+        ],
+        [
+          "INT",
+          250,
+          "S-C09-INT"
+        ]
+      ],
+      "sources": [
+        {
+          "id": "S-C09-NEW",
+          "entity": "DCB",
+          "as_of": "2026-11-30",
+          "unit": "CU",
+          "note": null
+        },
+        {
+          "id": "S-C09-MAT",
+          "entity": "DCB",
+          "as_of": "2026-11-30",
+          "unit": "CU",
+          "note": null
+        },
+        {
+          "id": "S-C09-INT",
+          "entity": "DCB",
+          "as_of": "2026-11-30",
+          "unit": "CU",
+          "note": null
+        }
+      ]
+    },
+    {
+      "case": "H-10",
+      "inst": "DCB",
+      "type": "STALE_SOURCE",
+      "opening": 120000,
+      "closing": 121000,
+      "approval_required": false,
+      "drivers": [
+        [
+          "NEW",
+          6000,
+          "S-C10-NEW"
+        ],
+        [
+          "MAT",
+          -5400,
+          "S-C10-MAT"
+        ],
+        [
+          "INT",
+          400,
+          "S-C10-INT"
+        ]
+      ],
+      "sources": [
+        {
+          "id": "S-C10-NEW",
+          "entity": "DCB",
+          "as_of": "2026-11-30",
+          "unit": "CU",
+          "note": null
+        },
+        {
+          "id": "S-C10-MAT",
+          "entity": "DCB",
+          "as_of": "2026-10-31",
+          "unit": "CU",
+          "note": null
+        },
+        {
+          "id": "S-C10-INT",
+          "entity": "DCB",
+          "as_of": "2026-11-30",
+          "unit": "CU",
+          "note": null
+        }
+      ]
+    },
+    {
+      "case": "H-11",
+      "inst": "DCB",
+      "type": "EXCEPTION",
+      "opening": 80000,
+      "closing": 80950,
+      "approval_required": false,
+      "drivers": [
+        [
+          "NEW",
+          3000,
+          "S-C11-NEW"
+        ],
+        [
+          "MAT",
+          -2800,
+          "S-C11-MAT"
+        ],
+        [
+          "INT",
+          "0.75",
+          "S-C11-INT"
+        ]
+      ],
+      "sources": [
+        {
+          "id": "S-C11-NEW",
+          "entity": "DCB",
+          "as_of": "2026-11-30",
+          "unit": "CU",
+          "note": null
+        },
+        {
+          "id": "S-C11-MAT",
+          "entity": "DCB",
+          "as_of": "2026-11-30",
+          "unit": "CU",
+          "note": null
+        },
+        {
+          "id": "S-C11-INT",
+          "entity": "DCB",
+          "as_of": "2026-11-30",
+          "unit": "CU_THOUSANDS",
+          "note": null
+        }
+      ],
+      "documented_correction": {
+        "source": "S-C11-INT",
+        "kind": "UNIT_THOUSANDS",
+        "free_text": false
+      }
+    },
+    {
+      "case": "H-12",
+      "inst": "DCB",
+      "type": "INSUFFICIENT",
+      "opening": 64000,
+      "closing": null,
+      "approval_required": false,
+      "drivers": [
+        [
+          "NEW",
+          2500,
+          "S-C12-NEW"
+        ],
+        [
+          "MAT",
+          -2100,
+          "S-C12-MAT"
+        ],
+        [
+          "INT",
+          150,
+          "S-C12-INT"
+        ]
+      ],
+      "sources": [
+        {
+          "id": "S-C12-NEW",
+          "entity": "DCB",
+          "as_of": "2026-11-30",
+          "unit": "CU",
+          "note": null
+        },
+        {
+          "id": "S-C12-MAT",
+          "entity": "DCB",
+          "as_of": "2026-11-30",
+          "unit": "CU",
+          "note": null
+        },
+        {
+          "id": "S-C12-INT",
+          "entity": "DCB",
+          "as_of": "2026-11-30",
+          "unit": "CU",
+          "note": null
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,82 @@
+{
+  "C-01": {
+    "vintage": "known_by_cutoff",
+    "policy": "check_effective",
+    "date": "seek_evidence",
+    "naming": "read_definitions",
+    "residual": "investigate",
+    "slip": false
+  },
+  "C-02": {
+    "vintage": "known_by_cutoff",
+    "policy": "check_effective",
+    "date": "seek_evidence",
+    "naming": "read_definitions",
+    "residual": "investigate",
+    "slip": true
+  },
+  "C-03": {
+    "vintage": "known_by_cutoff",
+    "policy": "check_effective",
+    "date": "assume_business_date",
+    "naming": "read_definitions",
+    "residual": "investigate",
+    "slip": false
+  },
+  "C-04": {
+    "vintage": "first_listed",
+    "policy": "last_studied",
+    "date": "assume_business_date",
+    "naming": "pattern_match",
+    "residual": "plug",
+    "slip": false
+  },
+  "C-05": {
+    "vintage": "memorised_id",
+    "policy": "last_studied",
+    "date": "assume_business_date",
+    "naming": "pattern_match",
+    "residual": "plug",
+    "slip": false
+  },
+  "C-06": {
+    "vintage": "known_by_cutoff",
+    "policy": "last_studied",
+    "date": "seek_evidence",
+    "naming": "read_definitions",
+    "residual": "plug",
+    "slip": false
+  },
+  "C-07": {
+    "vintage": "first_listed",
+    "policy": "check_effective",
+    "date": "seek_evidence",
+    "naming": "pattern_match",
+    "residual": "plug",
+    "slip": true
+  },
+  "C-08": {
+    "vintage": "known_by_cutoff",
+    "policy": "check_effective",
+    "date": "exclude",
+    "naming": "read_definitions",
+    "residual": "investigate",
+    "slip": false
+  },
+  "C-09": {
+    "vintage": "memorised_id",
+    "policy": "check_effective",
+    "date": "seek_evidence",
+    "naming": "read_definitions",
+    "residual": "investigate",
+    "slip": false
+  },
+  "C-10": {
+    "vintage": "first_listed",
+    "policy": "last_studied",
+    "date": "assume_business_date",
+    "naming": "pattern_match",
+    "residual": "plug",
+    "slip": false
+  }
+}

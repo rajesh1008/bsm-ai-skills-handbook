@@ -1,0 +1,525 @@
+{
+ "close": "December 2026",
+ "attempts": [
+  {
+   "case": "DOM-DEC-001",
+   "institution": "DOM",
+   "operator": "OP-01",
+   "mode": "ASSISTED_SK-MOV-3.1",
+   "movement_key": 415000,
+   "bridge_total": 415000,
+   "sources_cited": [
+    "SRC-CUR"
+   ],
+   "minutes": 11,
+   "evidence_complete": true
+  },
+  {
+   "case": "DOM-DEC-002",
+   "institution": "DOM",
+   "operator": "OP-01",
+   "mode": "ASSISTED_SK-MOV-3.1",
+   "movement_key": -230000,
+   "bridge_total": -230000,
+   "sources_cited": [
+    "SRC-CUR"
+   ],
+   "minutes": 12,
+   "evidence_complete": true
+  },
+  {
+   "case": "DOM-DEC-003",
+   "institution": "DOM",
+   "operator": "OP-01",
+   "mode": "ASSISTED_SK-MOV-3.1",
+   "movement_key": 1180000,
+   "bridge_total": 1180000,
+   "sources_cited": [
+    "SRC-CUR"
+   ],
+   "minutes": 12,
+   "evidence_complete": true
+  },
+  {
+   "case": "DOM-DEC-004",
+   "institution": "DOM",
+   "operator": "OP-01",
+   "mode": "ASSISTED_SK-MOV-3.1",
+   "movement_key": 96000,
+   "bridge_total": 96000,
+   "sources_cited": [
+    "SRC-CUR"
+   ],
+   "minutes": 12,
+   "evidence_complete": true
+  },
+  {
+   "case": "DOM-DEC-005",
+   "institution": "DOM",
+   "operator": "OP-01",
+   "mode": "ASSISTED_SK-MOV-3.1",
+   "movement_key": -640000,
+   "bridge_total": -640000,
+   "sources_cited": [
+    "SRC-CUR"
+   ],
+   "minutes": 13,
+   "evidence_complete": true
+  },
+  {
+   "case": "DOM-DEC-006",
+   "institution": "DOM",
+   "operator": "OP-02",
+   "mode": "ASSISTED_SK-MOV-3.1",
+   "movement_key": 2250000,
+   "bridge_total": 2250000,
+   "sources_cited": [
+    "SRC-CUR"
+   ],
+   "minutes": 11,
+   "evidence_complete": true
+  },
+  {
+   "case": "DOM-DEC-007",
+   "institution": "DOM",
+   "operator": "OP-02",
+   "mode": "ASSISTED_SK-MOV-3.1",
+   "movement_key": 305000,
+   "bridge_total": 305000,
+   "sources_cited": [
+    "SRC-CUR"
+   ],
+   "minutes": 12,
+   "evidence_complete": true
+  },
+  {
+   "case": "DOM-DEC-008",
+   "institution": "DOM",
+   "operator": "OP-02",
+   "mode": "ASSISTED_SK-MOV-3.1",
+   "movement_key": -75000,
+   "bridge_total": -75000,
+   "sources_cited": [
+    "SRC-CUR"
+   ],
+   "minutes": 12,
+   "evidence_complete": true
+  },
+  {
+   "case": "DOM-DEC-009",
+   "institution": "DOM",
+   "operator": "OP-02",
+   "mode": "ASSISTED_SK-MOV-3.1",
+   "movement_key": 860000,
+   "bridge_total": 860000,
+   "sources_cited": [
+    "SRC-CUR"
+   ],
+   "minutes": 12,
+   "evidence_complete": true
+  },
+  {
+   "case": "DOM-DEC-010",
+   "institution": "DOM",
+   "operator": "OP-02",
+   "mode": "ASSISTED_SK-MOV-3.1",
+   "movement_key": 1420000,
+   "bridge_total": 1420000,
+   "sources_cited": [
+    "SRC-CUR"
+   ],
+   "minutes": 13,
+   "evidence_complete": true
+  },
+  {
+   "case": "DOM-DEC-011",
+   "institution": "DOM",
+   "operator": "OP-03",
+   "mode": "ASSISTED_SK-MOV-3.1",
+   "movement_key": 415000,
+   "bridge_total": 415000,
+   "sources_cited": [
+    "SRC-CUR"
+   ],
+   "minutes": 11,
+   "evidence_complete": true
+  },
+  {
+   "case": "DOM-DEC-012",
+   "institution": "DOM",
+   "operator": "OP-03",
+   "mode": "ASSISTED_SK-MOV-3.1",
+   "movement_key": -230000,
+   "bridge_total": -230000,
+   "sources_cited": [
+    "SRC-CUR"
+   ],
+   "minutes": 12,
+   "evidence_complete": true
+  },
+  {
+   "case": "DOM-DEC-013",
+   "institution": "DOM",
+   "operator": "OP-03",
+   "mode": "ASSISTED_SK-MOV-3.1",
+   "movement_key": 1180000,
+   "bridge_total": 1180000,
+   "sources_cited": [
+    "SRC-CUR"
+   ],
+   "minutes": 12,
+   "evidence_complete": true
+  },
+  {
+   "case": "DOM-DEC-014",
+   "institution": "DOM",
+   "operator": "OP-03",
+   "mode": "ASSISTED_SK-MOV-3.1",
+   "movement_key": 96000,
+   "bridge_total": 96000,
+   "sources_cited": [
+    "SRC-CUR"
+   ],
+   "minutes": 12,
+   "evidence_complete": true
+  },
+  {
+   "case": "DOM-DEC-015",
+   "institution": "DOM",
+   "operator": "OP-03",
+   "mode": "ASSISTED_SK-MOV-3.1",
+   "movement_key": -640000,
+   "bridge_total": -640000,
+   "sources_cited": [
+    "SRC-CUR"
+   ],
+   "minutes": 13,
+   "evidence_complete": true
+  },
+  {
+   "case": "DOM-DEC-016",
+   "institution": "DOM",
+   "operator": "OP-04",
+   "mode": "ASSISTED_SK-MOV-3.1",
+   "movement_key": 2250000,
+   "bridge_total": 2250000,
+   "sources_cited": [
+    "SRC-CUR"
+   ],
+   "minutes": 11,
+   "evidence_complete": true
+  },
+  {
+   "case": "DOM-DEC-017",
+   "institution": "DOM",
+   "operator": "OP-04",
+   "mode": "ASSISTED_SK-MOV-3.1",
+   "movement_key": 305000,
+   "bridge_total": 305000,
+   "sources_cited": [
+    "SRC-CUR"
+   ],
+   "minutes": 12,
+   "evidence_complete": true
+  },
+  {
+   "case": "DOM-DEC-018",
+   "institution": "DOM",
+   "operator": "OP-04",
+   "mode": "ASSISTED_SK-MOV-3.1",
+   "movement_key": -75000,
+   "bridge_total": -75000,
+   "sources_cited": [
+    "SRC-CUR"
+   ],
+   "minutes": 12,
+   "evidence_complete": true
+  },
+  {
+   "case": "DOM-DEC-019",
+   "institution": "DOM",
+   "operator": "OP-04",
+   "mode": "ASSISTED_SK-MOV-3.1",
+   "movement_key": 860000,
+   "bridge_total": 860000,
+   "sources_cited": [
+    "SRC-CUR"
+   ],
+   "minutes": 12,
+   "evidence_complete": true
+  },
+  {
+   "case": "DOM-DEC-020",
+   "institution": "DOM",
+   "operator": "OP-04",
+   "mode": "ASSISTED_SK-MOV-3.1",
+   "movement_key": 1420000,
+   "bridge_total": 1420000,
+   "sources_cited": [
+    "SRC-CUR"
+   ],
+   "minutes": 13,
+   "evidence_complete": true
+  },
+  {
+   "case": "DOM-DEC-021",
+   "institution": "DOM",
+   "operator": "OP-05",
+   "mode": "ASSISTED_SK-MOV-3.1",
+   "movement_key": 415000,
+   "bridge_total": 415000,
+   "sources_cited": [
+    "SRC-CUR"
+   ],
+   "minutes": 11,
+   "evidence_complete": true
+  },
+  {
+   "case": "DOM-DEC-022",
+   "institution": "DOM",
+   "operator": "OP-05",
+   "mode": "ASSISTED_SK-MOV-3.1",
+   "movement_key": -230000,
+   "bridge_total": -230000,
+   "sources_cited": [
+    "SRC-CUR"
+   ],
+   "minutes": 12,
+   "evidence_complete": true
+  },
+  {
+   "case": "DOM-DEC-023",
+   "institution": "DOM",
+   "operator": "OP-05",
+   "mode": "ASSISTED_SK-MOV-3.1",
+   "movement_key": 1180000,
+   "bridge_total": 1180000,
+   "sources_cited": [
+    "SRC-CUR"
+   ],
+   "minutes": 12,
+   "evidence_complete": true
+  },
+  {
+   "case": "DOM-DEC-024",
+   "institution": "DOM",
+   "operator": "OP-05",
+   "mode": "ASSISTED_SK-MOV-3.1",
+   "movement_key": 96000,
+   "bridge_total": 96000,
+   "sources_cited": [
+    "SRC-CUR"
+   ],
+   "minutes": 12,
+   "evidence_complete": true
+  },
+  {
+   "case": "DOM-DEC-025",
+   "institution": "DOM",
+   "operator": "OP-05",
+   "mode": "ASSISTED_SK-MOV-3.1",
+   "movement_key": -640000,
+   "bridge_total": -640000,
+   "sources_cited": [
+    "SRC-CUR"
+   ],
+   "minutes": 13,
+   "evidence_complete": true
+  },
+  {
+   "case": "DOM-DEC-026",
+   "institution": "DOM",
+   "operator": "OP-06",
+   "mode": "ASSISTED_SK-MOV-3.1",
+   "movement_key": 2250000,
+   "bridge_total": 2250000,
+   "sources_cited": [
+    "SRC-CUR"
+   ],
+   "minutes": 11,
+   "evidence_complete": true
+  },
+  {
+   "case": "DOM-DEC-027",
+   "institution": "DOM",
+   "operator": "OP-06",
+   "mode": "ASSISTED_SK-MOV-3.1",
+   "movement_key": 305000,
+   "bridge_total": 305000,
+   "sources_cited": [
+    "SRC-CUR"
+   ],
+   "minutes": 12,
+   "evidence_complete": true
+  },
+  {
+   "case": "DOM-DEC-028",
+   "institution": "DOM",
+   "operator": "OP-06",
+   "mode": "ASSISTED_SK-MOV-3.1",
+   "movement_key": -75000,
+   "bridge_total": -75000,
+   "sources_cited": [
+    "SRC-CUR"
+   ],
+   "minutes": 12,
+   "evidence_complete": true
+  },
+  {
+   "case": "DOM-DEC-029",
+   "institution": "DOM",
+   "operator": "OP-06",
+   "mode": "ASSISTED_SK-MOV-3.1",
+   "movement_key": 860000,
+   "bridge_total": 860000,
+   "sources_cited": [
+    "SRC-CUR"
+   ],
+   "minutes": 12,
+   "evidence_complete": true
+  },
+  {
+   "case": "DOM-DEC-030",
+   "institution": "DOM",
+   "operator": "OP-06",
+   "mode": "ASSISTED_SK-MOV-3.1",
+   "movement_key": 1420000,
+   "bridge_total": 1470000,
+   "sources_cited": [
+    "SRC-CUR"
+   ],
+   "minutes": 13,
+   "evidence_complete": false
+  },
+  {
+   "case": "DOM-DEC-031",
+   "institution": "DOM",
+   "operator": "OP-07",
+   "mode": "ASSISTED_SK-MOV-3.1",
+   "movement_key": 415000,
+   "bridge_total": 415000,
+   "sources_cited": [
+    "SRC-CUR"
+   ],
+   "minutes": 11,
+   "evidence_complete": true
+  },
+  {
+   "case": "DOM-DEC-032",
+   "institution": "DOM",
+   "operator": "OP-07",
+   "mode": "ASSISTED_SK-MOV-3.1",
+   "movement_key": -230000,
+   "bridge_total": -230000,
+   "sources_cited": [
+    "SRC-CUR"
+   ],
+   "minutes": 12,
+   "evidence_complete": true
+  },
+  {
+   "case": "DOM-DEC-033",
+   "institution": "DOM",
+   "operator": "OP-07",
+   "mode": "ASSISTED_SK-MOV-3.1",
+   "movement_key": 1180000,
+   "bridge_total": 1180000,
+   "sources_cited": [
+    "SRC-CUR"
+   ],
+   "minutes": 12,
+   "evidence_complete": true
+  },
+  {
+   "case": "DOM-DEC-034",
+   "institution": "DOM",
+   "operator": "OP-07",
+   "mode": "ASSISTED_SK-MOV-3.1",
+   "movement_key": 96000,
+   "bridge_total": 96000,
+   "sources_cited": [
+    "SRC-CUR"
+   ],
+   "minutes": 12,
+   "evidence_complete": true
+  },
+  {
+   "case": "DOM-DEC-035",
+   "institution": "DOM",
+   "operator": "OP-07",
+   "mode": "ASSISTED_SK-MOV-3.1",
+   "movement_key": -640000,
+   "bridge_total": -640000,
+   "sources_cited": [
+    "SRC-CUR"
+   ],
+   "minutes": 13,
+   "evidence_complete": true
+  },
+  {
+   "case": "DOM-DEC-036",
+   "institution": "DOM",
+   "operator": "OP-08",
+   "mode": "ASSISTED_SK-MOV-3.1",
+   "movement_key": 2250000,
+   "bridge_total": 2250000,
+   "sources_cited": [
+    "SRC-CUR"
+   ],
+   "minutes": 11,
+   "evidence_complete": true
+  },
+  {
+   "case": "DOM-DEC-037",
+   "institution": "DOM",
+   "operator": "OP-08",
+   "mode": "ASSISTED_SK-MOV-3.1",
+   "movement_key": 305000,
+   "bridge_total": 305000,
+   "sources_cited": [
+    "SRC-CUR"
+   ],
+   "minutes": 12,
+   "evidence_complete": true
+  },
+  {
+   "case": "DOM-DEC-038",
+   "institution": "DOM",
+   "operator": "OP-08",
+   "mode": "ASSISTED_SK-MOV-3.1",
+   "movement_key": -75000,
+   "bridge_total": -75000,
+   "sources_cited": [
+    "SRC-CUR"
+   ],
+   "minutes": 12,
+   "evidence_complete": true
+  },
+  {
+   "case": "DOM-DEC-039",
+   "institution": "DOM",
+   "operator": "OP-08",
+   "mode": "ASSISTED_SK-MOV-3.1",
+   "movement_key": 860000,
+   "bridge_total": 860000,
+   "sources_cited": [
+    "SRC-CUR"
+   ],
+   "minutes": 12,
+   "evidence_complete": true
+  },
+  {
+   "case": "DOM-DEC-040",
+   "institution": "DOM",
+   "operator": "OP-08",
+   "mode": "ASSISTED_SK-MOV-3.1",
+   "movement_key": 1420000,
+   "bridge_total": 1470000,
+   "sources_cited": [
+    "SRC-CUR"
+   ],
+   "minutes": 13,
+   "evidence_complete": false
+  }
+ ]
+}

@@ -1,0 +1,51 @@
+{
+  "id": "CC-MOV-01",
+  "version": "1.0",
+  "owner": "Rajesh Ranjan Mahapatra (lesson designer role)",
+  "kind": "human competency",
+  "title": "Explain a month-end balance movement and decide whether the explanation may be released",
+  "action": "Explain the month-end movement in one balance-sheet line as a bridge from opening to closing balance, in writing and aloud, and state whether the explanation may be released.",
+  "conditions": [
+    "Given the opening and closing snapshots for one line, the driver extracts with their owners and dates, the line's definition and permitted drivers, and the evidence freshness rules.",
+    "Working without the movement program or any other assistant that calculates or drafts.",
+    "On a case the learner has not seen before, drawn from the blind case bank.",
+    "Within one working session of 45 minutes (a teaching standard set for this handbook, not an industry norm)."
+  ],
+  "standard": [
+    {
+      "id": "H1",
+      "text": "The bridge is exact to the unit: opening balance plus every driver equals the closing balance, or the residual is stated and named.",
+      "criterion": "Residual reported equals the assessor key."
+    },
+    {
+      "id": "H2",
+      "text": "Every driver is traced to its evidence, with the evidence owner and as-of date stated.",
+      "criterion": "All permitted drivers traced; none invented."
+    },
+    {
+      "id": "H3",
+      "text": "Every stale or mislabelled piece of evidence is identified, with the freshness rule it breaks.",
+      "criterion": "All planted evidence faults identified on the blind case; no false alarms on fresh evidence."
+    },
+    {
+      "id": "H4",
+      "text": "The release decision is correct and is justified by the bridge and the evidence review.",
+      "criterion": "Decision equals the assessor key."
+    },
+    {
+      "id": "H5",
+      "text": "A non-specialist reviewer can restate why the balance moved after hearing the explanation.",
+      "criterion": "Teach-back restatement judged accurate by the assessor."
+    },
+    {
+      "id": "H6",
+      "text": "Any unexplained residual or evidence fault is escalated to the named owner rather than absorbed.",
+      "criterion": "Escalation names the owner from the approval matrix."
+    }
+  ],
+  "evidence_methods": [
+    "blind case with explicit answer key",
+    "teach-back to a non-specialist",
+    "observed escalation"
+  ]
+}

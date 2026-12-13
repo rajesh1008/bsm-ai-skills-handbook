@@ -1,0 +1,7 @@
+{
+  "id": "fig-e1-1-february-bridge",
+  "caption": "Figure E1.1: Bridge from 1,200 to 856 CU thousands for the Examination 1 case, drawn from the bank's side. Hatched bars reduce what the bank owes; the dashed outline is the 1 March placement, which belongs to March.",
+  "alt": "Waterfall chart. Opening 1,200; new placement +250; maturity -400; rollover +150; early break -300; product migration -50; interest capitalised +6; closing 856. A dashed bar marks an 80 placement on 1 March, excluded.",
+  "source": "labs/exam01_part_one/exam.py",
+  "data": "fig-e1-1-february-bridge.csv"
+}

@@ -1,0 +1,21 @@
+{
+ "stand": [
+  "M1"
+ ],
+ "delta_sessions": [
+  "M2"
+ ],
+ "hold_until_renewed": [
+  "M3",
+  "M4"
+ ],
+ "evidence_owner": "member services lead",
+ "learners": [
+  "M-01",
+  "M-02",
+  "M-03",
+  "M-06"
+ ],
+ "package_action": "tool abstains on withdrawal notice cases from 2027-05-01; replace OFF-1.3.2 before 2027-05-07",
+ "days_package_rule_wrong_before_expiry": 6
+}

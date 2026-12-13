@@ -1,0 +1,8 @@
+line,system,label,metric,reported,governed,match
+RL1,GL-PACK,Fixed-term deposits,MC-FTD-BAL,414640,414640,True
+RL2,TMI,Term deposits,MC-FTD-BAL,414640,414640,True
+RL3,DWH,TD_BAL,MC-FTD-BAL,414640,414640,True
+RL4,GL-PACK,Deposits,MC-FTD-BAL,414640,414640,True
+RL5,TMI,Deposits,MC-CUST-DEP,638140,638140,True
+RL6,TMI,Loan-to-deposit ratio,MC-LDR,81.48,81.48,True
+RL7,GL-PACK,Loan-to-deposit ratio,MC-LDR,125.40,81.48,False

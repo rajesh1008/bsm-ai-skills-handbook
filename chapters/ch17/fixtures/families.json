@@ -1,0 +1,52 @@
+{
+ "families": [
+  {
+   "id": "F1",
+   "name": "Liability movement bridge at the Domestic Bank",
+   "reserved": false
+  },
+  {
+   "id": "F2",
+   "name": "Sign and perspective items",
+   "reserved": false
+  },
+  {
+   "id": "F3",
+   "name": "Unit conversion items",
+   "reserved": false
+  },
+  {
+   "id": "F4",
+   "name": "Stale and period evidence",
+   "reserved": false
+  },
+  {
+   "id": "F5",
+   "name": "Asset movement bridge in whole CU",
+   "reserved": false
+  },
+  {
+   "id": "F6",
+   "name": "Cooperative member savings with two interacting drivers",
+   "reserved": true
+  },
+  {
+   "id": "F7",
+   "name": "Coaching a learner's flawed bridge",
+   "reserved": false
+  },
+  {
+   "id": "F8",
+   "name": "Cross-entity bridge with translation and intra-group elimination",
+   "reserved": true
+  }
+ ],
+ "perturbations": [
+  "interacting_drivers",
+  "stale_source",
+  "fx_translation",
+  "sign_flip",
+  "unit_switch",
+  "missing_driver"
+ ]
+}

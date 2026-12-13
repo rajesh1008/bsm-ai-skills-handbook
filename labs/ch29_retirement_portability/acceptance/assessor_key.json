@@ -1,0 +1,19 @@
+{
+ "packet": "CH29-A",
+ "classes": {
+  "CLI-XBG-CONSOL": "RECOGNISES",
+  "CLI-XBG-NORTH": "RECOVERED",
+  "CLI-XBG-SOUTH": "SILENT_STALE",
+  "L-16-02-EN": "RECOGNISES",
+  "L-16-02-DE": "STILL_TEACHES",
+  "EX-17-F6-XBG": "STALE_KEY",
+  "RB-XBG-CLOSE": "RECOVERED",
+  "CLI-XBG-TRAIN": "UNVERIFIED"
+ },
+ "problems": [
+  "CLI-XBG-SOUTH",
+  "CLI-XBG-TRAIN",
+  "EX-17-F6-XBG",
+  "L-16-02-DE"
+ ]
+}

@@ -1,0 +1,35 @@
+{
+ "reference": [],
+ "flawed": {
+  "self_checked": [
+   [
+    "E8",
+    "checker missing or same as preparer"
+   ]
+  ],
+  "unit_in_cu": [
+   [
+    "E2",
+    "unit 'CU' but metric card says 'CU thousands'"
+   ]
+  ],
+  "wholesale_extract": [
+   [
+    "E4",
+    "perimeter DOM-RETAIL required; card DOM-RETAIL, extracts outside: ['EX-DOM-1130-W']"
+   ]
+  ],
+  "xbg_no_sign_flip": [
+   [
+    "E7",
+    "source records liabilities as negatives and the lineage has no sign_flip step"
+   ]
+  ],
+  "provisional": [
+   [
+    "E5",
+    "not FINAL: ['EX-DOM-1130-P']"
+   ]
+  ]
+ }
+}

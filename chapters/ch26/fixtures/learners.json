@@ -1,0 +1,47 @@
+[
+  {
+    "id": "L-S1",
+    "attendance": 1.0,
+    "recall": 0.95,
+    "assessor": "PASS",
+    "reviewer": "PASS",
+    "adjudicated": null,
+    "critical_error": false
+  },
+  {
+    "id": "L-S2",
+    "attendance": 1.0,
+    "recall": 0.9,
+    "assessor": "PASS",
+    "reviewer": "FAIL",
+    "adjudicated": "FAIL",
+    "critical_error": true
+  },
+  {
+    "id": "L-S3",
+    "attendance": 0.5,
+    "recall": 0.7,
+    "assessor": "PASS",
+    "reviewer": "PASS",
+    "adjudicated": null,
+    "critical_error": false
+  },
+  {
+    "id": "L-S4",
+    "attendance": 0.9,
+    "recall": 0.85,
+    "assessor": "PASS",
+    "reviewer": "FAIL",
+    "adjudicated": "FAIL",
+    "critical_error": false
+  },
+  {
+    "id": "L-S5",
+    "attendance": 1.0,
+    "recall": 1.0,
+    "assessor": null,
+    "reviewer": null,
+    "adjudicated": null,
+    "critical_error": false
+  }
+]

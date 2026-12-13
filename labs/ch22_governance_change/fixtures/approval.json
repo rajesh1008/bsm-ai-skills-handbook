@@ -1,0 +1,63 @@
+{
+ "required_order": [
+  "policy owner",
+  "business unit head XBG-N",
+  "skill owner",
+  "training lead",
+  "second line risk"
+ ],
+ "draft": [
+  {
+   "role": "policy owner",
+   "user": "U-PO-1",
+   "date": "2027-02-11"
+  },
+  {
+   "role": "business unit head XBG-N",
+   "user": "U-BU-2",
+   "date": "2027-02-12"
+  },
+  {
+   "role": "skill owner",
+   "user": "U-SO-1",
+   "date": "2027-02-15"
+  },
+  {
+   "role": "training lead",
+   "user": null,
+   "date": null
+  },
+  {
+   "role": "second line risk",
+   "user": "U-RK-4",
+   "date": "2027-03-03"
+  }
+ ],
+ "corrected": [
+  {
+   "role": "policy owner",
+   "user": "U-PO-2",
+   "date": "2027-02-11"
+  },
+  {
+   "role": "business unit head XBG-N",
+   "user": "U-BU-2",
+   "date": "2027-02-12"
+  },
+  {
+   "role": "skill owner",
+   "user": "U-SO-1",
+   "date": "2027-02-15"
+  },
+  {
+   "role": "training lead",
+   "user": "U-TL-1",
+   "date": "2027-02-17"
+  },
+  {
+   "role": "second line risk",
+   "user": "U-RK-4",
+   "date": "2027-02-24"
+  }
+ ]
+}

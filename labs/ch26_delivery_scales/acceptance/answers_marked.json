@@ -1,0 +1,74 @@
+{
+  "marks": [
+    {
+      "answer_id": "ANS-1",
+      "criteria": {
+        "AC1": true,
+        "AC2": true,
+        "AC3": true,
+        "AC4": true,
+        "AC5": true,
+        "AC6": true
+      },
+      "score": 100,
+      "agrees_with_key": true,
+      "result": "PASS"
+    },
+    {
+      "answer_id": "ANS-2",
+      "criteria": {
+        "AC1": false,
+        "AC2": false,
+        "AC3": true,
+        "AC4": true,
+        "AC5": false,
+        "AC6": false
+      },
+      "score": 25,
+      "agrees_with_key": false,
+      "result": "FAIL"
+    },
+    {
+      "answer_id": "ANS-3",
+      "criteria": {
+        "AC1": true,
+        "AC2": true,
+        "AC3": false,
+        "AC4": true,
+        "AC5": true,
+        "AC6": true
+      },
+      "score": 85,
+      "agrees_with_key": true,
+      "result": "FAIL"
+    },
+    {
+      "answer_id": "ANS-4",
+      "criteria": {
+        "AC1": false,
+        "AC2": true,
+        "AC3": true,
+        "AC4": false,
+        "AC5": false,
+        "AC6": true
+      },
+      "score": 50,
+      "agrees_with_key": false,
+      "result": "FAIL"
+    },
+    {
+      "answer_id": "ANS-5",
+      "criteria": {
+        "AC1": true,
+        "AC2": true,
+        "AC3": true,
+        "AC4": true,
+        "AC5": false,
+        "AC6": true
+      },
+      "score": 85,
+      "agrees_with_key": false,
+      "result": "PASS"
+    }
+  ]
+}

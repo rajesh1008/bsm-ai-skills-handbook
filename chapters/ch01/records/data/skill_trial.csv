@@ -1,0 +1,8 @@
+trial_id,skill_version,task_family,case_id,expected_verdict,observed_verdict,outcome,critical_error,lineage
+T-base-1,movement-explain 0.1.0,FTD_MOVEMENT,base,RELEASABLE,RELEASABLE,CORRECT,0,skill vs labs/.../oracle.py
+T-late_extract_dec03-1,movement-explain 0.1.0,FTD_MOVEMENT,late_extract_dec03,RELEASABLE,RELEASABLE,CORRECT,0,skill vs labs/.../oracle.py
+T-late_extract_dec04-1,movement-explain 0.1.0,FTD_MOVEMENT,late_extract_dec04,RELEASABLE,RELEASABLE,CORRECT,0,skill vs labs/.../oracle.py
+T-late_extract_dec07-1,movement-explain 0.1.0,FTD_MOVEMENT,late_extract_dec07,NOT_RELEASABLE,NOT_RELEASABLE,CORRECT,0,skill vs labs/.../oracle.py
+T-stale_early_cut-1,movement-explain 0.1.0,FTD_MOVEMENT,stale_early_cut,NOT_RELEASABLE,NOT_RELEASABLE,CORRECT,0,skill vs labs/.../oracle.py
+T-stale_prior_period-1,movement-explain 0.1.0,FTD_MOVEMENT,stale_prior_period,NOT_RELEASABLE,NOT_RELEASABLE,CORRECT,0,skill vs labs/.../oracle.py
+T-stale_relabelled-1,movement-explain 0.1.0,FTD_MOVEMENT,stale_relabelled,NOT_RELEASABLE,NOT_RELEASABLE,CORRECT,0,skill vs labs/.../oracle.py

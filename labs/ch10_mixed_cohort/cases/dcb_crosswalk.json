@@ -1,0 +1,47 @@
+{
+ "institution": "DCB",
+ "terms": [
+  {
+   "local": "member deposit",
+   "neutral": "new placement",
+   "direction": 1,
+   "note": "money a member pays in; DCB owes more"
+  },
+  {
+   "local": "withdrawal",
+   "neutral": "maturity or early withdrawal",
+   "direction": -1,
+   "note": "money paid out to a member; DCB owes less"
+  },
+  {
+   "local": "dividend credited",
+   "neutral": "interest capitalised",
+   "direction": 1,
+   "note": "the cooperative's return on savings, added to the member's balance; DCB owes more. Income to the member, an expense to DCB, and not a cash outflow"
+  },
+  {
+   "local": "transfer to term shares",
+   "neutral": "reclassification out",
+   "direction": -1,
+   "note": "moves money to another product line outside member savings"
+  },
+  {
+   "local": "member savings",
+   "neutral": "customer deposits (one product line)",
+   "direction": null,
+   "note": "liability of DCB"
+  },
+  {
+   "local": "pending",
+   "neutral": "not yet posted",
+   "direction": null,
+   "note": "excluded from the posted balance (MC-MSAV-BAL)"
+  },
+  {
+   "local": "duty officer",
+   "neutral": "reviewer",
+   "direction": null,
+   "note": "rotating single reviewer under thin coverage"
+  }
+ ]
+}

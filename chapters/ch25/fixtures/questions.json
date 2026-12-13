@@ -1,0 +1,84 @@
+[
+ {
+  "id": "Q1",
+  "question": "Is the skill being used for real cases?",
+  "needs": [
+   "week",
+   "institution",
+   "unit",
+   "case_ref",
+   "outcome"
+  ]
+ },
+ {
+  "id": "Q2",
+  "question": "Are people abandoning the skill part-way?",
+  "needs": [
+   "week",
+   "unit",
+   "outcome",
+   "duration_band",
+   "case_ref"
+  ]
+ },
+ {
+  "id": "Q3",
+  "question": "Are the results correct when independently assessed?",
+  "needs": [
+   "use_id",
+   "week",
+   "outcome"
+  ]
+ },
+ {
+  "id": "Q4",
+  "question": "Are unsupported conclusions rising, and after which release?",
+  "needs": [
+   "week",
+   "skill_version",
+   "claims",
+   "unsupported_claims",
+   "case_ref"
+  ]
+ },
+ {
+  "id": "Q5",
+  "question": "Are escalations and abstentions being suppressed?",
+  "needs": [
+   "week",
+   "unit",
+   "outcome",
+   "escalation_target",
+   "case_ref"
+  ]
+ },
+ {
+  "id": "Q6",
+  "question": "Is reviewer rework of results rising?",
+  "needs": [
+   "week",
+   "skill_version",
+   "override",
+   "case_ref",
+   "outcome"
+  ]
+ },
+ {
+  "id": "Q7",
+  "question": "How many people used the skill this week?",
+  "needs": [
+   "week",
+   "unit",
+   "actor_token"
+  ]
+ },
+ {
+  "id": "Q8",
+  "question": "Which named analyst needs coaching?",
+  "needs": [
+   "analyst_name"
+  ],
+  "telemetry_scope": false,
+  "answered_by": "independent assessment and office hours (Chapters 19 and 24), not usage telemetry"
+ }
+]

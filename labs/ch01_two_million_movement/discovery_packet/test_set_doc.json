@@ -1,0 +1,7 @@
+{
+  "id": "TS-1",
+  "title": "Test-set documentation for movement-explain 0.1.0",
+  "cases": ["base", "stale_prior_period", "stale_relabelled", "stale_early_cut"],
+  "claimed_freshness_rules_exercised": ["F1", "F2", "F3", "F4"],
+  "claim": "The four cases exercise every freshness rule."
+}

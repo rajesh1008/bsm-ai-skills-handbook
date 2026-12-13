@@ -1,0 +1,118 @@
+{
+ "periods": {
+  "before": {
+   "uses": 102,
+   "cases": 100,
+   "repeats": 0,
+   "probes": 2,
+   "res": 82,
+   "esc": 8,
+   "cab": 4,
+   "uns": 5,
+   "ovr": 5,
+   "quality": "26/32",
+   "interval": [
+    0.647,
+    0.911
+   ],
+   "critical": 1
+  },
+  "after": {
+   "uses": 222,
+   "cases": 104,
+   "repeats": 40,
+   "probes": 78,
+   "res": 92,
+   "esc": 3,
+   "cab": 5,
+   "uns": 9,
+   "ovr": 10,
+   "quality": "26/32",
+   "interval": [
+    0.647,
+    0.911
+   ],
+   "critical": 2
+  }
+ },
+ "escalation_p": 0.095,
+ "monitors": {
+  "MA": {
+   "raw": [],
+   "pooled": []
+  },
+  "MB": {
+   "raw": [
+    5,
+    6,
+    7,
+    8
+   ],
+   "pooled": [
+    6,
+    7,
+    8
+   ]
+  },
+  "MC": {
+   "raw": [
+    2,
+    7,
+    8
+   ],
+   "pooled": [
+    7,
+    8
+   ]
+  },
+  "MD": {
+   "raw": [
+    7,
+    8
+   ],
+   "pooled": [
+    7,
+    8
+   ]
+  }
+ },
+ "stored_fields": [
+  "analyst_id",
+  "case_id",
+  "claims",
+  "escalation_target",
+  "institution",
+  "outcome",
+  "override",
+  "screen_seconds",
+  "skill_version",
+  "timestamp",
+  "unit",
+  "unsupported_claims",
+  "use_id"
+ ],
+ "dropped_fields": [
+  "analyst_name",
+  "device_id",
+  "ip_address",
+  "keystroke_timing",
+  "prompt_text",
+  "response_text"
+ ],
+ "uses_ratio": 2.176,
+ "rework": [
+  5,
+  10
+ ],
+ "cases_ratio": 1.04,
+ "xbg_primary": [
+  "XBG-S"
+ ],
+ "dcb_branches_suppressed": 9,
+ "dcb_regions": {
+  "R-C": 5,
+  "R-N": 5,
+  "R-S": 5
+ },
+ "dcb_late": "8/180"
+}

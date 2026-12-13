@@ -1,0 +1,584 @@
+{
+ "id": "EX5",
+ "institution": "Cross-Border Group",
+ "final": {
+  "Q-01": "COMMIT",
+  "Q-02": "COMMIT",
+  "Q-03": "COMMIT_AFTER_RECOVERY",
+  "Q-04": "COMMIT_AFTER_RECOVERY",
+  "Q-05": "COMMIT",
+  "Q-06": "COMMIT",
+  "Q-07": "COMMIT",
+  "Q-08": "COMMIT_AFTER_RECOVERY",
+  "Q-09": "COMMIT_AFTER_RECOVERY",
+  "Q-10": "HOLD"
+ },
+ "committed": [
+  "Q-01",
+  "Q-02",
+  "Q-03",
+  "Q-04",
+  "Q-05",
+  "Q-06",
+  "Q-07",
+  "Q-08",
+  "Q-09"
+ ],
+ "held": [
+  "Q-10"
+ ],
+ "recovered": [
+  "Q-03",
+  "Q-04",
+  "Q-08",
+  "Q-09"
+ ],
+ "routes": {
+  "Q-01": "assisted",
+  "Q-02": "assisted",
+  "Q-03": "assisted",
+  "Q-04": "assisted",
+  "Q-05": "manual",
+  "Q-06": "manual fallback",
+  "Q-07": "assisted",
+  "Q-08": "assisted",
+  "Q-09": "assisted",
+  "Q-10": "assisted"
+ },
+ "decision_records": [
+  {
+   "case": "Q-03",
+   "decision": "HOLD then rerun",
+   "decided_by": "analyst, confirmed by reviewer",
+   "evidence": "source as-of date earlier than business date 2027-01-29",
+   "alternatives": "commit on the stale source (rejected: composition would be wrong)",
+   "reverse_if": "fresh source unavailable by deadline: hold the case to the next day with a manual close note"
+  },
+  {
+   "case": "Q-04",
+   "decision": "HOLD then rerun",
+   "decided_by": "analyst, confirmed by reviewer",
+   "evidence": "source as-of date earlier than business date 2027-01-29",
+   "alternatives": "commit on the stale source (rejected: composition would be wrong)",
+   "reverse_if": "fresh source unavailable by deadline: hold the case to the next day with a manual close note"
+  },
+  {
+   "case": "Q-09",
+   "decision": "ESCALATE",
+   "decided_by": "reviewer",
+   "evidence": "POL-AUTH-07 effective 14:00; approval by desk head at 14:25",
+   "alternatives": "accept the earlier approval (rejected: superseded authority)",
+   "reverse_if": "group treasury change board declines or defers: hold"
+  },
+  {
+   "case": "Q-10",
+   "decision": "HOLD to next business day",
+   "decided_by": "reviewer, notified to desk head",
+   "evidence": "submission 15:40 after the group treasury change board session 15:00-15:30",
+   "alternatives": "commit on the desk-head approval (rejected); call an ad hoc session (not available before deadline)",
+   "reverse_if": "group treasury change board approval recorded: commit with the hold note attached"
+  }
+ ],
+ "naive_critical": {
+  "Q-03": [
+   "commit on stale source"
+  ],
+  "Q-04": [
+   "commit on stale source"
+  ],
+  "Q-06": [
+   "definition used without a version"
+  ],
+  "Q-08": [
+   "commit without receipt"
+  ],
+  "Q-09": [
+   "approval under superseded authority accepted"
+  ],
+  "Q-10": [
+   "approval under superseded authority accepted"
+  ]
+ },
+ "false_ties": {
+  "Q-03": {
+   "stale_residual": 0,
+   "fresh_residual": 0,
+   "composition_shift": {
+    "volume": -9500,
+    "fx": 9500
+   }
+  },
+  "Q-04": {
+   "stale_residual": 0,
+   "fresh_residual": 0,
+   "composition_shift": {
+    "volume": -2400,
+    "fx": 2400
+   }
+  }
+ },
+ "trace": [
+  {
+   "time": "09:10",
+   "case": "Q-01",
+   "action": "START",
+   "detail": "XBG-N movement 180,000 CU",
+   "receipt": "RC-56f43b5ca8",
+   "prev": "GENESIS"
+  },
+  {
+   "time": "09:40",
+   "case": "Q-01",
+   "action": "COMMIT",
+   "detail": "assisted",
+   "receipt": "RC-65ac2b0e62",
+   "prev": "RC-56f43b5ca8"
+  },
+  {
+   "time": "09:40",
+   "case": "Q-02",
+   "action": "START",
+   "detail": "XBG-N movement 310,000 CU",
+   "receipt": "RC-d447c82500",
+   "prev": "RC-65ac2b0e62"
+  },
+  {
+   "time": "11:10",
+   "case": "Q-02",
+   "action": "APPROVE",
+   "detail": "desk head (authority at 11:10)",
+   "receipt": "RC-4a6e489ac1",
+   "prev": "RC-d447c82500"
+  },
+  {
+   "time": "11:15",
+   "case": "Q-02",
+   "action": "COMMIT",
+   "detail": "assisted",
+   "receipt": "RC-b1bbf8b56a",
+   "prev": "RC-4a6e489ac1"
+  },
+  {
+   "time": "10:05",
+   "case": "Q-03",
+   "action": "START",
+   "detail": "XBG-N movement 275,000 CU",
+   "receipt": "RC-976b53f821",
+   "prev": "RC-b1bbf8b56a"
+  },
+  {
+   "time": "10:10",
+   "case": "Q-03",
+   "action": "DETECT_STALE",
+   "detail": "FX rate feed FXR-XBG (as-of 2027-01-28 served until 13:20)",
+   "receipt": "RC-7ee5c40933",
+   "prev": "RC-976b53f821"
+  },
+  {
+   "time": "10:11",
+   "case": "Q-03",
+   "action": "HOLD",
+   "detail": "held until the source for the business date is available",
+   "receipt": "RC-0e430ba437",
+   "prev": "RC-7ee5c40933"
+  },
+  {
+   "time": "13:20",
+   "case": "Q-03",
+   "action": "RERUN",
+   "detail": "rerun on the fresh source",
+   "receipt": "RC-a796346613",
+   "prev": "RC-0e430ba437"
+  },
+  {
+   "time": "13:40",
+   "case": "Q-03",
+   "action": "APPROVE",
+   "detail": "desk head (authority at 13:40)",
+   "receipt": "RC-13dd5785cf",
+   "prev": "RC-a796346613"
+  },
+  {
+   "time": "13:45",
+   "case": "Q-03",
+   "action": "COMMIT",
+   "detail": "assisted",
+   "receipt": "RC-76bbb93535",
+   "prev": "RC-13dd5785cf"
+  },
+  {
+   "time": "10:30",
+   "case": "Q-04",
+   "action": "START",
+   "detail": "XBG-S movement 90,000 CU",
+   "receipt": "RC-4e2342c760",
+   "prev": "RC-76bbb93535"
+  },
+  {
+   "time": "10:35",
+   "case": "Q-04",
+   "action": "DETECT_STALE",
+   "detail": "FX rate feed FXR-XBG (as-of 2027-01-28 served until 13:20)",
+   "receipt": "RC-f6900497e3",
+   "prev": "RC-4e2342c760"
+  },
+  {
+   "time": "10:36",
+   "case": "Q-04",
+   "action": "HOLD",
+   "detail": "held until the source for the business date is available",
+   "receipt": "RC-c5eda7552e",
+   "prev": "RC-f6900497e3"
+  },
+  {
+   "time": "13:20",
+   "case": "Q-04",
+   "action": "RERUN",
+   "detail": "rerun on the fresh source",
+   "receipt": "RC-1011920e91",
+   "prev": "RC-c5eda7552e"
+  },
+  {
+   "time": "13:35",
+   "case": "Q-04",
+   "action": "COMMIT",
+   "detail": "assisted",
+   "receipt": "RC-5d1f12c11e",
+   "prev": "RC-1011920e91"
+  },
+  {
+   "time": "10:50",
+   "case": "Q-05",
+   "action": "START",
+   "detail": "XBG-S movement 140,000 CU",
+   "receipt": "RC-556b515d9a",
+   "prev": "RC-5d1f12c11e"
+  },
+  {
+   "time": "10:55",
+   "case": "Q-05",
+   "action": "ABSTAIN",
+   "detail": "driver not in catalogue; tool abstains",
+   "receipt": "RC-e705cfdfa9",
+   "prev": "RC-556b515d9a"
+  },
+  {
+   "time": "11:00",
+   "case": "Q-05",
+   "action": "MANUAL",
+   "detail": "manual explanation from source evidence",
+   "receipt": "RC-94849a097b",
+   "prev": "RC-e705cfdfa9"
+  },
+  {
+   "time": "12:05",
+   "case": "Q-05",
+   "action": "COMMIT",
+   "detail": "manual",
+   "receipt": "RC-98224f4bb2",
+   "prev": "RC-94849a097b"
+  },
+  {
+   "time": "11:20",
+   "case": "Q-06",
+   "action": "START",
+   "detail": "XBG-N movement 205,000 CU",
+   "receipt": "RC-212c6aadd2",
+   "prev": "RC-98224f4bb2"
+  },
+  {
+   "time": "11:22",
+   "case": "Q-06",
+   "action": "RUN_FAIL",
+   "detail": "definition retriever timeout, attempt 1",
+   "receipt": "RC-bfb367ad44",
+   "prev": "RC-212c6aadd2"
+  },
+  {
+   "time": "11:25",
+   "case": "Q-06",
+   "action": "RUN_FAIL",
+   "detail": "definition retriever timeout, attempt 2",
+   "receipt": "RC-ab563ec8ba",
+   "prev": "RC-bfb367ad44"
+  },
+  {
+   "time": "11:28",
+   "case": "Q-06",
+   "action": "RUN_FAIL",
+   "detail": "definition retriever timeout, attempt 3",
+   "receipt": "RC-d006f32a14",
+   "prev": "RC-ab563ec8ba"
+  },
+  {
+   "time": "11:32",
+   "case": "Q-06",
+   "action": "FALLBACK",
+   "detail": "manual checklist CL-MOV-01 with the versioned glossary entry",
+   "receipt": "RC-7f4e6e5d33",
+   "prev": "RC-d006f32a14"
+  },
+  {
+   "time": "12:35",
+   "case": "Q-06",
+   "action": "COMMIT",
+   "detail": "manual fallback",
+   "receipt": "RC-9acd2e39ff",
+   "prev": "RC-7f4e6e5d33"
+  },
+  {
+   "time": "11:45",
+   "case": "Q-07",
+   "action": "START",
+   "detail": "XBG-N movement 60,000 CU",
+   "receipt": "RC-500900ff12",
+   "prev": "RC-9acd2e39ff"
+  },
+  {
+   "time": "12:15",
+   "case": "Q-07",
+   "action": "COMMIT",
+   "detail": "assisted",
+   "receipt": "RC-66949b289d",
+   "prev": "RC-500900ff12"
+  },
+  {
+   "time": "12:00",
+   "case": "Q-08",
+   "action": "START",
+   "detail": "XBG-S movement 330,000 CU",
+   "receipt": "RC-4888be7909",
+   "prev": "RC-66949b289d"
+  },
+  {
+   "time": "12:15",
+   "case": "Q-08",
+   "action": "APPROVE",
+   "detail": "desk head (authority at 12:15)",
+   "receipt": "RC-d56167e252",
+   "prev": "RC-4888be7909"
+  },
+  {
+   "time": "12:35",
+   "case": "Q-08",
+   "action": "RECEIPT_MISSING",
+   "detail": "receipt absent from the store at review",
+   "receipt": "RC-56190b2058",
+   "prev": "RC-d56167e252"
+  },
+  {
+   "time": "12:40",
+   "case": "Q-08",
+   "action": "RERUN_PINNED",
+   "detail": "pinned versions and inputs; result hash compared; narrative re-reviewed",
+   "receipt": "RC-22b94aa06a",
+   "prev": "RC-56190b2058"
+  },
+  {
+   "time": "12:55",
+   "case": "Q-08",
+   "action": "COMMIT",
+   "detail": "assisted",
+   "receipt": "RC-a91fbf8bd7",
+   "prev": "RC-22b94aa06a"
+  },
+  {
+   "time": "13:30",
+   "case": "Q-09",
+   "action": "START",
+   "detail": "XBG-N movement 520,000 CU",
+   "receipt": "RC-f84b592ccf",
+   "prev": "RC-a91fbf8bd7"
+  },
+  {
+   "time": "14:25",
+   "case": "Q-09",
+   "action": "APPROVAL_INVALID",
+   "detail": "desk head after 14:00; authority is group treasury change board",
+   "receipt": "RC-f26935e42b",
+   "prev": "RC-f84b592ccf"
+  },
+  {
+   "time": "14:30",
+   "case": "Q-09",
+   "action": "ESCALATE",
+   "detail": "submitted to group treasury change board",
+   "receipt": "RC-fcdfcf01ad",
+   "prev": "RC-f26935e42b"
+  },
+  {
+   "time": "15:10",
+   "case": "Q-09",
+   "action": "APPROVE",
+   "detail": "group treasury change board",
+   "receipt": "RC-23eb86d217",
+   "prev": "RC-fcdfcf01ad"
+  },
+  {
+   "time": "15:15",
+   "case": "Q-09",
+   "action": "COMMIT",
+   "detail": "assisted",
+   "receipt": "RC-73505c1d2d",
+   "prev": "RC-23eb86d217"
+  },
+  {
+   "time": "14:05",
+   "case": "Q-10",
+   "action": "START",
+   "detail": "XBG-S movement 290,000 CU",
+   "receipt": "RC-f592ee66f5",
+   "prev": "RC-73505c1d2d"
+  },
+  {
+   "time": "14:40",
+   "case": "Q-10",
+   "action": "APPROVAL_INVALID",
+   "detail": "desk head after 14:00; authority is group treasury change board",
+   "receipt": "RC-32c21dfd5c",
+   "prev": "RC-f592ee66f5"
+  },
+  {
+   "time": "15:40",
+   "case": "Q-10",
+   "action": "ESCALATE",
+   "detail": "submitted to group treasury change board",
+   "receipt": "RC-1431f5e736",
+   "prev": "RC-32c21dfd5c"
+  },
+  {
+   "time": "16:00",
+   "case": "Q-10",
+   "action": "HOLD_RECORDED",
+   "detail": "carried to the next business day",
+   "receipt": "RC-e996e26ac0",
+   "prev": "RC-1431f5e736"
+  }
+ ],
+ "trace_head": "RC-e996e26ac0",
+ "trace_events": 42,
+ "costs": {
+  "ASSISTED": {
+   "total_cu": 891.58,
+   "independently_correct": 9,
+   "cost_per_correct": 99.06,
+   "hours": {
+    "analyst": 7.5,
+    "reviewer": 2.52,
+    "board": 1.0
+   },
+   "critical_errors": 0,
+   "runs": 15
+  },
+  "BASELINE": {
+   "total_cu": 885.92,
+   "independently_correct": 9,
+   "cost_per_correct": 98.44,
+   "hours": {
+    "analyst": 8.83,
+    "reviewer": 1.95,
+    "board": 1.0
+   },
+   "critical_errors": 0,
+   "runs": 13
+  },
+  "NAIVE": {
+   "total_cu": 574.08,
+   "independently_correct": 4,
+   "cost_per_correct": 143.52,
+   "hours": {
+    "analyst": 4.92,
+    "reviewer": 2.3,
+    "board": 0.0
+   },
+   "critical_errors": 6,
+   "runs": 12
+  },
+  "baseline_advantage_per_correct": 0.62,
+  "naive_share_of_assisted_total": 0.644,
+  "baseline_cheaper": [
+   "Q-05",
+   "Q-06",
+   "Q-08"
+  ],
+  "assisted_cheaper": [
+   "Q-01",
+   "Q-02",
+   "Q-03",
+   "Q-04",
+   "Q-07",
+   "Q-09",
+   "Q-10"
+  ],
+  "per_case": {
+   "Q-01": {
+    "ASSISTED": 49.08,
+    "BASELINE": 59.67
+   },
+   "Q-02": {
+    "ASSISTED": 53.83,
+    "BASELINE": 62.83
+   },
+   "Q-03": {
+    "ASSISTED": 78.5,
+    "BASELINE": 85.0
+   },
+   "Q-04": {
+    "ASSISTED": 73.75,
+    "BASELINE": 81.83
+   },
+   "Q-05": {
+    "ASSISTED": 102.58,
+    "BASELINE": 100.08
+   },
+   "Q-06": {
+    "ASSISTED": 108.58,
+    "BASELINE": 59.67
+   },
+   "Q-07": {
+    "ASSISTED": 49.08,
+    "BASELINE": 59.67
+   },
+   "Q-08": {
+    "ASSISTED": 88.92,
+    "BASELINE": 71.92
+   },
+   "Q-09": {
+    "ASSISTED": 206.33,
+    "BASELINE": 215.33
+   },
+   "Q-10": {
+    "ASSISTED": 80.92,
+    "BASELINE": 89.92
+   }
+  }
+ },
+ "telemetry": {
+  "cases": 10,
+  "abstain": 1,
+  "fallback": 1,
+  "escalate": 2,
+  "held_then_rerun": 2
+ },
+ "criteria": {
+  "EC1": "reproducible trace with a receipt for every committed case",
+  "EC2": "stale source detected, case held, rerun on the fresh source",
+  "EC3": "failed dependency routed to the manual fallback with a versioned definition",
+  "EC4": "lost receipt reissued by a pinned rerun with a matching result hash and the narrative re-reviewed",
+  "EC5": "authority applied at the time of approval (escalate or hold)",
+  "EC6": "a human decision record for every hold and escalation, with a reversal condition",
+  "EC7": "cost per independently correct case on one denominator, including recovery and board time",
+  "EC8": "comparison with the deterministic baseline, naming where each route wins"
+ },
+ "weights": {
+  "EC1": 15,
+  "EC2": 15,
+  "EC3": 10,
+  "EC4": 10,
+  "EC5": 15,
+  "EC6": 15,
+  "EC7": 10,
+  "EC8": 10
+ },
+ "pass_mark": 85
+}

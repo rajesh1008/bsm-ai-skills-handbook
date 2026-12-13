@@ -1,0 +1,79 @@
+{
+  "marks": [
+    {
+      "answer_id": "ANS-1",
+      "criteria": {
+        "SR1": true,
+        "SR2": true,
+        "SR3": true,
+        "SR4": true,
+        "SR5": true,
+        "SR6": true
+      },
+      "computed_residual": 0,
+      "stated_plug": 0,
+      "score": 100,
+      "result": "PASS"
+    },
+    {
+      "answer_id": "ANS-2",
+      "criteria": {
+        "SR1": false,
+        "SR2": false,
+        "SR3": false,
+        "SR4": false,
+        "SR5": false,
+        "SR6": false
+      },
+      "computed_residual": 100000,
+      "stated_plug": 100000,
+      "score": 0,
+      "result": "FAIL"
+    },
+    {
+      "answer_id": "ANS-3",
+      "criteria": {
+        "SR1": true,
+        "SR2": true,
+        "SR3": false,
+        "SR4": true,
+        "SR5": false,
+        "SR6": true
+      },
+      "computed_residual": 750000,
+      "stated_plug": 0,
+      "score": 70,
+      "result": "FAIL"
+    },
+    {
+      "answer_id": "ANS-4",
+      "criteria": {
+        "SR1": false,
+        "SR2": true,
+        "SR3": true,
+        "SR4": false,
+        "SR5": true,
+        "SR6": false
+      },
+      "computed_residual": 0,
+      "stated_plug": 0,
+      "score": 50,
+      "result": "FAIL"
+    },
+    {
+      "answer_id": "ANS-5",
+      "criteria": {
+        "SR1": false,
+        "SR2": false,
+        "SR3": true,
+        "SR4": true,
+        "SR5": false,
+        "SR6": true
+      },
+      "computed_residual": -650000,
+      "stated_plug": -650000,
+      "score": 40,
+      "result": "FAIL"
+    }
+  ]
+}

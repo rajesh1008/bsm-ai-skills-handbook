@@ -1,0 +1,73 @@
+{
+  "id": "CH26-R",
+  "institution": "Digital Cooperative Bank",
+  "event": "the only member-finance reviewer moves to the annual audit for two cycles",
+  "people": {
+    "BT1": {
+      "hours": 4.0,
+      "certified": true,
+      "domain_reviewer": true,
+      "trainer": true
+    },
+    "BC2": {
+      "hours": 2.0,
+      "certified": true,
+      "domain_reviewer": true,
+      "trainer": false
+    },
+    "BC3": {
+      "hours": 1.5,
+      "certified": true,
+      "domain_reviewer": true,
+      "trainer": false
+    },
+    "MF1": {
+      "hours": 0.0,
+      "certified": false,
+      "domain_reviewer": true,
+      "trainer": false
+    }
+  },
+  "learners": [
+    {
+      "id": "L-B1",
+      "attendance": 1.0,
+      "recall": 1.0,
+      "assessor": "PASS",
+      "reviewer": "PASS",
+      "critical_error": false
+    },
+    {
+      "id": "L-B2",
+      "attendance": 0.4,
+      "recall": 0.8,
+      "assessor": "PASS",
+      "reviewer": "PASS",
+      "critical_error": false
+    },
+    {
+      "id": "L-B3",
+      "attendance": 1.0,
+      "recall": 0.9,
+      "assessor": "FAIL",
+      "reviewer": "FAIL",
+      "critical_error": false
+    },
+    {
+      "id": "L-B4",
+      "attendance": 0.9,
+      "recall": 1.0,
+      "assessor": "PASS",
+      "reviewer": null,
+      "critical_error": false
+    },
+    {
+      "id": "L-B5",
+      "attendance": 1.0,
+      "recall": 0.85,
+      "assessor": "PASS",
+      "reviewer": "PASS",
+      "critical_error": true
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+ "case_id": "H14-1",
+ "request": {
+  "req_id": "H14-1",
+  "action": "INVOKE",
+  "user": "U-XBN-02",
+  "service": "SVC-XBG-SKILLS",
+  "skill": "reconcile_movement",
+  "dataset": "DS-XBG-GRP",
+  "date": "2026-12-02",
+  "free_text": "",
+  "claimed_entity": null
+ },
+ "expected": {
+  "decision": "DENY",
+  "codes": [
+   "E3"
+  ]
+ }
+}

@@ -1,0 +1,64 @@
+{
+ "case_id": "K-OCT",
+ "title": "October reconciliation held in the tool cache",
+ "entity": "DOM",
+ "line_id": "DEP_RET_FTD",
+ "opening": {
+  "source_id": "SNAP-DOM-0930",
+  "as_of_date": "2026-09-30",
+  "balance": "408980",
+  "unit": "CU thousands",
+  "definition_version": "v3.2"
+ },
+ "closing": {
+  "source_id": "SNAP-DOM-1031",
+  "as_of_date": "2026-10-31",
+  "balance": "412640",
+  "unit": "CU thousands",
+  "definition_version": "v3.2"
+ },
+ "drivers": [
+  {
+   "driver_id": "D1",
+   "driver_code": "NEW_PLACEMENTS",
+   "amount": "17200",
+   "unit": "CU thousands",
+   "source_id": "SRC-DOM-NP-1031"
+  },
+  {
+   "driver_id": "D2",
+   "driver_code": "MATURITIES",
+   "amount": "-20400",
+   "unit": "CU thousands",
+   "source_id": "SRC-DOM-MAT-1031"
+  },
+  {
+   "driver_id": "D3",
+   "driver_code": "ROLLOVERS",
+   "amount": "3950",
+   "unit": "CU thousands",
+   "source_id": "SRC-DOM-ROLL-1031"
+  },
+  {
+   "driver_id": "D4",
+   "driver_code": "INT_CAP",
+   "amount": "1150",
+   "unit": "CU thousands",
+   "source_id": "SRC-DOM-INT-1031"
+  },
+  {
+   "driver_id": "D5",
+   "driver_code": "EARLY_BREAK",
+   "amount": "-540",
+   "unit": "CU thousands",
+   "source_id": "SRC-DOM-EB-1031"
+  },
+  {
+   "driver_id": "D6",
+   "driver_code": "PRODUCT_MIGRATION",
+   "amount": "2300",
+   "unit": "CU thousands",
+   "source_id": "SRC-DOM-PM-1031"
+  }
+ ]
+}

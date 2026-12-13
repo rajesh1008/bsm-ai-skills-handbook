@@ -1,0 +1,367 @@
+{
+ "id": "DIAG-MOV-01",
+ "version": "1.0",
+ "order": [
+  "P1",
+  "P2",
+  "P3",
+  "A1",
+  "A2",
+  "A3",
+  "G1",
+  "G2",
+  "G3",
+  "V1",
+  "V2",
+  "V3",
+  "Y1",
+  "Y2",
+  "Y3"
+ ],
+ "core_items": 12,
+ "python_screen": [
+  "Y1",
+  "Y2",
+  "Y3"
+ ],
+ "code_node": {
+  "E-PCT-REL": "F-PCT",
+  "E-PCT-PP": "F-PCT",
+  "E-UNIT-SCALE": "F-UNIT",
+  "E-UNIT-PERIOD": "F-UNIT",
+  "E-PCT-SCALE": "F-UNIT",
+  "E-ACF-SIGN": "F-UNIT",
+  "E-ACF-CLASS": "F-ACF",
+  "E-ACF-STOCKFLOW": "F-ACF",
+  "E-GRN-TIME": "F-GRN",
+  "E-GRN-FANOUT": "F-GRN",
+  "E-GRN-MEAS": "F-GRN",
+  "E-EVD-LABEL": "F-EVD",
+  "E-EVD-TIE": "F-EVD",
+  "E-EVD-REF": "F-EVD",
+  "E-PY-FILTER": "F-PY",
+  "E-PY-RANGE": "F-PY",
+  "E-PY-FLOAT": "F-PY"
+ },
+ "code_exercise": {
+  "E-PCT-REL": "R-PCT-REL",
+  "E-PCT-PP": "R-PCT-PP",
+  "E-UNIT-SCALE": "R-UNIT-SCALE",
+  "E-UNIT-PERIOD": "R-UNIT-PERIOD",
+  "E-PCT-SCALE": "R-PCT-SCALE",
+  "E-ACF-SIGN": "R-ACF-SIGN",
+  "E-ACF-CLASS": "R-ACF-CLASS",
+  "E-ACF-STOCKFLOW": "R-ACF-STOCKFLOW",
+  "E-GRN-TIME": "R-GRN-TIME",
+  "E-GRN-FANOUT": "R-GRN-FANOUT",
+  "E-GRN-MEAS": "R-GRN-MEAS",
+  "E-EVD-LABEL": "R-EVD-LABEL",
+  "E-EVD-TIE": "R-EVD-TIE",
+  "E-EVD-REF": "R-EVD-REF",
+  "E-PY-FILTER": "R-PY-BASICS",
+  "E-PY-RANGE": "R-PY-BASICS",
+  "E-PY-FLOAT": "R-PY-BASICS"
+ },
+ "items": [
+  {
+   "id": "P1",
+   "area": "percentages",
+   "prompt": "A deposit rate moves from 4.10% to 4.35%. State the change.",
+   "correct": "B",
+   "options": {
+    "A": {
+     "text": "6.1%",
+     "code": "E-PCT-REL"
+    },
+    "B": {
+     "text": "25 basis points (0.25 percentage points)",
+     "code": null
+    },
+    "C": {
+     "text": "0.25%",
+     "code": "E-PCT-PP"
+    }
+   }
+  },
+  {
+   "id": "P2",
+   "area": "percentages",
+   "prompt": "The extract is in CU thousands and shows a movement of 2,000. The pack reports in CU millions. Write the movement in the pack's unit.",
+   "correct": "A",
+   "options": {
+    "A": {
+     "text": "CU 2.0 million",
+     "code": null
+    },
+    "B": {
+     "text": "CU 2,000 million",
+     "code": "E-UNIT-SCALE"
+    },
+    "C": {
+     "text": "CU 2,000",
+     "code": "E-UNIT-SCALE"
+    }
+   }
+  },
+  {
+   "id": "P3",
+   "area": "percentages",
+   "prompt": "A balance of CU 10,000 thousand earns 4.35% a year. What interest accrues over 31 days of a 365-day year?",
+   "correct": "C",
+   "options": {
+    "A": {
+     "text": "CU 435 thousand",
+     "code": "E-UNIT-PERIOD"
+    },
+    "B": {
+     "text": "CU 3,694.5 thousand",
+     "code": "E-PCT-SCALE"
+    },
+    "C": {
+     "text": "CU 36.9 thousand",
+     "code": null
+    }
+   }
+  },
+  {
+   "id": "A1",
+   "area": "accounting flow",
+   "prompt": "A customer deposits CU 500 in cash. What changes on the bank's balance sheet?",
+   "correct": "A",
+   "options": {
+    "A": {
+     "text": "Cash (asset) +500 and customer deposits (liability) +500",
+     "code": null
+    },
+    "B": {
+     "text": "Cash +500 and a customer-deposit asset +500",
+     "code": "E-ACF-CLASS"
+    },
+    "C": {
+     "text": "Cash +500 and interest income +500",
+     "code": "E-ACF-STOCKFLOW"
+    }
+   }
+  },
+  {
+   "id": "A2",
+   "area": "accounting flow",
+   "prompt": "Opening balance 412,640 and closing balance 414,640 (CU thousands); the named drivers sum to +1,140. What is the residual?",
+   "correct": "B",
+   "options": {
+    "A": {
+     "text": "-860",
+     "code": "E-ACF-SIGN"
+    },
+    "B": {
+     "text": "+860",
+     "code": null
+    },
+    "C": {
+     "text": "+1,140, because the drivers are the movement",
+     "code": "E-ACF-STOCKFLOW"
+    }
+   }
+  },
+  {
+   "id": "A3",
+   "area": "accounting flow",
+   "prompt": "Interest of CU 1,180 thousand was capitalised to customer deposits in the month. Where does it appear?",
+   "correct": "C",
+   "options": {
+    "A": {
+     "text": "Only in the income statement",
+     "code": "E-ACF-STOCKFLOW"
+    },
+    "B": {
+     "text": "Only in the deposit bridge",
+     "code": "E-ACF-STOCKFLOW"
+    },
+    "C": {
+     "text": "Both: as interest expense, and as an increase in the deposit balance",
+     "code": null
+    }
+   }
+  },
+  {
+   "id": "G1",
+   "area": "data grain",
+   "prompt": "An extract has one row per account per month-end. You need the line balance at 30 November. What do you do?",
+   "correct": "A",
+   "options": {
+    "A": {
+     "text": "Keep the 30 November rows and sum across accounts",
+     "code": null
+    },
+    "B": {
+     "text": "Sum every row in the extract",
+     "code": "E-GRN-TIME"
+    },
+    "C": {
+     "text": "Average the rows",
+     "code": "E-GRN-MEAS"
+    }
+   }
+  },
+  {
+   "id": "G2",
+   "area": "data grain",
+   "prompt": "Placements (one row per placement) are joined to an account-holder table (one row per account and holder; joint accounts have two). You then sum placements. What is true?",
+   "correct": "C",
+   "options": {
+    "A": {
+     "text": "The sum is correct",
+     "code": "E-GRN-FANOUT"
+    },
+    "B": {
+     "text": "Count distinct holders instead",
+     "code": "E-GRN-MEAS"
+    },
+    "C": {
+     "text": "Joint accounts are double counted; aggregate placements per account before the join",
+     "code": null
+    }
+   }
+  },
+  {
+   "id": "G3",
+   "area": "data grain",
+   "prompt": "Rollovers arrive at account grain and maturities at contract grain. How are they combined in the bridge?",
+   "correct": "B",
+   "options": {
+    "A": {
+     "text": "Join them row by row on account and add",
+     "code": "E-GRN-FANOUT"
+    },
+    "B": {
+     "text": "Reduce each to a line total for the same period, then add the totals",
+     "code": null
+    },
+    "C": {
+     "text": "They cannot be combined",
+     "code": "E-GRN-MEAS"
+    }
+   }
+  },
+  {
+   "id": "V1",
+   "area": "evidence validity",
+   "prompt": "For month-end 30 November an extract is labelled NOV and was extracted at 18:00 on 28 November. Is it fresh?",
+   "correct": "B",
+   "options": {
+    "A": {
+     "text": "Yes, it is labelled NOV",
+     "code": "E-EVD-LABEL"
+    },
+    "B": {
+     "text": "No, it was extracted before the month-end cut-off",
+     "code": null
+    },
+    "C": {
+     "text": "Yes, the bridge ties",
+     "code": "E-EVD-TIE"
+    }
+   }
+  },
+  {
+   "id": "V2",
+   "area": "evidence validity",
+   "prompt": "The rollover extract has a blank owner field. What do you do?",
+   "correct": "A",
+   "options": {
+    "A": {
+     "text": "Hold it until the owner is confirmed",
+     "code": null
+    },
+    "B": {
+     "text": "Use it; the bridge ties",
+     "code": "E-EVD-TIE"
+    },
+    "C": {
+     "text": "Use it; the file name says rollovers",
+     "code": "E-EVD-LABEL"
+    }
+   }
+  },
+  {
+   "id": "V3",
+   "area": "evidence validity",
+   "prompt": "A pack note says 'confirmed with product control' with no date or reference. Is it evidence?",
+   "correct": "C",
+   "options": {
+    "A": {
+     "text": "Yes, product control owns the extract",
+     "code": "E-EVD-REF"
+    },
+    "B": {
+     "text": "Yes, if the amount matches",
+     "code": "E-EVD-TIE"
+    },
+    "C": {
+     "text": "Not until it carries a date and a reference",
+     "code": null
+    }
+   }
+  },
+  {
+   "id": "Y1",
+   "area": "programming",
+   "prompt": "What does sum(r['amt'] for r in rows if r['date'] == d) return?",
+   "correct": "A",
+   "options": {
+    "A": {
+     "text": "The total amount of rows dated d",
+     "code": null
+    },
+    "B": {
+     "text": "The number of rows dated d",
+     "code": "E-PY-FILTER"
+    },
+    "C": {
+     "text": "The first amount dated d",
+     "code": "E-PY-FILTER"
+    }
+   }
+  },
+  {
+   "id": "Y2",
+   "area": "programming",
+   "prompt": "Which call lists the days 1 to 31 inclusive?",
+   "correct": "B",
+   "options": {
+    "A": {
+     "text": "range(1, 31)",
+     "code": "E-PY-RANGE"
+    },
+    "B": {
+     "text": "range(1, 32)",
+     "code": null
+    },
+    "C": {
+     "text": "range(31)",
+     "code": "E-PY-RANGE"
+    }
+   }
+  },
+  {
+   "id": "Y3",
+   "area": "programming",
+   "prompt": "Which type keeps 0.1 + 0.2 exactly equal to 0.3?",
+   "correct": "C",
+   "options": {
+    "A": {
+     "text": "float",
+     "code": "E-PY-FLOAT"
+    },
+    "B": {
+     "text": "int(0.1) + int(0.2)",
+     "code": "E-PY-FLOAT"
+    },
+    "C": {
+     "text": "fractions.Fraction or decimal.Decimal",
+     "code": null
+    }
+   }
+  }
+ ]
+}

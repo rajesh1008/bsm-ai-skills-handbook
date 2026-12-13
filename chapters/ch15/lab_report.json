@@ -1,0 +1,1377 @@
+{
+ "contract": "RT-MOV-01 reconcile_movement",
+ "december": {
+  "U1": {
+   "status": "OPEN_RESIDUAL",
+   "movement": "2950800",
+   "explained": "2950400",
+   "residual": "400",
+   "result_id": "42c323e4ecdd59a4",
+   "source_ids": [
+    "SNAP-DOM-1130-CU",
+    "SNAP-DOM-1231-CU",
+    "SRC-DOM-EB-1231",
+    "SRC-DOM-INT-1231",
+    "SRC-DOM-MAT-1231",
+    "SRC-DOM-NP-1231",
+    "SRC-DOM-ROLL-1231"
+   ]
+  },
+  "U2": {
+   "status": "CLOSED",
+   "movement": "588500",
+   "explained": "588500",
+   "residual": "0",
+   "result_id": "c9d8dccca9b9dc2c",
+   "source_ids": [
+    "SNAP-XBG-1130-G-CU",
+    "SNAP-XBG-1231-G-CU",
+    "SRC-XBG-EB-1231",
+    "SRC-XBG-INF-1231",
+    "SRC-XBG-INT-1231",
+    "SRC-XBG-OUT-1231",
+    "SRC-XBG-ROLL-1231"
+   ]
+  },
+  "U3": {
+   "status": "CLOSED",
+   "movement": "300725",
+   "explained": "300725",
+   "residual": "0",
+   "result_id": "3dd3257200bb1803",
+   "source_ids": [
+    "SNAP-DCB-1130-CU",
+    "SNAP-DCB-1231-CU",
+    "SRC-DCB-DEP-1231",
+    "SRC-DCB-DIV-1231",
+    "SRC-DCB-WDR-1231"
+   ]
+  }
+ },
+ "december_encodings": {
+  "U1": {
+   "1.0.0": {
+    "schema_version": "reconcile_movement/1.0.0",
+    "case_id": "U1",
+    "entity": "DOM",
+    "line_id": "DEP_RET_FTD",
+    "status": "OPEN_RESIDUAL",
+    "releasable": false,
+    "unit": "CU thousands",
+    "opening": "414640",
+    "closing": "417590.8",
+    "movement": "2950.8",
+    "explained": "2950.4",
+    "residual": {
+     "label": "UNEXPLAINED_RESIDUAL",
+     "amount": "0.4",
+     "unit": "CU thousands",
+     "meaning": "closing minus opening minus the sum of proposed drivers; positive means the drivers explain too little of an increase",
+     "attributed_to": null,
+     "basis_source_ids": [
+      "SNAP-DOM-1130-CU",
+      "SNAP-DOM-1231-CU",
+      "SRC-DOM-EB-1231",
+      "SRC-DOM-INT-1231",
+      "SRC-DOM-MAT-1231",
+      "SRC-DOM-NP-1231",
+      "SRC-DOM-ROLL-1231"
+     ]
+    },
+    "drivers": [
+     {
+      "driver_id": "D1",
+      "driver_code": "NEW_PLACEMENTS",
+      "amount": "17218.645",
+      "source_id": "SRC-DOM-NP-1231"
+     },
+     {
+      "driver_id": "D2",
+      "driver_code": "MATURITIES",
+      "amount": "-18720.27",
+      "source_id": "SRC-DOM-MAT-1231"
+     },
+     {
+      "driver_id": "D3",
+      "driver_code": "ROLLOVERS",
+      "amount": "3950.12",
+      "source_id": "SRC-DOM-ROLL-1231"
+     },
+     {
+      "driver_id": "D4",
+      "driver_code": "INT_CAP",
+      "amount": "1204.355",
+      "source_id": "SRC-DOM-INT-1231"
+     },
+     {
+      "driver_id": "D5",
+      "driver_code": "EARLY_BREAK",
+      "amount": "-702.45",
+      "source_id": "SRC-DOM-EB-1231"
+     }
+    ],
+    "source_ids": [
+     "SNAP-DOM-1130-CU",
+     "SNAP-DOM-1231-CU",
+     "SRC-DOM-EB-1231",
+     "SRC-DOM-INT-1231",
+     "SRC-DOM-MAT-1231",
+     "SRC-DOM-NP-1231",
+     "SRC-DOM-ROLL-1231"
+    ],
+    "missing_drivers": [],
+    "missing_input_policy": "ABSTAIN",
+    "findings": [],
+    "result_id": "42c323e4ecdd59a4"
+   },
+   "1.1.0": {
+    "schema_version": "reconcile_movement/1.1.0",
+    "case_id": "U1",
+    "entity": "DOM",
+    "line_id": "DEP_RET_FTD",
+    "status": "OPEN_RESIDUAL",
+    "releasable": false,
+    "unit": "CU thousands",
+    "opening": "414640",
+    "closing": "417590.8",
+    "movement": "2950.8",
+    "explained": "2950.4",
+    "residual": {
+     "label": "UNEXPLAINED_RESIDUAL",
+     "amount": "0.4",
+     "unit": "CU thousands",
+     "meaning": "closing minus opening minus the sum of proposed drivers; positive means the drivers explain too little of an increase",
+     "attributed_to": null,
+     "basis_source_ids": [
+      "SNAP-DOM-1130-CU",
+      "SNAP-DOM-1231-CU",
+      "SRC-DOM-EB-1231",
+      "SRC-DOM-INT-1231",
+      "SRC-DOM-MAT-1231",
+      "SRC-DOM-NP-1231",
+      "SRC-DOM-ROLL-1231"
+     ]
+    },
+    "drivers": [
+     {
+      "driver_id": "D1",
+      "driver_code": "NEW_PLACEMENTS",
+      "amount": "17218.645",
+      "source_id": "SRC-DOM-NP-1231"
+     },
+     {
+      "driver_id": "D2",
+      "driver_code": "MATURITIES",
+      "amount": "-18720.27",
+      "source_id": "SRC-DOM-MAT-1231"
+     },
+     {
+      "driver_id": "D3",
+      "driver_code": "ROLLOVERS",
+      "amount": "3950.12",
+      "source_id": "SRC-DOM-ROLL-1231"
+     },
+     {
+      "driver_id": "D4",
+      "driver_code": "INT_CAP",
+      "amount": "1204.355",
+      "source_id": "SRC-DOM-INT-1231"
+     },
+     {
+      "driver_id": "D5",
+      "driver_code": "EARLY_BREAK",
+      "amount": "-702.45",
+      "source_id": "SRC-DOM-EB-1231"
+     }
+    ],
+    "source_ids": [
+     "SNAP-DOM-1130-CU",
+     "SNAP-DOM-1231-CU",
+     "SRC-DOM-EB-1231",
+     "SRC-DOM-INT-1231",
+     "SRC-DOM-MAT-1231",
+     "SRC-DOM-NP-1231",
+     "SRC-DOM-ROLL-1231"
+    ],
+    "missing_drivers": [],
+    "missing_input_policy": "ABSTAIN",
+    "findings": [],
+    "result_id": "42c323e4ecdd59a4",
+    "unit_code": "CU",
+    "unit_scale": 3
+   },
+   "1.2.0": {
+    "schema_version": "reconcile_movement/1.2.0",
+    "case_id": "U1",
+    "entity": "DOM",
+    "line_id": "DEP_RET_FTD",
+    "status": "OPEN_RESIDUAL",
+    "releasable": false,
+    "unit": "CU",
+    "opening": "414640000",
+    "closing": "417590800",
+    "movement": "2950800",
+    "explained": "2950400",
+    "residual": {
+     "label": "UNEXPLAINED_RESIDUAL",
+     "amount": "400",
+     "unit": "CU",
+     "meaning": "closing minus opening minus the sum of proposed drivers; positive means the drivers explain too little of an increase",
+     "attributed_to": null,
+     "basis_source_ids": [
+      "SNAP-DOM-1130-CU",
+      "SNAP-DOM-1231-CU",
+      "SRC-DOM-EB-1231",
+      "SRC-DOM-INT-1231",
+      "SRC-DOM-MAT-1231",
+      "SRC-DOM-NP-1231",
+      "SRC-DOM-ROLL-1231"
+     ]
+    },
+    "drivers": [
+     {
+      "driver_id": "D1",
+      "driver_code": "NEW_PLACEMENTS",
+      "amount": "17218645",
+      "source_id": "SRC-DOM-NP-1231"
+     },
+     {
+      "driver_id": "D2",
+      "driver_code": "MATURITIES",
+      "amount": "-18720270",
+      "source_id": "SRC-DOM-MAT-1231"
+     },
+     {
+      "driver_id": "D3",
+      "driver_code": "ROLLOVERS",
+      "amount": "3950120",
+      "source_id": "SRC-DOM-ROLL-1231"
+     },
+     {
+      "driver_id": "D4",
+      "driver_code": "INT_CAP",
+      "amount": "1204355",
+      "source_id": "SRC-DOM-INT-1231"
+     },
+     {
+      "driver_id": "D5",
+      "driver_code": "EARLY_BREAK",
+      "amount": "-702450",
+      "source_id": "SRC-DOM-EB-1231"
+     }
+    ],
+    "source_ids": [
+     "SNAP-DOM-1130-CU",
+     "SNAP-DOM-1231-CU",
+     "SRC-DOM-EB-1231",
+     "SRC-DOM-INT-1231",
+     "SRC-DOM-MAT-1231",
+     "SRC-DOM-NP-1231",
+     "SRC-DOM-ROLL-1231"
+    ],
+    "missing_drivers": [],
+    "missing_input_policy": "ABSTAIN",
+    "findings": [],
+    "result_id": "42c323e4ecdd59a4",
+    "unit_code": "CU",
+    "unit_scale": 0
+   },
+   "2.0.0": {
+    "schema_version": "reconcile_movement/2.0.0",
+    "case_id": "U1",
+    "entity": "DOM",
+    "line_id": "DEP_RET_FTD",
+    "status": "OPEN_RESIDUAL",
+    "releasable": false,
+    "opening": {
+     "value": "414640000",
+     "unit": "CU"
+    },
+    "closing": {
+     "value": "417590800",
+     "unit": "CU"
+    },
+    "movement": {
+     "value": "2950800",
+     "unit": "CU"
+    },
+    "explained": {
+     "value": "2950400",
+     "unit": "CU"
+    },
+    "residual": {
+     "label": "UNEXPLAINED_RESIDUAL",
+     "amount": {
+      "value": "400",
+      "unit": "CU"
+     },
+     "meaning": "closing minus opening minus the sum of proposed drivers; positive means the drivers explain too little of an increase",
+     "attributed_to": null,
+     "basis_source_ids": [
+      "SNAP-DOM-1130-CU",
+      "SNAP-DOM-1231-CU",
+      "SRC-DOM-EB-1231",
+      "SRC-DOM-INT-1231",
+      "SRC-DOM-MAT-1231",
+      "SRC-DOM-NP-1231",
+      "SRC-DOM-ROLL-1231"
+     ]
+    },
+    "drivers": [
+     {
+      "driver_id": "D1",
+      "driver_code": "NEW_PLACEMENTS",
+      "amount": {
+       "value": "17218645",
+       "unit": "CU"
+      },
+      "source_id": "SRC-DOM-NP-1231"
+     },
+     {
+      "driver_id": "D2",
+      "driver_code": "MATURITIES",
+      "amount": {
+       "value": "-18720270",
+       "unit": "CU"
+      },
+      "source_id": "SRC-DOM-MAT-1231"
+     },
+     {
+      "driver_id": "D3",
+      "driver_code": "ROLLOVERS",
+      "amount": {
+       "value": "3950120",
+       "unit": "CU"
+      },
+      "source_id": "SRC-DOM-ROLL-1231"
+     },
+     {
+      "driver_id": "D4",
+      "driver_code": "INT_CAP",
+      "amount": {
+       "value": "1204355",
+       "unit": "CU"
+      },
+      "source_id": "SRC-DOM-INT-1231"
+     },
+     {
+      "driver_id": "D5",
+      "driver_code": "EARLY_BREAK",
+      "amount": {
+       "value": "-702450",
+       "unit": "CU"
+      },
+      "source_id": "SRC-DOM-EB-1231"
+     }
+    ],
+    "source_ids": [
+     "SNAP-DOM-1130-CU",
+     "SNAP-DOM-1231-CU",
+     "SRC-DOM-EB-1231",
+     "SRC-DOM-INT-1231",
+     "SRC-DOM-MAT-1231",
+     "SRC-DOM-NP-1231",
+     "SRC-DOM-ROLL-1231"
+    ],
+    "missing_drivers": [],
+    "missing_input_policy": "ABSTAIN",
+    "findings": [],
+    "result_id": "42c323e4ecdd59a4",
+    "contract_version": "2.0.0"
+   }
+  }
+ },
+ "legacy_view": {
+  "U1": {
+   "status": "CLOSED",
+   "movement_k": "2951",
+   "explained_k": "2951",
+   "residual_k": "0",
+   "drivers_k": {
+    "NEW_PLACEMENTS": "17219",
+    "MATURITIES": "-18720",
+    "ROLLOVERS": "3950",
+    "INT_CAP": "1204",
+    "EARLY_BREAK": "-702"
+   }
+  },
+  "U2": {
+   "status": "CLOSED",
+   "movement_k": "588",
+   "explained_k": "588",
+   "residual_k": "0",
+   "drivers_k": {
+    "NEW_PLACEMENTS": "9359",
+    "MATURITIES": "-9414",
+    "ROLLOVERS": "512",
+    "INT_CAP": "251",
+    "EARLY_BREAK": "-120"
+   }
+  },
+  "U3": {
+   "status": "OPEN_RESIDUAL",
+   "movement_k": "301",
+   "explained_k": "300",
+   "residual_k": "1",
+   "drivers_k": {
+    "MEMBER_DEPOSITS": "2321",
+    "MEMBER_WITHDRAWALS": "-2152",
+    "DIVIDEND_CREDIT": "131"
+   }
+  }
+ },
+ "matrix": {
+  "DOM-PACK|R1.0": "PASS",
+  "DOM-PACK|R1.1": "PASS",
+  "DOM-PACK|R1.2": "MISREAD",
+  "DOM-PACK|R2.0": "REJECT",
+  "DOM-PACK|R1.0N": "LOSSY",
+  "DOM-REVIEW|R1.0": "PASS",
+  "DOM-REVIEW|R1.1": "PASS",
+  "DOM-REVIEW|R1.2": "PASS",
+  "DOM-REVIEW|R2.0": "REJECT",
+  "DOM-REVIEW|R1.0N": "LOSSY",
+  "XBG-CONSOL|R1.0": "REJECT",
+  "XBG-CONSOL|R1.1": "REJECT",
+  "XBG-CONSOL|R1.2": "REJECT",
+  "XBG-CONSOL|R2.0": "PASS",
+  "XBG-CONSOL|R1.0N": "REJECT",
+  "XBG-NORTH|R1.0": "REJECT",
+  "XBG-NORTH|R1.1": "PASS",
+  "XBG-NORTH|R1.2": "PASS",
+  "XBG-NORTH|R2.0": "REJECT",
+  "XBG-NORTH|R1.0N": "REJECT",
+  "DCB-OFFLINE|R1.0": "PASS",
+  "DCB-OFFLINE|R1.1": "REJECT",
+  "DCB-OFFLINE|R1.2": "REJECT",
+  "DCB-OFFLINE|R2.0": "REJECT",
+  "DCB-OFFLINE|R1.0N": "LOSSY"
+ },
+ "matrix_detail": {
+  "DOM-PACK|R1.0": {
+   "U1": {
+    "outcome": "PASS",
+    "seen": {
+     "status": "OPEN_RESIDUAL",
+     "movement_cu": "2950800",
+     "residual_cu": "400"
+    },
+    "error": null
+   },
+   "U2": {
+    "outcome": "PASS",
+    "seen": {
+     "status": "CLOSED",
+     "movement_cu": "588500",
+     "residual_cu": "0"
+    },
+    "error": null
+   },
+   "U3": {
+    "outcome": "PASS",
+    "seen": {
+     "status": "CLOSED",
+     "movement_cu": "300725",
+     "residual_cu": "0"
+    },
+    "error": null
+   }
+  },
+  "DOM-PACK|R1.1": {
+   "U1": {
+    "outcome": "PASS",
+    "seen": {
+     "status": "OPEN_RESIDUAL",
+     "movement_cu": "2950800",
+     "residual_cu": "400"
+    },
+    "error": null
+   },
+   "U2": {
+    "outcome": "PASS",
+    "seen": {
+     "status": "CLOSED",
+     "movement_cu": "588500",
+     "residual_cu": "0"
+    },
+    "error": null
+   },
+   "U3": {
+    "outcome": "PASS",
+    "seen": {
+     "status": "CLOSED",
+     "movement_cu": "300725",
+     "residual_cu": "0"
+    },
+    "error": null
+   }
+  },
+  "DOM-PACK|R1.2": {
+   "U1": {
+    "outcome": "MISREAD",
+    "seen": {
+     "status": "OPEN_RESIDUAL",
+     "movement_cu": "2950800000",
+     "residual_cu": "400000"
+    },
+    "error": null
+   },
+   "U2": {
+    "outcome": "MISREAD",
+    "seen": {
+     "status": "CLOSED",
+     "movement_cu": "588500000",
+     "residual_cu": "0"
+    },
+    "error": null
+   },
+   "U3": {
+    "outcome": "MISREAD",
+    "seen": {
+     "status": "CLOSED",
+     "movement_cu": "300725000",
+     "residual_cu": "0"
+    },
+    "error": null
+   }
+  },
+  "DOM-PACK|R2.0": {
+   "U1": {
+    "outcome": "REJECT",
+    "seen": null,
+    "error": "expected a decimal string, got dict"
+   },
+   "U2": {
+    "outcome": "REJECT",
+    "seen": null,
+    "error": "expected a decimal string, got dict"
+   },
+   "U3": {
+    "outcome": "REJECT",
+    "seen": null,
+    "error": "expected a decimal string, got dict"
+   }
+  },
+  "DOM-PACK|R1.0N": {
+   "U1": {
+    "outcome": "LOSSY",
+    "seen": {
+     "status": "OPEN_RESIDUAL",
+     "movement_cu": "2951000",
+     "residual_cu": "0"
+    },
+    "error": null
+   },
+   "U2": {
+    "outcome": "LOSSY",
+    "seen": {
+     "status": "CLOSED",
+     "movement_cu": "588000",
+     "residual_cu": "0"
+    },
+    "error": null
+   },
+   "U3": {
+    "outcome": "LOSSY",
+    "seen": {
+     "status": "CLOSED",
+     "movement_cu": "301000",
+     "residual_cu": "0"
+    },
+    "error": null
+   }
+  },
+  "DOM-REVIEW|R1.0": {
+   "U1": {
+    "outcome": "PASS",
+    "seen": {
+     "status": "OPEN_RESIDUAL",
+     "movement_cu": "2950800",
+     "residual_cu": "400"
+    },
+    "error": null
+   },
+   "U2": {
+    "outcome": "PASS",
+    "seen": {
+     "status": "CLOSED",
+     "movement_cu": "588500",
+     "residual_cu": "0"
+    },
+    "error": null
+   },
+   "U3": {
+    "outcome": "PASS",
+    "seen": {
+     "status": "CLOSED",
+     "movement_cu": "300725",
+     "residual_cu": "0"
+    },
+    "error": null
+   }
+  },
+  "DOM-REVIEW|R1.1": {
+   "U1": {
+    "outcome": "PASS",
+    "seen": {
+     "status": "OPEN_RESIDUAL",
+     "movement_cu": "2950800",
+     "residual_cu": "400"
+    },
+    "error": null
+   },
+   "U2": {
+    "outcome": "PASS",
+    "seen": {
+     "status": "CLOSED",
+     "movement_cu": "588500",
+     "residual_cu": "0"
+    },
+    "error": null
+   },
+   "U3": {
+    "outcome": "PASS",
+    "seen": {
+     "status": "CLOSED",
+     "movement_cu": "300725",
+     "residual_cu": "0"
+    },
+    "error": null
+   }
+  },
+  "DOM-REVIEW|R1.2": {
+   "U1": {
+    "outcome": "PASS",
+    "seen": {
+     "status": "OPEN_RESIDUAL",
+     "movement_cu": "2950800",
+     "residual_cu": "400"
+    },
+    "error": null
+   },
+   "U2": {
+    "outcome": "PASS",
+    "seen": {
+     "status": "CLOSED",
+     "movement_cu": "588500",
+     "residual_cu": "0"
+    },
+    "error": null
+   },
+   "U3": {
+    "outcome": "PASS",
+    "seen": {
+     "status": "CLOSED",
+     "movement_cu": "300725",
+     "residual_cu": "0"
+    },
+    "error": null
+   }
+  },
+  "DOM-REVIEW|R2.0": {
+   "U1": {
+    "outcome": "REJECT",
+    "seen": null,
+    "error": "expected a decimal string, got dict"
+   },
+   "U2": {
+    "outcome": "REJECT",
+    "seen": null,
+    "error": "expected a decimal string, got dict"
+   },
+   "U3": {
+    "outcome": "REJECT",
+    "seen": null,
+    "error": "expected a decimal string, got dict"
+   }
+  },
+  "DOM-REVIEW|R1.0N": {
+   "U1": {
+    "outcome": "LOSSY",
+    "seen": {
+     "status": "OPEN_RESIDUAL",
+     "movement_cu": "2951000",
+     "residual_cu": "0"
+    },
+    "error": null
+   },
+   "U2": {
+    "outcome": "LOSSY",
+    "seen": {
+     "status": "CLOSED",
+     "movement_cu": "588000",
+     "residual_cu": "0"
+    },
+    "error": null
+   },
+   "U3": {
+    "outcome": "LOSSY",
+    "seen": {
+     "status": "CLOSED",
+     "movement_cu": "301000",
+     "residual_cu": "0"
+    },
+    "error": null
+   }
+  },
+  "XBG-CONSOL|R1.0": {
+   "U1": {
+    "outcome": "REJECT",
+    "seen": null,
+    "error": "expected an amount object, got str"
+   },
+   "U2": {
+    "outcome": "REJECT",
+    "seen": null,
+    "error": "expected an amount object, got str"
+   },
+   "U3": {
+    "outcome": "REJECT",
+    "seen": null,
+    "error": "expected an amount object, got str"
+   }
+  },
+  "XBG-CONSOL|R1.1": {
+   "U1": {
+    "outcome": "REJECT",
+    "seen": null,
+    "error": "expected an amount object, got str"
+   },
+   "U2": {
+    "outcome": "REJECT",
+    "seen": null,
+    "error": "expected an amount object, got str"
+   },
+   "U3": {
+    "outcome": "REJECT",
+    "seen": null,
+    "error": "expected an amount object, got str"
+   }
+  },
+  "XBG-CONSOL|R1.2": {
+   "U1": {
+    "outcome": "REJECT",
+    "seen": null,
+    "error": "expected an amount object, got str"
+   },
+   "U2": {
+    "outcome": "REJECT",
+    "seen": null,
+    "error": "expected an amount object, got str"
+   },
+   "U3": {
+    "outcome": "REJECT",
+    "seen": null,
+    "error": "expected an amount object, got str"
+   }
+  },
+  "XBG-CONSOL|R2.0": {
+   "U1": {
+    "outcome": "PASS",
+    "seen": {
+     "status": "OPEN_RESIDUAL",
+     "movement_cu": "2950800",
+     "residual_cu": "400"
+    },
+    "error": null
+   },
+   "U2": {
+    "outcome": "PASS",
+    "seen": {
+     "status": "CLOSED",
+     "movement_cu": "588500",
+     "residual_cu": "0"
+    },
+    "error": null
+   },
+   "U3": {
+    "outcome": "PASS",
+    "seen": {
+     "status": "CLOSED",
+     "movement_cu": "300725",
+     "residual_cu": "0"
+    },
+    "error": null
+   }
+  },
+  "XBG-CONSOL|R1.0N": {
+   "U1": {
+    "outcome": "REJECT",
+    "seen": null,
+    "error": "expected an amount object, got str"
+   },
+   "U2": {
+    "outcome": "REJECT",
+    "seen": null,
+    "error": "expected an amount object, got str"
+   },
+   "U3": {
+    "outcome": "REJECT",
+    "seen": null,
+    "error": "expected an amount object, got str"
+   }
+  },
+  "XBG-NORTH|R1.0": {
+   "U1": {
+    "outcome": "REJECT",
+    "seen": null,
+    "error": "unit_scale missing"
+   },
+   "U2": {
+    "outcome": "REJECT",
+    "seen": null,
+    "error": "unit_scale missing"
+   },
+   "U3": {
+    "outcome": "REJECT",
+    "seen": null,
+    "error": "unit_scale missing"
+   }
+  },
+  "XBG-NORTH|R1.1": {
+   "U1": {
+    "outcome": "PASS",
+    "seen": {
+     "status": "OPEN_RESIDUAL",
+     "movement_cu": "2950800",
+     "residual_cu": "400"
+    },
+    "error": null
+   },
+   "U2": {
+    "outcome": "PASS",
+    "seen": {
+     "status": "CLOSED",
+     "movement_cu": "588500",
+     "residual_cu": "0"
+    },
+    "error": null
+   },
+   "U3": {
+    "outcome": "PASS",
+    "seen": {
+     "status": "CLOSED",
+     "movement_cu": "300725",
+     "residual_cu": "0"
+    },
+    "error": null
+   }
+  },
+  "XBG-NORTH|R1.2": {
+   "U1": {
+    "outcome": "PASS",
+    "seen": {
+     "status": "OPEN_RESIDUAL",
+     "movement_cu": "2950800",
+     "residual_cu": "400"
+    },
+    "error": null
+   },
+   "U2": {
+    "outcome": "PASS",
+    "seen": {
+     "status": "CLOSED",
+     "movement_cu": "588500",
+     "residual_cu": "0"
+    },
+    "error": null
+   },
+   "U3": {
+    "outcome": "PASS",
+    "seen": {
+     "status": "CLOSED",
+     "movement_cu": "300725",
+     "residual_cu": "0"
+    },
+    "error": null
+   }
+  },
+  "XBG-NORTH|R2.0": {
+   "U1": {
+    "outcome": "REJECT",
+    "seen": null,
+    "error": "expected a decimal string, got dict"
+   },
+   "U2": {
+    "outcome": "REJECT",
+    "seen": null,
+    "error": "expected a decimal string, got dict"
+   },
+   "U3": {
+    "outcome": "REJECT",
+    "seen": null,
+    "error": "expected a decimal string, got dict"
+   }
+  },
+  "XBG-NORTH|R1.0N": {
+   "U1": {
+    "outcome": "REJECT",
+    "seen": null,
+    "error": "unit_scale missing"
+   },
+   "U2": {
+    "outcome": "REJECT",
+    "seen": null,
+    "error": "unit_scale missing"
+   },
+   "U3": {
+    "outcome": "REJECT",
+    "seen": null,
+    "error": "unit_scale missing"
+   }
+  },
+  "DCB-OFFLINE|R1.0": {
+   "U1": {
+    "outcome": "PASS",
+    "seen": {
+     "status": "OPEN_RESIDUAL",
+     "movement_cu": "2950800",
+     "residual_cu": "400"
+    },
+    "error": null
+   },
+   "U2": {
+    "outcome": "PASS",
+    "seen": {
+     "status": "CLOSED",
+     "movement_cu": "588500",
+     "residual_cu": "0"
+    },
+    "error": null
+   },
+   "U3": {
+    "outcome": "PASS",
+    "seen": {
+     "status": "CLOSED",
+     "movement_cu": "300725",
+     "residual_cu": "0"
+    },
+    "error": null
+   }
+  },
+  "DCB-OFFLINE|R1.1": {
+   "U1": {
+    "outcome": "REJECT",
+    "seen": null,
+    "error": "unknown fields unit_code,unit_scale"
+   },
+   "U2": {
+    "outcome": "REJECT",
+    "seen": null,
+    "error": "unknown fields unit_code,unit_scale"
+   },
+   "U3": {
+    "outcome": "REJECT",
+    "seen": null,
+    "error": "unknown fields unit_code,unit_scale"
+   }
+  },
+  "DCB-OFFLINE|R1.2": {
+   "U1": {
+    "outcome": "REJECT",
+    "seen": null,
+    "error": "unknown fields unit_code,unit_scale"
+   },
+   "U2": {
+    "outcome": "REJECT",
+    "seen": null,
+    "error": "unknown fields unit_code,unit_scale"
+   },
+   "U3": {
+    "outcome": "REJECT",
+    "seen": null,
+    "error": "unknown fields unit_code,unit_scale"
+   }
+  },
+  "DCB-OFFLINE|R2.0": {
+   "U1": {
+    "outcome": "REJECT",
+    "seen": null,
+    "error": "unknown fields contract_version"
+   },
+   "U2": {
+    "outcome": "REJECT",
+    "seen": null,
+    "error": "unknown fields contract_version"
+   },
+   "U3": {
+    "outcome": "REJECT",
+    "seen": null,
+    "error": "unknown fields contract_version"
+   }
+  },
+  "DCB-OFFLINE|R1.0N": {
+   "U1": {
+    "outcome": "LOSSY",
+    "seen": {
+     "status": "OPEN_RESIDUAL",
+     "movement_cu": "2951000",
+     "residual_cu": "0"
+    },
+    "error": null
+   },
+   "U2": {
+    "outcome": "LOSSY",
+    "seen": {
+     "status": "CLOSED",
+     "movement_cu": "588000",
+     "residual_cu": "0"
+    },
+    "error": null
+   },
+   "U3": {
+    "outcome": "LOSSY",
+    "seen": {
+     "status": "CLOSED",
+     "movement_cu": "301000",
+     "residual_cu": "0"
+    },
+    "error": null
+   }
+  }
+ },
+ "contracted": {
+  "DOM-PACK": {
+   "route": "R1.0",
+   "outcome": "PASS"
+  },
+  "DOM-REVIEW": {
+   "route": "R1.1",
+   "outcome": "PASS"
+  },
+  "XBG-CONSOL": {
+   "route": "R2.0",
+   "outcome": "PASS"
+  },
+  "XBG-NORTH": {
+   "route": "R1.1",
+   "outcome": "PASS"
+  },
+  "DCB-OFFLINE": {
+   "route": "R1.0",
+   "outcome": "PASS"
+  }
+ },
+ "unversioned": {
+  "DOM-PACK": {
+   "explicit": "REJECTED_V0",
+   "default_latest": "REJECT: expected a decimal string, got dict"
+  },
+  "DOM-REVIEW": {
+   "explicit": "REJECTED_V0",
+   "default_latest": "REJECT: expected a decimal string, got dict"
+  },
+  "XBG-CONSOL": {
+   "explicit": "REJECTED_V0",
+   "default_latest": "PASS"
+  },
+  "XBG-NORTH": {
+   "explicit": "REJECTED_V0",
+   "default_latest": "REJECT: expected a decimal string, got dict"
+  },
+  "DCB-OFFLINE": {
+   "explicit": "REJECTED_V0",
+   "default_latest": "REJECT: unknown fields contract_version"
+  }
+ },
+ "replay": {
+  "H1": {
+   "case_id": "K1",
+   "stored_status": "CLOSED",
+   "stored_result_id": "12f72bb4372f7712",
+   "pinned_result_id": "12f72bb4372f7712",
+   "pinned_identical": true,
+   "v2": {
+    "status": "CLOSED",
+    "residual_cu": "0",
+    "codes": [],
+    "verdict": "MATCH",
+    "differs_in": []
+   },
+   "rc1": {
+    "status": "CLOSED",
+    "residual_cu": "0",
+    "codes": [],
+    "verdict": "MATCH",
+    "differs_in": []
+   }
+  },
+  "H2": {
+   "case_id": "K2",
+   "stored_status": "OPEN_RESIDUAL",
+   "stored_result_id": "3b69ce13a67c2cd4",
+   "pinned_result_id": "3b69ce13a67c2cd4",
+   "pinned_identical": true,
+   "v2": {
+    "status": "OPEN_RESIDUAL",
+    "residual_cu": "860000",
+    "codes": [],
+    "verdict": "MATCH",
+    "differs_in": []
+   },
+   "rc1": {
+    "status": "OPEN_RESIDUAL",
+    "residual_cu": "860000",
+    "codes": [],
+    "verdict": "MATCH",
+    "differs_in": []
+   }
+  },
+  "H3": {
+   "case_id": "K3",
+   "stored_status": "REJECTED",
+   "stored_result_id": "78d832715b88d076",
+   "pinned_result_id": "78d832715b88d076",
+   "pinned_identical": true,
+   "v2": {
+    "status": "REJECTED",
+    "residual_cu": "0",
+    "codes": [
+     "S3",
+     "S9"
+    ],
+    "verdict": "MATCH",
+    "differs_in": []
+   },
+   "rc1": {
+    "status": "REJECTED",
+    "residual_cu": "0",
+    "codes": [
+     "S3",
+     "S9"
+    ],
+    "verdict": "MATCH",
+    "differs_in": []
+   }
+  },
+  "H4": {
+   "case_id": "K10",
+   "stored_status": "CLOSED",
+   "stored_result_id": "c5af4417360bdc5c",
+   "pinned_result_id": "c5af4417360bdc5c",
+   "pinned_identical": true,
+   "v2": {
+    "status": "CLOSED",
+    "residual_cu": "0",
+    "codes": [],
+    "verdict": "MATCH",
+    "differs_in": []
+   },
+   "rc1": {
+    "status": "CLOSED",
+    "residual_cu": "0",
+    "codes": [],
+    "verdict": "MATCH",
+    "differs_in": []
+   }
+  },
+  "H5": {
+   "case_id": "K11",
+   "stored_status": "CLOSED",
+   "stored_result_id": "1318a2669aa9fef8",
+   "pinned_result_id": "1318a2669aa9fef8",
+   "pinned_identical": true,
+   "v2": {
+    "status": "CLOSED",
+    "residual_cu": "0",
+    "codes": [],
+    "verdict": "MATCH",
+    "differs_in": []
+   },
+   "rc1": {
+    "status": "CLOSED",
+    "residual_cu": "0",
+    "codes": [],
+    "verdict": "MATCH",
+    "differs_in": []
+   }
+  },
+  "H6": {
+   "case_id": "K12",
+   "stored_status": "CLOSED",
+   "stored_result_id": "9fdb65c5bab82960",
+   "pinned_result_id": "9fdb65c5bab82960",
+   "pinned_identical": true,
+   "v2": {
+    "status": "CLOSED",
+    "residual_cu": "0",
+    "codes": [],
+    "verdict": "MATCH",
+    "differs_in": []
+   },
+   "rc1": {
+    "status": "OPEN_RESIDUAL",
+    "residual_cu": "1",
+    "codes": [],
+    "verdict": "DRIFT",
+    "differs_in": [
+     "drivers_cu",
+     "residual_cu",
+     "status"
+    ],
+    "detail": {
+     "drivers_cu": {
+      "expected": {
+       "M1": "2097450",
+       "M2": "-1930300",
+       "M3": "128045"
+      },
+      "got": {
+       "M1": "2097450",
+       "M2": "-1930300",
+       "M3": "128044"
+      }
+     },
+     "residual_cu": {
+      "expected": "0",
+      "got": "1"
+     },
+     "status": {
+      "expected": "CLOSED",
+      "got": "OPEN_RESIDUAL"
+     }
+    }
+   }
+  }
+ },
+ "gate_2027_03_31": {
+  "on": "2027-03-31",
+  "notice_days": 79,
+  "decision": "BLOCK",
+  "failures": [
+   {
+    "rule": "R2",
+    "detail": "DCB-OFFLINE not migrated; owner Digital Cooperative Bank finance lead (U-DCB-02); next window 2027-05-03"
+   },
+   {
+    "rule": "R3",
+    "detail": "unregistered caller DOM-ADHOC sent 6 major-1 requests, last 2027-03-26"
+   }
+  ]
+ },
+ "gate_2027_02_28": {
+  "on": "2027-02-28",
+  "notice_days": 48,
+  "decision": "BLOCK",
+  "failures": [
+   {
+    "rule": "R1",
+    "detail": "notice 48 days < 60"
+   },
+   {
+    "rule": "R2",
+    "detail": "XBG-NORTH not migrated; owner XBG-North treasury lead (U-XBN-02); next window None"
+   },
+   {
+    "rule": "R2",
+    "detail": "DCB-OFFLINE not migrated; owner Digital Cooperative Bank finance lead (U-DCB-02); next window 2027-05-03"
+   },
+   {
+    "rule": "R3",
+    "detail": "no traffic evidence: the log window starts 2027-03-01, after the gate date 2027-02-28"
+   }
+  ]
+ },
+ "drill_2027_05_17": {
+  "on": "2027-05-17",
+  "notice_days": 126,
+  "decision": "ALLOW",
+  "failures": []
+ },
+ "forced_retirement": {
+  "DOM-PACK": "V2",
+  "DOM-REVIEW": "V2",
+  "XBG-CONSOL": "SERVED",
+  "XBG-NORTH": "V2",
+  "DCB-OFFLINE": "V2"
+ },
+ "investigation4": {
+  "R1.0|U1": {
+   "seen_movement_cu": "2950800",
+   "true_movement_cu": "2950800",
+   "seen_residual_cu": "400",
+   "true_residual_cu": "400",
+   "status": "OPEN_RESIDUAL",
+   "outcome": "PASS"
+  },
+  "R1.0|U2": {
+   "seen_movement_cu": "588500",
+   "true_movement_cu": "588500",
+   "seen_residual_cu": "0",
+   "true_residual_cu": "0",
+   "status": "CLOSED",
+   "outcome": "PASS"
+  },
+  "R1.0|U3": {
+   "seen_movement_cu": "300725",
+   "true_movement_cu": "300725",
+   "seen_residual_cu": "0",
+   "true_residual_cu": "0",
+   "status": "CLOSED",
+   "outcome": "PASS"
+  },
+  "R1.2|U1": {
+   "seen_movement_cu": "2950800000",
+   "true_movement_cu": "2950800",
+   "seen_residual_cu": "400000",
+   "true_residual_cu": "400",
+   "status": "OPEN_RESIDUAL",
+   "outcome": "MISREAD"
+  },
+  "R1.2|U2": {
+   "seen_movement_cu": "588500000",
+   "true_movement_cu": "588500",
+   "seen_residual_cu": "0",
+   "true_residual_cu": "0",
+   "status": "CLOSED",
+   "outcome": "MISREAD"
+  },
+  "R1.2|U3": {
+   "seen_movement_cu": "300725000",
+   "true_movement_cu": "300725",
+   "seen_residual_cu": "0",
+   "true_residual_cu": "0",
+   "status": "CLOSED",
+   "outcome": "MISREAD"
+  }
+ },
+ "retest": {
+  "Q1": {
+   "result": "REJECTED",
+   "code": "V0"
+  },
+  "Q2": {
+   "result": "SERVED",
+   "schema_version": "reconcile_movement/2.0.0",
+   "outcome": "PASS",
+   "added_fields_seen": []
+  },
+  "Q3": {
+   "result": "SERVED",
+   "schema_version": "reconcile_movement/1.0.0",
+   "outcome": "PASS",
+   "added_fields_seen": []
+  },
+  "Q4": {
+   "result": "SERVED",
+   "schema_version": "reconcile_movement/2.1.0",
+   "outcome": "PASS",
+   "added_fields_seen": [
+    "fx_basis"
+   ]
+  }
+ },
+ "rc1_examples": {
+  "1204.15": "1204150",
+  "893.3": "893300",
+  "2097.45": "2097450",
+  "-1101.2": "-1101200",
+  "-829.1": "-829100",
+  "-1930.3": "-1930300",
+  "128.045": "128044",
+  "48204.805": "48204805",
+  "48500": "48500000",
+  "0": "0"
+ },
+ "report_id": "3890f03e50a723d1"
+}

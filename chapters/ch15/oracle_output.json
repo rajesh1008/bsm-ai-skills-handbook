@@ -1,0 +1,145 @@
+{
+ "december_truth": {
+  "U1": {
+   "status": "OPEN_RESIDUAL",
+   "movement": "2950800",
+   "explained": "2950400",
+   "residual": "400"
+  },
+  "U2": {
+   "status": "CLOSED",
+   "movement": "588500",
+   "explained": "588500",
+   "residual": "0"
+  },
+  "U3": {
+   "status": "CLOSED",
+   "movement": "300725",
+   "explained": "300725",
+   "residual": "0"
+  }
+ },
+ "archive": {
+  "H1": {
+   "case_id": "K1",
+   "status": "CLOSED",
+   "residual_k": "0",
+   "residual_cu": "0",
+   "movement_cu": "2000000",
+   "stored_agrees": true
+  },
+  "H2": {
+   "case_id": "K2",
+   "status": "OPEN_RESIDUAL",
+   "residual_k": "860",
+   "residual_cu": "860000",
+   "movement_cu": "2000000",
+   "stored_agrees": true
+  },
+  "H3": {
+   "case_id": "K3",
+   "status": "REJECTED",
+   "residual_k": "0",
+   "residual_cu": "0",
+   "movement_cu": "2000000",
+   "stored_agrees": true
+  },
+  "H4": {
+   "case_id": "K10",
+   "status": "CLOSED",
+   "residual_k": "0",
+   "residual_cu": "0",
+   "movement_cu": "1680000",
+   "stored_agrees": true
+  },
+  "H5": {
+   "case_id": "K11",
+   "status": "CLOSED",
+   "residual_k": "0",
+   "residual_cu": "0",
+   "movement_cu": "300000",
+   "stored_agrees": true
+  },
+  "H6": {
+   "case_id": "K12",
+   "status": "CLOSED",
+   "residual_k": "0",
+   "residual_cu": "0",
+   "movement_cu": "295195",
+   "stored_agrees": true
+  }
+ },
+ "legacy": {
+  "U1": {
+   "status": "CLOSED",
+   "residual_k": "0",
+   "movement_k": "2951"
+  },
+  "U2": {
+   "status": "CLOSED",
+   "residual_k": "0",
+   "movement_k": "588"
+  },
+  "U3": {
+   "status": "OPEN_RESIDUAL",
+   "residual_k": "1",
+   "movement_k": "301"
+  }
+ },
+ "matrix": {
+  "DOM-PACK|R1.0": "PASS",
+  "DOM-PACK|R1.1": "PASS",
+  "DOM-PACK|R1.2": "MISREAD",
+  "DOM-PACK|R2.0": "REJECT",
+  "DOM-PACK|R1.0N": "LOSSY",
+  "DOM-REVIEW|R1.0": "PASS",
+  "DOM-REVIEW|R1.1": "PASS",
+  "DOM-REVIEW|R1.2": "PASS",
+  "DOM-REVIEW|R2.0": "REJECT",
+  "DOM-REVIEW|R1.0N": "LOSSY",
+  "XBG-CONSOL|R1.0": "REJECT",
+  "XBG-CONSOL|R1.1": "REJECT",
+  "XBG-CONSOL|R1.2": "REJECT",
+  "XBG-CONSOL|R2.0": "PASS",
+  "XBG-CONSOL|R1.0N": "REJECT",
+  "XBG-NORTH|R1.0": "REJECT",
+  "XBG-NORTH|R1.1": "PASS",
+  "XBG-NORTH|R1.2": "PASS",
+  "XBG-NORTH|R2.0": "REJECT",
+  "XBG-NORTH|R1.0N": "REJECT",
+  "DCB-OFFLINE|R1.0": "PASS",
+  "DCB-OFFLINE|R1.1": "REJECT",
+  "DCB-OFFLINE|R1.2": "REJECT",
+  "DCB-OFFLINE|R2.0": "REJECT",
+  "DCB-OFFLINE|R1.0N": "LOSSY"
+ },
+ "contracted": {
+  "DOM-PACK": {
+   "route": "R1.0",
+   "outcome": "PASS"
+  },
+  "DOM-REVIEW": {
+   "route": "R1.1",
+   "outcome": "PASS"
+  },
+  "XBG-CONSOL": {
+   "route": "R2.0",
+   "outcome": "PASS"
+  },
+  "XBG-NORTH": {
+   "route": "R1.1",
+   "outcome": "PASS"
+  },
+  "DCB-OFFLINE": {
+   "route": "R1.0",
+   "outcome": "PASS"
+  }
+ },
+ "gate_2027_03_31": {
+  "decision": "BLOCK",
+  "blockers": [
+   "DCB-OFFLINE",
+   "DOM-ADHOC"
+  ]
+ }
+}

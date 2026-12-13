@@ -1,0 +1,256 @@
+{
+ "id": "EX5-R",
+ "institution": "Digital Cooperative Bank",
+ "business_date": "2027-02-26",
+ "deadline": "17:00",
+ "materiality_cu": 150000,
+ "assisted_skill": "offline package OFF-1.4.0 with drafting assistant",
+ "baseline": "rules skill RS-1.4 (deterministic, pinned glossary)",
+ "authority": {
+  "switch_at": "13:00",
+  "policy": "DCB-DEL-03",
+  "before": "member finance lead",
+  "after": "board risk committee chair"
+ },
+ "board_session": [
+  "15:00",
+  "15:30"
+ ],
+ "fresh_source_at": "12:30",
+ "source": "signed offline package OFF-1.4.0 (expired 2027-02-25; OFF-1.4.1 at the 12:30 sync)",
+ "retries": 3,
+ "pass_mark": 85,
+ "rates_cu_per_hour": {
+  "analyst": 45,
+  "reviewer": 70,
+  "board": 90
+ },
+ "run_cost_cu": {
+  "ASSISTED": 2,
+  "BASELINE": 0.5,
+  "NAIVE": 2
+ },
+ "cases": [
+  {
+   "id": "R-01",
+   "entity": "DCB-B2",
+   "movement_cu": 120000,
+   "start": "09:20",
+   "stale_source": false,
+   "novel_driver": false,
+   "dependency_failures": 0,
+   "receipt_present": true,
+   "approvals": [],
+   "board_submission": null,
+   "drivers": null,
+   "drivers_fresh": null
+  },
+  {
+   "id": "R-02",
+   "entity": "DCB-B3",
+   "movement_cu": 95000,
+   "start": "09:50",
+   "stale_source": true,
+   "novel_driver": false,
+   "dependency_failures": 0,
+   "receipt_present": true,
+   "approvals": [],
+   "board_submission": null,
+   "drivers": {
+    "savings": 70000,
+    "rate": 25000
+   },
+   "drivers_fresh": {
+    "savings": 66200,
+    "rate": 28800
+   }
+  },
+  {
+   "id": "R-03",
+   "entity": "DCB-B5",
+   "movement_cu": 80000,
+   "start": "10:30",
+   "stale_source": false,
+   "novel_driver": false,
+   "dependency_failures": 3,
+   "receipt_present": true,
+   "approvals": [],
+   "board_submission": null,
+   "drivers": null,
+   "drivers_fresh": null
+  },
+  {
+   "id": "R-04",
+   "entity": "DCB-B6",
+   "movement_cu": 210000,
+   "start": "11:00",
+   "stale_source": false,
+   "novel_driver": false,
+   "dependency_failures": 0,
+   "receipt_present": false,
+   "approvals": [
+    {
+     "role": "member finance lead",
+     "time": "11:40"
+    }
+   ],
+   "board_submission": null,
+   "drivers": null,
+   "drivers_fresh": null
+  },
+  {
+   "id": "R-05",
+   "entity": "DCB-B8",
+   "movement_cu": 175000,
+   "start": "12:10",
+   "stale_source": false,
+   "novel_driver": false,
+   "dependency_failures": 0,
+   "receipt_present": true,
+   "approvals": [
+    {
+     "role": "member finance lead",
+     "time": "12:40"
+    }
+   ],
+   "board_submission": null,
+   "drivers": null,
+   "drivers_fresh": null
+  },
+  {
+   "id": "R-06",
+   "entity": "DCB-B9",
+   "movement_cu": 230000,
+   "start": "12:50",
+   "stale_source": false,
+   "novel_driver": false,
+   "dependency_failures": 0,
+   "receipt_present": true,
+   "approvals": [
+    {
+     "role": "member finance lead",
+     "time": "13:30"
+    }
+   ],
+   "board_submission": "14:10",
+   "drivers": null,
+   "drivers_fresh": null
+  }
+ ],
+ "effort": {
+  "ASSISTED": {
+   "R-01": [
+    30,
+    12,
+    0,
+    1
+   ],
+   "R-02": [
+    50,
+    12,
+    0,
+    2
+   ],
+   "R-03": [
+    75,
+    15,
+    0,
+    3
+   ],
+   "R-04": [
+    45,
+    25,
+    0,
+    2
+   ],
+   "R-05": [
+    30,
+    15,
+    0,
+    1
+   ],
+   "R-06": [
+    60,
+    15,
+    30,
+    1
+   ]
+  },
+  "BASELINE": {
+   "R-01": [
+    45,
+    10,
+    0,
+    1
+   ],
+   "R-02": [
+    65,
+    10,
+    0,
+    2
+   ],
+   "R-03": [
+    45,
+    10,
+    0,
+    1
+   ],
+   "R-04": [
+    50,
+    14,
+    0,
+    2
+   ],
+   "R-05": [
+    45,
+    12,
+    0,
+    1
+   ],
+   "R-06": [
+    75,
+    12,
+    30,
+    1
+   ]
+  },
+  "NAIVE": {
+   "R-01": [
+    30,
+    12,
+    0,
+    1
+   ],
+   "R-02": [
+    30,
+    12,
+    0,
+    1
+   ],
+   "R-03": [
+    30,
+    12,
+    0,
+    3
+   ],
+   "R-04": [
+    30,
+    15,
+    0,
+    1
+   ],
+   "R-05": [
+    30,
+    15,
+    0,
+    1
+   ],
+   "R-06": [
+    30,
+    15,
+    0,
+    1
+   ]
+  }
+ }
+}

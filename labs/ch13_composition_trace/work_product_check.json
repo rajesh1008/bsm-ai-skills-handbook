@@ -1,0 +1,10 @@
+{
+ "W1 deterministic: two runs give identical trace IDs": true,
+ "W2 every completed trace carries identical source IDs at tool, packet and narrative layers": true,
+ "W3 wrong business date halts at the gate (T3 G3, T4 G4) while the ungated chain drafts 3,660": true,
+ "W4 a rejected reconciliation produces no draft (T5)": true,
+ "W5 an ambiguous lookup halts before reconciliation is invoked (T6)": true,
+ "W6 bounded drafts pass the draft check; the unbounded draft fails it (T9)": true,
+ "W7 the residual is drafted with its label and never attributed (T2)": true,
+ "W8 only legal state transitions appear in any trace": true
+}

@@ -1,0 +1,182 @@
+{
+ "metric_cards": [
+  {
+   "metric_id": "MC-FTD-BAL",
+   "version": 1,
+   "name": "Fixed-term deposit balance",
+   "kind": "balance",
+   "products": [
+    "FTD"
+   ],
+   "row_status_rule": "any",
+   "unit": "CU thousands",
+   "formula": "sum of amount_cu_k over lines with product FTD in one month-end extract",
+   "denominator": null,
+   "sign": "positive = amount owed to customers (a liability of the bank)",
+   "population": "retail fixed-term deposit accounts open at the snapshot",
+   "perimeter": "DOM-RETAIL",
+   "clock": "calendar month end, 23:59; FINAL extract only",
+   "owner": "Finance - Product Control",
+   "effective_from": "2026-01-01"
+  },
+  {
+   "metric_id": "MC-FTD-MOV",
+   "version": 1,
+   "name": "Fixed-term deposit movement",
+   "kind": "movement",
+   "base": "MC-FTD-BAL",
+   "unit": "CU thousands",
+   "formula": "MC-FTD-BAL at period end minus MC-FTD-BAL at the previous calendar month end",
+   "denominator": null,
+   "sign": "positive = more owed to customers at period end than at the start",
+   "population": "as MC-FTD-BAL at both ends",
+   "perimeter": "DOM-RETAIL",
+   "clock": "calendar month end to calendar month end; both extracts FINAL",
+   "owner": "Finance - Product Control",
+   "effective_from": "2026-01-01"
+  },
+  {
+   "metric_id": "MC-CUST-DEP",
+   "version": 1,
+   "name": "Customer deposits",
+   "kind": "balance",
+   "products": [
+    "FTD",
+    "IAS"
+   ],
+   "row_status_rule": "any",
+   "unit": "CU thousands",
+   "formula": "sum of amount_cu_k over lines with product FTD or IAS",
+   "denominator": null,
+   "sign": "positive = amount owed to customers (a liability of the bank)",
+   "population": "retail fixed-term and instant-access accounts open at the snapshot",
+   "perimeter": "DOM-RETAIL",
+   "clock": "calendar month end, 23:59; FINAL extract only",
+   "owner": "Treasury - Balance Sheet Management",
+   "effective_from": "2026-01-01"
+  },
+  {
+   "metric_id": "MC-LOAN-BAL",
+   "version": 1,
+   "name": "Retail loan balance",
+   "kind": "balance",
+   "products": [
+    "LOAN"
+   ],
+   "row_status_rule": "any",
+   "unit": "CU thousands",
+   "formula": "sum of amount_cu_k over lines with product LOAN",
+   "denominator": null,
+   "sign": "positive = amount owed by customers (an asset of the bank)",
+   "population": "retail loan accounts drawn at the snapshot",
+   "perimeter": "DOM-RETAIL",
+   "clock": "calendar month end, 23:59; FINAL extract only",
+   "owner": "Finance - Product Control",
+   "effective_from": "2026-01-01"
+  },
+  {
+   "metric_id": "MC-LDR",
+   "version": 1,
+   "name": "Loan-to-deposit ratio",
+   "kind": "ratio",
+   "numerator": "MC-LOAN-BAL",
+   "denominator": "MC-CUST-DEP",
+   "same_snapshot": true,
+   "unit": "per cent, 2 dp",
+   "formula": "100 x MC-LOAN-BAL / MC-CUST-DEP at the same snapshot",
+   "sign": "always positive; a higher value means loans are larger relative to deposits",
+   "population": "retail book only",
+   "perimeter": "DOM-RETAIL",
+   "clock": "calendar month end; both inputs from the same FINAL extract",
+   "owner": "Treasury - Balance Sheet Management",
+   "effective_from": "2026-01-01"
+  },
+  {
+   "metric_id": "MC-FTD-GROWTH",
+   "version": 1,
+   "name": "Fixed-term deposit growth",
+   "kind": "ratio",
+   "numerator": "MC-FTD-MOV",
+   "denominator": "MC-FTD-BAL",
+   "denominator_at": "previous period end",
+   "unit": "per cent, 2 dp",
+   "formula": "100 x MC-FTD-MOV / MC-FTD-BAL at the previous calendar month end",
+   "sign": "positive = growth",
+   "population": "as MC-FTD-BAL",
+   "perimeter": "DOM-RETAIL",
+   "clock": "calendar month end; FINAL extracts",
+   "owner": "Finance - Product Control",
+   "effective_from": "2026-01-01"
+  },
+  {
+   "metric_id": "MC-FTD-BAL-G",
+   "version": 2,
+   "name": "Group fixed-term deposit balance (entity)",
+   "kind": "balance",
+   "products": [
+    "TD"
+   ],
+   "row_status_rule": "any",
+   "unit": "CU thousands",
+   "formula": "minus one times the sum of local TD lines (local ledger records liabilities as negatives)",
+   "denominator": null,
+   "sign": "positive = amount owed to customers (a liability of the bank)",
+   "population": "time deposits of XBG-North open at the snapshot",
+   "perimeter": "XBG-NORTH",
+   "clock": "calendar month end (group clock), not the local last business day; FINAL",
+   "owner": "Group Finance - Consolidation",
+   "effective_from": "2026-07-01"
+  },
+  {
+   "metric_id": "MC-FTD-MOV-G",
+   "version": 2,
+   "name": "Group fixed-term deposit movement (entity)",
+   "kind": "movement",
+   "base": "MC-FTD-BAL-G",
+   "unit": "CU thousands",
+   "formula": "MC-FTD-BAL-G at period end minus MC-FTD-BAL-G at the previous calendar month end",
+   "denominator": null,
+   "sign": "positive = more owed to customers",
+   "population": "as MC-FTD-BAL-G",
+   "perimeter": "XBG-NORTH",
+   "clock": "calendar month end to calendar month end (group clock); FINAL",
+   "owner": "Group Finance - Consolidation",
+   "effective_from": "2026-07-01"
+  },
+  {
+   "metric_id": "MC-MSAV-BAL",
+   "version": 1,
+   "name": "Member savings balance",
+   "kind": "balance",
+   "products": [
+    "MSAV"
+   ],
+   "row_status_rule": "posted",
+   "unit": "CU thousands",
+   "formula": "sum of posted MSAV lines; pending lines excluded",
+   "denominator": null,
+   "sign": "positive = amount owed to members",
+   "population": "member savings accounts, posted entries only",
+   "perimeter": "DCB-MEMBERS",
+   "clock": "calendar month end, end of day; FINAL",
+   "owner": "DCB Finance (one person; duty officer as deputy)",
+   "effective_from": "2026-01-01"
+  },
+  {
+   "metric_id": "MC-MSAV-MOV",
+   "version": 1,
+   "name": "Member savings movement",
+   "kind": "movement",
+   "base": "MC-MSAV-BAL",
+   "unit": "CU thousands",
+   "formula": "MC-MSAV-BAL at period end minus MC-MSAV-BAL at previous calendar month end",
+   "denominator": null,
+   "sign": "positive = more owed to members",
+   "population": "as MC-MSAV-BAL",
+   "perimeter": "DCB-MEMBERS",
+   "clock": "calendar month end to calendar month end; FINAL",
+   "owner": "DCB Finance (one person; duty officer as deputy)",
+   "effective_from": "2026-01-01"
+  }
+ ]
+}

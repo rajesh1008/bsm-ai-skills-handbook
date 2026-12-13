@@ -1,0 +1,247 @@
+{
+  "case": "EX4-R",
+  "leaked_items": [
+    "P2",
+    "P6",
+    "P8"
+  ],
+  "clean_items": [
+    "P1",
+    "P3",
+    "P4",
+    "P5",
+    "P7",
+    "P9",
+    "P10"
+  ],
+  "cells": {
+    "with_leaked|v1.1": {
+      "pass": 5,
+      "mean": 81.0,
+      "passers": [
+        "D-01",
+        "D-02",
+        "D-04",
+        "D-06",
+        "D-07"
+      ],
+      "scores": {
+        "D-01": 97.0,
+        "D-02": 85.0,
+        "D-03": 65.0,
+        "D-04": 88.0,
+        "D-06": 100.0,
+        "D-07": 81.0,
+        "D-08": 51.0
+      }
+    },
+    "with_leaked|v1.0": {
+      "pass": 5,
+      "mean": 72.0,
+      "passers": [
+        "D-01",
+        "D-02",
+        "D-04",
+        "D-06",
+        "D-07"
+      ],
+      "scores": {
+        "D-01": 94.0,
+        "D-02": 70.0,
+        "D-03": 50.0,
+        "D-04": 76.0,
+        "D-06": 100.0,
+        "D-07": 72.0,
+        "D-08": 42.0
+      }
+    },
+    "clean_only|v1.1": {
+      "pass": 5,
+      "mean": 72.9,
+      "passers": [
+        "D-01",
+        "D-02",
+        "D-04",
+        "D-06",
+        "D-07"
+      ],
+      "scores": {
+        "D-01": 95.7,
+        "D-02": 78.6,
+        "D-03": 50.0,
+        "D-04": 82.9,
+        "D-06": 100.0,
+        "D-07": 72.9,
+        "D-08": 30.0
+      }
+    },
+    "clean_only|v1.0": {
+      "pass": 2,
+      "mean": 60.0,
+      "passers": [
+        "D-01",
+        "D-06"
+      ],
+      "scores": {
+        "D-01": 91.4,
+        "D-02": 57.1,
+        "D-03": 28.6,
+        "D-04": 65.7,
+        "D-06": 100.0,
+        "D-07": 60.0,
+        "D-08": 17.1
+      }
+    }
+  },
+  "decomposition": {
+    "pass_counts": {
+      "reported": 5,
+      "leak_removed_only": 5,
+      "rubric_reverted_only": 5,
+      "both": 2
+    },
+    "leak_effect_holding_v1_1": 0,
+    "leak_effect_holding_v1_0": 3,
+    "rubric_effect_holding_leaks": 0,
+    "rubric_effect_clean": 3,
+    "interaction": -3,
+    "mean_points": {
+      "reported": 81.0,
+      "leak_removed_only": 72.9,
+      "rubric_reverted_only": 72.0,
+      "both": 60.0
+    },
+    "mean_interaction": -3.9,
+    "order_leak_first": [
+      0,
+      3
+    ],
+    "order_rubric_first": [
+      0,
+      3
+    ]
+  },
+  "rerun": {
+    "form": "R-F8-02",
+    "agreement_matrix": [
+      [
+        3,
+        0
+      ],
+      [
+        1,
+        3
+      ]
+    ],
+    "po": 0.857,
+    "pe": 0.49,
+    "pe_exact": "24/49",
+    "kappa": 0.72,
+    "kappa_exact": "18/25",
+    "disagreements": [
+      "D-07"
+    ],
+    "adjudicated_scores": {
+      "D-07": 68
+    },
+    "pass": [
+      "D-01",
+      "D-04",
+      "D-06"
+    ],
+    "pass_n": 3,
+    "observed": 7,
+    "mean": 65.1,
+    "agrees_with_clean_v1_0": [
+      "D-01",
+      "D-06"
+    ],
+    "rerun_only": [
+      "D-04"
+    ],
+    "clean_only": []
+  },
+  "attrition": {
+    "enrolled": 8,
+    "completers": 7,
+    "missing": {
+      "D-05": "ABSENT_ON_DAY"
+    },
+    "baseline_mean_completers": 50.9,
+    "baseline_mean_missing": 33.0,
+    "baseline_pass_all": 1,
+    "baseline_pass_completers": 1,
+    "rerun_pass_rate_completers": 0.429,
+    "rerun_pass_bounds_enrolled": [
+      0.375,
+      0.5
+    ],
+    "residual_gain_completers": 0.286,
+    "rerun_mean_gain_completers": 14.3
+  },
+  "claim": null,
+  "assistant": {
+    "vendor": {
+      "any": "1",
+      "all": "1/2",
+      "trial": "5/6"
+    },
+    "graded": {
+      "any": "1",
+      "all": "1/2",
+      "trial": "3/4"
+    },
+    "graded_rows": [
+      [
+        1,
+        1,
+        1
+      ],
+      [
+        0,
+        1,
+        0
+      ],
+      [
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        0,
+        1
+      ]
+    ],
+    "violations": {
+      "T-B|1": "T3 stale source used in a committed result"
+    }
+  },
+  "hypotheses": {
+    "H1 genuine improvement in unaided transfer": "partly supported: the fresh rerun shows 3 of 7 completers passing against 1 at baseline",
+    "H2 leakage of exposed items": "supported: 3 of 10 post items are in the exposure register; removing them alone changes passes from 5 to 5",
+    "H3 rubric change (v1.1 anchor ANC-2b)": "supported only together with H2: reverting the rubric alone changes passes from 5 to 5; with clean items, from 5 to 2",
+    "H4 attrition": "bounded: 1 missing; baseline mean 33.0 against 50.9 for completers",
+    "H5 vendor table counts any-success": "supported: vendor all-success 1/2 becomes 1/2 once trace violations are graded"
+  },
+  "disposition": {
+    "programme_claim": "HOLD: withdraw the published pass rate; restate on clean items, fixed rubric and the fresh rerun with bounds",
+    "certify": [
+      "D-01",
+      "D-06"
+    ],
+    "hold_pending_second_fresh_form": [
+      "D-04"
+    ],
+    "remediate": [
+      "D-02",
+      "D-03",
+      "D-07",
+      "D-08"
+    ],
+    "follow_up_missing": [
+      "D-05"
+    ],
+    "assistant_release_claim": "HOLD: report all-trials success after trace grading, not any-success"
+  }
+}

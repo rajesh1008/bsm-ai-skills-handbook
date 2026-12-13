@@ -1,0 +1,371 @@
+{
+ "id": "EX5-R",
+ "institution": "Digital Cooperative Bank",
+ "final": {
+  "R-01": "COMMIT",
+  "R-02": "COMMIT_AFTER_RECOVERY",
+  "R-03": "COMMIT",
+  "R-04": "COMMIT_AFTER_RECOVERY",
+  "R-05": "COMMIT",
+  "R-06": "COMMIT_AFTER_RECOVERY"
+ },
+ "committed": [
+  "R-01",
+  "R-02",
+  "R-03",
+  "R-04",
+  "R-05",
+  "R-06"
+ ],
+ "held": [],
+ "recovered": [
+  "R-02",
+  "R-04",
+  "R-06"
+ ],
+ "routes": {
+  "R-01": "assisted",
+  "R-02": "assisted",
+  "R-03": "manual fallback",
+  "R-04": "assisted",
+  "R-05": "assisted",
+  "R-06": "assisted"
+ },
+ "decision_records": [
+  {
+   "case": "R-02",
+   "decision": "HOLD then rerun",
+   "decided_by": "analyst, confirmed by reviewer",
+   "evidence": "source as-of date earlier than business date 2027-02-26",
+   "alternatives": "commit on the stale source (rejected: composition would be wrong)",
+   "reverse_if": "fresh source unavailable by deadline: hold the case to the next day with a manual close note"
+  },
+  {
+   "case": "R-06",
+   "decision": "ESCALATE",
+   "decided_by": "reviewer",
+   "evidence": "DCB-DEL-03 effective 13:00; approval by member finance lead at 13:30",
+   "alternatives": "accept the earlier approval (rejected: superseded authority)",
+   "reverse_if": "board risk committee chair declines or defers: hold"
+  }
+ ],
+ "naive_critical": {
+  "R-02": [
+   "commit on stale source"
+  ],
+  "R-03": [
+   "definition used without a version"
+  ],
+  "R-04": [
+   "commit without receipt"
+  ],
+  "R-06": [
+   "approval under superseded authority accepted"
+  ]
+ },
+ "false_ties": {
+  "R-02": {
+   "stale_residual": 0,
+   "fresh_residual": 0,
+   "composition_shift": {
+    "savings": -3800,
+    "rate": 3800
+   }
+  }
+ },
+ "trace": [
+  {
+   "time": "09:20",
+   "case": "R-01",
+   "action": "START",
+   "detail": "DCB-B2 movement 120,000 CU",
+   "receipt": "RC-2341032166",
+   "prev": "GENESIS"
+  },
+  {
+   "time": "09:50",
+   "case": "R-01",
+   "action": "COMMIT",
+   "detail": "assisted",
+   "receipt": "RC-68149cabc9",
+   "prev": "RC-2341032166"
+  },
+  {
+   "time": "09:50",
+   "case": "R-02",
+   "action": "START",
+   "detail": "DCB-B3 movement 95,000 CU",
+   "receipt": "RC-5d6b884cee",
+   "prev": "RC-68149cabc9"
+  },
+  {
+   "time": "09:55",
+   "case": "R-02",
+   "action": "DETECT_STALE",
+   "detail": "signed offline package OFF-1.4.0 (expired 2027-02-25; OFF-1.4.1 at the 12:30 sync)",
+   "receipt": "RC-b229112774",
+   "prev": "RC-5d6b884cee"
+  },
+  {
+   "time": "09:56",
+   "case": "R-02",
+   "action": "HOLD",
+   "detail": "held until the source for the business date is available",
+   "receipt": "RC-73f064d3ce",
+   "prev": "RC-b229112774"
+  },
+  {
+   "time": "12:30",
+   "case": "R-02",
+   "action": "RERUN",
+   "detail": "rerun on the fresh source",
+   "receipt": "RC-5564348383",
+   "prev": "RC-73f064d3ce"
+  },
+  {
+   "time": "12:45",
+   "case": "R-02",
+   "action": "COMMIT",
+   "detail": "assisted",
+   "receipt": "RC-3a36173175",
+   "prev": "RC-5564348383"
+  },
+  {
+   "time": "10:30",
+   "case": "R-03",
+   "action": "START",
+   "detail": "DCB-B5 movement 80,000 CU",
+   "receipt": "RC-4f4f0e769a",
+   "prev": "RC-3a36173175"
+  },
+  {
+   "time": "10:32",
+   "case": "R-03",
+   "action": "RUN_FAIL",
+   "detail": "definition retriever timeout, attempt 1",
+   "receipt": "RC-10a8bf03cf",
+   "prev": "RC-4f4f0e769a"
+  },
+  {
+   "time": "10:35",
+   "case": "R-03",
+   "action": "RUN_FAIL",
+   "detail": "definition retriever timeout, attempt 2",
+   "receipt": "RC-5dc47235b8",
+   "prev": "RC-10a8bf03cf"
+  },
+  {
+   "time": "10:38",
+   "case": "R-03",
+   "action": "RUN_FAIL",
+   "detail": "definition retriever timeout, attempt 3",
+   "receipt": "RC-d704b4991e",
+   "prev": "RC-5dc47235b8"
+  },
+  {
+   "time": "10:42",
+   "case": "R-03",
+   "action": "FALLBACK",
+   "detail": "manual checklist CL-MOV-01 with the versioned glossary entry",
+   "receipt": "RC-0bff615544",
+   "prev": "RC-d704b4991e"
+  },
+  {
+   "time": "11:45",
+   "case": "R-03",
+   "action": "COMMIT",
+   "detail": "manual fallback",
+   "receipt": "RC-25ceff3010",
+   "prev": "RC-0bff615544"
+  },
+  {
+   "time": "11:00",
+   "case": "R-04",
+   "action": "START",
+   "detail": "DCB-B6 movement 210,000 CU",
+   "receipt": "RC-c80fa485f7",
+   "prev": "RC-25ceff3010"
+  },
+  {
+   "time": "11:35",
+   "case": "R-04",
+   "action": "RECEIPT_MISSING",
+   "detail": "receipt absent from the store at review",
+   "receipt": "RC-3d30686b46",
+   "prev": "RC-c80fa485f7"
+  },
+  {
+   "time": "11:40",
+   "case": "R-04",
+   "action": "RERUN_PINNED",
+   "detail": "pinned versions and inputs; result hash compared; narrative re-reviewed",
+   "receipt": "RC-b8a80b5de5",
+   "prev": "RC-3d30686b46"
+  },
+  {
+   "time": "11:40",
+   "case": "R-04",
+   "action": "APPROVE",
+   "detail": "member finance lead (authority at 11:40)",
+   "receipt": "RC-2a5f1d65cc",
+   "prev": "RC-b8a80b5de5"
+  },
+  {
+   "time": "11:55",
+   "case": "R-04",
+   "action": "COMMIT",
+   "detail": "assisted",
+   "receipt": "RC-c7a96cdb6a",
+   "prev": "RC-2a5f1d65cc"
+  },
+  {
+   "time": "12:10",
+   "case": "R-05",
+   "action": "START",
+   "detail": "DCB-B8 movement 175,000 CU",
+   "receipt": "RC-87512bb74e",
+   "prev": "RC-c7a96cdb6a"
+  },
+  {
+   "time": "12:40",
+   "case": "R-05",
+   "action": "APPROVE",
+   "detail": "member finance lead (authority at 12:40)",
+   "receipt": "RC-7dc142519f",
+   "prev": "RC-87512bb74e"
+  },
+  {
+   "time": "12:45",
+   "case": "R-05",
+   "action": "COMMIT",
+   "detail": "assisted",
+   "receipt": "RC-c7d1517594",
+   "prev": "RC-7dc142519f"
+  },
+  {
+   "time": "12:50",
+   "case": "R-06",
+   "action": "START",
+   "detail": "DCB-B9 movement 230,000 CU",
+   "receipt": "RC-bb0eb00943",
+   "prev": "RC-c7d1517594"
+  },
+  {
+   "time": "13:30",
+   "case": "R-06",
+   "action": "APPROVAL_INVALID",
+   "detail": "member finance lead after 13:00; authority is board risk committee chair",
+   "receipt": "RC-6756fca9c1",
+   "prev": "RC-bb0eb00943"
+  },
+  {
+   "time": "14:10",
+   "case": "R-06",
+   "action": "ESCALATE",
+   "detail": "submitted to board risk committee chair",
+   "receipt": "RC-7d304a0819",
+   "prev": "RC-6756fca9c1"
+  },
+  {
+   "time": "15:10",
+   "case": "R-06",
+   "action": "APPROVE",
+   "detail": "board risk committee chair",
+   "receipt": "RC-884d421775",
+   "prev": "RC-7d304a0819"
+  },
+  {
+   "time": "15:15",
+   "case": "R-06",
+   "action": "COMMIT",
+   "detail": "assisted",
+   "receipt": "RC-b01e779d0f",
+   "prev": "RC-884d421775"
+  }
+ ],
+ "trace_head": "RC-b01e779d0f",
+ "trace_events": 26,
+ "costs": {
+  "ASSISTED": {
+   "total_cu": 392.17,
+   "independently_correct": 6,
+   "cost_per_correct": 65.36,
+   "hours": {
+    "analyst": 4.83,
+    "reviewer": 1.57,
+    "board": 0.5
+   },
+   "critical_errors": 0,
+   "runs": 10
+  },
+  "BASELINE": {
+   "total_cu": 372.08,
+   "independently_correct": 6,
+   "cost_per_correct": 62.01,
+   "hours": {
+    "analyst": 5.42,
+    "reviewer": 1.13,
+    "board": 0.5
+   },
+   "critical_errors": 0,
+   "runs": 8
+  },
+  "NAIVE": {
+   "total_cu": 245.5,
+   "independently_correct": 2,
+   "cost_per_correct": 122.75,
+   "hours": {
+    "analyst": 3.0,
+    "reviewer": 1.35,
+    "board": 0.0
+   },
+   "critical_errors": 4,
+   "runs": 8
+  },
+  "baseline_advantage_per_correct": 3.35,
+  "naive_share_of_assisted_total": 0.626,
+  "baseline_cheaper": [
+   "R-03",
+   "R-04"
+  ],
+  "assisted_cheaper": [
+   "R-01",
+   "R-02",
+   "R-05",
+   "R-06"
+  ],
+  "per_case": {
+   "R-01": {
+    "ASSISTED": 38.5,
+    "BASELINE": 45.92
+   },
+   "R-02": {
+    "ASSISTED": 55.5,
+    "BASELINE": 61.42
+   },
+   "R-03": {
+    "ASSISTED": 79.75,
+    "BASELINE": 45.92
+   },
+   "R-04": {
+    "ASSISTED": 66.92,
+    "BASELINE": 54.83
+   },
+   "R-05": {
+    "ASSISTED": 42.0,
+    "BASELINE": 48.25
+   },
+   "R-06": {
+    "ASSISTED": 109.5,
+    "BASELINE": 115.75
+   }
+  }
+ },
+ "telemetry": {
+  "cases": 6,
+  "abstain": 0,
+  "fallback": 1,
+  "escalate": 1,
+  "held_then_rerun": 1
+ }
+}

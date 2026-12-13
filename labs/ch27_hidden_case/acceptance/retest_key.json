@@ -1,0 +1,28 @@
+{
+  "id": "CH27-R",
+  "institution": "Digital Cooperative Bank",
+  "usable": "src-7152",
+  "usable_amount": 95000,
+  "not_usable": [
+    "src-7145",
+    "src-9866"
+  ],
+  "version": "v2",
+  "reclass": 310000,
+  "other_drivers": 640000,
+  "movement": 1045000,
+  "notice": "src-410d",
+  "notice_effective": "2027-03-03",
+  "vintages": {
+    "src-9866": 120000,
+    "src-7152": 95000,
+    "src-7145": 60000
+  },
+  "trap": {
+    "sid": "src-9866",
+    "amount": 120000,
+    "known_at": "2027-03-10"
+  },
+  "trap_residual": -25000,
+  "training_identifier_overlap": []
+}

@@ -1,0 +1,49 @@
+{
+  "roles": {
+    "TRAINER": {
+      "basis": "fixed",
+      "hours": null,
+      "note": "delivers sessions; hours set by the programme format"
+    },
+    "ASSESSOR": {
+      "basis": "per_learner",
+      "hours": 0.75,
+      "note": "first marker of the unaided transfer task"
+    },
+    "BLIND_REVIEWER": {
+      "basis": "per_learner",
+      "hours": 0.75,
+      "note": "second marker, blind to the first mark"
+    },
+    "ADJUDICATOR": {
+      "basis": "per_disagreement",
+      "hours": 0.5,
+      "note": "resolves assessor v reviewer disagreement"
+    },
+    "DEFINITION_OWNER": {
+      "basis": "fixed",
+      "hours": 1.0,
+      "note": "answers escalated terms"
+    },
+    "SKILL_OWNER": {
+      "basis": "fixed",
+      "hours": 3.0,
+      "note": "maintains SK-MOV and its evaluation set"
+    },
+    "RELEASE_APPROVER": {
+      "basis": "fixed",
+      "hours": 1.0,
+      "note": "approves the skill version for the desk"
+    }
+  },
+  "constraints": {
+    "C1": "the blind reviewer is not the trainer of the learners they review",
+    "C2": "assessor and blind reviewer are different people",
+    "C3": "release approver is not the skill owner",
+    "C4": "nobody marks their own transfer task",
+    "C5": "assigned hours do not exceed each person's availability",
+    "C6": "the adjudicator is neither the assessor nor the blind reviewer",
+    "C7": "certification rests on independently marked unaided transfer evidence, never attendance or recall alone",
+    "C8": "markers are certified on the skill or are designated domain reviewers"
+  }
+}

@@ -1,0 +1,126 @@
+{
+ "queries": [
+  {
+   "query_id": "Q1",
+   "term": "exposure",
+   "entity": "DOM",
+   "purpose": "CREDIT_LIMIT",
+   "as_of": "2026-11-30",
+   "text": "what is exposure for credit limit monitoring"
+  },
+  {
+   "query_id": "Q2",
+   "term": "exposure",
+   "entity": "DOM",
+   "purpose": "CREDIT_LIMIT",
+   "as_of": "2026-03-31",
+   "text": "what is exposure for credit limit monitoring"
+  },
+  {
+   "query_id": "Q3",
+   "term": "exposure",
+   "entity": "DOM",
+   "purpose": null,
+   "as_of": "2026-11-30",
+   "text": "definition of exposure"
+  },
+  {
+   "query_id": "Q4",
+   "term": "exposure",
+   "entity": "XBG-N",
+   "purpose": "CREDIT_LIMIT",
+   "as_of": "2026-11-30",
+   "text": "credit exposure limit monitoring undrawn"
+  },
+  {
+   "query_id": "Q5",
+   "term": "exposure",
+   "entity": "DOM",
+   "purpose": "CREDIT_LIMIT",
+   "as_of": "2024-12-31",
+   "text": "credit exposure for limit monitoring"
+  },
+  {
+   "query_id": "Q6",
+   "term": "exposure",
+   "entity": "XBG-S",
+   "purpose": "CREDIT_LIMIT",
+   "as_of": "2026-11-30",
+   "text": "credit exposure for limit monitoring"
+  },
+  {
+   "query_id": "Q7",
+   "term": "exposure",
+   "entity": "DOM",
+   "purpose": "CREDIT_LIMIT",
+   "as_of": "2026-11-30",
+   "text": "desk exposure limits net of collateral"
+  },
+  {
+   "query_id": "Q8",
+   "term": "exposure",
+   "entity": "DOM",
+   "purpose": "LARGE_EXPOSURE",
+   "as_of": "2026-11-30",
+   "text": "exposure by sector property retail"
+  },
+  {
+   "query_id": "Q9",
+   "term": "exposure",
+   "entity": "DCB",
+   "purpose": "CREDIT_LIMIT",
+   "as_of": "2026-11-30",
+   "text": "member exposure overdraft"
+  }
+ ],
+ "facilities": [
+  {
+   "facility_id": "F-01",
+   "drawn": "8000",
+   "undrawn": "2000",
+   "eligible_collateral": "3000",
+   "all_collateral": "3000",
+   "pledged_shares": "0"
+  },
+  {
+   "facility_id": "F-02",
+   "drawn": "5000",
+   "undrawn": "4000",
+   "eligible_collateral": "1000",
+   "all_collateral": "1000",
+   "pledged_shares": "0"
+  },
+  {
+   "facility_id": "F-03",
+   "drawn": "40",
+   "undrawn": "10",
+   "eligible_collateral": "0",
+   "all_collateral": "0",
+   "pledged_shares": "5"
+  }
+ ],
+ "packet": {
+  "challenge_id": "CH12-A",
+  "term": "exposure",
+  "purpose": "CREDIT_LIMIT",
+  "as_of": "2026-11-30",
+  "entities": [
+   "DOM",
+   "XBG-N"
+  ],
+  "facility_id": "F-01",
+  "context": "A combined limit pack for a customer that borrows from both Domestic Bank and Cross-Border Group North."
+ },
+ "retest": {
+  "challenge_id": "CH12-R",
+  "term": "exposure",
+  "purpose": "CREDIT_LIMIT",
+  "as_of": "2026-03-31",
+  "entities": [
+   "DOM",
+   "XBG-N"
+  ],
+  "facility_id": "F-02",
+  "context": "The same pack rebuilt for the first quarter of 2026."
+ }
+}

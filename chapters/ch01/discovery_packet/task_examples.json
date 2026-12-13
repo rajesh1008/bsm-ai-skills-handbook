@@ -1,0 +1,9 @@
+{
+  "id": "TE",
+  "title": "Three past month-end requests, de-identified",
+  "examples": [
+    {"id": "TE-01", "period_end": "2026-08-31", "line_id": "DEP_RET_FTD", "request": "Explain the fixed-term movement for the pack.", "released_on": "2026-09-02", "released_by": "Treasury analyst", "approved_by": null, "outcome": "Released by the analyst after self-check."},
+    {"id": "TE-02", "period_end": "2026-09-30", "line_id": "DEP_RET_IAS", "request": "Why did instant-access savings move?", "released_on": "2026-10-05", "released_by": "Treasury analyst", "approved_by": "Treasury reviewer", "outcome": "Sent back by the reviewer on 2026-10-02 because one extract was last month's; re-extracted and released after approval."},
+    {"id": "TE-03", "period_end": "2026-10-31", "line_id": "DEP_RET_FTD", "request": "Fixed-term line for the pack, please.", "released_on": "2026-11-03", "released_by": "Treasury analyst", "approved_by": "Treasury reviewer", "outcome": "Released after second-person approval."}
+  ]
+}

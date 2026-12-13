@@ -1,0 +1,145 @@
+{
+ "changes": [
+  {
+   "id": "POL-DEP-CLS-v5",
+   "change": "retired; replaced by POL-DEP-CLS-v6",
+   "effective": "2027-05-01"
+  },
+  {
+   "id": "PERM-XBG-S",
+   "change": "XBG-S desk loses propose_adjustment on SK-MOV-3.2; read and explain only",
+   "effective": "2027-05-01"
+  }
+ ],
+ "artefacts": [
+  {
+   "id": "L-27-03",
+   "kind": "lesson",
+   "deps": [
+    "POL-DEP-CLS-v5"
+   ]
+  },
+  {
+   "id": "EX-27-BX-DOM",
+   "kind": "test",
+   "deps": [
+    "POL-DEP-CLS-v5"
+   ]
+  },
+  {
+   "id": "ES-MOV-H",
+   "kind": "test",
+   "deps": [
+    "POL-DEP-CLS-v5"
+   ]
+  },
+  {
+   "id": "SK-MOV-3.2",
+   "kind": "tool",
+   "deps": [
+    "POL-DEP-CLS-v5",
+    "PERM-XBG-S"
+   ]
+  },
+  {
+   "id": "L-30-01",
+   "kind": "lesson",
+   "deps": [
+    "L-27-03"
+   ]
+  },
+  {
+   "id": "AB-30-T04",
+   "kind": "test",
+   "deps": [
+    "L-30-01"
+   ]
+  },
+  {
+   "id": "AB-30-T07",
+   "kind": "test",
+   "deps": [
+    "PERM-XBG-S"
+   ]
+  },
+  {
+   "id": "RB-XBG-CLOSE",
+   "kind": "comms",
+   "deps": [
+    "PERM-XBG-S"
+   ]
+  },
+  {
+   "id": "COMMS-XBG-S",
+   "kind": "comms",
+   "deps": [
+    "PERM-XBG-S"
+   ]
+  },
+  {
+   "id": "L-16-02",
+   "kind": "lesson",
+   "deps": [
+    "SK-MOV-3.2"
+   ]
+  },
+  {
+   "id": "COMMS-DOM",
+   "kind": "comms",
+   "deps": [
+    "SK-MOV-3.2"
+   ]
+  },
+  {
+   "id": "CUR-CAP-30",
+   "kind": "curriculum",
+   "deps": [
+    "L-30-01",
+    "L-16-02"
+   ]
+  },
+  {
+   "id": "L-19-01",
+   "kind": "lesson",
+   "deps": [
+    "DCB-SMS-v2"
+   ]
+  },
+  {
+   "id": "AB-30-T02",
+   "kind": "test",
+   "deps": [
+    "L-19-01"
+   ]
+  },
+  {
+   "id": "GL-MOV",
+   "kind": "lesson",
+   "deps": [
+    "DCB-SMS-v2"
+   ]
+  },
+  {
+   "id": "DSH-25-UD",
+   "kind": "comms",
+   "deps": [
+    "EVT-SCHEMA"
+   ]
+  },
+  {
+   "id": "U-DCB-07",
+   "kind": "test",
+   "deps": [
+    "DCB-SMS-v2"
+   ]
+  }
+ ],
+ "actions": {
+  "lesson": "REVISE",
+  "curriculum": "REVISE",
+  "test": "REPLACE_OR_RELABEL",
+  "tool": "NEW_VERSION",
+  "comms": "NOTIFY_AND_REVISE"
+ },
+ "new_tool_version": "SK-MOV-3.3"
+}

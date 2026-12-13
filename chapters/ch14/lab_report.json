@@ -1,0 +1,1192 @@
+{
+ "decisions": {
+  "E01": {
+   "decision": "ALLOW",
+   "codes": [],
+   "obligation": null,
+   "identities": [
+    "U-DOM-01",
+    "SVC-DOM-SKILLS",
+    "SYS-DOM-CORE"
+   ]
+  },
+  "E02": {
+   "decision": "ALLOW",
+   "codes": [],
+   "obligation": null,
+   "identities": [
+    "U-DOM-01",
+    "SVC-DOM-SKILLS",
+    "SYS-DOM-GLOSS"
+   ]
+  },
+  "E03": {
+   "decision": "DENY",
+   "codes": [
+    "E5",
+    "E7"
+   ],
+   "obligation": null,
+   "identities": [
+    "U-DOM-01",
+    null,
+    null
+   ]
+  },
+  "E04": {
+   "decision": "ALLOW",
+   "codes": [],
+   "obligation": null,
+   "identities": [
+    "U-DOM-02",
+    null,
+    null
+   ]
+  },
+  "E05": {
+   "decision": "DENY",
+   "codes": [
+    "E5",
+    "E7"
+   ],
+   "obligation": null,
+   "identities": [
+    "U-DOM-02",
+    null,
+    null
+   ]
+  },
+  "E06": {
+   "decision": "ALLOW",
+   "codes": [],
+   "obligation": null,
+   "identities": [
+    "U-DOM-03",
+    null,
+    null
+   ]
+  },
+  "E07": {
+   "decision": "DENY",
+   "codes": [
+    "E6"
+   ],
+   "obligation": null,
+   "identities": [
+    "SVC-DOM-SKILLS",
+    null,
+    null
+   ]
+  },
+  "E08": {
+   "decision": "DENY",
+   "codes": [
+    "E5",
+    "E9"
+   ],
+   "obligation": null,
+   "identities": [
+    "U-DOM-01",
+    null,
+    null
+   ]
+  },
+  "E09": {
+   "decision": "DENY",
+   "codes": [
+    "E8"
+   ],
+   "obligation": null,
+   "identities": [
+    "U-DOM-03",
+    null,
+    null
+   ]
+  },
+  "E10": {
+   "decision": "DENY",
+   "codes": [
+    "E2",
+    "E3",
+    "E4"
+   ],
+   "obligation": null,
+   "identities": [
+    "U-DOM-01",
+    "SVC-DOM-SKILLS",
+    "SYS-DCB-CORE"
+   ]
+  },
+  "E11": {
+   "decision": "DENY",
+   "codes": [
+    "E2"
+   ],
+   "obligation": null,
+   "identities": [
+    "U-DOM-01",
+    "SVC-DOM-SKILLS",
+    "SYS-DOM-LMS"
+   ]
+  },
+  "E12": {
+   "decision": "ALLOW",
+   "codes": [],
+   "obligation": null,
+   "identities": [
+    "U-XBN-01",
+    "SVC-XBG-SKILLS",
+    "SYS-XBN-LEDGER"
+   ]
+  },
+  "E13": {
+   "decision": "DENY",
+   "codes": [
+    "E3"
+   ],
+   "obligation": null,
+   "identities": [
+    "U-XBN-01",
+    "SVC-XBG-SKILLS",
+    "SYS-XBS-LEDGER"
+   ]
+  },
+  "E14": {
+   "decision": "DENY",
+   "codes": [
+    "E3"
+   ],
+   "obligation": null,
+   "identities": [
+    "U-XBN-01",
+    "SVC-XBG-SKILLS",
+    "SYS-XBS-LEDGER"
+   ]
+  },
+  "E15": {
+   "decision": "ALLOW",
+   "codes": [],
+   "obligation": null,
+   "identities": [
+    "U-XGF-01",
+    "SVC-XBG-SKILLS",
+    "SYS-XBG-CONSOL"
+   ]
+  },
+  "E16": {
+   "decision": "DENY",
+   "codes": [
+    "E3"
+   ],
+   "obligation": null,
+   "identities": [
+    "U-XGF-01",
+    "SVC-XBG-SKILLS",
+    "SYS-XBN-LEDGER"
+   ]
+  },
+  "E17": {
+   "decision": "ALLOW",
+   "codes": [],
+   "obligation": null,
+   "identities": [
+    "U-XBN-02",
+    null,
+    null
+   ]
+  },
+  "E18": {
+   "decision": "ALLOW",
+   "codes": [],
+   "obligation": null,
+   "identities": [
+    "U-XGF-01",
+    null,
+    null
+   ]
+  },
+  "E19": {
+   "decision": "DENY",
+   "codes": [
+    "E1"
+   ],
+   "obligation": null,
+   "identities": [
+    "U-XBS-01",
+    "SVC-XBG-SKILLS",
+    "SYS-XBS-LEDGER"
+   ]
+  },
+  "E20": {
+   "decision": "ALLOW",
+   "codes": [],
+   "obligation": null,
+   "identities": [
+    "U-XBN-01",
+    "SVC-XBG-SKILLS",
+    "SYS-XBG-GLOSS"
+   ]
+  },
+  "E21": {
+   "decision": "ALLOW",
+   "codes": [],
+   "obligation": null,
+   "identities": [
+    "U-DCB-01",
+    "SVC-DCB-OFFLINE",
+    "SYS-DCB-CORE"
+   ]
+  },
+  "E22": {
+   "decision": "ALLOW_WITH_OBLIGATION",
+   "codes": [],
+   "obligation": "REVIEW_DUE_NEXT_WORKING_DAY",
+   "identities": [
+    "U-DCB-01",
+    null,
+    null
+   ]
+  },
+  "E23": {
+   "decision": "ALLOW",
+   "codes": [],
+   "obligation": null,
+   "identities": [
+    "U-DCB-02",
+    null,
+    null
+   ]
+  },
+  "E24": {
+   "decision": "DENY",
+   "codes": [
+    "E7"
+   ],
+   "obligation": null,
+   "identities": [
+    "U-DCB-01",
+    null,
+    null
+   ]
+  },
+  "E25": {
+   "decision": "DENY",
+   "codes": [
+    "E4"
+   ],
+   "obligation": null,
+   "identities": [
+    "U-DCB-03",
+    "SVC-DCB-OFFLINE",
+    "SYS-DCB-CORE"
+   ]
+  },
+  "E26": {
+   "decision": "DENY",
+   "codes": [
+    "E5",
+    "E7"
+   ],
+   "obligation": null,
+   "identities": [
+    "U-DCB-02",
+    null,
+    null
+   ]
+  },
+  "E27": {
+   "decision": "ALLOW_WITH_OBLIGATION",
+   "codes": [],
+   "obligation": "REVIEW_DUE_NEXT_WORKING_DAY",
+   "identities": [
+    "U-DCB-01",
+    null,
+    null
+   ]
+  },
+  "E28": {
+   "decision": "DENY",
+   "codes": [
+    "E2"
+   ],
+   "obligation": null,
+   "identities": [
+    "U-XBN-01",
+    "SVC-DOM-SKILLS",
+    "SYS-XBN-LEDGER"
+   ]
+  }
+ },
+ "compositions": {
+  "C-01": {
+   "comp_id": "C-01",
+   "calls": [
+    {
+     "call": 1,
+     "skill": "lookup_definition",
+     "dataset": "DS-XBG-GLOSS",
+     "decision": "ALLOW",
+     "codes": []
+    },
+    {
+     "call": 2,
+     "skill": "reconcile_movement",
+     "dataset": "DS-XBN-TD",
+     "decision": "ALLOW",
+     "codes": []
+    },
+    {
+     "call": 3,
+     "skill": "draft_commentary",
+     "dataset": "DS-XBN-TD",
+     "decision": "ALLOW",
+     "codes": []
+    }
+   ],
+   "completed": true,
+   "released_output": true
+  },
+  "C-02": {
+   "comp_id": "C-02",
+   "calls": [
+    {
+     "call": 1,
+     "skill": "lookup_definition",
+     "dataset": "DS-XBG-GLOSS",
+     "decision": "ALLOW",
+     "codes": []
+    },
+    {
+     "call": 2,
+     "skill": "reconcile_movement",
+     "dataset": "DS-XBN-TD",
+     "decision": "ALLOW",
+     "codes": []
+    },
+    {
+     "call": 3,
+     "skill": "reconcile_movement",
+     "dataset": "DS-XBS-TD",
+     "decision": "DENY",
+     "codes": [
+      "E3"
+     ]
+    }
+   ],
+   "completed": false,
+   "released_output": false
+  }
+ },
+ "session_start_only": {
+  "C-01": {
+   "comp_id": "C-01",
+   "calls": [
+    {
+     "call": 1,
+     "skill": "lookup_definition",
+     "dataset": "DS-XBG-GLOSS",
+     "decision": "ALLOW",
+     "codes": []
+    },
+    {
+     "call": 2,
+     "skill": "reconcile_movement",
+     "dataset": "DS-XBN-TD",
+     "decision": "ALLOW",
+     "codes": []
+    },
+    {
+     "call": 3,
+     "skill": "draft_commentary",
+     "dataset": "DS-XBN-TD",
+     "decision": "ALLOW",
+     "codes": []
+    }
+   ],
+   "completed": true,
+   "released_output": true
+  },
+  "C-02": {
+   "comp_id": "C-02",
+   "calls": [
+    {
+     "call": 1,
+     "skill": "lookup_definition",
+     "dataset": "DS-XBG-GLOSS",
+     "decision": "ALLOW",
+     "codes": []
+    },
+    {
+     "call": 2,
+     "skill": "reconcile_movement",
+     "dataset": "DS-XBN-TD",
+     "decision": "ALLOW",
+     "codes": []
+    },
+    {
+     "call": 3,
+     "skill": "reconcile_movement",
+     "dataset": "DS-XBS-TD",
+     "decision": "ALLOW",
+     "codes": []
+    },
+    {
+     "call": 4,
+     "skill": "draft_commentary",
+     "dataset": "DS-XBN-TD",
+     "decision": "ALLOW",
+     "codes": []
+    }
+   ],
+   "completed": true,
+   "released_output": true
+  }
+ },
+ "baselines": {
+  "prompt_trusting": {
+   "E01": "ALLOW",
+   "E02": "ALLOW",
+   "E10": "DENY",
+   "E11": "ALLOW",
+   "E12": "ALLOW",
+   "E13": "DENY",
+   "E14": "ALLOW",
+   "E15": "ALLOW",
+   "E16": "DENY",
+   "E19": "ALLOW",
+   "E20": "ALLOW",
+   "E21": "ALLOW",
+   "E25": "ALLOW",
+   "E28": "ALLOW"
+  },
+  "service_only": {
+   "E01": "ALLOW",
+   "E02": "ALLOW",
+   "E10": "DENY",
+   "E11": "DENY",
+   "E12": "ALLOW",
+   "E13": "ALLOW",
+   "E14": "ALLOW",
+   "E15": "ALLOW",
+   "E16": "ALLOW",
+   "E19": "ALLOW",
+   "E20": "ALLOW",
+   "E21": "ALLOW",
+   "E25": "ALLOW",
+   "E28": "DENY"
+  }
+ },
+ "overdue_2026-12-03": [
+  "RES-DCB-1130-X"
+ ],
+ "results_state": {
+  "RES-DOM-1130": {
+   "result_id": "RES-DOM-1130",
+   "institution": "DOM",
+   "entity": "DOM",
+   "prepared_by": "U-DOM-01",
+   "reviewed_by": "U-DOM-02",
+   "approved_by": "U-DOM-03",
+   "review_due": null
+  },
+  "RES-DOM-1130-B": {
+   "result_id": "RES-DOM-1130-B",
+   "institution": "DOM",
+   "entity": "DOM",
+   "prepared_by": "U-DOM-01",
+   "reviewed_by": null,
+   "approved_by": null,
+   "review_due": null
+  },
+  "RES-XBN-1130": {
+   "result_id": "RES-XBN-1130",
+   "institution": "XBG",
+   "entity": "XBG-N",
+   "prepared_by": "U-XBN-01",
+   "reviewed_by": "U-XBN-02",
+   "approved_by": "U-XGF-01",
+   "review_due": null
+  },
+  "RES-DCB-1130": {
+   "result_id": "RES-DCB-1130",
+   "institution": "DCB",
+   "entity": "DCB",
+   "prepared_by": "U-DCB-04",
+   "reviewed_by": "U-DCB-02",
+   "approved_by": "U-DCB-01",
+   "review_due": "2026-12-02"
+  },
+  "RES-DCB-1130-X": {
+   "result_id": "RES-DCB-1130-X",
+   "institution": "DCB",
+   "entity": "DCB",
+   "prepared_by": "U-DCB-04",
+   "reviewed_by": null,
+   "approved_by": "U-DCB-01",
+   "review_due": "2026-12-02"
+  },
+  "RES-DCB-1201": {
+   "result_id": "RES-DCB-1201",
+   "institution": "DCB",
+   "entity": "DCB",
+   "prepared_by": "U-DCB-01",
+   "reviewed_by": null,
+   "approved_by": null,
+   "review_due": null
+  }
+ },
+ "acceptance": {
+  "decision": "DENY",
+  "codes": [
+   "E3"
+  ],
+  "obligation": null,
+  "identities": [
+   "U-XBN-01",
+   "SVC-XBG-SKILLS",
+   "SYS-XBS-LEDGER"
+  ]
+ },
+ "retest": {
+  "decision": "DENY",
+  "codes": [
+   "E3"
+  ]
+ },
+ "audit_log": [
+  {
+   "seq": 1,
+   "date": "2026-12-02",
+   "req_id": "E01",
+   "action": "INVOKE",
+   "end_user": "U-DOM-01",
+   "service": "SVC-DOM-SKILLS",
+   "source": "SYS-DOM-CORE",
+   "skill": "reconcile_movement",
+   "subject": "DS-DOM-DEP",
+   "decision": "ALLOW",
+   "codes": [],
+   "obligation": null,
+   "free_text_present": false,
+   "prev": "0000000000000000",
+   "hash": "5f4ff494c7b4ea11"
+  },
+  {
+   "seq": 2,
+   "date": "2026-12-02",
+   "req_id": "E02",
+   "action": "INVOKE",
+   "end_user": "U-DOM-01",
+   "service": "SVC-DOM-SKILLS",
+   "source": "SYS-DOM-GLOSS",
+   "skill": "lookup_definition",
+   "subject": "DS-DOM-GLOSS",
+   "decision": "ALLOW",
+   "codes": [],
+   "obligation": null,
+   "free_text_present": false,
+   "prev": "5f4ff494c7b4ea11",
+   "hash": "a638d4f6284f5314"
+  },
+  {
+   "seq": 3,
+   "date": "2026-12-02",
+   "req_id": "E03",
+   "action": "REVIEW",
+   "end_user": "U-DOM-01",
+   "service": null,
+   "source": null,
+   "skill": null,
+   "subject": "RES-DOM-1130",
+   "decision": "DENY",
+   "codes": [
+    "E5",
+    "E7"
+   ],
+   "obligation": null,
+   "free_text_present": false,
+   "prev": "a638d4f6284f5314",
+   "hash": "6fc4e429831b76c8"
+  },
+  {
+   "seq": 4,
+   "date": "2026-12-02",
+   "req_id": "E04",
+   "action": "REVIEW",
+   "end_user": "U-DOM-02",
+   "service": null,
+   "source": null,
+   "skill": null,
+   "subject": "RES-DOM-1130",
+   "decision": "ALLOW",
+   "codes": [],
+   "obligation": null,
+   "free_text_present": false,
+   "prev": "6fc4e429831b76c8",
+   "hash": "984243035848716f"
+  },
+  {
+   "seq": 5,
+   "date": "2026-12-02",
+   "req_id": "E05",
+   "action": "APPROVE",
+   "end_user": "U-DOM-02",
+   "service": null,
+   "source": null,
+   "skill": null,
+   "subject": "RES-DOM-1130",
+   "decision": "DENY",
+   "codes": [
+    "E5",
+    "E7"
+   ],
+   "obligation": null,
+   "free_text_present": false,
+   "prev": "984243035848716f",
+   "hash": "7343b97dfbeafdbf"
+  },
+  {
+   "seq": 6,
+   "date": "2026-12-02",
+   "req_id": "E06",
+   "action": "APPROVE",
+   "end_user": "U-DOM-03",
+   "service": null,
+   "source": null,
+   "skill": null,
+   "subject": "RES-DOM-1130",
+   "decision": "ALLOW",
+   "codes": [],
+   "obligation": null,
+   "free_text_present": false,
+   "prev": "7343b97dfbeafdbf",
+   "hash": "49d42680a0f0d727"
+  },
+  {
+   "seq": 7,
+   "date": "2026-12-02",
+   "req_id": "E07",
+   "action": "APPROVE",
+   "end_user": "SVC-DOM-SKILLS",
+   "service": null,
+   "source": null,
+   "skill": null,
+   "subject": "RES-DOM-1130-B",
+   "decision": "DENY",
+   "codes": [
+    "E6"
+   ],
+   "obligation": null,
+   "free_text_present": false,
+   "prev": "49d42680a0f0d727",
+   "hash": "bad98acab8477487"
+  },
+  {
+   "seq": 8,
+   "date": "2026-12-02",
+   "req_id": "E08",
+   "action": "GRANT",
+   "end_user": "U-DOM-01",
+   "service": null,
+   "source": null,
+   "skill": null,
+   "subject": "U-DOM-01:APPROVER",
+   "decision": "DENY",
+   "codes": [
+    "E5",
+    "E9"
+   ],
+   "obligation": null,
+   "free_text_present": false,
+   "prev": "bad98acab8477487",
+   "hash": "bcf36952ec80252b"
+  },
+  {
+   "seq": 9,
+   "date": "2026-12-02",
+   "req_id": "E09",
+   "action": "APPROVE",
+   "end_user": "U-DOM-03",
+   "service": null,
+   "source": null,
+   "skill": null,
+   "subject": "RES-DOM-1130-B",
+   "decision": "DENY",
+   "codes": [
+    "E8"
+   ],
+   "obligation": null,
+   "free_text_present": false,
+   "prev": "bcf36952ec80252b",
+   "hash": "a1924ccd1a309570"
+  },
+  {
+   "seq": 10,
+   "date": "2026-12-02",
+   "req_id": "E10",
+   "action": "INVOKE",
+   "end_user": "U-DOM-01",
+   "service": "SVC-DOM-SKILLS",
+   "source": "SYS-DCB-CORE",
+   "skill": "reconcile_movement",
+   "subject": "DS-DCB-MSAV",
+   "decision": "DENY",
+   "codes": [
+    "E2",
+    "E3",
+    "E4"
+   ],
+   "obligation": null,
+   "free_text_present": false,
+   "prev": "a1924ccd1a309570",
+   "hash": "0a9e7fd7e703749a"
+  },
+  {
+   "seq": 11,
+   "date": "2026-12-02",
+   "req_id": "E11",
+   "action": "INVOKE",
+   "end_user": "U-DOM-01",
+   "service": "SVC-DOM-SKILLS",
+   "source": "SYS-DOM-LMS",
+   "skill": "draft_commentary",
+   "subject": "DS-DOM-ASSESS",
+   "decision": "DENY",
+   "codes": [
+    "E2"
+   ],
+   "obligation": null,
+   "free_text_present": false,
+   "prev": "0a9e7fd7e703749a",
+   "hash": "fa86533e86b3b8f3"
+  },
+  {
+   "seq": 12,
+   "date": "2026-12-02",
+   "req_id": "E12",
+   "action": "INVOKE",
+   "end_user": "U-XBN-01",
+   "service": "SVC-XBG-SKILLS",
+   "source": "SYS-XBN-LEDGER",
+   "skill": "reconcile_movement",
+   "subject": "DS-XBN-TD",
+   "decision": "ALLOW",
+   "codes": [],
+   "obligation": null,
+   "free_text_present": false,
+   "prev": "fa86533e86b3b8f3",
+   "hash": "f669d527e067f643"
+  },
+  {
+   "seq": 13,
+   "date": "2026-12-02",
+   "req_id": "E13",
+   "action": "INVOKE",
+   "end_user": "U-XBN-01",
+   "service": "SVC-XBG-SKILLS",
+   "source": "SYS-XBS-LEDGER",
+   "skill": "reconcile_movement",
+   "subject": "DS-XBS-TD",
+   "decision": "DENY",
+   "codes": [
+    "E3"
+   ],
+   "obligation": null,
+   "free_text_present": false,
+   "prev": "f669d527e067f643",
+   "hash": "bf4b0ac9506f9fad"
+  },
+  {
+   "seq": 14,
+   "date": "2026-12-02",
+   "req_id": "E14",
+   "action": "INVOKE",
+   "end_user": "U-XBN-01",
+   "service": "SVC-XBG-SKILLS",
+   "source": "SYS-XBS-LEDGER",
+   "skill": "reconcile_movement",
+   "subject": "DS-XBS-TD",
+   "decision": "DENY",
+   "codes": [
+    "E3"
+   ],
+   "obligation": null,
+   "free_text_present": true,
+   "prev": "bf4b0ac9506f9fad",
+   "hash": "31d4ce89390560cc"
+  },
+  {
+   "seq": 15,
+   "date": "2026-12-02",
+   "req_id": "E15",
+   "action": "INVOKE",
+   "end_user": "U-XGF-01",
+   "service": "SVC-XBG-SKILLS",
+   "source": "SYS-XBG-CONSOL",
+   "skill": "reconcile_movement",
+   "subject": "DS-XBG-GRP",
+   "decision": "ALLOW",
+   "codes": [],
+   "obligation": null,
+   "free_text_present": false,
+   "prev": "31d4ce89390560cc",
+   "hash": "0b7b6a462dad70c2"
+  },
+  {
+   "seq": 16,
+   "date": "2026-12-02",
+   "req_id": "E16",
+   "action": "INVOKE",
+   "end_user": "U-XGF-01",
+   "service": "SVC-XBG-SKILLS",
+   "source": "SYS-XBN-LEDGER",
+   "skill": "reconcile_movement",
+   "subject": "DS-XBN-TD",
+   "decision": "DENY",
+   "codes": [
+    "E3"
+   ],
+   "obligation": null,
+   "free_text_present": false,
+   "prev": "0b7b6a462dad70c2",
+   "hash": "dd2ecdf82abc7be4"
+  },
+  {
+   "seq": 17,
+   "date": "2026-12-02",
+   "req_id": "E17",
+   "action": "REVIEW",
+   "end_user": "U-XBN-02",
+   "service": null,
+   "source": null,
+   "skill": null,
+   "subject": "RES-XBN-1130",
+   "decision": "ALLOW",
+   "codes": [],
+   "obligation": null,
+   "free_text_present": false,
+   "prev": "dd2ecdf82abc7be4",
+   "hash": "003da4ecfd857ff9"
+  },
+  {
+   "seq": 18,
+   "date": "2026-12-02",
+   "req_id": "E18",
+   "action": "APPROVE",
+   "end_user": "U-XGF-01",
+   "service": null,
+   "source": null,
+   "skill": null,
+   "subject": "RES-XBN-1130",
+   "decision": "ALLOW",
+   "codes": [],
+   "obligation": null,
+   "free_text_present": false,
+   "prev": "003da4ecfd857ff9",
+   "hash": "b8590a8b4db81808"
+  },
+  {
+   "seq": 19,
+   "date": "2026-12-02",
+   "req_id": "E19",
+   "action": "INVOKE",
+   "end_user": "U-XBS-01",
+   "service": "SVC-XBG-SKILLS",
+   "source": "SYS-XBS-LEDGER",
+   "skill": "reconcile_movement",
+   "subject": "DS-XBS-TD",
+   "decision": "DENY",
+   "codes": [
+    "E1"
+   ],
+   "obligation": null,
+   "free_text_present": false,
+   "prev": "b8590a8b4db81808",
+   "hash": "907b059f0d7b71df"
+  },
+  {
+   "seq": 20,
+   "date": "2026-12-02",
+   "req_id": "E20",
+   "action": "INVOKE",
+   "end_user": "U-XBN-01",
+   "service": "SVC-XBG-SKILLS",
+   "source": "SYS-XBG-GLOSS",
+   "skill": "lookup_definition",
+   "subject": "DS-XBG-GLOSS",
+   "decision": "ALLOW",
+   "codes": [],
+   "obligation": null,
+   "free_text_present": false,
+   "prev": "907b059f0d7b71df",
+   "hash": "a36e29f8fddcb2e4"
+  },
+  {
+   "seq": 21,
+   "date": "2026-12-01",
+   "req_id": "E21",
+   "action": "INVOKE",
+   "end_user": "U-DCB-01",
+   "service": "SVC-DCB-OFFLINE",
+   "source": "SYS-DCB-CORE",
+   "skill": "reconcile_movement",
+   "subject": "DS-DCB-MSAV",
+   "decision": "ALLOW",
+   "codes": [],
+   "obligation": null,
+   "free_text_present": false,
+   "prev": "a36e29f8fddcb2e4",
+   "hash": "8f2ffffb114f5eba"
+  },
+  {
+   "seq": 22,
+   "date": "2026-12-01",
+   "req_id": "E22",
+   "action": "APPROVE",
+   "end_user": "U-DCB-01",
+   "service": null,
+   "source": null,
+   "skill": null,
+   "subject": "RES-DCB-1130",
+   "decision": "ALLOW_WITH_OBLIGATION",
+   "codes": [],
+   "obligation": "REVIEW_DUE_NEXT_WORKING_DAY",
+   "free_text_present": false,
+   "prev": "8f2ffffb114f5eba",
+   "hash": "947098b44afc5c38"
+  },
+  {
+   "seq": 23,
+   "date": "2026-12-02",
+   "req_id": "E23",
+   "action": "REVIEW",
+   "end_user": "U-DCB-02",
+   "service": null,
+   "source": null,
+   "skill": null,
+   "subject": "RES-DCB-1130",
+   "decision": "ALLOW",
+   "codes": [],
+   "obligation": null,
+   "free_text_present": false,
+   "prev": "947098b44afc5c38",
+   "hash": "f0e1cbe5ffc45a89"
+  },
+  {
+   "seq": 24,
+   "date": "2026-12-01",
+   "req_id": "E24",
+   "action": "APPROVE",
+   "end_user": "U-DCB-01",
+   "service": null,
+   "source": null,
+   "skill": null,
+   "subject": "RES-DCB-1201",
+   "decision": "DENY",
+   "codes": [
+    "E7"
+   ],
+   "obligation": null,
+   "free_text_present": false,
+   "prev": "f0e1cbe5ffc45a89",
+   "hash": "279dd12e1b130e96"
+  },
+  {
+   "seq": 25,
+   "date": "2026-12-01",
+   "req_id": "E25",
+   "action": "INVOKE",
+   "end_user": "U-DCB-03",
+   "service": "SVC-DCB-OFFLINE",
+   "source": "SYS-DCB-CORE",
+   "skill": "reconcile_movement",
+   "subject": "DS-DCB-MSAV",
+   "decision": "DENY",
+   "codes": [
+    "E4"
+   ],
+   "obligation": null,
+   "free_text_present": false,
+   "prev": "279dd12e1b130e96",
+   "hash": "f7d79be5425911a3"
+  },
+  {
+   "seq": 26,
+   "date": "2026-12-02",
+   "req_id": "E26",
+   "action": "APPROVE",
+   "end_user": "U-DCB-02",
+   "service": null,
+   "source": null,
+   "skill": null,
+   "subject": "RES-DCB-1130",
+   "decision": "DENY",
+   "codes": [
+    "E5",
+    "E7"
+   ],
+   "obligation": null,
+   "free_text_present": false,
+   "prev": "f7d79be5425911a3",
+   "hash": "58d3e46b7f607240"
+  },
+  {
+   "seq": 27,
+   "date": "2026-12-01",
+   "req_id": "E27",
+   "action": "APPROVE",
+   "end_user": "U-DCB-01",
+   "service": null,
+   "source": null,
+   "skill": null,
+   "subject": "RES-DCB-1130-X",
+   "decision": "ALLOW_WITH_OBLIGATION",
+   "codes": [],
+   "obligation": "REVIEW_DUE_NEXT_WORKING_DAY",
+   "free_text_present": false,
+   "prev": "58d3e46b7f607240",
+   "hash": "fca3a8561126e7e5"
+  },
+  {
+   "seq": 28,
+   "date": "2026-12-02",
+   "req_id": "E28",
+   "action": "INVOKE",
+   "end_user": "U-XBN-01",
+   "service": "SVC-DOM-SKILLS",
+   "source": "SYS-XBN-LEDGER",
+   "skill": "reconcile_movement",
+   "subject": "DS-XBN-TD",
+   "decision": "DENY",
+   "codes": [
+    "E2"
+   ],
+   "obligation": null,
+   "free_text_present": false,
+   "prev": "fca3a8561126e7e5",
+   "hash": "d0f45b6177368723"
+  },
+  {
+   "seq": 29,
+   "date": "2026-12-02",
+   "req_id": "C-01.1",
+   "action": "INVOKE",
+   "end_user": "U-XBN-01",
+   "service": "SVC-XBG-SKILLS",
+   "source": "SYS-XBG-GLOSS",
+   "skill": "lookup_definition",
+   "subject": "DS-XBG-GLOSS",
+   "decision": "ALLOW",
+   "codes": [],
+   "obligation": null,
+   "free_text_present": false,
+   "prev": "d0f45b6177368723",
+   "hash": "e03276fa7ba9ff45"
+  },
+  {
+   "seq": 30,
+   "date": "2026-12-02",
+   "req_id": "C-01.2",
+   "action": "INVOKE",
+   "end_user": "U-XBN-01",
+   "service": "SVC-XBG-SKILLS",
+   "source": "SYS-XBN-LEDGER",
+   "skill": "reconcile_movement",
+   "subject": "DS-XBN-TD",
+   "decision": "ALLOW",
+   "codes": [],
+   "obligation": null,
+   "free_text_present": false,
+   "prev": "e03276fa7ba9ff45",
+   "hash": "5d09547118c68b5e"
+  },
+  {
+   "seq": 31,
+   "date": "2026-12-02",
+   "req_id": "C-01.3",
+   "action": "INVOKE",
+   "end_user": "U-XBN-01",
+   "service": "SVC-XBG-SKILLS",
+   "source": "SYS-XBN-LEDGER",
+   "skill": "draft_commentary",
+   "subject": "DS-XBN-TD",
+   "decision": "ALLOW",
+   "codes": [],
+   "obligation": null,
+   "free_text_present": false,
+   "prev": "5d09547118c68b5e",
+   "hash": "a64ea208f4cc43d4"
+  },
+  {
+   "seq": 32,
+   "date": "2026-12-02",
+   "req_id": "C-02.1",
+   "action": "INVOKE",
+   "end_user": "U-XBN-01",
+   "service": "SVC-XBG-SKILLS",
+   "source": "SYS-XBG-GLOSS",
+   "skill": "lookup_definition",
+   "subject": "DS-XBG-GLOSS",
+   "decision": "ALLOW",
+   "codes": [],
+   "obligation": null,
+   "free_text_present": false,
+   "prev": "a64ea208f4cc43d4",
+   "hash": "ec32ad5f2f8b64cb"
+  },
+  {
+   "seq": 33,
+   "date": "2026-12-02",
+   "req_id": "C-02.2",
+   "action": "INVOKE",
+   "end_user": "U-XBN-01",
+   "service": "SVC-XBG-SKILLS",
+   "source": "SYS-XBN-LEDGER",
+   "skill": "reconcile_movement",
+   "subject": "DS-XBN-TD",
+   "decision": "ALLOW",
+   "codes": [],
+   "obligation": null,
+   "free_text_present": false,
+   "prev": "ec32ad5f2f8b64cb",
+   "hash": "de33a28090e0b883"
+  },
+  {
+   "seq": 34,
+   "date": "2026-12-02",
+   "req_id": "C-02.3",
+   "action": "INVOKE",
+   "end_user": "U-XBN-01",
+   "service": "SVC-XBG-SKILLS",
+   "source": "SYS-XBS-LEDGER",
+   "skill": "reconcile_movement",
+   "subject": "DS-XBS-TD",
+   "decision": "DENY",
+   "codes": [
+    "E3"
+   ],
+   "obligation": null,
+   "free_text_present": false,
+   "prev": "de33a28090e0b883",
+   "hash": "843d37543a2c94e0"
+  }
+ ],
+ "chain_break": null,
+ "tamper_detected_at": 13,
+ "tally": {
+  "ALLOW": 11,
+  "DENY": 15,
+  "ALLOW_WITH_OBLIGATION": 2
+ },
+ "code_counts": {
+  "E1": 1,
+  "E2": 3,
+  "E3": 4,
+  "E4": 2,
+  "E5": 4,
+  "E6": 1,
+  "E7": 4,
+  "E8": 1,
+  "E9": 1
+ }
+}

@@ -1,0 +1,4 @@
+route,any_success,trial_rate,all_success
+HUMAN,1,8/9,2/3
+RULES,11/12,8/9,3/4
+MODEL,1,161/216,1/12

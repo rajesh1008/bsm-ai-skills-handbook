@@ -1,0 +1,64 @@
+{
+  "question": "What can the four observations establish?",
+  "establishes": [
+    "On the tasks given, the desk's unaided pass rate was 60% then 70%, and its assisted pass rate 75% then 90%.",
+    "In both periods assisted work passed more often than unaided work on those tasks (gap 15 then 20 points)."
+  ],
+  "cannot_establish": [
+    "That any individual improved (the people may differ: attendance variant).",
+    "That capability improved at all (the task mix may differ: case-mix variant reproduces the unaided rise with no change inside either stratum).",
+    "That the tool caused the assisted rise, or training caused the unaided rise (no comparison group, no randomisation, no delayed measure).",
+    "Anything about transfer to unfamiliar work, or about work done when the tool is unavailable."
+  ],
+  "balanced_design": [
+    "Same people in both periods, attrition reported.",
+    "Comparable task forms of equal difficulty, assigned by rule (each person sees each form once, order counterbalanced).",
+    "Unaided condition on every person in every period, scored blind.",
+    "Delayed transfer task on an unseen case, at least two weeks later.",
+    "Learner and tool scored on separate records; assisted results never substitute for unaided ones."
+  ],
+  "still_missing_for_causal_attribution": "A comparison of people who did and did not receive the training (or tool) over the same period, assigned by a rule that does not depend on ability, such as a staggered rollout; this is revisited in Parts IV and VI.",
+  "computed": {
+    "headline": {
+      "unaided": {
+        "before": "60",
+        "after": "70",
+        "change_points": "10"
+      },
+      "assisted": {
+        "before": "75",
+        "after": "90",
+        "change_points": "15"
+      },
+      "gap_before_points": "15",
+      "gap_after_points": "20"
+    },
+    "case_mix": {
+      "unaided": {
+        "overall_before": "60",
+        "overall_after": "70",
+        "hard_before": "40",
+        "hard_after": "40",
+        "easy_before": "80",
+        "easy_after": "80",
+        "after_at_before_mix": "60"
+      },
+      "assisted": {
+        "overall_before": "75",
+        "overall_after": "90",
+        "hard_before": "60",
+        "hard_after": "60",
+        "easy_before": "90",
+        "easy_after": "100",
+        "after_at_before_mix": "80"
+      }
+    },
+    "attendance": {
+      "headline_before": "60",
+      "headline_after": "70",
+      "stayers_before": "75",
+      "stayers_after": "62.5",
+      "joiners_after": "100"
+    }
+  }
+}

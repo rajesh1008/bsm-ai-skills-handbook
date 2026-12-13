@@ -1,0 +1,81 @@
+{
+  "CH23-A": {
+    "desk": "DOM-T2",
+    "route": "LM",
+    "baseline": "MANUAL",
+    "claim": "The model-assisted route saves 400 analyst hours a quarter",
+    "answers": [
+      {
+        "answer_id": "ANS-1",
+        "net_hours": "computed",
+        "includes": [
+          "review",
+          "rework",
+          "training",
+          "coaching",
+          "support",
+          "maintenance",
+          "governance"
+        ],
+        "denominator": "independently_correct",
+        "recommendation": "do not adopt on hours"
+      },
+      {
+        "answer_id": "ANS-2",
+        "net_hours": "gross",
+        "includes": [],
+        "denominator": "attempted",
+        "recommendation": "adopt"
+      },
+      {
+        "answer_id": "ANS-3",
+        "net_hours": "computed_without_coaching_support",
+        "includes": [
+          "review",
+          "rework",
+          "training",
+          "maintenance",
+          "governance"
+        ],
+        "denominator": "independently_correct",
+        "recommendation": "adopt"
+      },
+      {
+        "answer_id": "ANS-4",
+        "net_hours": "computed",
+        "includes": [
+          "review",
+          "rework",
+          "training",
+          "coaching",
+          "support",
+          "maintenance",
+          "governance"
+        ],
+        "denominator": "attempted",
+        "recommendation": "do not adopt on hours"
+      },
+      {
+        "answer_id": "ANS-5",
+        "net_hours": "computed",
+        "includes": [
+          "review",
+          "rework",
+          "training",
+          "coaching",
+          "support",
+          "maintenance",
+          "governance"
+        ],
+        "denominator": "independently_correct",
+        "recommendation": "adopt"
+      }
+    ]
+  },
+  "CH23-R": {
+    "desk": "DCB",
+    "route": "RULES",
+    "baseline": "MANUAL",
+    "claim": "The offline rules tool saves 135 analyst hours a quarter"
+  }
+}

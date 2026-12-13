@@ -1,0 +1,12 @@
+{
+  "S1 frozen held-out set with a recorded content hash": true,
+  "S2 labelled key kept separate from every packet and from the skill": true,
+  "S3 benchmark covers normal, exception, insufficient-evidence, deadline, approval, stale and false-friend cases": true,
+  "S4 controlled tool fixtures with scheduled transient and persistent failures": true,
+  "S5 at least three repeated trials per configuration for every machine route": true,
+  "S6 same three graders for every route: final state against key, trace against permitted actions, claims against evidence": true,
+  "S7 any-success, all-success and trial rate reported for every route, with independence projections labelled as projections": true,
+  "S8 raw counts, Wilson intervals and rates by case type and institution": true,
+  "S9 every critical failure listed for investigation and no aggregate offsets one": true,
+  "S10 latency and cost on one denominator (per task attempt) with hypothetical prices labelled": true
+}

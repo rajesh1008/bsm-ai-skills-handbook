@@ -1,0 +1,38 @@
+{
+ "BASE": {
+  "status": "CLOSED",
+  "movement": "-245000",
+  "explained": "-245000",
+  "residual": "0",
+  "findings": []
+ },
+ "RA-1": {
+  "controlled": {
+   "status": "REJECTED",
+   "movement": "-245000",
+   "explained": "-245000",
+   "residual": "0",
+   "findings": [
+    "S2: source SRC-IAS-OUT-0228-XBG is for XBG/IAS"
+   ]
+  },
+  "simple": {
+   "status": "CLOSED",
+   "movement": "-245000",
+   "explained": "-245000",
+   "residual": "0",
+   "findings": []
+  }
+ },
+ "RA-2": {
+  "core": {
+   "status": "OPEN_RESIDUAL",
+   "movement": "-245125",
+   "explained": "-245000",
+   "residual": "-125",
+   "findings": []
+  },
+  "controlled_residual_k": "-0.125",
+  "simple_residual_k": "0"
+ }
+}

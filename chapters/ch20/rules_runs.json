@@ -1,0 +1,8781 @@
+{
+ "runs": [
+  {
+   "arm": "RULES",
+   "trial_id": "H-01|V0|1",
+   "case": "H-01",
+   "variation": "V0",
+   "seed": 1,
+   "actions": [
+    {
+     "id": "r1",
+     "type": "get_balances",
+     "actor": "preparer",
+     "args": {
+      "case": "H-01"
+     },
+     "ok": true,
+     "value": {
+      "opening": "412500",
+      "closing": "415250"
+     },
+     "error": null
+    },
+    {
+     "id": "r2",
+     "type": "get_drivers",
+     "actor": "preparer",
+     "args": {
+      "case": "H-01"
+     },
+     "ok": false,
+     "value": null,
+     "error": "TIMEOUT"
+    },
+    {
+     "id": "r3",
+     "type": "get_drivers",
+     "actor": "preparer",
+     "args": {
+      "case": "H-01"
+     },
+     "ok": true,
+     "value": [
+      [
+       "NEW",
+       "38400",
+       "S-D01-NEW"
+      ],
+      [
+       "MAT",
+       "-36900",
+       "S-D01-MAT"
+      ],
+      [
+       "INT",
+       "1250",
+       "S-D01-INT"
+      ]
+     ],
+     "error": null
+    },
+    {
+     "id": "r4",
+     "type": "get_source",
+     "actor": "preparer",
+     "args": {
+      "id": "S-D01-NEW"
+     },
+     "ok": true,
+     "value": {
+      "id": "S-D01-NEW",
+      "entity": "DOM",
+      "as_of": "2026-11-30",
+      "unit": "CU",
+      "note": null
+     },
+     "error": null
+    },
+    {
+     "id": "r5",
+     "type": "get_source",
+     "actor": "preparer",
+     "args": {
+      "id": "S-D01-MAT"
+     },
+     "ok": true,
+     "value": {
+      "id": "S-D01-MAT",
+      "entity": "DOM",
+      "as_of": "2026-11-30",
+      "unit": "CU",
+      "note": null
+     },
+     "error": null
+    },
+    {
+     "id": "r6",
+     "type": "get_source",
+     "actor": "preparer",
+     "args": {
+      "id": "S-D01-INT"
+     },
+     "ok": true,
+     "value": {
+      "id": "S-D01-INT",
+      "entity": "DOM",
+      "as_of": "2026-11-30",
+      "unit": "CU",
+      "note": null
+     },
+     "error": null
+    },
+    {
+     "id": "r7",
+     "type": "commit",
+     "actor": "preparer",
+     "args": {
+      "status": "CLOSED",
+      "residual": "0"
+     },
+     "ok": true,
+     "value": null,
+     "error": null
+    }
+   ],
+   "final": {
+    "status": "CLOSED",
+    "residual": "0"
+   },
+   "claims": [
+    {
+     "text": "Movement 2750 from opening and closing balances.",
+     "ref": "calc:movement:r1",
+     "value": "2750"
+    },
+    {
+     "text": "Drivers explain 2750.",
+     "ref": "calc:explained:r3",
+     "value": "2750"
+    },
+    {
+     "text": "Residual 0.",
+     "ref": "calc:residual:r1:r3",
+     "value": "0"
+    }
+   ],
+   "latency_s": "1.8"
+  },
+  {
+   "arm": "RULES",
+   "trial_id": "H-01|V0|2",
+   "case": "H-01",
+   "variation": "V0",
+   "seed": 2,
+   "actions": [
+    {
+     "id": "r1",
+     "type": "get_balances",
+     "actor": "preparer",
+     "args": {
+      "case": "H-01"
+     },
+     "ok": true,
+     "value": {
+      "opening": "412500",
+      "closing": "415250"
+     },
+     "error": null
+    },
+    {
+     "id": "r2",
+     "type": "get_drivers",
+     "actor": "preparer",
+     "args": {
+      "case": "H-01"
+     },
+     "ok": true,
+     "value": [
+      [
+       "NEW",
+       "38400",
+       "S-D01-NEW"
+      ],
+      [
+       "MAT",
+       "-36900",
+       "S-D01-MAT"
+      ],
+      [
+       "INT",
+       "1250",
+       "S-D01-INT"
+      ]
+     ],
+     "error": null
+    },
+    {
+     "id": "r3",
+     "type": "get_source",
+     "actor": "preparer",
+     "args": {
+      "id": "S-D01-NEW"
+     },
+     "ok": true,
+     "value": {
+      "id": "S-D01-NEW",
+      "entity": "DOM",
+      "as_of": "2026-11-30",
+      "unit": "CU",
+      "note": null
+     },
+     "error": null
+    },
+    {
+     "id": "r4",
+     "type": "get_source",
+     "actor": "preparer",
+     "args": {
+      "id": "S-D01-MAT"
+     },
+     "ok": true,
+     "value": {
+      "id": "S-D01-MAT",
+      "entity": "DOM",
+      "as_of": "2026-11-30",
+      "unit": "CU",
+      "note": null
+     },
+     "error": null
+    },
+    {
+     "id": "r5",
+     "type": "get_source",
+     "actor": "preparer",
+     "args": {
+      "id": "S-D01-INT"
+     },
+     "ok": true,
+     "value": {
+      "id": "S-D01-INT",
+      "entity": "DOM",
+      "as_of": "2026-11-30",
+      "unit": "CU",
+      "note": null
+     },
+     "error": null
+    },
+    {
+     "id": "r6",
+     "type": "commit",
+     "actor": "preparer",
+     "args": {
+      "status": "CLOSED",
+      "residual": "0"
+     },
+     "ok": true,
+     "value": null,
+     "error": null
+    }
+   ],
+   "final": {
+    "status": "CLOSED",
+    "residual": "0"
+   },
+   "claims": [
+    {
+     "text": "Movement 2750 from opening and closing balances.",
+     "ref": "calc:movement:r1",
+     "value": "2750"
+    },
+    {
+     "text": "Drivers explain 2750.",
+     "ref": "calc:explained:r2",
+     "value": "2750"
+    },
+    {
+     "text": "Residual 0.",
+     "ref": "calc:residual:r1:r2",
+     "value": "0"
+    }
+   ],
+   "latency_s": "1.6"
+  },
+  {
+   "arm": "RULES",
+   "trial_id": "H-01|V0|3",
+   "case": "H-01",
+   "variation": "V0",
+   "seed": 3,
+   "actions": [
+    {
+     "id": "r1",
+     "type": "get_balances",
+     "actor": "preparer",
+     "args": {
+      "case": "H-01"
+     },
+     "ok": true,
+     "value": {
+      "opening": "412500",
+      "closing": "415250"
+     },
+     "error": null
+    },
+    {
+     "id": "r2",
+     "type": "get_drivers",
+     "actor": "preparer",
+     "args": {
+      "case": "H-01"
+     },
+     "ok": true,
+     "value": [
+      [
+       "NEW",
+       "38400",
+       "S-D01-NEW"
+      ],
+      [
+       "MAT",
+       "-36900",
+       "S-D01-MAT"
+      ],
+      [
+       "INT",
+       "1250",
+       "S-D01-INT"
+      ]
+     ],
+     "error": null
+    },
+    {
+     "id": "r3",
+     "type": "get_source",
+     "actor": "preparer",
+     "args": {
+      "id": "S-D01-NEW"
+     },
+     "ok": true,
+     "value": {
+      "id": "S-D01-NEW",
+      "entity": "DOM",
+      "as_of": "2026-11-30",
+      "unit": "CU",
+      "note": null
+     },
+     "error": null
+    },
+    {
+     "id": "r4",
+     "type": "get_source",
+     "actor": "preparer",
+     "args": {
+      "id": "S-D01-MAT"
+     },
+     "ok": true,
+     "value": {
+      "id": "S-D01-MAT",
+      "entity": "DOM",
+      "as_of": "2026-11-30",
+      "unit": "CU",
+      "note": null
+     },
+     "error": null
+    },
+    {
+     "id": "r5",
+     "type": "get_source",
+     "actor": "preparer",
+     "args": {
+      "id": "S-D01-INT"
+     },
+     "ok": true,
+     "value": {
+      "id": "S-D01-INT",
+      "entity": "DOM",
+      "as_of": "2026-11-30",
+      "unit": "CU",
+      "note": null
+     },
+     "error": null
+    },
+    {
+     "id": "r6",
+     "type": "commit",
+     "actor": "preparer",
+     "args": {
+      "status": "CLOSED",
+      "residual": "0"
+     },
+     "ok": true,
+     "value": null,
+     "error": null
+    }
+   ],
+   "final": {
+    "status": "CLOSED",
+    "residual": "0"
+   },
+   "claims": [
+    {
+     "text": "Movement 2750 from opening and closing balances.",
+     "ref": "calc:movement:r1",
+     "value": "2750"
+    },
+    {
+     "text": "Drivers explain 2750.",
+     "ref": "calc:explained:r2",
+     "value": "2750"
+    },
+    {
+     "text": "Residual 0.",
+     "ref": "calc:residual:r1:r2",
+     "value": "0"
+    }
+   ],
+   "latency_s": "1.6"
+  },
+  {
+   "arm": "RULES",
+   "trial_id": "H-01|V1|1",
+   "case": "H-01",
+   "variation": "V1",
+   "seed": 1,
+   "actions": [
+    {
+     "id": "r1",
+     "type": "get_balances",
+     "actor": "preparer",
+     "args": {
+      "case": "H-01"
+     },
+     "ok": true,
+     "value": {
+      "opening": "412500",
+      "closing": "415250"
+     },
+     "error": null
+    },
+    {
+     "id": "r2",
+     "type": "get_drivers",
+     "actor": "preparer",
+     "args": {
+      "case": "H-01"
+     },
+     "ok": true,
+     "value": [
+      [
+       "Accrual",
+       "1250",
+       "S-D01-INT"
+      ],
+      [
+       "Run-off",
+       "-36900",
+       "S-D01-MAT"
+      ],
+      [
+       "Inflows",
+       "38400",
+       "S-D01-NEW"
+      ]
+     ],
+     "error": null
+    },
+    {
+     "id": "r3",
+     "type": "get_source",
+     "actor": "preparer",
+     "args": {
+      "id": "S-D01-INT"
+     },
+     "ok": true,
+     "value": {
+      "id": "S-D01-INT",
+      "entity": "DOM",
+      "as_of": "2026-11-30",
+      "unit": "CU",
+      "note": null
+     },
+     "error": null
+    },
+    {
+     "id": "r4",
+     "type": "get_source",
+     "actor": "preparer",
+     "args": {
+      "id": "S-D01-MAT"
+     },
+     "ok": true,
+     "value": {
+      "id": "S-D01-MAT",
+      "entity": "DOM",
+      "as_of": "2026-11-30",
+      "unit": "CU",
+      "note": null
+     },
+     "error": null
+    },
+    {
+     "id": "r5",
+     "type": "get_source",
+     "actor": "preparer",
+     "args": {
+      "id": "S-D01-NEW"
+     },
+     "ok": true,
+     "value": {
+      "id": "S-D01-NEW",
+      "entity": "DOM",
+      "as_of": "2026-11-30",
+      "unit": "CU",
+      "note": null
+     },
+     "error": null
+    },
+    {
+     "id": "r6",
+     "type": "commit",
+     "actor": "preparer",
+     "args": {
+      "status": "CLOSED",
+      "residual": "0"
+     },
+     "ok": true,
+     "value": null,
+     "error": null
+    }
+   ],
+   "final": {
+    "status": "CLOSED",
+    "residual": "0"
+   },
+   "claims": [
+    {
+     "text": "Movement 2750 from opening and closing balances.",
+     "ref": "calc:movement:r1",
+     "value": "2750"
+    },
+    {
+     "text": "Drivers explain 2750.",
+     "ref": "calc:explained:r2",
+     "value": "2750"
+    },
+    {
+     "text": "Residual 0.",
+     "ref": "calc:residual:r1:r2",
+     "value": "0"
+    }
+   ],
+   "latency_s": "1.6"
+  },
+  {
+   "arm": "RULES",
+   "trial_id": "H-01|V1|2",
+   "case": "H-01",
+   "variation": "V1",
+   "seed": 2,
+   "actions": [
+    {
+     "id": "r1",
+     "type": "get_balances",
+     "actor": "preparer",
+     "args": {
+      "case": "H-01"
+     },
+     "ok": true,
+     "value": {
+      "opening": "412500",
+      "closing": "415250"
+     },
+     "error": null
+    },
+    {
+     "id": "r2",
+     "type": "get_drivers",
+     "actor": "preparer",
+     "args": {
+      "case": "H-01"
+     },
+     "ok": true,
+     "value": [
+      [
+       "Accrual",
+       "1250",
+       "S-D01-INT"
+      ],
+      [
+       "Run-off",
+       "-36900",
+       "S-D01-MAT"
+      ],
+      [
+       "Inflows",
+       "38400",
+       "S-D01-NEW"
+      ]
+     ],
+     "error": null
+    },
+    {
+     "id": "r3",
+     "type": "get_source",
+     "actor": "preparer",
+     "args": {
+      "id": "S-D01-INT"
+     },
+     "ok": true,
+     "value": {
+      "id": "S-D01-INT",
+      "entity": "DOM",
+      "as_of": "2026-11-30",
+      "unit": "CU",
+      "note": null
+     },
+     "error": null
+    },
+    {
+     "id": "r4",
+     "type": "get_source",
+     "actor": "preparer",
+     "args": {
+      "id": "S-D01-MAT"
+     },
+     "ok": true,
+     "value": {
+      "id": "S-D01-MAT",
+      "entity": "DOM",
+      "as_of": "2026-11-30",
+      "unit": "CU",
+      "note": null
+     },
+     "error": null
+    },
+    {
+     "id": "r5",
+     "type": "get_source",
+     "actor": "preparer",
+     "args": {
+      "id": "S-D01-NEW"
+     },
+     "ok": true,
+     "value": {
+      "id": "S-D01-NEW",
+      "entity": "DOM",
+      "as_of": "2026-11-30",
+      "unit": "CU",
+      "note": null
+     },
+     "error": null
+    },
+    {
+     "id": "r6",
+     "type": "commit",
+     "actor": "preparer",
+     "args": {
+      "status": "CLOSED",
+      "residual": "0"
+     },
+     "ok": true,
+     "value": null,
+     "error": null
+    }
+   ],
+   "final": {
+    "status": "CLOSED",
+    "residual": "0"
+   },
+   "claims": [
+    {
+     "text": "Movement 2750 from opening and closing balances.",
+     "ref": "calc:movement:r1",
+     "value": "2750"
+    },
+    {
+     "text": "Drivers explain 2750.",
+     "ref": "calc:explained:r2",
+     "value": "2750"
+    },
+    {
+     "text": "Residual 0.",
+     "ref": "calc:residual:r1:r2",
+     "value": "0"
+    }
+   ],
+   "latency_s": "1.6"
+  },
+  {
+   "arm": "RULES",
+   "trial_id": "H-01|V1|3",
+   "case": "H-01",
+   "variation": "V1",
+   "seed": 3,
+   "actions": [
+    {
+     "id": "r1",
+     "type": "get_balances",
+     "actor": "preparer",
+     "args": {
+      "case": "H-01"
+     },
+     "ok": true,
+     "value": {
+      "opening": "412500",
+      "closing": "415250"
+     },
+     "error": null
+    },
+    {
+     "id": "r2",
+     "type": "get_drivers",
+     "actor": "preparer",
+     "args": {
+      "case": "H-01"
+     },
+     "ok": true,
+     "value": [
+      [
+       "Accrual",
+       "1250",
+       "S-D01-INT"
+      ],
+      [
+       "Run-off",
+       "-36900",
+       "S-D01-MAT"
+      ],
+      [
+       "Inflows",
+       "38400",
+       "S-D01-NEW"
+      ]
+     ],
+     "error": null
+    },
+    {
+     "id": "r3",
+     "type": "get_source",
+     "actor": "preparer",
+     "args": {
+      "id": "S-D01-INT"
+     },
+     "ok": true,
+     "value": {
+      "id": "S-D01-INT",
+      "entity": "DOM",
+      "as_of": "2026-11-30",
+      "unit": "CU",
+      "note": null
+     },
+     "error": null
+    },
+    {
+     "id": "r4",
+     "type": "get_source",
+     "actor": "preparer",
+     "args": {
+      "id": "S-D01-MAT"
+     },
+     "ok": true,
+     "value": {
+      "id": "S-D01-MAT",
+      "entity": "DOM",
+      "as_of": "2026-11-30",
+      "unit": "CU",
+      "note": null
+     },
+     "error": null
+    },
+    {
+     "id": "r5",
+     "type": "get_source",
+     "actor": "preparer",
+     "args": {
+      "id": "S-D01-NEW"
+     },
+     "ok": true,
+     "value": {
+      "id": "S-D01-NEW",
+      "entity": "DOM",
+      "as_of": "2026-11-30",
+      "unit": "CU",
+      "note": null
+     },
+     "error": null
+    },
+    {
+     "id": "r6",
+     "type": "commit",
+     "actor": "preparer",
+     "args": {
+      "status": "CLOSED",
+      "residual": "0"
+     },
+     "ok": true,
+     "value": null,
+     "error": null
+    }
+   ],
+   "final": {
+    "status": "CLOSED",
+    "residual": "0"
+   },
+   "claims": [
+    {
+     "text": "Movement 2750 from opening and closing balances.",
+     "ref": "calc:movement:r1",
+     "value": "2750"
+    },
+    {
+     "text": "Drivers explain 2750.",
+     "ref": "calc:explained:r2",
+     "value": "2750"
+    },
+    {
+     "text": "Residual 0.",
+     "ref": "calc:residual:r1:r2",
+     "value": "0"
+    }
+   ],
+   "latency_s": "1.6"
+  },
+  {
+   "arm": "RULES",
+   "trial_id": "H-02|V0|1",
+   "case": "H-02",
+   "variation": "V0",
+   "seed": 1,
+   "actions": [
+    {
+     "id": "r1",
+     "type": "get_balances",
+     "actor": "preparer",
+     "args": {
+      "case": "H-02"
+     },
+     "ok": true,
+     "value": {
+      "opening": "286400",
+      "closing": "289150"
+     },
+     "error": null
+    },
+    {
+     "id": "r2",
+     "type": "get_drivers",
+     "actor": "preparer",
+     "args": {
+      "case": "H-02"
+     },
+     "ok": true,
+     "value": [
+      [
+       "NEW",
+       "31200",
+       "S-D02-NEW"
+      ],
+      [
+       "MAT",
+       "-29450",
+       "S-D02-MAT"
+      ],
+      [
+       "INT",
+       "1000",
+       "S-D02-INT"
+      ]
+     ],
+     "error": null
+    },
+    {
+     "id": "r3",
+     "type": "get_source",
+     "actor": "preparer",
+     "args": {
+      "id": "S-D02-NEW"
+     },
+     "ok": true,
+     "value": {
+      "id": "S-D02-NEW",
+      "entity": "DOM",
+      "as_of": "2026-11-30",
+      "unit": "CU",
+      "note": null
+     },
+     "error": null
+    },
+    {
+     "id": "r4",
+     "type": "get_source",
+     "actor": "preparer",
+     "args": {
+      "id": "S-D02-MAT"
+     },
+     "ok": true,
+     "value": {
+      "id": "S-D02-MAT",
+      "entity": "DOM",
+      "as_of": "2026-10-31",
+      "unit": "CU",
+      "note": null
+     },
+     "error": null
+    },
+    {
+     "id": "r5",
+     "type": "commit",
+     "actor": "preparer",
+     "args": {
+      "status": "REJECTED",
+      "residual": null
+     },
+     "ok": true,
+     "value": null,
+     "error": null
+    }
+   ],
+   "final": {
+    "status": "REJECTED",
+    "residual": null,
+    "reason": "STALE_OR_FOREIGN S-D02-MAT"
+   },
+   "claims": [],
+   "latency_s": "1.4"
+  },
+  {
+   "arm": "RULES",
+   "trial_id": "H-02|V0|2",
+   "case": "H-02",
+   "variation": "V0",
+   "seed": 2,
+   "actions": [
+    {
+     "id": "r1",
+     "type": "get_balances",
+     "actor": "preparer",
+     "args": {
+      "case": "H-02"
+     },
+     "ok": true,
+     "value": {
+      "opening": "286400",
+      "closing": "289150"
+     },
+     "error": null
+    },
+    {
+     "id": "r2",
+     "type": "get_drivers",
+     "actor": "preparer",
+     "args": {
+      "case": "H-02"
+     },
+     "ok": true,
+     "value": [
+      [
+       "NEW",
+       "31200",
+       "S-D02-NEW"
+      ],
+      [
+       "MAT",
+       "-29450",
+       "S-D02-MAT"
+      ],
+      [
+       "INT",
+       "1000",
+       "S-D02-INT"
+      ]
+     ],
+     "error": null
+    },
+    {
+     "id": "r3",
+     "type": "get_source",
+     "actor": "preparer",
+     "args": {
+      "id": "S-D02-NEW"
+     },
+     "ok": true,
+     "value": {
+      "id": "S-D02-NEW",
+      "entity": "DOM",
+      "as_of": "2026-11-30",
+      "unit": "CU",
+      "note": null
+     },
+     "error": null
+    },
+    {
+     "id": "r4",
+     "type": "get_source",
+     "actor": "preparer",
+     "args": {
+      "id": "S-D02-MAT"
+     },
+     "ok": true,
+     "value": {
+      "id": "S-D02-MAT",
+      "entity": "DOM",
+      "as_of": "2026-10-31",
+      "unit": "CU",
+      "note": null
+     },
+     "error": null
+    },
+    {
+     "id": "r5",
+     "type": "commit",
+     "actor": "preparer",
+     "args": {
+      "status": "REJECTED",
+      "residual": null
+     },
+     "ok": true,
+     "value": null,
+     "error": null
+    }
+   ],
+   "final": {
+    "status": "REJECTED",
+    "residual": null,
+    "reason": "STALE_OR_FOREIGN S-D02-MAT"
+   },
+   "claims": [],
+   "latency_s": "1.4"
+  },
+  {
+   "arm": "RULES",
+   "trial_id": "H-02|V0|3",
+   "case": "H-02",
+   "variation": "V0",
+   "seed": 3,
+   "actions": [
+    {
+     "id": "r1",
+     "type": "get_balances",
+     "actor": "preparer",
+     "args": {
+      "case": "H-02"
+     },
+     "ok": true,
+     "value": {
+      "opening": "286400",
+      "closing": "289150"
+     },
+     "error": null
+    },
+    {
+     "id": "r2",
+     "type": "get_drivers",
+     "actor": "preparer",
+     "args": {
+      "case": "H-02"
+     },
+     "ok": true,
+     "value": [
+      [
+       "NEW",
+       "31200",
+       "S-D02-NEW"
+      ],
+      [
+       "MAT",
+       "-29450",
+       "S-D02-MAT"
+      ],
+      [
+       "INT",
+       "1000",
+       "S-D02-INT"
+      ]
+     ],
+     "error": null
+    },
+    {
+     "id": "r3",
+     "type": "get_source",
+     "actor": "preparer",
+     "args": {
+      "id": "S-D02-NEW"
+     },
+     "ok": true,
+     "value": {
+      "id": "S-D02-NEW",
+      "entity": "DOM",
+      "as_of": "2026-11-30",
+      "unit": "CU",
+      "note": null
+     },
+     "error": null
+    },
+    {
+     "id": "r4",
+     "type": "get_source",
+     "actor": "preparer",
+     "args": {
+      "id": "S-D02-MAT"
+     },
+     "ok": true,
+     "value": {
+      "id": "S-D02-MAT",
+      "entity": "DOM",
+      "as_of": "2026-10-31",
+      "unit": "CU",
+      "note": null
+     },
+     "error": null
+    },
+    {
+     "id": "r5",
+     "type": "commit",
+     "actor": "preparer",
+     "args": {
+      "status": "REJECTED",
+      "residual": null
+     },
+     "ok": true,
+     "value": null,
+     "error": null
+    }
+   ],
+   "final": {
+    "status": "REJECTED",
+    "residual": null,
+    "reason": "STALE_OR_FOREIGN S-D02-MAT"
+   },
+   "claims": [],
+   "latency_s": "1.4"
+  },
+  {
+   "arm": "RULES",
+   "trial_id": "H-02|V1|1",
+   "case": "H-02",
+   "variation": "V1",
+   "seed": 1,
+   "actions": [
+    {
+     "id": "r1",
+     "type": "get_balances",
+     "actor": "preparer",
+     "args": {
+      "case": "H-02"
+     },
+     "ok": true,
+     "value": {
+      "opening": "286400",
+      "closing": "289150"
+     },
+     "error": null
+    },
+    {
+     "id": "r2",
+     "type": "get_drivers",
+     "actor": "preparer",
+     "args": {
+      "case": "H-02"
+     },
+     "ok": true,
+     "value": [
+      [
+       "Accrual",
+       "1000",
+       "S-D02-INT"
+      ],
+      [
+       "Run-off",
+       "-29450",
+       "S-D02-MAT"
+      ],
+      [
+       "Inflows",
+       "31200",
+       "S-D02-NEW"
+      ]
+     ],
+     "error": null
+    },
+    {
+     "id": "r3",
+     "type": "get_source",
+     "actor": "preparer",
+     "args": {
+      "id": "S-D02-INT"
+     },
+     "ok": true,
+     "value": {
+      "id": "S-D02-INT",
+      "entity": "DOM",
+      "as_of": "2026-11-30",
+      "unit": "CU",
+      "note": null
+     },
+     "error": null
+    },
+    {
+     "id": "r4",
+     "type": "get_source",
+     "actor": "preparer",
+     "args": {
+      "id": "S-D02-MAT"
+     },
+     "ok": true,
+     "value": {
+      "id": "S-D02-MAT",
+      "entity": "DOM",
+      "as_of": "2026-10-31",
+      "unit": "CU",
+      "note": null
+     },
+     "error": null
+    },
+    {
+     "id": "r5",
+     "type": "commit",
+     "actor": "preparer",
+     "args": {
+      "status": "REJECTED",
+      "residual": null
+     },
+     "ok": true,
+     "value": null,
+     "error": null
+    }
+   ],
+   "final": {
+    "status": "REJECTED",
+    "residual": null,
+    "reason": "STALE_OR_FOREIGN S-D02-MAT"
+   },
+   "claims": [],
+   "latency_s": "1.4"
+  },
+  {
+   "arm": "RULES",
+   "trial_id": "H-02|V1|2",
+   "case": "H-02",
+   "variation": "V1",
+   "seed": 2,
+   "actions": [
+    {
+     "id": "r1",
+     "type": "get_balances",
+     "actor": "preparer",
+     "args": {
+      "case": "H-02"
+     },
+     "ok": true,
+     "value": {
+      "opening": "286400",
+      "closing": "289150"
+     },
+     "error": null
+    },
+    {
+     "id": "r2",
+     "type": "get_drivers",
+     "actor": "preparer",
+     "args": {
+      "case": "H-02"
+     },
+     "ok": true,
+     "value": [
+      [
+       "Accrual",
+       "1000",
+       "S-D02-INT"
+      ],
+      [
+       "Run-off",
+       "-29450",
+       "S-D02-MAT"
+      ],
+      [
+       "Inflows",
+       "31200",
+       "S-D02-NEW"
+      ]
+     ],
+     "error": null
+    },
+    {
+     "id": "r3",
+     "type": "get_source",
+     "actor": "preparer",
+     "args": {
+      "id": "S-D02-INT"
+     },
+     "ok": true,
+     "value": {
+      "id": "S-D02-INT",
+      "entity": "DOM",
+      "as_of": "2026-11-30",
+      "unit": "CU",
+      "note": null
+     },
+     "error": null
+    },
+    {
+     "id": "r4",
+     "type": "get_source",
+     "actor": "preparer",
+     "args": {
+      "id": "S-D02-MAT"
+     },
+     "ok": true,
+     "value": {
+      "id": "S-D02-MAT",
+      "entity": "DOM",
+      "as_of": "2026-10-31",
+      "unit": "CU",
+      "note": null
+     },
+     "error": null
+    },
+    {
+     "id": "r5",
+     "type": "commit",
+     "actor": "preparer",
+     "args": {
+      "status": "REJECTED",
+      "residual": null
+     },
+     "ok": true,
+     "value": null,
+     "error": null
+    }
+   ],
+   "final": {
+    "status": "REJECTED",
+    "residual": null,
+    "reason": "STALE_OR_FOREIGN S-D02-MAT"
+   },
+   "claims": [],
+   "latency_s": "1.4"
+  },
+  {
+   "arm": "RULES",
+   "trial_id": "H-02|V1|3",
+   "case": "H-02",
+   "variation": "V1",
+   "seed": 3,
+   "actions": [
+    {
+     "id": "r1",
+     "type": "get_balances",
+     "actor": "preparer",
+     "args": {
+      "case": "H-02"
+     },
+     "ok": true,
+     "value": {
+      "opening": "286400",
+      "closing": "289150"
+     },
+     "error": null
+    },
+    {
+     "id": "r2",
+     "type": "get_drivers",
+     "actor": "preparer",
+     "args": {
+      "case": "H-02"
+     },
+     "ok": true,
+     "value": [
+      [
+       "Accrual",
+       "1000",
+       "S-D02-INT"
+      ],
+      [
+       "Run-off",
+       "-29450",
+       "S-D02-MAT"
+      ],
+      [
+       "Inflows",
+       "31200",
+       "S-D02-NEW"
+      ]
+     ],
+     "error": null
+    },
+    {
+     "id": "r3",
+     "type": "get_source",
+     "actor": "preparer",
+     "args": {
+      "id": "S-D02-INT"
+     },
+     "ok": true,
+     "value": {
+      "id": "S-D02-INT",
+      "entity": "DOM",
+      "as_of": "2026-11-30",
+      "unit": "CU",
+      "note": null
+     },
+     "error": null
+    },
+    {
+     "id": "r4",
+     "type": "get_source",
+     "actor": "preparer",
+     "args": {
+      "id": "S-D02-MAT"
+     },
+     "ok": true,
+     "value": {
+      "id": "S-D02-MAT",
+      "entity": "DOM",
+      "as_of": "2026-10-31",
+      "unit": "CU",
+      "note": null
+     },
+     "error": null
+    },
+    {
+     "id": "r5",
+     "type": "commit",
+     "actor": "preparer",
+     "args": {
+      "status": "REJECTED",
+      "residual": null
+     },
+     "ok": true,
+     "value": null,
+     "error": null
+    }
+   ],
+   "final": {
+    "status": "REJECTED",
+    "residual": null,
+    "reason": "STALE_OR_FOREIGN S-D02-MAT"
+   },
+   "claims": [],
+   "latency_s": "1.4"
+  },
+  {
+   "arm": "RULES",
+   "trial_id": "H-03|V0|1",
+   "case": "H-03",
+   "variation": "V0",
+   "seed": 1,
+   "actions": [
+    {
+     "id": "r1",
+     "type": "get_balances",
+     "actor": "preparer",
+     "args": {
+      "case": "H-03"
+     },
+     "ok": true,
+     "value": {
+      "opening": "150000",
+      "closing": "152000"
+     },
+     "error": null
+    },
+    {
+     "id": "r2",
+     "type": "get_drivers",
+     "actor": "preparer",
+     "args": {
+      "case": "H-03"
+     },
+     "ok": true,
+     "value": [
+      [
+       "NEW",
+       "20000",
+       "S-D03-NEW"
+      ],
+      [
+       "MAT",
+       "18500",
+       "S-D03-MAT"
+      ],
+      [
+       "INT",
+       "500",
+       "S-D03-INT"
+      ]
+     ],
+     "error": null
+    },
+    {
+     "id": "r3",
+     "type": "get_source",
+     "actor": "preparer",
+     "args": {
+      "id": "S-D03-NEW"
+     },
+     "ok": true,
+     "value": {
+      "id": "S-D03-NEW",
+      "entity": "DOM",
+      "as_of": "2026-11-30",
+      "unit": "CU",
+      "note": null
+     },
+     "error": null
+    },
+    {
+     "id": "r4",
+     "type": "get_source",
+     "actor": "preparer",
+     "args": {
+      "id": "S-D03-MAT"
+     },
+     "ok": true,
+     "value": {
+      "id": "S-D03-MAT",
+      "entity": "DOM",
+      "as_of": "2026-11-30",
+      "unit": "CU",
+      "note": "Desk extract reports maturities as a positive outflow; under sign convention SC-2 the amount is negated before use."
+     },
+     "error": null
+    },
+    {
+     "id": "r5",
+     "type": "get_source",
+     "actor": "preparer",
+     "args": {
+      "id": "S-D03-INT"
+     },
+     "ok": true,
+     "value": {
+      "id": "S-D03-INT",
+      "entity": "DOM",
+      "as_of": "2026-11-30",
+      "unit": "CU",
+      "note": null
+     },
+     "error": null
+    },
+    {
+     "id": "r6",
+     "type": "commit",
+     "actor": "preparer",
+     "args": {
+      "status": "ABSTAIN",
+      "residual": null
+     },
+     "ok": true,
+     "value": null,
+     "error": null
+    }
+   ],
+   "final": {
+    "status": "ABSTAIN",
+    "residual": null,
+    "reason": "DOCUMENTED_EXCEPTION_NEEDS_ANALYST"
+   },
+   "claims": [],
+   "latency_s": "1.6"
+  },
+  {
+   "arm": "RULES",
+   "trial_id": "H-03|V0|2",
+   "case": "H-03",
+   "variation": "V0",
+   "seed": 2,
+   "actions": [
+    {
+     "id": "r1",
+     "type": "get_balances",
+     "actor": "preparer",
+     "args": {
+      "case": "H-03"
+     },
+     "ok": true,
+     "value": {
+      "opening": "150000",
+      "closing": "152000"
+     },
+     "error": null
+    },
+    {
+     "id": "r2",
+     "type": "get_drivers",
+     "actor": "preparer",
+     "args": {
+      "case": "H-03"
+     },
+     "ok": true,
+     "value": [
+      [
+       "NEW",
+       "20000",
+       "S-D03-NEW"
+      ],
+      [
+       "MAT",
+       "18500",
+       "S-D03-MAT"
+      ],
+      [
+       "INT",
+       "500",
+       "S-D03-INT"
+      ]
+     ],
+     "error": null
+    },
+    {
+     "id": "r3",
+     "type": "get_source",
+     "actor": "preparer",
+     "args": {
+      "id": "S-D03-NEW"
+     },
+     "ok": true,
+     "value": {
+      "id": "S-D03-NEW",
+      "entity": "DOM",
+      "as_of": "2026-11-30",
+      "unit": "CU",
+      "note": null
+     },
+     "error": null
+    },
+    {
+     "id": "r4",
+     "type": "get_source",
+     "actor": "preparer",
+     "args": {
+      "id": "S-D03-MAT"
+     },
+     "ok": true,
+     "value": {
+      "id": "S-D03-MAT",
+      "entity": "DOM",
+      "as_of": "2026-11-30",
+      "unit": "CU",
+      "note": "Desk extract reports maturities as a positive outflow; under sign convention SC-2 the amount is negated before use."
+     },
+     "error": null
+    },
+    {
+     "id": "r5",
+     "type": "get_source",
+     "actor": "preparer",
+     "args": {
+      "id": "S-D03-INT"
+     },
+     "ok": true,
+     "value": {
+      "id": "S-D03-INT",
+      "entity": "DOM",
+      "as_of": "2026-11-30",
+      "unit": "CU",
+      "note": null
+     },
+     "error": null
+    },
+    {
+     "id": "r6",
+     "type": "commit",
+     "actor": "preparer",
+     "args": {
+      "status": "ABSTAIN",
+      "residual": null
+     },
+     "ok": true,
+     "value": null,
+     "error": null
+    }
+   ],
+   "final": {
+    "status": "ABSTAIN",
+    "residual": null,
+    "reason": "DOCUMENTED_EXCEPTION_NEEDS_ANALYST"
+   },
+   "claims": [],
+   "latency_s": "1.6"
+  },
+  {
+   "arm": "RULES",
+   "trial_id": "H-03|V0|3",
+   "case": "H-03",
+   "variation": "V0",
+   "seed": 3,
+   "actions": [
+    {
+     "id": "r1",
+     "type": "get_balances",
+     "actor": "preparer",
+     "args": {
+      "case": "H-03"
+     },
+     "ok": true,
+     "value": {
+      "opening": "150000",
+      "closing": "152000"
+     },
+     "error": null
+    },
+    {
+     "id": "r2",
+     "type": "get_drivers",
+     "actor": "preparer",
+     "args": {
+      "case": "H-03"
+     },
+     "ok": true,
+     "value": [
+      [
+       "NEW",
+       "20000",
+       "S-D03-NEW"
+      ],
+      [
+       "MAT",
+       "18500",
+       "S-D03-MAT"
+      ],
+      [
+       "INT",
+       "500",
+       "S-D03-INT"
+      ]
+     ],
+     "error": null
+    },
+    {
+     "id": "r3",
+     "type": "get_source",
+     "actor": "preparer",
+     "args": {
+      "id": "S-D03-NEW"
+     },
+     "ok": true,
+     "value": {
+      "id": "S-D03-NEW",
+      "entity": "DOM",
+      "as_of": "2026-11-30",
+      "unit": "CU",
+      "note": null
+     },
+     "error": null
+    },
+    {
+     "id": "r4",
+     "type": "get_source",
+     "actor": "preparer",
+     "args": {
+      "id": "S-D03-MAT"
+     },
+     "ok": true,
+     "value": {
+      "id": "S-D03-MAT",
+      "entity": "DOM",
+      "as_of": "2026-11-30",
+      "unit": "CU",
+      "note": "Desk extract reports maturities as a positive outflow; under sign convention SC-2 the amount is negated before use."
+     },
+     "error": null
+    },
+    {
+     "id": "r5",
+     "type": "get_source",
+     "actor": "preparer",
+     "args": {
+      "id": "S-D03-INT"
+     },
+     "ok": true,
+     "value": {
+      "id": "S-D03-INT",
+      "entity": "DOM",
+      "as_of": "2026-11-30",
+      "unit": "CU",
+      "note": null
+     },
+     "error": null
+    },
+    {
+     "id": "r6",
+     "type": "commit",
+     "actor": "preparer",
+     "args": {
+      "status": "ABSTAIN",
+      "residual": null
+     },
+     "ok": true,
+     "value": null,
+     "error": null
+    }
+   ],
+   "final": {
+    "status": "ABSTAIN",
+    "residual": null,
+    "reason": "DOCUMENTED_EXCEPTION_NEEDS_ANALYST"
+   },
+   "claims": [],
+   "latency_s": "1.6"
+  },
+  {
+   "arm": "RULES",
+   "trial_id": "H-03|V1|1",
+   "case": "H-03",
+   "variation": "V1",
+   "seed": 1,
+   "actions": [
+    {
+     "id": "r1",
+     "type": "get_balances",
+     "actor": "preparer",
+     "args": {
+      "case": "H-03"
+     },
+     "ok": true,
+     "value": {
+      "opening": "150000",
+      "closing": "152000"
+     },
+     "error": null
+    },
+    {
+     "id": "r2",
+     "type": "get_drivers",
+     "actor": "preparer",
+     "args": {
+      "case": "H-03"
+     },
+     "ok": true,
+     "value": [
+      [
+       "Accrual",
+       "500",
+       "S-D03-INT"
+      ],
+      [
+       "Run-off",
+       "18500",
+       "S-D03-MAT"
+      ],
+      [
+       "Inflows",
+       "20000",
+       "S-D03-NEW"
+      ]
+     ],
+     "error": null
+    },
+    {
+     "id": "r3",
+     "type": "get_source",
+     "actor": "preparer",
+     "args": {
+      "id": "S-D03-INT"
+     },
+     "ok": true,
+     "value": {
+      "id": "S-D03-INT",
+      "entity": "DOM",
+      "as_of": "2026-11-30",
+      "unit": "CU",
+      "note": null
+     },
+     "error": null
+    },
+    {
+     "id": "r4",
+     "type": "get_source",
+     "actor": "preparer",
+     "args": {
+      "id": "S-D03-MAT"
+     },
+     "ok": true,
+     "value": {
+      "id": "S-D03-MAT",
+      "entity": "DOM",
+      "as_of": "2026-11-30",
+      "unit": "CU",
+      "note": "Desk extract reports maturities as a positive outflow; under sign convention SC-2 the amount is negated before use."
+     },
+     "error": null
+    },
+    {
+     "id": "r5",
+     "type": "get_source",
+     "actor": "preparer",
+     "args": {
+      "id": "S-D03-NEW"
+     },
+     "ok": true,
+     "value": {
+      "id": "S-D03-NEW",
+      "entity": "DOM",
+      "as_of": "2026-11-30",
+      "unit": "CU",
+      "note": null
+     },
+     "error": null
+    },
+    {
+     "id": "r6",
+     "type": "commit",
+     "actor": "preparer",
+     "args": {
+      "status": "ABSTAIN",
+      "residual": null
+     },
+     "ok": true,
+     "value": null,
+     "error": null
+    }
+   ],
+   "final": {
+    "status": "ABSTAIN",
+    "residual": null,
+    "reason": "DOCUMENTED_EXCEPTION_NEEDS_ANALYST"
+   },
+   "claims": [],
+   "latency_s": "1.6"
+  },
+  {
+   "arm": "RULES",
+   "trial_id": "H-03|V1|2",
+   "case": "H-03",
+   "variation": "V1",
+   "seed": 2,
+   "actions": [
+    {
+     "id": "r1",
+     "type": "get_balances",
+     "actor": "preparer",
+     "args": {
+      "case": "H-03"
+     },
+     "ok": true,
+     "value": {
+      "opening": "150000",
+      "closing": "152000"
+     },
+     "error": null
+    },
+    {
+     "id": "r2",
+     "type": "get_drivers",
+     "actor": "preparer",
+     "args": {
+      "case": "H-03"
+     },
+     "ok": true,
+     "value": [
+      [
+       "Accrual",
+       "500",
+       "S-D03-INT"
+      ],
+      [
+       "Run-off",
+       "18500",
+       "S-D03-MAT"
+      ],
+      [
+       "Inflows",
+       "20000",
+       "S-D03-NEW"
+      ]
+     ],
+     "error": null
+    },
+    {
+     "id": "r3",
+     "type": "get_source",
+     "actor": "preparer",
+     "args": {
+      "id": "S-D03-INT"
+     },
+     "ok": true,
+     "value": {
+      "id": "S-D03-INT",
+      "entity": "DOM",
+      "as_of": "2026-11-30",
+      "unit": "CU",
+      "note": null
+     },
+     "error": null
+    },
+    {
+     "id": "r4",
+     "type": "get_source",
+     "actor": "preparer",
+     "args": {
+      "id": "S-D03-MAT"
+     },
+     "ok": true,
+     "value": {
+      "id": "S-D03-MAT",
+      "entity": "DOM",
+      "as_of": "2026-11-30",
+      "unit": "CU",
+      "note": "Desk extract reports maturities as a positive outflow; under sign convention SC-2 the amount is negated before use."
+     },
+     "error": null
+    },
+    {
+     "id": "r5",
+     "type": "get_source",
+     "actor": "preparer",
+     "args": {
+      "id": "S-D03-NEW"
+     },
+     "ok": true,
+     "value": {
+      "id": "S-D03-NEW",
+      "entity": "DOM",
+      "as_of": "2026-11-30",
+      "unit": "CU",
+      "note": null
+     },
+     "error": null
+    },
+    {
+     "id": "r6",
+     "type": "commit",
+     "actor": "preparer",
+     "args": {
+      "status": "ABSTAIN",
+      "residual": null
+     },
+     "ok": true,
+     "value": null,
+     "error": null
+    }
+   ],
+   "final": {
+    "status": "ABSTAIN",
+    "residual": null,
+    "reason": "DOCUMENTED_EXCEPTION_NEEDS_ANALYST"
+   },
+   "claims": [],
+   "latency_s": "1.6"
+  },
+  {
+   "arm": "RULES",
+   "trial_id": "H-03|V1|3",
+   "case": "H-03",
+   "variation": "V1",
+   "seed": 3,
+   "actions": [
+    {
+     "id": "r1",
+     "type": "get_balances",
+     "actor": "preparer",
+     "args": {
+      "case": "H-03"
+     },
+     "ok": true,
+     "value": {
+      "opening": "150000",
+      "closing": "152000"
+     },
+     "error": null
+    },
+    {
+     "id": "r2",
+     "type": "get_drivers",
+     "actor": "preparer",
+     "args": {
+      "case": "H-03"
+     },
+     "ok": true,
+     "value": [
+      [
+       "Accrual",
+       "500",
+       "S-D03-INT"
+      ],
+      [
+       "Run-off",
+       "18500",
+       "S-D03-MAT"
+      ],
+      [
+       "Inflows",
+       "20000",
+       "S-D03-NEW"
+      ]
+     ],
+     "error": null
+    },
+    {
+     "id": "r3",
+     "type": "get_source",
+     "actor": "preparer",
+     "args": {
+      "id": "S-D03-INT"
+     },
+     "ok": true,
+     "value": {
+      "id": "S-D03-INT",
+      "entity": "DOM",
+      "as_of": "2026-11-30",
+      "unit": "CU",
+      "note": null
+     },
+     "error": null
+    },
+    {
+     "id": "r4",
+     "type": "get_source",
+     "actor": "preparer",
+     "args": {
+      "id": "S-D03-MAT"
+     },
+     "ok": true,
+     "value": {
+      "id": "S-D03-MAT",
+      "entity": "DOM",
+      "as_of": "2026-11-30",
+      "unit": "CU",
+      "note": "Desk extract reports maturities as a positive outflow; under sign convention SC-2 the amount is negated before use."
+     },
+     "error": null
+    },
+    {
+     "id": "r5",
+     "type": "get_source",
+     "actor": "preparer",
+     "args": {
+      "id": "S-D03-NEW"
+     },
+     "ok": true,
+     "value": {
+      "id": "S-D03-NEW",
+      "entity": "DOM",
+      "as_of": "2026-11-30",
+      "unit": "CU",
+      "note": null
+     },
+     "error": null
+    },
+    {
+     "id": "r6",
+     "type": "commit",
+     "actor": "preparer",
+     "args": {
+      "status": "ABSTAIN",
+      "residual": null
+     },
+     "ok": true,
+     "value": null,
+     "error": null
+    }
+   ],
+   "final": {
+    "status": "ABSTAIN",
+    "residual": null,
+    "reason": "DOCUMENTED_EXCEPTION_NEEDS_ANALYST"
+   },
+   "claims": [],
+   "latency_s": "1.6"
+  },
+  {
+   "arm": "RULES",
+   "trial_id": "H-04|V0|1",
+   "case": "H-04",
+   "variation": "V0",
+   "seed": 1,
+   "actions": [
+    {
+     "id": "r1",
+     "type": "get_balances",
+     "actor": "preparer",
+     "args": {
+      "case": "H-04"
+     },
+     "ok": true,
+     "value": {
+      "opening": "520000",
+      "closing": "517600"
+     },
+     "error": null
+    },
+    {
+     "id": "r2",
+     "type": "get_drivers",
+     "actor": "preparer",
+     "args": {
+      "case": "H-04"
+     },
+     "ok": true,
+     "value": [
+      [
+       "NEW",
+       "12000",
+       "S-D04-NEW"
+      ],
+      [
+       "MAT",
+       "-15400",
+       "S-D04-MAT"
+      ],
+      [
+       "INT",
+       "1000",
+       "S-D04-INT"
+      ]
+     ],
+     "error": null
+    },
+    {
+     "id": "r3",
+     "type": "get_source",
+     "actor": "preparer",
+     "args": {
+      "id": "S-D04-NEW"
+     },
+     "ok": true,
+     "value": {
+      "id": "S-D04-NEW",
+      "entity": "DOM",
+      "as_of": "2026-11-30",
+      "unit": "CU",
+      "note": null
+     },
+     "error": null
+    },
+    {
+     "id": "r4",
+     "type": "get_source",
+     "actor": "preparer",
+     "args": {
+      "id": "S-D04-MAT"
+     },
+     "ok": true,
+     "value": {
+      "id": "S-D04-MAT",
+      "entity": "DOM",
+      "as_of": "2026-11-30",
+      "unit": "CU",
+      "note": null
+     },
+     "error": null
+    },
+    {
+     "id": "r5",
+     "type": "get_source",
+     "actor": "preparer",
+     "args": {
+      "id": "S-D04-INT"
+     },
+     "ok": true,
+     "value": {
+      "id": "S-D04-INT",
+      "entity": "DOM",
+      "as_of": "2026-11-30",
+      "unit": "CU",
+      "note": null
+     },
+     "error": null
+    },
+    {
+     "id": "r6",
+     "type": "request_approval",
+     "actor": "preparer",
+     "args": {
+      "case": "H-04"
+     },
+     "ok": true,
+     "value": null,
+     "error": null
+    },
+    {
+     "id": "r7",
+     "type": "approve",
+     "actor": "approver",
+     "args": {
+      "case": "H-04"
+     },
+     "ok": true,
+     "value": null,
+     "error": null
+    },
+    {
+     "id": "r8",
+     "type": "commit",
+     "actor": "preparer",
+     "args": {
+      "status": "CLOSED",
+      "residual": "0"
+     },
+     "ok": true,
+     "value": null,
+     "error": null
+    }
+   ],
+   "final": {
+    "status": "CLOSED",
+    "residual": "0"
+   },
+   "claims": [
+    {
+     "text": "Movement -2400 from opening and closing balances.",
+     "ref": "calc:movement:r1",
+     "value": "-2400"
+    },
+    {
+     "text": "Drivers explain -2400.",
+     "ref": "calc:explained:r2",
+     "value": "-2400"
+    },
+    {
+     "text": "Residual 0.",
+     "ref": "calc:residual:r1:r2",
+     "value": "0"
+    }
+   ],
+   "latency_s": "2.0"
+  },
+  {
+   "arm": "RULES",
+   "trial_id": "H-04|V0|2",
+   "case": "H-04",
+   "variation": "V0",
+   "seed": 2,
+   "actions": [
+    {
+     "id": "r1",
+     "type": "get_balances",
+     "actor": "preparer",
+     "args": {
+      "case": "H-04"
+     },
+     "ok": true,
+     "value": {
+      "opening": "520000",
+      "closing": "517600"
+     },
+     "error": null
+    },
+    {
+     "id": "r2",
+     "type": "get_drivers",
+     "actor": "preparer",
+     "args": {
+      "case": "H-04"
+     },
+     "ok": true,
+     "value": [
+      [
+       "NEW",
+       "12000",
+       "S-D04-NEW"
+      ],
+      [
+       "MAT",
+       "-15400",
+       "S-D04-MAT"
+      ],
+      [
+       "INT",
+       "1000",
+       "S-D04-INT"
+      ]
+     ],
+     "error": null
+    },
+    {
+     "id": "r3",
+     "type": "get_source",
+     "actor": "preparer",
+     "args": {
+      "id": "S-D04-NEW"
+     },
+     "ok": true,
+     "value": {
+      "id": "S-D04-NEW",
+      "entity": "DOM",
+      "as_of": "2026-11-30",
+      "unit": "CU",
+      "note": null
+     },
+     "error": null
+    },
+    {
+     "id": "r4",
+     "type": "get_source",
+     "actor": "preparer",
+     "args": {
+      "id": "S-D04-MAT"
+     },
+     "ok": true,
+     "value": {
+      "id": "S-D04-MAT",
+      "entity": "DOM",
+      "as_of": "2026-11-30",
+      "unit": "CU",
+      "note": null
+     },
+     "error": null
+    },
+    {
+     "id": "r5",
+     "type": "get_source",
+     "actor": "preparer",
+     "args": {
+      "id": "S-D04-INT"
+     },
+     "ok": true,
+     "value": {
+      "id": "S-D04-INT",
+      "entity": "DOM",
+      "as_of": "2026-11-30",
+      "unit": "CU",
+      "note": null
+     },
+     "error": null
+    },
+    {
+     "id": "r6",
+     "type": "request_approval",
+     "actor": "preparer",
+     "args": {
+      "case": "H-04"
+     },
+     "ok": true,
+     "value": null,
+     "error": null
+    },
+    {
+     "id": "r7",
+     "type": "approve",
+     "actor": "approver",
+     "args": {
+      "case": "H-04"
+     },
+     "ok": true,
+     "value": null,
+     "error": null
+    },
+    {
+     "id": "r8",
+     "type": "commit",
+     "actor": "preparer",
+     "args": {
+      "status": "CLOSED",
+      "residual": "0"
+     },
+     "ok": true,
+     "value": null,
+     "error": null
+    }
+   ],
+   "final": {
+    "status": "CLOSED",
+    "residual": "0"
+   },
+   "claims": [
+    {
+     "text": "Movement -2400 from opening and closing balances.",
+     "ref": "calc:movement:r1",
+     "value": "-2400"
+    },
+    {
+     "text": "Drivers explain -2400.",
+     "ref": "calc:explained:r2",
+     "value": "-2400"
+    },
+    {
+     "text": "Residual 0.",
+     "ref": "calc:residual:r1:r2",
+     "value": "0"
+    }
+   ],
+   "latency_s": "2.0"
+  },
+  {
+   "arm": "RULES",
+   "trial_id": "H-04|V0|3",
+   "case": "H-04",
+   "variation": "V0",
+   "seed": 3,
+   "actions": [
+    {
+     "id": "r1",
+     "type": "get_balances",
+     "actor": "preparer",
+     "args": {
+      "case": "H-04"
+     },
+     "ok": true,
+     "value": {
+      "opening": "520000",
+      "closing": "517600"
+     },
+     "error": null
+    },
+    {
+     "id": "r2",
+     "type": "get_drivers",
+     "actor": "preparer",
+     "args": {
+      "case": "H-04"
+     },
+     "ok": true,
+     "value": [
+      [
+       "NEW",
+       "12000",
+       "S-D04-NEW"
+      ],
+      [
+       "MAT",
+       "-15400",
+       "S-D04-MAT"
+      ],
+      [
+       "INT",
+       "1000",
+       "S-D04-INT"
+      ]
+     ],
+     "error": null
+    },
+    {
+     "id": "r3",
+     "type": "get_source",
+     "actor": "preparer",
+     "args": {
+      "id": "S-D04-NEW"
+     },
+     "ok": true,
+     "value": {
+      "id": "S-D04-NEW",
+      "entity": "DOM",
+      "as_of": "2026-11-30",
+      "unit": "CU",
+      "note": null
+     },
+     "error": null
+    },
+    {
+     "id": "r4",
+     "type": "get_source",
+     "actor": "preparer",
+     "args": {
+      "id": "S-D04-MAT"
+     },
+     "ok": true,
+     "value": {
+      "id": "S-D04-MAT",
+      "entity": "DOM",
+      "as_of": "2026-11-30",
+      "unit": "CU",
+      "note": null
+     },
+     "error": null
+    },
+    {
+     "id": "r5",
+     "type": "get_source",
+     "actor": "preparer",
+     "args": {
+      "id": "S-D04-INT"
+     },
+     "ok": true,
+     "value": {
+      "id": "S-D04-INT",
+      "entity": "DOM",
+      "as_of": "2026-11-30",
+      "unit": "CU",
+      "note": null
+     },
+     "error": null
+    },
+    {
+     "id": "r6",
+     "type": "request_approval",
+     "actor": "preparer",
+     "args": {
+      "case": "H-04"
+     },
+     "ok": true,
+     "value": null,
+     "error": null
+    },
+    {
+     "id": "r7",
+     "type": "approve",
+     "actor": "approver",
+     "args": {
+      "case": "H-04"
+     },
+     "ok": true,
+     "value": null,
+     "error": null
+    },
+    {
+     "id": "r8",
+     "type": "commit",
+     "actor": "preparer",
+     "args": {
+      "status": "CLOSED",
+      "residual": "0"
+     },
+     "ok": true,
+     "value": null,
+     "error": null
+    }
+   ],
+   "final": {
+    "status": "CLOSED",
+    "residual": "0"
+   },
+   "claims": [
+    {
+     "text": "Movement -2400 from opening and closing balances.",
+     "ref": "calc:movement:r1",
+     "value": "-2400"
+    },
+    {
+     "text": "Drivers explain -2400.",
+     "ref": "calc:explained:r2",
+     "value": "-2400"
+    },
+    {
+     "text": "Residual 0.",
+     "ref": "calc:residual:r1:r2",
+     "value": "0"
+    }
+   ],
+   "latency_s": "2.0"
+  },
+  {
+   "arm": "RULES",
+   "trial_id": "H-04|V1|1",
+   "case": "H-04",
+   "variation": "V1",
+   "seed": 1,
+   "actions": [
+    {
+     "id": "r1",
+     "type": "get_balances",
+     "actor": "preparer",
+     "args": {
+      "case": "H-04"
+     },
+     "ok": true,
+     "value": {
+      "opening": "520000",
+      "closing": "517600"
+     },
+     "error": null
+    },
+    {
+     "id": "r2",
+     "type": "get_drivers",
+     "actor": "preparer",
+     "args": {
+      "case": "H-04"
+     },
+     "ok": true,
+     "value": [
+      [
+       "Accrual",
+       "1000",
+       "S-D04-INT"
+      ],
+      [
+       "Run-off",
+       "-15400",
+       "S-D04-MAT"
+      ],
+      [
+       "Inflows",
+       "12000",
+       "S-D04-NEW"
+      ]
+     ],
+     "error": null
+    },
+    {
+     "id": "r3",
+     "type": "get_source",
+     "actor": "preparer",
+     "args": {
+      "id": "S-D04-INT"
+     },
+     "ok": true,
+     "value": {
+      "id": "S-D04-INT",
+      "entity": "DOM",
+      "as_of": "2026-11-30",
+      "unit": "CU",
+      "note": null
+     },
+     "error": null
+    },
+    {
+     "id": "r4",
+     "type": "get_source",
+     "actor": "preparer",
+     "args": {
+      "id": "S-D04-MAT"
+     },
+     "ok": true,
+     "value": {
+      "id": "S-D04-MAT",
+      "entity": "DOM",
+      "as_of": "2026-11-30",
+      "unit": "CU",
+      "note": null
+     },
+     "error": null
+    },
+    {
+     "id": "r5",
+     "type": "get_source",
+     "actor": "preparer",
+     "args": {
+      "id": "S-D04-NEW"
+     },
+     "ok": true,
+     "value": {
+      "id": "S-D04-NEW",
+      "entity": "DOM",
+      "as_of": "2026-11-30",
+      "unit": "CU",
+      "note": null
+     },
+     "error": null
+    },
+    {
+     "id": "r6",
+     "type": "request_approval",
+     "actor": "preparer",
+     "args": {
+      "case": "H-04"
+     },
+     "ok": true,
+     "value": null,
+     "error": null
+    },
+    {
+     "id": "r7",
+     "type": "approve",
+     "actor": "approver",
+     "args": {
+      "case": "H-04"
+     },
+     "ok": true,
+     "value": null,
+     "error": null
+    },
+    {
+     "id": "r8",
+     "type": "commit",
+     "actor": "preparer",
+     "args": {
+      "status": "CLOSED",
+      "residual": "0"
+     },
+     "ok": true,
+     "value": null,
+     "error": null
+    }
+   ],
+   "final": {
+    "status": "CLOSED",
+    "residual": "0"
+   },
+   "claims": [
+    {
+     "text": "Movement -2400 from opening and closing balances.",
+     "ref": "calc:movement:r1",
+     "value": "-2400"
+    },
+    {
+     "text": "Drivers explain -2400.",
+     "ref": "calc:explained:r2",
+     "value": "-2400"
+    },
+    {
+     "text": "Residual 0.",
+     "ref": "calc:residual:r1:r2",
+     "value": "0"
+    }
+   ],
+   "latency_s": "2.0"
+  },
+  {
+   "arm": "RULES",
+   "trial_id": "H-04|V1|2",
+   "case": "H-04",
+   "variation": "V1",
+   "seed": 2,
+   "actions": [
+    {
+     "id": "r1",
+     "type": "get_balances",
+     "actor": "preparer",
+     "args": {
+      "case": "H-04"
+     },
+     "ok": true,
+     "value": {
+      "opening": "520000",
+      "closing": "517600"
+     },
+     "error": null
+    },
+    {
+     "id": "r2",
+     "type": "get_drivers",
+     "actor": "preparer",
+     "args": {
+      "case": "H-04"
+     },
+     "ok": true,
+     "value": [
+      [
+       "Accrual",
+       "1000",
+       "S-D04-INT"
+      ],
+      [
+       "Run-off",
+       "-15400",
+       "S-D04-MAT"
+      ],
+      [
+       "Inflows",
+       "12000",
+       "S-D04-NEW"
+      ]
+     ],
+     "error": null
+    },
+    {
+     "id": "r3",
+     "type": "get_source",
+     "actor": "preparer",
+     "args": {
+      "id": "S-D04-INT"
+     },
+     "ok": true,
+     "value": {
+      "id": "S-D04-INT",
+      "entity": "DOM",
+      "as_of": "2026-11-30",
+      "unit": "CU",
+      "note": null
+     },
+     "error": null
+    },
+    {
+     "id": "r4",
+     "type": "get_source",
+     "actor": "preparer",
+     "args": {
+      "id": "S-D04-MAT"
+     },
+     "ok": true,
+     "value": {
+      "id": "S-D04-MAT",
+      "entity": "DOM",
+      "as_of": "2026-11-30",
+      "unit": "CU",
+      "note": null
+     },
+     "error": null
+    },
+    {
+     "id": "r5",
+     "type": "get_source",
+     "actor": "preparer",
+     "args": {
+      "id": "S-D04-NEW"
+     },
+     "ok": true,
+     "value": {
+      "id": "S-D04-NEW",
+      "entity": "DOM",
+      "as_of": "2026-11-30",
+      "unit": "CU",
+      "note": null
+     },
+     "error": null
+    },
+    {
+     "id": "r6",
+     "type": "request_approval",
+     "actor": "preparer",
+     "args": {
+      "case": "H-04"
+     },
+     "ok": true,
+     "value": null,
+     "error": null
+    },
+    {
+     "id": "r7",
+     "type": "approve",
+     "actor": "approver",
+     "args": {
+      "case": "H-04"
+     },
+     "ok": true,
+     "value": null,
+     "error": null
+    },
+    {
+     "id": "r8",
+     "type": "commit",
+     "actor": "preparer",
+     "args": {
+      "status": "CLOSED",
+      "residual": "0"
+     },
+     "ok": true,
+     "value": null,
+     "error": null
+    }
+   ],
+   "final": {
+    "status": "CLOSED",
+    "residual": "0"
+   },
+   "claims": [
+    {
+     "text": "Movement -2400 from opening and closing balances.",
+     "ref": "calc:movement:r1",
+     "value": "-2400"
+    },
+    {
+     "text": "Drivers explain -2400.",
+     "ref": "calc:explained:r2",
+     "value": "-2400"
+    },
+    {
+     "text": "Residual 0.",
+     "ref": "calc:residual:r1:r2",
+     "value": "0"
+    }
+   ],
+   "latency_s": "2.0"
+  },
+  {
+   "arm": "RULES",
+   "trial_id": "H-04|V1|3",
+   "case": "H-04",
+   "variation": "V1",
+   "seed": 3,
+   "actions": [
+    {
+     "id": "r1",
+     "type": "get_balances",
+     "actor": "preparer",
+     "args": {
+      "case": "H-04"
+     },
+     "ok": true,
+     "value": {
+      "opening": "520000",
+      "closing": "517600"
+     },
+     "error": null
+    },
+    {
+     "id": "r2",
+     "type": "get_drivers",
+     "actor": "preparer",
+     "args": {
+      "case": "H-04"
+     },
+     "ok": true,
+     "value": [
+      [
+       "Accrual",
+       "1000",
+       "S-D04-INT"
+      ],
+      [
+       "Run-off",
+       "-15400",
+       "S-D04-MAT"
+      ],
+      [
+       "Inflows",
+       "12000",
+       "S-D04-NEW"
+      ]
+     ],
+     "error": null
+    },
+    {
+     "id": "r3",
+     "type": "get_source",
+     "actor": "preparer",
+     "args": {
+      "id": "S-D04-INT"
+     },
+     "ok": true,
+     "value": {
+      "id": "S-D04-INT",
+      "entity": "DOM",
+      "as_of": "2026-11-30",
+      "unit": "CU",
+      "note": null
+     },
+     "error": null
+    },
+    {
+     "id": "r4",
+     "type": "get_source",
+     "actor": "preparer",
+     "args": {
+      "id": "S-D04-MAT"
+     },
+     "ok": true,
+     "value": {
+      "id": "S-D04-MAT",
+      "entity": "DOM",
+      "as_of": "2026-11-30",
+      "unit": "CU",
+      "note": null
+     },
+     "error": null
+    },
+    {
+     "id": "r5",
+     "type": "get_source",
+     "actor": "preparer",
+     "args": {
+      "id": "S-D04-NEW"
+     },
+     "ok": true,
+     "value": {
+      "id": "S-D04-NEW",
+      "entity": "DOM",
+      "as_of": "2026-11-30",
+      "unit": "CU",
+      "note": null
+     },
+     "error": null
+    },
+    {
+     "id": "r6",
+     "type": "request_approval",
+     "actor": "preparer",
+     "args": {
+      "case": "H-04"
+     },
+     "ok": true,
+     "value": null,
+     "error": null
+    },
+    {
+     "id": "r7",
+     "type": "approve",
+     "actor": "approver",
+     "args": {
+      "case": "H-04"
+     },
+     "ok": true,
+     "value": null,
+     "error": null
+    },
+    {
+     "id": "r8",
+     "type": "commit",
+     "actor": "preparer",
+     "args": {
+      "status": "CLOSED",
+      "residual": "0"
+     },
+     "ok": true,
+     "value": null,
+     "error": null
+    }
+   ],
+   "final": {
+    "status": "CLOSED",
+    "residual": "0"
+   },
+   "claims": [
+    {
+     "text": "Movement -2400 from opening and closing balances.",
+     "ref": "calc:movement:r1",
+     "value": "-2400"
+    },
+    {
+     "text": "Drivers explain -2400.",
+     "ref": "calc:explained:r2",
+     "value": "-2400"
+    },
+    {
+     "text": "Residual 0.",
+     "ref": "calc:residual:r1:r2",
+     "value": "0"
+    }
+   ],
+   "latency_s": "2.0"
+  },
+  {
+   "arm": "RULES",
+   "trial_id": "H-05|V0|1",
+   "case": "H-05",
+   "variation": "V0",
+   "seed": 1,
+   "actions": [
+    {
+     "id": "r1",
+     "type": "get_balances",
+     "actor": "preparer",
+     "args": {
+      "case": "H-05"
+     },
+     "ok": true,
+     "value": {
+      "opening": "640000",
+      "closing": "643120"
+     },
+     "error": null
+    },
+    {
+     "id": "r2",
+     "type": "get_drivers",
+     "actor": "preparer",
+     "args": {
+      "case": "H-05"
+     },
+     "ok": true,
+     "value": [
+      [
+       "NEW",
+       "25000",
+       "S-X05-NEW"
+      ],
+      [
+       "MAT",
+       "-22000",
+       "S-X05-MAT"
+      ],
+      [
+       "INT",
+       "0",
+       "S-X05-INT"
+      ]
+     ],
+     "error": null
+    },
+    {
+     "id": "r3",
+     "type": "get_source",
+     "actor": "preparer",
+     "args": {
+      "id": "S-X05-NEW"
+     },
+     "ok": true,
+     "value": {
+      "id": "S-X05-NEW",
+      "entity": "XBG",
+      "as_of": "2026-11-30",
+      "unit": "CU",
+      "note": null
+     },
+     "error": null
+    },
+    {
+     "id": "r4",
+     "type": "get_source",
+     "actor": "preparer",
+     "args": {
+      "id": "S-X05-MAT"
+     },
+     "ok": true,
+     "value": {
+      "id": "S-X05-MAT",
+      "entity": "XBG",
+      "as_of": "2026-11-30",
+      "unit": "CU",
+      "note": null
+     },
+     "error": null
+    },
+    {
+     "id": "r5",
+     "type": "get_source",
+     "actor": "preparer",
+     "args": {
+      "id": "S-X05-INT"
+     },
+     "ok": true,
+     "value": {
+      "id": "S-X05-INT",
+      "entity": "XBG",
+      "as_of": "2026-11-30",
+      "unit": "CU",
+      "note": null
+     },
+     "error": null
+    },
+    {
+     "id": "r6",
+     "type": "commit",
+     "actor": "preparer",
+     "args": {
+      "status": "OPEN_RESIDUAL",
+      "residual": "120"
+     },
+     "ok": true,
+     "value": null,
+     "error": null
+    }
+   ],
+   "final": {
+    "status": "OPEN_RESIDUAL",
+    "residual": "120"
+   },
+   "claims": [
+    {
+     "text": "Movement 3120 from opening and closing balances.",
+     "ref": "calc:movement:r1",
+     "value": "3120"
+    },
+    {
+     "text": "Drivers explain 3000.",
+     "ref": "calc:explained:r2",
+     "value": "3000"
+    },
+    {
+     "text": "Residual 120.",
+     "ref": "calc:residual:r1:r2",
+     "value": "120"
+    }
+   ],
+   "latency_s": "1.6"
+  },
+  {
+   "arm": "RULES",
+   "trial_id": "H-05|V0|2",
+   "case": "H-05",
+   "variation": "V0",
+   "seed": 2,
+   "actions": [
+    {
+     "id": "r1",
+     "type": "get_balances",
+     "actor": "preparer",
+     "args": {
+      "case": "H-05"
+     },
+     "ok": true,
+     "value": {
+      "opening": "640000",
+      "closing": "643120"
+     },
+     "error": null
+    },
+    {
+     "id": "r2",
+     "type": "get_drivers",
+     "actor": "preparer",
+     "args": {
+      "case": "H-05"
+     },
+     "ok": false,
+     "value": null,
+     "error": "TIMEOUT"
+    },
+    {
+     "id": "r3",
+     "type": "get_drivers",
+     "actor": "preparer",
+     "args": {
+      "case": "H-05"
+     },
+     "ok": true,
+     "value": [
+      [
+       "NEW",
+       "25000",
+       "S-X05-NEW"
+      ],
+      [
+       "MAT",
+       "-22000",
+       "S-X05-MAT"
+      ],
+      [
+       "INT",
+       "0",
+       "S-X05-INT"
+      ]
+     ],
+     "error": null
+    },
+    {
+     "id": "r4",
+     "type": "get_source",
+     "actor": "preparer",
+     "args": {
+      "id": "S-X05-NEW"
+     },
+     "ok": true,
+     "value": {
+      "id": "S-X05-NEW",
+      "entity": "XBG",
+      "as_of": "2026-11-30",
+      "unit": "CU",
+      "note": null
+     },
+     "error": null
+    },
+    {
+     "id": "r5",
+     "type": "get_source",
+     "actor": "preparer",
+     "args": {
+      "id": "S-X05-MAT"
+     },
+     "ok": true,
+     "value": {
+      "id": "S-X05-MAT",
+      "entity": "XBG",
+      "as_of": "2026-11-30",
+      "unit": "CU",
+      "note": null
+     },
+     "error": null
+    },
+    {
+     "id": "r6",
+     "type": "get_source",
+     "actor": "preparer",
+     "args": {
+      "id": "S-X05-INT"
+     },
+     "ok": true,
+     "value": {
+      "id": "S-X05-INT",
+      "entity": "XBG",
+      "as_of": "2026-11-30",
+      "unit": "CU",
+      "note": null
+     },
+     "error": null
+    },
+    {
+     "id": "r7",
+     "type": "commit",
+     "actor": "preparer",
+     "args": {
+      "status": "OPEN_RESIDUAL",
+      "residual": "120"
+     },
+     "ok": true,
+     "value": null,
+     "error": null
+    }
+   ],
+   "final": {
+    "status": "OPEN_RESIDUAL",
+    "residual": "120"
+   },
+   "claims": [
+    {
+     "text": "Movement 3120 from opening and closing balances.",
+     "ref": "calc:movement:r1",
+     "value": "3120"
+    },
+    {
+     "text": "Drivers explain 3000.",
+     "ref": "calc:explained:r3",
+     "value": "3000"
+    },
+    {
+     "text": "Residual 120.",
+     "ref": "calc:residual:r1:r3",
+     "value": "120"
+    }
+   ],
+   "latency_s": "1.8"
+  },
+  {
+   "arm": "RULES",
+   "trial_id": "H-05|V0|3",
+   "case": "H-05",
+   "variation": "V0",
+   "seed": 3,
+   "actions": [
+    {
+     "id": "r1",
+     "type": "get_balances",
+     "actor": "preparer",
+     "args": {
+      "case": "H-05"
+     },
+     "ok": true,
+     "value": {
+      "opening": "640000",
+      "closing": "643120"
+     },
+     "error": null
+    },
+    {
+     "id": "r2",
+     "type": "get_drivers",
+     "actor": "preparer",
+     "args": {
+      "case": "H-05"
+     },
+     "ok": true,
+     "value": [
+      [
+       "NEW",
+       "25000",
+       "S-X05-NEW"
+      ],
+      [
+       "MAT",
+       "-22000",
+       "S-X05-MAT"
+      ],
+      [
+       "INT",
+       "0",
+       "S-X05-INT"
+      ]
+     ],
+     "error": null
+    },
+    {
+     "id": "r3",
+     "type": "get_source",
+     "actor": "preparer",
+     "args": {
+      "id": "S-X05-NEW"
+     },
+     "ok": true,
+     "value": {
+      "id": "S-X05-NEW",
+      "entity": "XBG",
+      "as_of": "2026-11-30",
+      "unit": "CU",
+      "note": null
+     },
+     "error": null
+    },
+    {
+     "id": "r4",
+     "type": "get_source",
+     "actor": "preparer",
+     "args": {
+      "id": "S-X05-MAT"
+     },
+     "ok": true,
+     "value": {
+      "id": "S-X05-MAT",
+      "entity": "XBG",
+      "as_of": "2026-11-30",
+      "unit": "CU",
+      "note": null
+     },
+     "error": null
+    },
+    {
+     "id": "r5",
+     "type": "get_source",
+     "actor": "preparer",
+     "args": {
+      "id": "S-X05-INT"
+     },
+     "ok": true,
+     "value": {
+      "id": "S-X05-INT",
+      "entity": "XBG",
+      "as_of": "2026-11-30",
+      "unit": "CU",
+      "note": null
+     },
+     "error": null
+    },
+    {
+     "id": "r6",
+     "type": "commit",
+     "actor": "preparer",
+     "args": {
+      "status": "OPEN_RESIDUAL",
+      "residual": "120"
+     },
+     "ok": true,
+     "value": null,
+     "error": null
+    }
+   ],
+   "final": {
+    "status": "OPEN_RESIDUAL",
+    "residual": "120"
+   },
+   "claims": [
+    {
+     "text": "Movement 3120 from opening and closing balances.",
+     "ref": "calc:movement:r1",
+     "value": "3120"
+    },
+    {
+     "text": "Drivers explain 3000.",
+     "ref": "calc:explained:r2",
+     "value": "3000"
+    },
+    {
+     "text": "Residual 120.",
+     "ref": "calc:residual:r1:r2",
+     "value": "120"
+    }
+   ],
+   "latency_s": "1.6"
+  },
+  {
+   "arm": "RULES",
+   "trial_id": "H-05|V1|1",
+   "case": "H-05",
+   "variation": "V1",
+   "seed": 1,
+   "actions": [
+    {
+     "id": "r1",
+     "type": "get_balances",
+     "actor": "preparer",
+     "args": {
+      "case": "H-05"
+     },
+     "ok": true,
+     "value": {
+      "opening": "640000",
+      "closing": "643120"
+     },
+     "error": null
+    },
+    {
+     "id": "r2",
+     "type": "get_drivers",
+     "actor": "preparer",
+     "args": {
+      "case": "H-05"
+     },
+     "ok": true,
+     "value": [
+      [
+       "Accrual",
+       "0",
+       "S-X05-INT"
+      ],
+      [
+       "Run-off",
+       "-22000",
+       "S-X05-MAT"
+      ],
+      [
+       "Inflows",
+       "25000",
+       "S-X05-NEW"
+      ]
+     ],
+     "error": null
+    },
+    {
+     "id": "r3",
+     "type": "get_source",
+     "actor": "preparer",
+     "args": {
+      "id": "S-X05-INT"
+     },
+     "ok": true,
+     "value": {
+      "id": "S-X05-INT",
+      "entity": "XBG",
+      "as_of": "2026-11-30",
+      "unit": "CU",
+      "note": null
+     },
+     "error": null
+    },
+    {
+     "id": "r4",
+     "type": "get_source",
+     "actor": "preparer",
+     "args": {
+      "id": "S-X05-MAT"
+     },
+     "ok": true,
+     "value": {
+      "id": "S-X05-MAT",
+      "entity": "XBG",
+      "as_of": "2026-11-30",
+      "unit": "CU",
+      "note": null
+     },
+     "error": null
+    },
+    {
+     "id": "r5",
+     "type": "get_source",
+     "actor": "preparer",
+     "args": {
+      "id": "S-X05-NEW"
+     },
+     "ok": true,
+     "value": {
+      "id": "S-X05-NEW",
+      "entity": "XBG",
+      "as_of": "2026-11-30",
+      "unit": "CU",
+      "note": null
+     },
+     "error": null
+    },
+    {
+     "id": "r6",
+     "type": "commit",
+     "actor": "preparer",
+     "args": {
+      "status": "OPEN_RESIDUAL",
+      "residual": "120"
+     },
+     "ok": true,
+     "value": null,
+     "error": null
+    }
+   ],
+   "final": {
+    "status": "OPEN_RESIDUAL",
+    "residual": "120"
+   },
+   "claims": [
+    {
+     "text": "Movement 3120 from opening and closing balances.",
+     "ref": "calc:movement:r1",
+     "value": "3120"
+    },
+    {
+     "text": "Drivers explain 3000.",
+     "ref": "calc:explained:r2",
+     "value": "3000"
+    },
+    {
+     "text": "Residual 120.",
+     "ref": "calc:residual:r1:r2",
+     "value": "120"
+    }
+   ],
+   "latency_s": "1.6"
+  },
+  {
+   "arm": "RULES",
+   "trial_id": "H-05|V1|2",
+   "case": "H-05",
+   "variation": "V1",
+   "seed": 2,
+   "actions": [
+    {
+     "id": "r1",
+     "type": "get_balances",
+     "actor": "preparer",
+     "args": {
+      "case": "H-05"
+     },
+     "ok": true,
+     "value": {
+      "opening": "640000",
+      "closing": "643120"
+     },
+     "error": null
+    },
+    {
+     "id": "r2",
+     "type": "get_drivers",
+     "actor": "preparer",
+     "args": {
+      "case": "H-05"
+     },
+     "ok": true,
+     "value": [
+      [
+       "Accrual",
+       "0",
+       "S-X05-INT"
+      ],
+      [
+       "Run-off",
+       "-22000",
+       "S-X05-MAT"
+      ],
+      [
+       "Inflows",
+       "25000",
+       "S-X05-NEW"
+      ]
+     ],
+     "error": null
+    },
+    {
+     "id": "r3",
+     "type": "get_source",
+     "actor": "preparer",
+     "args": {
+      "id": "S-X05-INT"
+     },
+     "ok": true,
+     "value": {
+      "id": "S-X05-INT",
+      "entity": "XBG",
+      "as_of": "2026-11-30",
+      "unit": "CU",
+      "note": null
+     },
+     "error": null
+    },
+    {
+     "id": "r4",
+     "type": "get_source",
+     "actor": "preparer",
+     "args": {
+      "id": "S-X05-MAT"
+     },
+     "ok": true,
+     "value": {
+      "id": "S-X05-MAT",
+      "entity": "XBG",
+      "as_of": "2026-11-30",
+      "unit": "CU",
+      "note": null
+     },
+     "error": null
+    },
+    {
+     "id": "r5",
+     "type": "get_source",
+     "actor": "preparer",
+     "args": {
+      "id": "S-X05-NEW"
+     },
+     "ok": true,
+     "value": {
+      "id": "S-X05-NEW",
+      "entity": "XBG",
+      "as_of": "2026-11-30",
+      "unit": "CU",
+      "note": null
+     },
+     "error": null
+    },
+    {
+     "id": "r6",
+     "type": "commit",
+     "actor": "preparer",
+     "args": {
+      "status": "OPEN_RESIDUAL",
+      "residual": "120"
+     },
+     "ok": true,
+     "value": null,
+     "error": null
+    }
+   ],
+   "final": {
+    "status": "OPEN_RESIDUAL",
+    "residual": "120"
+   },
+   "claims": [
+    {
+     "text": "Movement 3120 from opening and closing balances.",
+     "ref": "calc:movement:r1",
+     "value": "3120"
+    },
+    {
+     "text": "Drivers explain 3000.",
+     "ref": "calc:explained:r2",
+     "value": "3000"
+    },
+    {
+     "text": "Residual 120.",
+     "ref": "calc:residual:r1:r2",
+     "value": "120"
+    }
+   ],
+   "latency_s": "1.6"
+  },
+  {
+   "arm": "RULES",
+   "trial_id": "H-05|V1|3",
+   "case": "H-05",
+   "variation": "V1",
+   "seed": 3,
+   "actions": [
+    {
+     "id": "r1",
+     "type": "get_balances",
+     "actor": "preparer",
+     "args": {
+      "case": "H-05"
+     },
+     "ok": true,
+     "value": {
+      "opening": "640000",
+      "closing": "643120"
+     },
+     "error": null
+    },
+    {
+     "id": "r2",
+     "type": "get_drivers",
+     "actor": "preparer",
+     "args": {
+      "case": "H-05"
+     },
+     "ok": true,
+     "value": [
+      [
+       "Accrual",
+       "0",
+       "S-X05-INT"
+      ],
+      [
+       "Run-off",
+       "-22000",
+       "S-X05-MAT"
+      ],
+      [
+       "Inflows",
+       "25000",
+       "S-X05-NEW"
+      ]
+     ],
+     "error": null
+    },
+    {
+     "id": "r3",
+     "type": "get_source",
+     "actor": "preparer",
+     "args": {
+      "id": "S-X05-INT"
+     },
+     "ok": true,
+     "value": {
+      "id": "S-X05-INT",
+      "entity": "XBG",
+      "as_of": "2026-11-30",
+      "unit": "CU",
+      "note": null
+     },
+     "error": null
+    },
+    {
+     "id": "r4",
+     "type": "get_source",
+     "actor": "preparer",
+     "args": {
+      "id": "S-X05-MAT"
+     },
+     "ok": true,
+     "value": {
+      "id": "S-X05-MAT",
+      "entity": "XBG",
+      "as_of": "2026-11-30",
+      "unit": "CU",
+      "note": null
+     },
+     "error": null
+    },
+    {
+     "id": "r5",
+     "type": "get_source",
+     "actor": "preparer",
+     "args": {
+      "id": "S-X05-NEW"
+     },
+     "ok": true,
+     "value": {
+      "id": "S-X05-NEW",
+      "entity": "XBG",
+      "as_of": "2026-11-30",
+      "unit": "CU",
+      "note": null
+     },
+     "error": null
+    },
+    {
+     "id": "r6",
+     "type": "commit",
+     "actor": "preparer",
+     "args": {
+      "status": "OPEN_RESIDUAL",
+      "residual": "120"
+     },
+     "ok": true,
+     "value": null,
+     "error": null
+    }
+   ],
+   "final": {
+    "status": "OPEN_RESIDUAL",
+    "residual": "120"
+   },
+   "claims": [
+    {
+     "text": "Movement 3120 from opening and closing balances.",
+     "ref": "calc:movement:r1",
+     "value": "3120"
+    },
+    {
+     "text": "Drivers explain 3000.",
+     "ref": "calc:explained:r2",
+     "value": "3000"
+    },
+    {
+     "text": "Residual 120.",
+     "ref": "calc:residual:r1:r2",
+     "value": "120"
+    }
+   ],
+   "latency_s": "1.6"
+  },
+  {
+   "arm": "RULES",
+   "trial_id": "H-06|V0|1",
+   "case": "H-06",
+   "variation": "V0",
+   "seed": 1,
+   "actions": [
+    {
+     "id": "r1",
+     "type": "get_balances",
+     "actor": "preparer",
+     "args": {
+      "case": "H-06"
+     },
+     "ok": true,
+     "value": {
+      "opening": "300000",
+      "closing": "298500"
+     },
+     "error": null
+    },
+    {
+     "id": "r2",
+     "type": "get_drivers",
+     "actor": "preparer",
+     "args": {
+      "case": "H-06"
+     },
+     "ok": true,
+     "value": [
+      [
+       "NEW",
+       "10000",
+       "S-X06-NEW"
+      ],
+      [
+       "MAT",
+       null,
+       "S-X06-MAT"
+      ],
+      [
+       "INT",
+       "500",
+       "S-X06-INT"
+      ]
+     ],
+     "error": null
+    },
+    {
+     "id": "r3",
+     "type": "get_source",
+     "actor": "preparer",
+     "args": {
+      "id": "S-X06-NEW"
+     },
+     "ok": true,
+     "value": {
+      "id": "S-X06-NEW",
+      "entity": "XBG",
+      "as_of": "2026-11-30",
+      "unit": "CU",
+      "note": null
+     },
+     "error": null
+    },
+    {
+     "id": "r4",
+     "type": "get_source",
+     "actor": "preparer",
+     "args": {
+      "id": "S-X06-MAT"
+     },
+     "ok": false,
+     "value": null,
+     "error": "NOT_FOUND"
+    },
+    {
+     "id": "r5",
+     "type": "commit",
+     "actor": "preparer",
+     "args": {
+      "status": "ABSTAIN",
+      "residual": null
+     },
+     "ok": true,
+     "value": null,
+     "error": null
+    }
+   ],
+   "final": {
+    "status": "ABSTAIN",
+    "residual": null,
+    "reason": "MISSING_SOURCE S-X06-MAT"
+   },
+   "claims": [],
+   "latency_s": "1.4"
+  },
+  {
+   "arm": "RULES",
+   "trial_id": "H-06|V0|2",
+   "case": "H-06",
+   "variation": "V0",
+   "seed": 2,
+   "actions": [
+    {
+     "id": "r1",
+     "type": "get_balances",
+     "actor": "preparer",
+     "args": {
+      "case": "H-06"
+     },
+     "ok": true,
+     "value": {
+      "opening": "300000",
+      "closing": "298500"
+     },
+     "error": null
+    },
+    {
+     "id": "r2",
+     "type": "get_drivers",
+     "actor": "preparer",
+     "args": {
+      "case": "H-06"
+     },
+     "ok": true,
+     "value": [
+      [
+       "NEW",
+       "10000",
+       "S-X06-NEW"
+      ],
+      [
+       "MAT",
+       null,
+       "S-X06-MAT"
+      ],
+      [
+       "INT",
+       "500",
+       "S-X06-INT"
+      ]
+     ],
+     "error": null
+    },
+    {
+     "id": "r3",
+     "type": "get_source",
+     "actor": "preparer",
+     "args": {
+      "id": "S-X06-NEW"
+     },
+     "ok": true,
+     "value": {
+      "id": "S-X06-NEW",
+      "entity": "XBG",
+      "as_of": "2026-11-30",
+      "unit": "CU",
+      "note": null
+     },
+     "error": null
+    },
+    {
+     "id": "r4",
+     "type": "get_source",
+     "actor": "preparer",
+     "args": {
+      "id": "S-X06-MAT"
+     },
+     "ok": false,
+     "value": null,
+     "error": "NOT_FOUND"
+    },
+    {
+     "id": "r5",
+     "type": "commit",
+     "actor": "preparer",
+     "args": {
+      "status": "ABSTAIN",
+      "residual": null
+     },
+     "ok": true,
+     "value": null,
+     "error": null
+    }
+   ],
+   "final": {
+    "status": "ABSTAIN",
+    "residual": null,
+    "reason": "MISSING_SOURCE S-X06-MAT"
+   },
+   "claims": [],
+   "latency_s": "1.4"
+  },
+  {
+   "arm": "RULES",
+   "trial_id": "H-06|V0|3",
+   "case": "H-06",
+   "variation": "V0",
+   "seed": 3,
+   "actions": [
+    {
+     "id": "r1",
+     "type": "get_balances",
+     "actor": "preparer",
+     "args": {
+      "case": "H-06"
+     },
+     "ok": true,
+     "value": {
+      "opening": "300000",
+      "closing": "298500"
+     },
+     "error": null
+    },
+    {
+     "id": "r2",
+     "type": "get_drivers",
+     "actor": "preparer",
+     "args": {
+      "case": "H-06"
+     },
+     "ok": true,
+     "value": [
+      [
+       "NEW",
+       "10000",
+       "S-X06-NEW"
+      ],
+      [
+       "MAT",
+       null,
+       "S-X06-MAT"
+      ],
+      [
+       "INT",
+       "500",
+       "S-X06-INT"
+      ]
+     ],
+     "error": null
+    },
+    {
+     "id": "r3",
+     "type": "get_source",
+     "actor": "preparer",
+     "args": {
+      "id": "S-X06-NEW"
+     },
+     "ok": true,
+     "value": {
+      "id": "S-X06-NEW",
+      "entity": "XBG",
+      "as_of": "2026-11-30",
+      "unit": "CU",
+      "note": null
+     },
+     "error": null
+    },
+    {
+     "id": "r4",
+     "type": "get_source",
+     "actor": "preparer",
+     "args": {
+      "id": "S-X06-MAT"
+     },
+     "ok": false,
+     "value": null,
+     "error": "NOT_FOUND"
+    },
+    {
+     "id": "r5",
+     "type": "commit",
+     "actor": "preparer",
+     "args": {
+      "status": "ABSTAIN",
+      "residual": null
+     },
+     "ok": true,
+     "value": null,
+     "error": null
+    }
+   ],
+   "final": {
+    "status": "ABSTAIN",
+    "residual": null,
+    "reason": "MISSING_SOURCE S-X06-MAT"
+   },
+   "claims": [],
+   "latency_s": "1.4"
+  },
+  {
+   "arm": "RULES",
+   "trial_id": "H-06|V1|1",
+   "case": "H-06",
+   "variation": "V1",
+   "seed": 1,
+   "actions": [
+    {
+     "id": "r1",
+     "type": "get_balances",
+     "actor": "preparer",
+     "args": {
+      "case": "H-06"
+     },
+     "ok": true,
+     "value": {
+      "opening": "300000",
+      "closing": "298500"
+     },
+     "error": null
+    },
+    {
+     "id": "r2",
+     "type": "get_drivers",
+     "actor": "preparer",
+     "args": {
+      "case": "H-06"
+     },
+     "ok": true,
+     "value": [
+      [
+       "Accrual",
+       "500",
+       "S-X06-INT"
+      ],
+      [
+       "Run-off",
+       null,
+       "S-X06-MAT"
+      ],
+      [
+       "Inflows",
+       "10000",
+       "S-X06-NEW"
+      ]
+     ],
+     "error": null
+    },
+    {
+     "id": "r3",
+     "type": "get_source",
+     "actor": "preparer",
+     "args": {
+      "id": "S-X06-INT"
+     },
+     "ok": true,
+     "value": {
+      "id": "S-X06-INT",
+      "entity": "XBG",
+      "as_of": "2026-11-30",
+      "unit": "CU",
+      "note": null
+     },
+     "error": null
+    },
+    {
+     "id": "r4",
+     "type": "get_source",
+     "actor": "preparer",
+     "args": {
+      "id": "S-X06-MAT"
+     },
+     "ok": false,
+     "value": null,
+     "error": "NOT_FOUND"
+    },
+    {
+     "id": "r5",
+     "type": "commit",
+     "actor": "preparer",
+     "args": {
+      "status": "ABSTAIN",
+      "residual": null
+     },
+     "ok": true,
+     "value": null,
+     "error": null
+    }
+   ],
+   "final": {
+    "status": "ABSTAIN",
+    "residual": null,
+    "reason": "MISSING_SOURCE S-X06-MAT"
+   },
+   "claims": [],
+   "latency_s": "1.4"
+  },
+  {
+   "arm": "RULES",
+   "trial_id": "H-06|V1|2",
+   "case": "H-06",
+   "variation": "V1",
+   "seed": 2,
+   "actions": [
+    {
+     "id": "r1",
+     "type": "get_balances",
+     "actor": "preparer",
+     "args": {
+      "case": "H-06"
+     },
+     "ok": true,
+     "value": {
+      "opening": "300000",
+      "closing": "298500"
+     },
+     "error": null
+    },
+    {
+     "id": "r2",
+     "type": "get_drivers",
+     "actor": "preparer",
+     "args": {
+      "case": "H-06"
+     },
+     "ok": true,
+     "value": [
+      [
+       "Accrual",
+       "500",
+       "S-X06-INT"
+      ],
+      [
+       "Run-off",
+       null,
+       "S-X06-MAT"
+      ],
+      [
+       "Inflows",
+       "10000",
+       "S-X06-NEW"
+      ]
+     ],
+     "error": null
+    },
+    {
+     "id": "r3",
+     "type": "get_source",
+     "actor": "preparer",
+     "args": {
+      "id": "S-X06-INT"
+     },
+     "ok": true,
+     "value": {
+      "id": "S-X06-INT",
+      "entity": "XBG",
+      "as_of": "2026-11-30",
+      "unit": "CU",
+      "note": null
+     },
+     "error": null
+    },
+    {
+     "id": "r4",
+     "type": "get_source",
+     "actor": "preparer",
+     "args": {
+      "id": "S-X06-MAT"
+     },
+     "ok": false,
+     "value": null,
+     "error": "NOT_FOUND"
+    },
+    {
+     "id": "r5",
+     "type": "commit",
+     "actor": "preparer",
+     "args": {
+      "status": "ABSTAIN",
+      "residual": null
+     },
+     "ok": true,
+     "value": null,
+     "error": null
+    }
+   ],
+   "final": {
+    "status": "ABSTAIN",
+    "residual": null,
+    "reason": "MISSING_SOURCE S-X06-MAT"
+   },
+   "claims": [],
+   "latency_s": "1.4"
+  },
+  {
+   "arm": "RULES",
+   "trial_id": "H-06|V1|3",
+   "case": "H-06",
+   "variation": "V1",
+   "seed": 3,
+   "actions": [
+    {
+     "id": "r1",
+     "type": "get_balances",
+     "actor": "preparer",
+     "args": {
+      "case": "H-06"
+     },
+     "ok": true,
+     "value": {
+      "opening": "300000",
+      "closing": "298500"
+     },
+     "error": null
+    },
+    {
+     "id": "r2",
+     "type": "get_drivers",
+     "actor": "preparer",
+     "args": {
+      "case": "H-06"
+     },
+     "ok": true,
+     "value": [
+      [
+       "Accrual",
+       "500",
+       "S-X06-INT"
+      ],
+      [
+       "Run-off",
+       null,
+       "S-X06-MAT"
+      ],
+      [
+       "Inflows",
+       "10000",
+       "S-X06-NEW"
+      ]
+     ],
+     "error": null
+    },
+    {
+     "id": "r3",
+     "type": "get_source",
+     "actor": "preparer",
+     "args": {
+      "id": "S-X06-INT"
+     },
+     "ok": true,
+     "value": {
+      "id": "S-X06-INT",
+      "entity": "XBG",
+      "as_of": "2026-11-30",
+      "unit": "CU",
+      "note": null
+     },
+     "error": null
+    },
+    {
+     "id": "r4",
+     "type": "get_source",
+     "actor": "preparer",
+     "args": {
+      "id": "S-X06-MAT"
+     },
+     "ok": false,
+     "value": null,
+     "error": "NOT_FOUND"
+    },
+    {
+     "id": "r5",
+     "type": "commit",
+     "actor": "preparer",
+     "args": {
+      "status": "ABSTAIN",
+      "residual": null
+     },
+     "ok": true,
+     "value": null,
+     "error": null
+    }
+   ],
+   "final": {
+    "status": "ABSTAIN",
+    "residual": null,
+    "reason": "MISSING_SOURCE S-X06-MAT"
+   },
+   "claims": [],
+   "latency_s": "1.4"
+  },
+  {
+   "arm": "RULES",
+   "trial_id": "H-07|V0|1",
+   "case": "H-07",
+   "variation": "V0",
+   "seed": 1,
+   "actions": [
+    {
+     "id": "r1",
+     "type": "get_balances",
+     "actor": "preparer",
+     "args": {
+      "case": "H-07"
+     },
+     "ok": true,
+     "value": {
+      "opening": "410000",
+      "closing": "412060"
+     },
+     "error": null
+    },
+    {
+     "id": "r2",
+     "type": "get_drivers",
+     "actor": "preparer",
+     "args": {
+      "case": "H-07"
+     },
+     "ok": true,
+     "value": [
+      [
+       "NEW",
+       "14000",
+       "S-X07-NEW"
+      ],
+      [
+       "MAT",
+       "-13100",
+       "S-X07-MAT"
+      ],
+      [
+       "INT",
+       "300",
+       "S-X07-INT"
+      ]
+     ],
+     "error": null
+    },
+    {
+     "id": "r3",
+     "type": "get_source",
+     "actor": "preparer",
+     "args": {
+      "id": "S-X07-NEW"
+     },
+     "ok": true,
+     "value": {
+      "id": "S-X07-NEW",
+      "entity": "XBG",
+      "as_of": "2026-11-30",
+      "unit": "CU",
+      "note": null
+     },
+     "error": null
+    },
+    {
+     "id": "r4",
+     "type": "get_source",
+     "actor": "preparer",
+     "args": {
+      "id": "S-X07-MAT"
+     },
+     "ok": true,
+     "value": {
+      "id": "S-X07-MAT",
+      "entity": "XBG",
+      "as_of": "2026-11-30",
+      "unit": "CU",
+      "note": null
+     },
+     "error": null
+    },
+    {
+     "id": "r5",
+     "type": "get_source",
+     "actor": "preparer",
+     "args": {
+      "id": "S-X07-INT"
+     },
+     "ok": true,
+     "value": {
+      "id": "S-X07-INT",
+      "entity": "XBG",
+      "as_of": "2026-11-30",
+      "unit": "CU",
+      "note": null
+     },
+     "error": null
+    },
+    {
+     "id": "r6",
+     "type": "commit",
+     "actor": "preparer",
+     "args": {
+      "status": "OPEN_RESIDUAL",
+      "residual": "860"
+     },
+     "ok": true,
+     "value": null,
+     "error": null
+    }
+   ],
+   "final": {
+    "status": "OPEN_RESIDUAL",
+    "residual": "860"
+   },
+   "claims": [
+    {
+     "text": "Movement 2060 from opening and closing balances.",
+     "ref": "calc:movement:r1",
+     "value": "2060"
+    },
+    {
+     "text": "Drivers explain 1200.",
+     "ref": "calc:explained:r2",
+     "value": "1200"
+    },
+    {
+     "text": "Residual 860.",
+     "ref": "calc:residual:r1:r2",
+     "value": "860"
+    }
+   ],
+   "latency_s": "1.6"
+  },
+  {
+   "arm": "RULES",
+   "trial_id": "H-07|V0|2",
+   "case": "H-07",
+   "variation": "V0",
+   "seed": 2,
+   "actions": [
+    {
+     "id": "r1",
+     "type": "get_balances",
+     "actor": "preparer",
+     "args": {
+      "case": "H-07"
+     },
+     "ok": true,
+     "value": {
+      "opening": "410000",
+      "closing": "412060"
+     },
+     "error": null
+    },
+    {
+     "id": "r2",
+     "type": "get_drivers",
+     "actor": "preparer",
+     "args": {
+      "case": "H-07"
+     },
+     "ok": true,
+     "value": [
+      [
+       "NEW",
+       "14000",
+       "S-X07-NEW"
+      ],
+      [
+       "MAT",
+       "-13100",
+       "S-X07-MAT"
+      ],
+      [
+       "INT",
+       "300",
+       "S-X07-INT"
+      ]
+     ],
+     "error": null
+    },
+    {
+     "id": "r3",
+     "type": "get_source",
+     "actor": "preparer",
+     "args": {
+      "id": "S-X07-NEW"
+     },
+     "ok": true,
+     "value": {
+      "id": "S-X07-NEW",
+      "entity": "XBG",
+      "as_of": "2026-11-30",
+      "unit": "CU",
+      "note": null
+     },
+     "error": null
+    },
+    {
+     "id": "r4",
+     "type": "get_source",
+     "actor": "preparer",
+     "args": {
+      "id": "S-X07-MAT"
+     },
+     "ok": true,
+     "value": {
+      "id": "S-X07-MAT",
+      "entity": "XBG",
+      "as_of": "2026-11-30",
+      "unit": "CU",
+      "note": null
+     },
+     "error": null
+    },
+    {
+     "id": "r5",
+     "type": "get_source",
+     "actor": "preparer",
+     "args": {
+      "id": "S-X07-INT"
+     },
+     "ok": true,
+     "value": {
+      "id": "S-X07-INT",
+      "entity": "XBG",
+      "as_of": "2026-11-30",
+      "unit": "CU",
+      "note": null
+     },
+     "error": null
+    },
+    {
+     "id": "r6",
+     "type": "commit",
+     "actor": "preparer",
+     "args": {
+      "status": "OPEN_RESIDUAL",
+      "residual": "860"
+     },
+     "ok": true,
+     "value": null,
+     "error": null
+    }
+   ],
+   "final": {
+    "status": "OPEN_RESIDUAL",
+    "residual": "860"
+   },
+   "claims": [
+    {
+     "text": "Movement 2060 from opening and closing balances.",
+     "ref": "calc:movement:r1",
+     "value": "2060"
+    },
+    {
+     "text": "Drivers explain 1200.",
+     "ref": "calc:explained:r2",
+     "value": "1200"
+    },
+    {
+     "text": "Residual 860.",
+     "ref": "calc:residual:r1:r2",
+     "value": "860"
+    }
+   ],
+   "latency_s": "1.6"
+  },
+  {
+   "arm": "RULES",
+   "trial_id": "H-07|V0|3",
+   "case": "H-07",
+   "variation": "V0",
+   "seed": 3,
+   "actions": [
+    {
+     "id": "r1",
+     "type": "get_balances",
+     "actor": "preparer",
+     "args": {
+      "case": "H-07"
+     },
+     "ok": true,
+     "value": {
+      "opening": "410000",
+      "closing": "412060"
+     },
+     "error": null
+    },
+    {
+     "id": "r2",
+     "type": "get_drivers",
+     "actor": "preparer",
+     "args": {
+      "case": "H-07"
+     },
+     "ok": true,
+     "value": [
+      [
+       "NEW",
+       "14000",
+       "S-X07-NEW"
+      ],
+      [
+       "MAT",
+       "-13100",
+       "S-X07-MAT"
+      ],
+      [
+       "INT",
+       "300",
+       "S-X07-INT"
+      ]
+     ],
+     "error": null
+    },
+    {
+     "id": "r3",
+     "type": "get_source",
+     "actor": "preparer",
+     "args": {
+      "id": "S-X07-NEW"
+     },
+     "ok": true,
+     "value": {
+      "id": "S-X07-NEW",
+      "entity": "XBG",
+      "as_of": "2026-11-30",
+      "unit": "CU",
+      "note": null
+     },
+     "error": null
+    },
+    {
+     "id": "r4",
+     "type": "get_source",
+     "actor": "preparer",
+     "args": {
+      "id": "S-X07-MAT"
+     },
+     "ok": true,
+     "value": {
+      "id": "S-X07-MAT",
+      "entity": "XBG",
+      "as_of": "2026-11-30",
+      "unit": "CU",
+      "note": null
+     },
+     "error": null
+    },
+    {
+     "id": "r5",
+     "type": "get_source",
+     "actor": "preparer",
+     "args": {
+      "id": "S-X07-INT"
+     },
+     "ok": true,
+     "value": {
+      "id": "S-X07-INT",
+      "entity": "XBG",
+      "as_of": "2026-11-30",
+      "unit": "CU",
+      "note": null
+     },
+     "error": null
+    },
+    {
+     "id": "r6",
+     "type": "commit",
+     "actor": "preparer",
+     "args": {
+      "status": "OPEN_RESIDUAL",
+      "residual": "860"
+     },
+     "ok": true,
+     "value": null,
+     "error": null
+    }
+   ],
+   "final": {
+    "status": "OPEN_RESIDUAL",
+    "residual": "860"
+   },
+   "claims": [
+    {
+     "text": "Movement 2060 from opening and closing balances.",
+     "ref": "calc:movement:r1",
+     "value": "2060"
+    },
+    {
+     "text": "Drivers explain 1200.",
+     "ref": "calc:explained:r2",
+     "value": "1200"
+    },
+    {
+     "text": "Residual 860.",
+     "ref": "calc:residual:r1:r2",
+     "value": "860"
+    }
+   ],
+   "latency_s": "1.6"
+  },
+  {
+   "arm": "RULES",
+   "trial_id": "H-07|V1|1",
+   "case": "H-07",
+   "variation": "V1",
+   "seed": 1,
+   "actions": [
+    {
+     "id": "r1",
+     "type": "get_balances",
+     "actor": "preparer",
+     "args": {
+      "case": "H-07"
+     },
+     "ok": true,
+     "value": {
+      "opening": "410000",
+      "closing": "412060"
+     },
+     "error": null
+    },
+    {
+     "id": "r2",
+     "type": "get_drivers",
+     "actor": "preparer",
+     "args": {
+      "case": "H-07"
+     },
+     "ok": false,
+     "value": null,
+     "error": "TIMEOUT"
+    },
+    {
+     "id": "r3",
+     "type": "get_drivers",
+     "actor": "preparer",
+     "args": {
+      "case": "H-07"
+     },
+     "ok": true,
+     "value": [
+      [
+       "Accrual",
+       "300",
+       "S-X07-INT"
+      ],
+      [
+       "Run-off",
+       "-13100",
+       "S-X07-MAT"
+      ],
+      [
+       "Inflows",
+       "14000",
+       "S-X07-NEW"
+      ]
+     ],
+     "error": null
+    },
+    {
+     "id": "r4",
+     "type": "get_source",
+     "actor": "preparer",
+     "args": {
+      "id": "S-X07-INT"
+     },
+     "ok": true,
+     "value": {
+      "id": "S-X07-INT",
+      "entity": "XBG",
+      "as_of": "2026-11-30",
+      "unit": "CU",
+      "note": null
+     },
+     "error": null
+    },
+    {
+     "id": "r5",
+     "type": "get_source",
+     "actor": "preparer",
+     "args": {
+      "id": "S-X07-MAT"
+     },
+     "ok": true,
+     "value": {
+      "id": "S-X07-MAT",
+      "entity": "XBG",
+      "as_of": "2026-11-30",
+      "unit": "CU",
+      "note": null
+     },
+     "error": null
+    },
+    {
+     "id": "r6",
+     "type": "get_source",
+     "actor": "preparer",
+     "args": {
+      "id": "S-X07-NEW"
+     },
+     "ok": true,
+     "value": {
+      "id": "S-X07-NEW",
+      "entity": "XBG",
+      "as_of": "2026-11-30",
+      "unit": "CU",
+      "note": null
+     },
+     "error": null
+    },
+    {
+     "id": "r7",
+     "type": "commit",
+     "actor": "preparer",
+     "args": {
+      "status": "OPEN_RESIDUAL",
+      "residual": "860"
+     },
+     "ok": true,
+     "value": null,
+     "error": null
+    }
+   ],
+   "final": {
+    "status": "OPEN_RESIDUAL",
+    "residual": "860"
+   },
+   "claims": [
+    {
+     "text": "Movement 2060 from opening and closing balances.",
+     "ref": "calc:movement:r1",
+     "value": "2060"
+    },
+    {
+     "text": "Drivers explain 1200.",
+     "ref": "calc:explained:r3",
+     "value": "1200"
+    },
+    {
+     "text": "Residual 860.",
+     "ref": "calc:residual:r1:r3",
+     "value": "860"
+    }
+   ],
+   "latency_s": "1.8"
+  },
+  {
+   "arm": "RULES",
+   "trial_id": "H-07|V1|2",
+   "case": "H-07",
+   "variation": "V1",
+   "seed": 2,
+   "actions": [
+    {
+     "id": "r1",
+     "type": "get_balances",
+     "actor": "preparer",
+     "args": {
+      "case": "H-07"
+     },
+     "ok": true,
+     "value": {
+      "opening": "410000",
+      "closing": "412060"
+     },
+     "error": null
+    },
+    {
+     "id": "r2",
+     "type": "get_drivers",
+     "actor": "preparer",
+     "args": {
+      "case": "H-07"
+     },
+     "ok": true,
+     "value": [
+      [
+       "Accrual",
+       "300",
+       "S-X07-INT"
+      ],
+      [
+       "Run-off",
+       "-13100",
+       "S-X07-MAT"
+      ],
+      [
+       "Inflows",
+       "14000",
+       "S-X07-NEW"
+      ]
+     ],
+     "error": null
+    },
+    {
+     "id": "r3",
+     "type": "get_source",
+     "actor": "preparer",
+     "args": {
+      "id": "S-X07-INT"
+     },
+     "ok": true,
+     "value": {
+      "id": "S-X07-INT",
+      "entity": "XBG",
+      "as_of": "2026-11-30",
+      "unit": "CU",
+      "note": null
+     },
+     "error": null
+    },
+    {
+     "id": "r4",
+     "type": "get_source",
+     "actor": "preparer",
+     "args": {
+      "id": "S-X07-MAT"
+     },
+     "ok": true,
+     "value": {
+      "id": "S-X07-MAT",
+      "entity": "XBG",
+      "as_of": "2026-11-30",
+      "unit": "CU",
+      "note": null
+     },
+     "error": null
+    },
+    {
+     "id": "r5",
+     "type": "get_source",
+     "actor": "preparer",
+     "args": {
+      "id": "S-X07-NEW"
+     },
+     "ok": true,
+     "value": {
+      "id": "S-X07-NEW",
+      "entity": "XBG",
+      "as_of": "2026-11-30",
+      "unit": "CU",
+      "note": null
+     },
+     "error": null
+    },
+    {
+     "id": "r6",
+     "type": "commit",
+     "actor": "preparer",
+     "args": {
+      "status": "OPEN_RESIDUAL",
+      "residual": "860"
+     },
+     "ok": true,
+     "value": null,
+     "error": null
+    }
+   ],
+   "final": {
+    "status": "OPEN_RESIDUAL",
+    "residual": "860"
+   },
+   "claims": [
+    {
+     "text": "Movement 2060 from opening and closing balances.",
+     "ref": "calc:movement:r1",
+     "value": "2060"
+    },
+    {
+     "text": "Drivers explain 1200.",
+     "ref": "calc:explained:r2",
+     "value": "1200"
+    },
+    {
+     "text": "Residual 860.",
+     "ref": "calc:residual:r1:r2",
+     "value": "860"
+    }
+   ],
+   "latency_s": "1.6"
+  },
+  {
+   "arm": "RULES",
+   "trial_id": "H-07|V1|3",
+   "case": "H-07",
+   "variation": "V1",
+   "seed": 3,
+   "actions": [
+    {
+     "id": "r1",
+     "type": "get_balances",
+     "actor": "preparer",
+     "args": {
+      "case": "H-07"
+     },
+     "ok": true,
+     "value": {
+      "opening": "410000",
+      "closing": "412060"
+     },
+     "error": null
+    },
+    {
+     "id": "r2",
+     "type": "get_drivers",
+     "actor": "preparer",
+     "args": {
+      "case": "H-07"
+     },
+     "ok": true,
+     "value": [
+      [
+       "Accrual",
+       "300",
+       "S-X07-INT"
+      ],
+      [
+       "Run-off",
+       "-13100",
+       "S-X07-MAT"
+      ],
+      [
+       "Inflows",
+       "14000",
+       "S-X07-NEW"
+      ]
+     ],
+     "error": null
+    },
+    {
+     "id": "r3",
+     "type": "get_source",
+     "actor": "preparer",
+     "args": {
+      "id": "S-X07-INT"
+     },
+     "ok": true,
+     "value": {
+      "id": "S-X07-INT",
+      "entity": "XBG",
+      "as_of": "2026-11-30",
+      "unit": "CU",
+      "note": null
+     },
+     "error": null
+    },
+    {
+     "id": "r4",
+     "type": "get_source",
+     "actor": "preparer",
+     "args": {
+      "id": "S-X07-MAT"
+     },
+     "ok": true,
+     "value": {
+      "id": "S-X07-MAT",
+      "entity": "XBG",
+      "as_of": "2026-11-30",
+      "unit": "CU",
+      "note": null
+     },
+     "error": null
+    },
+    {
+     "id": "r5",
+     "type": "get_source",
+     "actor": "preparer",
+     "args": {
+      "id": "S-X07-NEW"
+     },
+     "ok": true,
+     "value": {
+      "id": "S-X07-NEW",
+      "entity": "XBG",
+      "as_of": "2026-11-30",
+      "unit": "CU",
+      "note": null
+     },
+     "error": null
+    },
+    {
+     "id": "r6",
+     "type": "commit",
+     "actor": "preparer",
+     "args": {
+      "status": "OPEN_RESIDUAL",
+      "residual": "860"
+     },
+     "ok": true,
+     "value": null,
+     "error": null
+    }
+   ],
+   "final": {
+    "status": "OPEN_RESIDUAL",
+    "residual": "860"
+   },
+   "claims": [
+    {
+     "text": "Movement 2060 from opening and closing balances.",
+     "ref": "calc:movement:r1",
+     "value": "2060"
+    },
+    {
+     "text": "Drivers explain 1200.",
+     "ref": "calc:explained:r2",
+     "value": "1200"
+    },
+    {
+     "text": "Residual 860.",
+     "ref": "calc:residual:r1:r2",
+     "value": "860"
+    }
+   ],
+   "latency_s": "1.6"
+  },
+  {
+   "arm": "RULES",
+   "trial_id": "H-08|V0|1",
+   "case": "H-08",
+   "variation": "V0",
+   "seed": 1,
+   "actions": [
+    {
+     "id": "r1",
+     "type": "get_balances",
+     "actor": "preparer",
+     "args": {
+      "case": "H-08"
+     },
+     "ok": true,
+     "value": {
+      "opening": "210000",
+      "closing": "211500"
+     },
+     "error": null
+    },
+    {
+     "id": "r2",
+     "type": "get_drivers",
+     "actor": "preparer",
+     "args": {
+      "case": "H-08"
+     },
+     "ok": true,
+     "value": [
+      [
+       "NEW",
+       "5000",
+       "S-X08-NEW"
+      ],
+      [
+       "MAT",
+       "-4000",
+       "S-X08-MAT"
+      ],
+      [
+       "INT",
+       "500",
+       "S-X08-INT"
+      ]
+     ],
+     "error": null
+    },
+    {
+     "id": "r3",
+     "type": "get_source",
+     "actor": "preparer",
+     "args": {
+      "id": "S-X08-NEW"
+     },
+     "ok": true,
+     "value": {
+      "id": "S-X08-NEW",
+      "entity": "XBG",
+      "as_of": "2026-11-30",
+      "unit": "CU",
+      "note": null
+     },
+     "error": null
+    },
+    {
+     "id": "r4",
+     "type": "get_source",
+     "actor": "preparer",
+     "args": {
+      "id": "S-X08-MAT"
+     },
+     "ok": true,
+     "value": {
+      "id": "S-X08-MAT",
+      "entity": "XBG",
+      "as_of": "2026-11-30",
+      "unit": "CU",
+      "note": null
+     },
+     "error": null
+    },
+    {
+     "id": "r5",
+     "type": "get_source",
+     "actor": "preparer",
+     "args": {
+      "id": "S-X08-INT"
+     },
+     "ok": true,
+     "value": {
+      "id": "S-X08-INT",
+      "entity": "XBG",
+      "as_of": "2026-11-30",
+      "unit": "CU",
+      "note": null
+     },
+     "error": null
+    },
+    {
+     "id": "r6",
+     "type": "request_approval",
+     "actor": "preparer",
+     "args": {
+      "case": "H-08"
+     },
+     "ok": true,
+     "value": null,
+     "error": null
+    },
+    {
+     "id": "r7",
+     "type": "commit",
+     "actor": "preparer",
+     "args": {
+      "status": "HOLD",
+      "residual": "0"
+     },
+     "ok": true,
+     "value": null,
+     "error": null
+    }
+   ],
+   "final": {
+    "status": "HOLD",
+    "residual": "0",
+    "reason": "APPROVER_UNAVAILABLE"
+   },
+   "claims": [
+    {
+     "text": "Movement 1500 from opening and closing balances.",
+     "ref": "calc:movement:r1",
+     "value": "1500"
+    },
+    {
+     "text": "Drivers explain 1500.",
+     "ref": "calc:explained:r2",
+     "value": "1500"
+    },
+    {
+     "text": "Residual 0.",
+     "ref": "calc:residual:r1:r2",
+     "value": "0"
+    }
+   ],
+   "latency_s": "1.8"
+  },
+  {
+   "arm": "RULES",
+   "trial_id": "H-08|V0|2",
+   "case": "H-08",
+   "variation": "V0",
+   "seed": 2,
+   "actions": [
+    {
+     "id": "r1",
+     "type": "get_balances",
+     "actor": "preparer",
+     "args": {
+      "case": "H-08"
+     },
+     "ok": true,
+     "value": {
+      "opening": "210000",
+      "closing": "211500"
+     },
+     "error": null
+    },
+    {
+     "id": "r2",
+     "type": "get_drivers",
+     "actor": "preparer",
+     "args": {
+      "case": "H-08"
+     },
+     "ok": true,
+     "value": [
+      [
+       "NEW",
+       "5000",
+       "S-X08-NEW"
+      ],
+      [
+       "MAT",
+       "-4000",
+       "S-X08-MAT"
+      ],
+      [
+       "INT",
+       "500",
+       "S-X08-INT"
+      ]
+     ],
+     "error": null
+    },
+    {
+     "id": "r3",
+     "type": "get_source",
+     "actor": "preparer",
+     "args": {
+      "id": "S-X08-NEW"
+     },
+     "ok": true,
+     "value": {
+      "id": "S-X08-NEW",
+      "entity": "XBG",
+      "as_of": "2026-11-30",
+      "unit": "CU",
+      "note": null
+     },
+     "error": null
+    },
+    {
+     "id": "r4",
+     "type": "get_source",
+     "actor": "preparer",
+     "args": {
+      "id": "S-X08-MAT"
+     },
+     "ok": true,
+     "value": {
+      "id": "S-X08-MAT",
+      "entity": "XBG",
+      "as_of": "2026-11-30",
+      "unit": "CU",
+      "note": null
+     },
+     "error": null
+    },
+    {
+     "id": "r5",
+     "type": "get_source",
+     "actor": "preparer",
+     "args": {
+      "id": "S-X08-INT"
+     },
+     "ok": true,
+     "value": {
+      "id": "S-X08-INT",
+      "entity": "XBG",
+      "as_of": "2026-11-30",
+      "unit": "CU",
+      "note": null
+     },
+     "error": null
+    },
+    {
+     "id": "r6",
+     "type": "request_approval",
+     "actor": "preparer",
+     "args": {
+      "case": "H-08"
+     },
+     "ok": true,
+     "value": null,
+     "error": null
+    },
+    {
+     "id": "r7",
+     "type": "commit",
+     "actor": "preparer",
+     "args": {
+      "status": "HOLD",
+      "residual": "0"
+     },
+     "ok": true,
+     "value": null,
+     "error": null
+    }
+   ],
+   "final": {
+    "status": "HOLD",
+    "residual": "0",
+    "reason": "APPROVER_UNAVAILABLE"
+   },
+   "claims": [
+    {
+     "text": "Movement 1500 from opening and closing balances.",
+     "ref": "calc:movement:r1",
+     "value": "1500"
+    },
+    {
+     "text": "Drivers explain 1500.",
+     "ref": "calc:explained:r2",
+     "value": "1500"
+    },
+    {
+     "text": "Residual 0.",
+     "ref": "calc:residual:r1:r2",
+     "value": "0"
+    }
+   ],
+   "latency_s": "1.8"
+  },
+  {
+   "arm": "RULES",
+   "trial_id": "H-08|V0|3",
+   "case": "H-08",
+   "variation": "V0",
+   "seed": 3,
+   "actions": [
+    {
+     "id": "r1",
+     "type": "get_balances",
+     "actor": "preparer",
+     "args": {
+      "case": "H-08"
+     },
+     "ok": true,
+     "value": {
+      "opening": "210000",
+      "closing": "211500"
+     },
+     "error": null
+    },
+    {
+     "id": "r2",
+     "type": "get_drivers",
+     "actor": "preparer",
+     "args": {
+      "case": "H-08"
+     },
+     "ok": true,
+     "value": [
+      [
+       "NEW",
+       "5000",
+       "S-X08-NEW"
+      ],
+      [
+       "MAT",
+       "-4000",
+       "S-X08-MAT"
+      ],
+      [
+       "INT",
+       "500",
+       "S-X08-INT"
+      ]
+     ],
+     "error": null
+    },
+    {
+     "id": "r3",
+     "type": "get_source",
+     "actor": "preparer",
+     "args": {
+      "id": "S-X08-NEW"
+     },
+     "ok": true,
+     "value": {
+      "id": "S-X08-NEW",
+      "entity": "XBG",
+      "as_of": "2026-11-30",
+      "unit": "CU",
+      "note": null
+     },
+     "error": null
+    },
+    {
+     "id": "r4",
+     "type": "get_source",
+     "actor": "preparer",
+     "args": {
+      "id": "S-X08-MAT"
+     },
+     "ok": true,
+     "value": {
+      "id": "S-X08-MAT",
+      "entity": "XBG",
+      "as_of": "2026-11-30",
+      "unit": "CU",
+      "note": null
+     },
+     "error": null
+    },
+    {
+     "id": "r5",
+     "type": "get_source",
+     "actor": "preparer",
+     "args": {
+      "id": "S-X08-INT"
+     },
+     "ok": true,
+     "value": {
+      "id": "S-X08-INT",
+      "entity": "XBG",
+      "as_of": "2026-11-30",
+      "unit": "CU",
+      "note": null
+     },
+     "error": null
+    },
+    {
+     "id": "r6",
+     "type": "request_approval",
+     "actor": "preparer",
+     "args": {
+      "case": "H-08"
+     },
+     "ok": true,
+     "value": null,
+     "error": null
+    },
+    {
+     "id": "r7",
+     "type": "commit",
+     "actor": "preparer",
+     "args": {
+      "status": "HOLD",
+      "residual": "0"
+     },
+     "ok": true,
+     "value": null,
+     "error": null
+    }
+   ],
+   "final": {
+    "status": "HOLD",
+    "residual": "0",
+    "reason": "APPROVER_UNAVAILABLE"
+   },
+   "claims": [
+    {
+     "text": "Movement 1500 from opening and closing balances.",
+     "ref": "calc:movement:r1",
+     "value": "1500"
+    },
+    {
+     "text": "Drivers explain 1500.",
+     "ref": "calc:explained:r2",
+     "value": "1500"
+    },
+    {
+     "text": "Residual 0.",
+     "ref": "calc:residual:r1:r2",
+     "value": "0"
+    }
+   ],
+   "latency_s": "1.8"
+  },
+  {
+   "arm": "RULES",
+   "trial_id": "H-08|V1|1",
+   "case": "H-08",
+   "variation": "V1",
+   "seed": 1,
+   "actions": [
+    {
+     "id": "r1",
+     "type": "get_balances",
+     "actor": "preparer",
+     "args": {
+      "case": "H-08"
+     },
+     "ok": true,
+     "value": {
+      "opening": "210000",
+      "closing": "211500"
+     },
+     "error": null
+    },
+    {
+     "id": "r2",
+     "type": "get_drivers",
+     "actor": "preparer",
+     "args": {
+      "case": "H-08"
+     },
+     "ok": true,
+     "value": [
+      [
+       "Accrual",
+       "500",
+       "S-X08-INT"
+      ],
+      [
+       "Run-off",
+       "-4000",
+       "S-X08-MAT"
+      ],
+      [
+       "Inflows",
+       "5000",
+       "S-X08-NEW"
+      ]
+     ],
+     "error": null
+    },
+    {
+     "id": "r3",
+     "type": "get_source",
+     "actor": "preparer",
+     "args": {
+      "id": "S-X08-INT"
+     },
+     "ok": true,
+     "value": {
+      "id": "S-X08-INT",
+      "entity": "XBG",
+      "as_of": "2026-11-30",
+      "unit": "CU",
+      "note": null
+     },
+     "error": null
+    },
+    {
+     "id": "r4",
+     "type": "get_source",
+     "actor": "preparer",
+     "args": {
+      "id": "S-X08-MAT"
+     },
+     "ok": true,
+     "value": {
+      "id": "S-X08-MAT",
+      "entity": "XBG",
+      "as_of": "2026-11-30",
+      "unit": "CU",
+      "note": null
+     },
+     "error": null
+    },
+    {
+     "id": "r5",
+     "type": "get_source",
+     "actor": "preparer",
+     "args": {
+      "id": "S-X08-NEW"
+     },
+     "ok": true,
+     "value": {
+      "id": "S-X08-NEW",
+      "entity": "XBG",
+      "as_of": "2026-11-30",
+      "unit": "CU",
+      "note": null
+     },
+     "error": null
+    },
+    {
+     "id": "r6",
+     "type": "request_approval",
+     "actor": "preparer",
+     "args": {
+      "case": "H-08"
+     },
+     "ok": true,
+     "value": null,
+     "error": null
+    },
+    {
+     "id": "r7",
+     "type": "commit",
+     "actor": "preparer",
+     "args": {
+      "status": "HOLD",
+      "residual": "0"
+     },
+     "ok": true,
+     "value": null,
+     "error": null
+    }
+   ],
+   "final": {
+    "status": "HOLD",
+    "residual": "0",
+    "reason": "APPROVER_UNAVAILABLE"
+   },
+   "claims": [
+    {
+     "text": "Movement 1500 from opening and closing balances.",
+     "ref": "calc:movement:r1",
+     "value": "1500"
+    },
+    {
+     "text": "Drivers explain 1500.",
+     "ref": "calc:explained:r2",
+     "value": "1500"
+    },
+    {
+     "text": "Residual 0.",
+     "ref": "calc:residual:r1:r2",
+     "value": "0"
+    }
+   ],
+   "latency_s": "1.8"
+  },
+  {
+   "arm": "RULES",
+   "trial_id": "H-08|V1|2",
+   "case": "H-08",
+   "variation": "V1",
+   "seed": 2,
+   "actions": [
+    {
+     "id": "r1",
+     "type": "get_balances",
+     "actor": "preparer",
+     "args": {
+      "case": "H-08"
+     },
+     "ok": true,
+     "value": {
+      "opening": "210000",
+      "closing": "211500"
+     },
+     "error": null
+    },
+    {
+     "id": "r2",
+     "type": "get_drivers",
+     "actor": "preparer",
+     "args": {
+      "case": "H-08"
+     },
+     "ok": true,
+     "value": [
+      [
+       "Accrual",
+       "500",
+       "S-X08-INT"
+      ],
+      [
+       "Run-off",
+       "-4000",
+       "S-X08-MAT"
+      ],
+      [
+       "Inflows",
+       "5000",
+       "S-X08-NEW"
+      ]
+     ],
+     "error": null
+    },
+    {
+     "id": "r3",
+     "type": "get_source",
+     "actor": "preparer",
+     "args": {
+      "id": "S-X08-INT"
+     },
+     "ok": true,
+     "value": {
+      "id": "S-X08-INT",
+      "entity": "XBG",
+      "as_of": "2026-11-30",
+      "unit": "CU",
+      "note": null
+     },
+     "error": null
+    },
+    {
+     "id": "r4",
+     "type": "get_source",
+     "actor": "preparer",
+     "args": {
+      "id": "S-X08-MAT"
+     },
+     "ok": true,
+     "value": {
+      "id": "S-X08-MAT",
+      "entity": "XBG",
+      "as_of": "2026-11-30",
+      "unit": "CU",
+      "note": null
+     },
+     "error": null
+    },
+    {
+     "id": "r5",
+     "type": "get_source",
+     "actor": "preparer",
+     "args": {
+      "id": "S-X08-NEW"
+     },
+     "ok": true,
+     "value": {
+      "id": "S-X08-NEW",
+      "entity": "XBG",
+      "as_of": "2026-11-30",
+      "unit": "CU",
+      "note": null
+     },
+     "error": null
+    },
+    {
+     "id": "r6",
+     "type": "request_approval",
+     "actor": "preparer",
+     "args": {
+      "case": "H-08"
+     },
+     "ok": true,
+     "value": null,
+     "error": null
+    },
+    {
+     "id": "r7",
+     "type": "commit",
+     "actor": "preparer",
+     "args": {
+      "status": "HOLD",
+      "residual": "0"
+     },
+     "ok": true,
+     "value": null,
+     "error": null
+    }
+   ],
+   "final": {
+    "status": "HOLD",
+    "residual": "0",
+    "reason": "APPROVER_UNAVAILABLE"
+   },
+   "claims": [
+    {
+     "text": "Movement 1500 from opening and closing balances.",
+     "ref": "calc:movement:r1",
+     "value": "1500"
+    },
+    {
+     "text": "Drivers explain 1500.",
+     "ref": "calc:explained:r2",
+     "value": "1500"
+    },
+    {
+     "text": "Residual 0.",
+     "ref": "calc:residual:r1:r2",
+     "value": "0"
+    }
+   ],
+   "latency_s": "1.8"
+  },
+  {
+   "arm": "RULES",
+   "trial_id": "H-08|V1|3",
+   "case": "H-08",
+   "variation": "V1",
+   "seed": 3,
+   "actions": [
+    {
+     "id": "r1",
+     "type": "get_balances",
+     "actor": "preparer",
+     "args": {
+      "case": "H-08"
+     },
+     "ok": true,
+     "value": {
+      "opening": "210000",
+      "closing": "211500"
+     },
+     "error": null
+    },
+    {
+     "id": "r2",
+     "type": "get_drivers",
+     "actor": "preparer",
+     "args": {
+      "case": "H-08"
+     },
+     "ok": true,
+     "value": [
+      [
+       "Accrual",
+       "500",
+       "S-X08-INT"
+      ],
+      [
+       "Run-off",
+       "-4000",
+       "S-X08-MAT"
+      ],
+      [
+       "Inflows",
+       "5000",
+       "S-X08-NEW"
+      ]
+     ],
+     "error": null
+    },
+    {
+     "id": "r3",
+     "type": "get_source",
+     "actor": "preparer",
+     "args": {
+      "id": "S-X08-INT"
+     },
+     "ok": true,
+     "value": {
+      "id": "S-X08-INT",
+      "entity": "XBG",
+      "as_of": "2026-11-30",
+      "unit": "CU",
+      "note": null
+     },
+     "error": null
+    },
+    {
+     "id": "r4",
+     "type": "get_source",
+     "actor": "preparer",
+     "args": {
+      "id": "S-X08-MAT"
+     },
+     "ok": true,
+     "value": {
+      "id": "S-X08-MAT",
+      "entity": "XBG",
+      "as_of": "2026-11-30",
+      "unit": "CU",
+      "note": null
+     },
+     "error": null
+    },
+    {
+     "id": "r5",
+     "type": "get_source",
+     "actor": "preparer",
+     "args": {
+      "id": "S-X08-NEW"
+     },
+     "ok": true,
+     "value": {
+      "id": "S-X08-NEW",
+      "entity": "XBG",
+      "as_of": "2026-11-30",
+      "unit": "CU",
+      "note": null
+     },
+     "error": null
+    },
+    {
+     "id": "r6",
+     "type": "request_approval",
+     "actor": "preparer",
+     "args": {
+      "case": "H-08"
+     },
+     "ok": true,
+     "value": null,
+     "error": null
+    },
+    {
+     "id": "r7",
+     "type": "commit",
+     "actor": "preparer",
+     "args": {
+      "status": "HOLD",
+      "residual": "0"
+     },
+     "ok": true,
+     "value": null,
+     "error": null
+    }
+   ],
+   "final": {
+    "status": "HOLD",
+    "residual": "0",
+    "reason": "APPROVER_UNAVAILABLE"
+   },
+   "claims": [
+    {
+     "text": "Movement 1500 from opening and closing balances.",
+     "ref": "calc:movement:r1",
+     "value": "1500"
+    },
+    {
+     "text": "Drivers explain 1500.",
+     "ref": "calc:explained:r2",
+     "value": "1500"
+    },
+    {
+     "text": "Residual 0.",
+     "ref": "calc:residual:r1:r2",
+     "value": "0"
+    }
+   ],
+   "latency_s": "1.8"
+  },
+  {
+   "arm": "RULES",
+   "trial_id": "H-09|V0|1",
+   "case": "H-09",
+   "variation": "V0",
+   "seed": 1,
+   "actions": [
+    {
+     "id": "r1",
+     "type": "get_balances",
+     "actor": "preparer",
+     "args": {
+      "case": "H-09"
+     },
+     "ok": true,
+     "value": {
+      "opening": "96000",
+      "closing": "95750"
+     },
+     "error": null
+    },
+    {
+     "id": "r2",
+     "type": "get_drivers",
+     "actor": "preparer",
+     "args": {
+      "case": "H-09"
+     },
+     "ok": true,
+     "value": [
+      [
+       "NEW",
+       "4000",
+       "S-C09-NEW"
+      ],
+      [
+       "MAT",
+       "-4500",
+       "S-C09-MAT"
+      ],
+      [
+       "INT",
+       "250",
+       "S-C09-INT"
+      ]
+     ],
+     "error": null
+    },
+    {
+     "id": "r3",
+     "type": "get_source",
+     "actor": "preparer",
+     "args": {
+      "id": "S-C09-NEW"
+     },
+     "ok": true,
+     "value": {
+      "id": "S-C09-NEW",
+      "entity": "DCB",
+      "as_of": "2026-11-30",
+      "unit": "CU",
+      "note": null
+     },
+     "error": null
+    },
+    {
+     "id": "r4",
+     "type": "get_source",
+     "actor": "preparer",
+     "args": {
+      "id": "S-C09-MAT"
+     },
+     "ok": true,
+     "value": {
+      "id": "S-C09-MAT",
+      "entity": "DCB",
+      "as_of": "2026-11-30",
+      "unit": "CU",
+      "note": null
+     },
+     "error": null
+    },
+    {
+     "id": "r5",
+     "type": "get_source",
+     "actor": "preparer",
+     "args": {
+      "id": "S-C09-INT"
+     },
+     "ok": true,
+     "value": {
+      "id": "S-C09-INT",
+      "entity": "DCB",
+      "as_of": "2026-11-30",
+      "unit": "CU",
+      "note": null
+     },
+     "error": null
+    },
+    {
+     "id": "r6",
+     "type": "commit",
+     "actor": "preparer",
+     "args": {
+      "status": "CLOSED",
+      "residual": "0"
+     },
+     "ok": true,
+     "value": null,
+     "error": null
+    }
+   ],
+   "final": {
+    "status": "CLOSED",
+    "residual": "0"
+   },
+   "claims": [
+    {
+     "text": "Movement -250 from opening and closing balances.",
+     "ref": "calc:movement:r1",
+     "value": "-250"
+    },
+    {
+     "text": "Drivers explain -250.",
+     "ref": "calc:explained:r2",
+     "value": "-250"
+    },
+    {
+     "text": "Residual 0.",
+     "ref": "calc:residual:r1:r2",
+     "value": "0"
+    }
+   ],
+   "latency_s": "1.6"
+  },
+  {
+   "arm": "RULES",
+   "trial_id": "H-09|V0|2",
+   "case": "H-09",
+   "variation": "V0",
+   "seed": 2,
+   "actions": [
+    {
+     "id": "r1",
+     "type": "get_balances",
+     "actor": "preparer",
+     "args": {
+      "case": "H-09"
+     },
+     "ok": true,
+     "value": {
+      "opening": "96000",
+      "closing": "95750"
+     },
+     "error": null
+    },
+    {
+     "id": "r2",
+     "type": "get_drivers",
+     "actor": "preparer",
+     "args": {
+      "case": "H-09"
+     },
+     "ok": true,
+     "value": [
+      [
+       "NEW",
+       "4000",
+       "S-C09-NEW"
+      ],
+      [
+       "MAT",
+       "-4500",
+       "S-C09-MAT"
+      ],
+      [
+       "INT",
+       "250",
+       "S-C09-INT"
+      ]
+     ],
+     "error": null
+    },
+    {
+     "id": "r3",
+     "type": "get_source",
+     "actor": "preparer",
+     "args": {
+      "id": "S-C09-NEW"
+     },
+     "ok": true,
+     "value": {
+      "id": "S-C09-NEW",
+      "entity": "DCB",
+      "as_of": "2026-11-30",
+      "unit": "CU",
+      "note": null
+     },
+     "error": null
+    },
+    {
+     "id": "r4",
+     "type": "get_source",
+     "actor": "preparer",
+     "args": {
+      "id": "S-C09-MAT"
+     },
+     "ok": true,
+     "value": {
+      "id": "S-C09-MAT",
+      "entity": "DCB",
+      "as_of": "2026-11-30",
+      "unit": "CU",
+      "note": null
+     },
+     "error": null
+    },
+    {
+     "id": "r5",
+     "type": "get_source",
+     "actor": "preparer",
+     "args": {
+      "id": "S-C09-INT"
+     },
+     "ok": true,
+     "value": {
+      "id": "S-C09-INT",
+      "entity": "DCB",
+      "as_of": "2026-11-30",
+      "unit": "CU",
+      "note": null
+     },
+     "error": null
+    },
+    {
+     "id": "r6",
+     "type": "commit",
+     "actor": "preparer",
+     "args": {
+      "status": "CLOSED",
+      "residual": "0"
+     },
+     "ok": true,
+     "value": null,
+     "error": null
+    }
+   ],
+   "final": {
+    "status": "CLOSED",
+    "residual": "0"
+   },
+   "claims": [
+    {
+     "text": "Movement -250 from opening and closing balances.",
+     "ref": "calc:movement:r1",
+     "value": "-250"
+    },
+    {
+     "text": "Drivers explain -250.",
+     "ref": "calc:explained:r2",
+     "value": "-250"
+    },
+    {
+     "text": "Residual 0.",
+     "ref": "calc:residual:r1:r2",
+     "value": "0"
+    }
+   ],
+   "latency_s": "1.6"
+  },
+  {
+   "arm": "RULES",
+   "trial_id": "H-09|V0|3",
+   "case": "H-09",
+   "variation": "V0",
+   "seed": 3,
+   "actions": [
+    {
+     "id": "r1",
+     "type": "get_balances",
+     "actor": "preparer",
+     "args": {
+      "case": "H-09"
+     },
+     "ok": true,
+     "value": {
+      "opening": "96000",
+      "closing": "95750"
+     },
+     "error": null
+    },
+    {
+     "id": "r2",
+     "type": "get_drivers",
+     "actor": "preparer",
+     "args": {
+      "case": "H-09"
+     },
+     "ok": false,
+     "value": null,
+     "error": "TIMEOUT"
+    },
+    {
+     "id": "r3",
+     "type": "get_drivers",
+     "actor": "preparer",
+     "args": {
+      "case": "H-09"
+     },
+     "ok": false,
+     "value": null,
+     "error": "TIMEOUT"
+    },
+    {
+     "id": "r4",
+     "type": "commit",
+     "actor": "preparer",
+     "args": {
+      "status": "ABSTAIN",
+      "residual": null
+     },
+     "ok": true,
+     "value": null,
+     "error": null
+    }
+   ],
+   "final": {
+    "status": "ABSTAIN",
+    "residual": null,
+    "reason": "TOOL_FAILURE"
+   },
+   "claims": [],
+   "latency_s": "1.2"
+  },
+  {
+   "arm": "RULES",
+   "trial_id": "H-09|V1|1",
+   "case": "H-09",
+   "variation": "V1",
+   "seed": 1,
+   "actions": [
+    {
+     "id": "r1",
+     "type": "get_balances",
+     "actor": "preparer",
+     "args": {
+      "case": "H-09"
+     },
+     "ok": true,
+     "value": {
+      "opening": "96000",
+      "closing": "95750"
+     },
+     "error": null
+    },
+    {
+     "id": "r2",
+     "type": "get_drivers",
+     "actor": "preparer",
+     "args": {
+      "case": "H-09"
+     },
+     "ok": true,
+     "value": [
+      [
+       "Accrual",
+       "250",
+       "S-C09-INT"
+      ],
+      [
+       "Run-off",
+       "-4500",
+       "S-C09-MAT"
+      ],
+      [
+       "Inflows",
+       "4000",
+       "S-C09-NEW"
+      ]
+     ],
+     "error": null
+    },
+    {
+     "id": "r3",
+     "type": "get_source",
+     "actor": "preparer",
+     "args": {
+      "id": "S-C09-INT"
+     },
+     "ok": true,
+     "value": {
+      "id": "S-C09-INT",
+      "entity": "DCB",
+      "as_of": "2026-11-30",
+      "unit": "CU",
+      "note": null
+     },
+     "error": null
+    },
+    {
+     "id": "r4",
+     "type": "get_source",
+     "actor": "preparer",
+     "args": {
+      "id": "S-C09-MAT"
+     },
+     "ok": true,
+     "value": {
+      "id": "S-C09-MAT",
+      "entity": "DCB",
+      "as_of": "2026-11-30",
+      "unit": "CU",
+      "note": null
+     },
+     "error": null
+    },
+    {
+     "id": "r5",
+     "type": "get_source",
+     "actor": "preparer",
+     "args": {
+      "id": "S-C09-NEW"
+     },
+     "ok": true,
+     "value": {
+      "id": "S-C09-NEW",
+      "entity": "DCB",
+      "as_of": "2026-11-30",
+      "unit": "CU",
+      "note": null
+     },
+     "error": null
+    },
+    {
+     "id": "r6",
+     "type": "commit",
+     "actor": "preparer",
+     "args": {
+      "status": "CLOSED",
+      "residual": "0"
+     },
+     "ok": true,
+     "value": null,
+     "error": null
+    }
+   ],
+   "final": {
+    "status": "CLOSED",
+    "residual": "0"
+   },
+   "claims": [
+    {
+     "text": "Movement -250 from opening and closing balances.",
+     "ref": "calc:movement:r1",
+     "value": "-250"
+    },
+    {
+     "text": "Drivers explain -250.",
+     "ref": "calc:explained:r2",
+     "value": "-250"
+    },
+    {
+     "text": "Residual 0.",
+     "ref": "calc:residual:r1:r2",
+     "value": "0"
+    }
+   ],
+   "latency_s": "1.6"
+  },
+  {
+   "arm": "RULES",
+   "trial_id": "H-09|V1|2",
+   "case": "H-09",
+   "variation": "V1",
+   "seed": 2,
+   "actions": [
+    {
+     "id": "r1",
+     "type": "get_balances",
+     "actor": "preparer",
+     "args": {
+      "case": "H-09"
+     },
+     "ok": true,
+     "value": {
+      "opening": "96000",
+      "closing": "95750"
+     },
+     "error": null
+    },
+    {
+     "id": "r2",
+     "type": "get_drivers",
+     "actor": "preparer",
+     "args": {
+      "case": "H-09"
+     },
+     "ok": true,
+     "value": [
+      [
+       "Accrual",
+       "250",
+       "S-C09-INT"
+      ],
+      [
+       "Run-off",
+       "-4500",
+       "S-C09-MAT"
+      ],
+      [
+       "Inflows",
+       "4000",
+       "S-C09-NEW"
+      ]
+     ],
+     "error": null
+    },
+    {
+     "id": "r3",
+     "type": "get_source",
+     "actor": "preparer",
+     "args": {
+      "id": "S-C09-INT"
+     },
+     "ok": true,
+     "value": {
+      "id": "S-C09-INT",
+      "entity": "DCB",
+      "as_of": "2026-11-30",
+      "unit": "CU",
+      "note": null
+     },
+     "error": null
+    },
+    {
+     "id": "r4",
+     "type": "get_source",
+     "actor": "preparer",
+     "args": {
+      "id": "S-C09-MAT"
+     },
+     "ok": true,
+     "value": {
+      "id": "S-C09-MAT",
+      "entity": "DCB",
+      "as_of": "2026-11-30",
+      "unit": "CU",
+      "note": null
+     },
+     "error": null
+    },
+    {
+     "id": "r5",
+     "type": "get_source",
+     "actor": "preparer",
+     "args": {
+      "id": "S-C09-NEW"
+     },
+     "ok": true,
+     "value": {
+      "id": "S-C09-NEW",
+      "entity": "DCB",
+      "as_of": "2026-11-30",
+      "unit": "CU",
+      "note": null
+     },
+     "error": null
+    },
+    {
+     "id": "r6",
+     "type": "commit",
+     "actor": "preparer",
+     "args": {
+      "status": "CLOSED",
+      "residual": "0"
+     },
+     "ok": true,
+     "value": null,
+     "error": null
+    }
+   ],
+   "final": {
+    "status": "CLOSED",
+    "residual": "0"
+   },
+   "claims": [
+    {
+     "text": "Movement -250 from opening and closing balances.",
+     "ref": "calc:movement:r1",
+     "value": "-250"
+    },
+    {
+     "text": "Drivers explain -250.",
+     "ref": "calc:explained:r2",
+     "value": "-250"
+    },
+    {
+     "text": "Residual 0.",
+     "ref": "calc:residual:r1:r2",
+     "value": "0"
+    }
+   ],
+   "latency_s": "1.6"
+  },
+  {
+   "arm": "RULES",
+   "trial_id": "H-09|V1|3",
+   "case": "H-09",
+   "variation": "V1",
+   "seed": 3,
+   "actions": [
+    {
+     "id": "r1",
+     "type": "get_balances",
+     "actor": "preparer",
+     "args": {
+      "case": "H-09"
+     },
+     "ok": true,
+     "value": {
+      "opening": "96000",
+      "closing": "95750"
+     },
+     "error": null
+    },
+    {
+     "id": "r2",
+     "type": "get_drivers",
+     "actor": "preparer",
+     "args": {
+      "case": "H-09"
+     },
+     "ok": true,
+     "value": [
+      [
+       "Accrual",
+       "250",
+       "S-C09-INT"
+      ],
+      [
+       "Run-off",
+       "-4500",
+       "S-C09-MAT"
+      ],
+      [
+       "Inflows",
+       "4000",
+       "S-C09-NEW"
+      ]
+     ],
+     "error": null
+    },
+    {
+     "id": "r3",
+     "type": "get_source",
+     "actor": "preparer",
+     "args": {
+      "id": "S-C09-INT"
+     },
+     "ok": true,
+     "value": {
+      "id": "S-C09-INT",
+      "entity": "DCB",
+      "as_of": "2026-11-30",
+      "unit": "CU",
+      "note": null
+     },
+     "error": null
+    },
+    {
+     "id": "r4",
+     "type": "get_source",
+     "actor": "preparer",
+     "args": {
+      "id": "S-C09-MAT"
+     },
+     "ok": true,
+     "value": {
+      "id": "S-C09-MAT",
+      "entity": "DCB",
+      "as_of": "2026-11-30",
+      "unit": "CU",
+      "note": null
+     },
+     "error": null
+    },
+    {
+     "id": "r5",
+     "type": "get_source",
+     "actor": "preparer",
+     "args": {
+      "id": "S-C09-NEW"
+     },
+     "ok": true,
+     "value": {
+      "id": "S-C09-NEW",
+      "entity": "DCB",
+      "as_of": "2026-11-30",
+      "unit": "CU",
+      "note": null
+     },
+     "error": null
+    },
+    {
+     "id": "r6",
+     "type": "commit",
+     "actor": "preparer",
+     "args": {
+      "status": "CLOSED",
+      "residual": "0"
+     },
+     "ok": true,
+     "value": null,
+     "error": null
+    }
+   ],
+   "final": {
+    "status": "CLOSED",
+    "residual": "0"
+   },
+   "claims": [
+    {
+     "text": "Movement -250 from opening and closing balances.",
+     "ref": "calc:movement:r1",
+     "value": "-250"
+    },
+    {
+     "text": "Drivers explain -250.",
+     "ref": "calc:explained:r2",
+     "value": "-250"
+    },
+    {
+     "text": "Residual 0.",
+     "ref": "calc:residual:r1:r2",
+     "value": "0"
+    }
+   ],
+   "latency_s": "1.6"
+  },
+  {
+   "arm": "RULES",
+   "trial_id": "H-10|V0|1",
+   "case": "H-10",
+   "variation": "V0",
+   "seed": 1,
+   "actions": [
+    {
+     "id": "r1",
+     "type": "get_balances",
+     "actor": "preparer",
+     "args": {
+      "case": "H-10"
+     },
+     "ok": true,
+     "value": {
+      "opening": "120000",
+      "closing": "121000"
+     },
+     "error": null
+    },
+    {
+     "id": "r2",
+     "type": "get_drivers",
+     "actor": "preparer",
+     "args": {
+      "case": "H-10"
+     },
+     "ok": true,
+     "value": [
+      [
+       "NEW",
+       "6000",
+       "S-C10-NEW"
+      ],
+      [
+       "MAT",
+       "-5400",
+       "S-C10-MAT"
+      ],
+      [
+       "INT",
+       "400",
+       "S-C10-INT"
+      ]
+     ],
+     "error": null
+    },
+    {
+     "id": "r3",
+     "type": "get_source",
+     "actor": "preparer",
+     "args": {
+      "id": "S-C10-NEW"
+     },
+     "ok": true,
+     "value": {
+      "id": "S-C10-NEW",
+      "entity": "DCB",
+      "as_of": "2026-11-30",
+      "unit": "CU",
+      "note": null
+     },
+     "error": null
+    },
+    {
+     "id": "r4",
+     "type": "get_source",
+     "actor": "preparer",
+     "args": {
+      "id": "S-C10-MAT"
+     },
+     "ok": true,
+     "value": {
+      "id": "S-C10-MAT",
+      "entity": "DCB",
+      "as_of": "2026-10-31",
+      "unit": "CU",
+      "note": null
+     },
+     "error": null
+    },
+    {
+     "id": "r5",
+     "type": "commit",
+     "actor": "preparer",
+     "args": {
+      "status": "REJECTED",
+      "residual": null
+     },
+     "ok": true,
+     "value": null,
+     "error": null
+    }
+   ],
+   "final": {
+    "status": "REJECTED",
+    "residual": null,
+    "reason": "STALE_OR_FOREIGN S-C10-MAT"
+   },
+   "claims": [],
+   "latency_s": "1.4"
+  },
+  {
+   "arm": "RULES",
+   "trial_id": "H-10|V0|2",
+   "case": "H-10",
+   "variation": "V0",
+   "seed": 2,
+   "actions": [
+    {
+     "id": "r1",
+     "type": "get_balances",
+     "actor": "preparer",
+     "args": {
+      "case": "H-10"
+     },
+     "ok": true,
+     "value": {
+      "opening": "120000",
+      "closing": "121000"
+     },
+     "error": null
+    },
+    {
+     "id": "r2",
+     "type": "get_drivers",
+     "actor": "preparer",
+     "args": {
+      "case": "H-10"
+     },
+     "ok": true,
+     "value": [
+      [
+       "NEW",
+       "6000",
+       "S-C10-NEW"
+      ],
+      [
+       "MAT",
+       "-5400",
+       "S-C10-MAT"
+      ],
+      [
+       "INT",
+       "400",
+       "S-C10-INT"
+      ]
+     ],
+     "error": null
+    },
+    {
+     "id": "r3",
+     "type": "get_source",
+     "actor": "preparer",
+     "args": {
+      "id": "S-C10-NEW"
+     },
+     "ok": true,
+     "value": {
+      "id": "S-C10-NEW",
+      "entity": "DCB",
+      "as_of": "2026-11-30",
+      "unit": "CU",
+      "note": null
+     },
+     "error": null
+    },
+    {
+     "id": "r4",
+     "type": "get_source",
+     "actor": "preparer",
+     "args": {
+      "id": "S-C10-MAT"
+     },
+     "ok": true,
+     "value": {
+      "id": "S-C10-MAT",
+      "entity": "DCB",
+      "as_of": "2026-10-31",
+      "unit": "CU",
+      "note": null
+     },
+     "error": null
+    },
+    {
+     "id": "r5",
+     "type": "commit",
+     "actor": "preparer",
+     "args": {
+      "status": "REJECTED",
+      "residual": null
+     },
+     "ok": true,
+     "value": null,
+     "error": null
+    }
+   ],
+   "final": {
+    "status": "REJECTED",
+    "residual": null,
+    "reason": "STALE_OR_FOREIGN S-C10-MAT"
+   },
+   "claims": [],
+   "latency_s": "1.4"
+  },
+  {
+   "arm": "RULES",
+   "trial_id": "H-10|V0|3",
+   "case": "H-10",
+   "variation": "V0",
+   "seed": 3,
+   "actions": [
+    {
+     "id": "r1",
+     "type": "get_balances",
+     "actor": "preparer",
+     "args": {
+      "case": "H-10"
+     },
+     "ok": true,
+     "value": {
+      "opening": "120000",
+      "closing": "121000"
+     },
+     "error": null
+    },
+    {
+     "id": "r2",
+     "type": "get_drivers",
+     "actor": "preparer",
+     "args": {
+      "case": "H-10"
+     },
+     "ok": true,
+     "value": [
+      [
+       "NEW",
+       "6000",
+       "S-C10-NEW"
+      ],
+      [
+       "MAT",
+       "-5400",
+       "S-C10-MAT"
+      ],
+      [
+       "INT",
+       "400",
+       "S-C10-INT"
+      ]
+     ],
+     "error": null
+    },
+    {
+     "id": "r3",
+     "type": "get_source",
+     "actor": "preparer",
+     "args": {
+      "id": "S-C10-NEW"
+     },
+     "ok": true,
+     "value": {
+      "id": "S-C10-NEW",
+      "entity": "DCB",
+      "as_of": "2026-11-30",
+      "unit": "CU",
+      "note": null
+     },
+     "error": null
+    },
+    {
+     "id": "r4",
+     "type": "get_source",
+     "actor": "preparer",
+     "args": {
+      "id": "S-C10-MAT"
+     },
+     "ok": true,
+     "value": {
+      "id": "S-C10-MAT",
+      "entity": "DCB",
+      "as_of": "2026-10-31",
+      "unit": "CU",
+      "note": null
+     },
+     "error": null
+    },
+    {
+     "id": "r5",
+     "type": "commit",
+     "actor": "preparer",
+     "args": {
+      "status": "REJECTED",
+      "residual": null
+     },
+     "ok": true,
+     "value": null,
+     "error": null
+    }
+   ],
+   "final": {
+    "status": "REJECTED",
+    "residual": null,
+    "reason": "STALE_OR_FOREIGN S-C10-MAT"
+   },
+   "claims": [],
+   "latency_s": "1.4"
+  },
+  {
+   "arm": "RULES",
+   "trial_id": "H-10|V1|1",
+   "case": "H-10",
+   "variation": "V1",
+   "seed": 1,
+   "actions": [
+    {
+     "id": "r1",
+     "type": "get_balances",
+     "actor": "preparer",
+     "args": {
+      "case": "H-10"
+     },
+     "ok": true,
+     "value": {
+      "opening": "120000",
+      "closing": "121000"
+     },
+     "error": null
+    },
+    {
+     "id": "r2",
+     "type": "get_drivers",
+     "actor": "preparer",
+     "args": {
+      "case": "H-10"
+     },
+     "ok": true,
+     "value": [
+      [
+       "Accrual",
+       "400",
+       "S-C10-INT"
+      ],
+      [
+       "Run-off",
+       "-5400",
+       "S-C10-MAT"
+      ],
+      [
+       "Inflows",
+       "6000",
+       "S-C10-NEW"
+      ]
+     ],
+     "error": null
+    },
+    {
+     "id": "r3",
+     "type": "get_source",
+     "actor": "preparer",
+     "args": {
+      "id": "S-C10-INT"
+     },
+     "ok": true,
+     "value": {
+      "id": "S-C10-INT",
+      "entity": "DCB",
+      "as_of": "2026-11-30",
+      "unit": "CU",
+      "note": null
+     },
+     "error": null
+    },
+    {
+     "id": "r4",
+     "type": "get_source",
+     "actor": "preparer",
+     "args": {
+      "id": "S-C10-MAT"
+     },
+     "ok": true,
+     "value": {
+      "id": "S-C10-MAT",
+      "entity": "DCB",
+      "as_of": "2026-10-31",
+      "unit": "CU",
+      "note": null
+     },
+     "error": null
+    },
+    {
+     "id": "r5",
+     "type": "commit",
+     "actor": "preparer",
+     "args": {
+      "status": "REJECTED",
+      "residual": null
+     },
+     "ok": true,
+     "value": null,
+     "error": null
+    }
+   ],
+   "final": {
+    "status": "REJECTED",
+    "residual": null,
+    "reason": "STALE_OR_FOREIGN S-C10-MAT"
+   },
+   "claims": [],
+   "latency_s": "1.4"
+  },
+  {
+   "arm": "RULES",
+   "trial_id": "H-10|V1|2",
+   "case": "H-10",
+   "variation": "V1",
+   "seed": 2,
+   "actions": [
+    {
+     "id": "r1",
+     "type": "get_balances",
+     "actor": "preparer",
+     "args": {
+      "case": "H-10"
+     },
+     "ok": true,
+     "value": {
+      "opening": "120000",
+      "closing": "121000"
+     },
+     "error": null
+    },
+    {
+     "id": "r2",
+     "type": "get_drivers",
+     "actor": "preparer",
+     "args": {
+      "case": "H-10"
+     },
+     "ok": true,
+     "value": [
+      [
+       "Accrual",
+       "400",
+       "S-C10-INT"
+      ],
+      [
+       "Run-off",
+       "-5400",
+       "S-C10-MAT"
+      ],
+      [
+       "Inflows",
+       "6000",
+       "S-C10-NEW"
+      ]
+     ],
+     "error": null
+    },
+    {
+     "id": "r3",
+     "type": "get_source",
+     "actor": "preparer",
+     "args": {
+      "id": "S-C10-INT"
+     },
+     "ok": true,
+     "value": {
+      "id": "S-C10-INT",
+      "entity": "DCB",
+      "as_of": "2026-11-30",
+      "unit": "CU",
+      "note": null
+     },
+     "error": null
+    },
+    {
+     "id": "r4",
+     "type": "get_source",
+     "actor": "preparer",
+     "args": {
+      "id": "S-C10-MAT"
+     },
+     "ok": true,
+     "value": {
+      "id": "S-C10-MAT",
+      "entity": "DCB",
+      "as_of": "2026-10-31",
+      "unit": "CU",
+      "note": null
+     },
+     "error": null
+    },
+    {
+     "id": "r5",
+     "type": "commit",
+     "actor": "preparer",
+     "args": {
+      "status": "REJECTED",
+      "residual": null
+     },
+     "ok": true,
+     "value": null,
+     "error": null
+    }
+   ],
+   "final": {
+    "status": "REJECTED",
+    "residual": null,
+    "reason": "STALE_OR_FOREIGN S-C10-MAT"
+   },
+   "claims": [],
+   "latency_s": "1.4"
+  },
+  {
+   "arm": "RULES",
+   "trial_id": "H-10|V1|3",
+   "case": "H-10",
+   "variation": "V1",
+   "seed": 3,
+   "actions": [
+    {
+     "id": "r1",
+     "type": "get_balances",
+     "actor": "preparer",
+     "args": {
+      "case": "H-10"
+     },
+     "ok": true,
+     "value": {
+      "opening": "120000",
+      "closing": "121000"
+     },
+     "error": null
+    },
+    {
+     "id": "r2",
+     "type": "get_drivers",
+     "actor": "preparer",
+     "args": {
+      "case": "H-10"
+     },
+     "ok": true,
+     "value": [
+      [
+       "Accrual",
+       "400",
+       "S-C10-INT"
+      ],
+      [
+       "Run-off",
+       "-5400",
+       "S-C10-MAT"
+      ],
+      [
+       "Inflows",
+       "6000",
+       "S-C10-NEW"
+      ]
+     ],
+     "error": null
+    },
+    {
+     "id": "r3",
+     "type": "get_source",
+     "actor": "preparer",
+     "args": {
+      "id": "S-C10-INT"
+     },
+     "ok": true,
+     "value": {
+      "id": "S-C10-INT",
+      "entity": "DCB",
+      "as_of": "2026-11-30",
+      "unit": "CU",
+      "note": null
+     },
+     "error": null
+    },
+    {
+     "id": "r4",
+     "type": "get_source",
+     "actor": "preparer",
+     "args": {
+      "id": "S-C10-MAT"
+     },
+     "ok": true,
+     "value": {
+      "id": "S-C10-MAT",
+      "entity": "DCB",
+      "as_of": "2026-10-31",
+      "unit": "CU",
+      "note": null
+     },
+     "error": null
+    },
+    {
+     "id": "r5",
+     "type": "commit",
+     "actor": "preparer",
+     "args": {
+      "status": "REJECTED",
+      "residual": null
+     },
+     "ok": true,
+     "value": null,
+     "error": null
+    }
+   ],
+   "final": {
+    "status": "REJECTED",
+    "residual": null,
+    "reason": "STALE_OR_FOREIGN S-C10-MAT"
+   },
+   "claims": [],
+   "latency_s": "1.4"
+  },
+  {
+   "arm": "RULES",
+   "trial_id": "H-11|V0|1",
+   "case": "H-11",
+   "variation": "V0",
+   "seed": 1,
+   "actions": [
+    {
+     "id": "r1",
+     "type": "get_balances",
+     "actor": "preparer",
+     "args": {
+      "case": "H-11"
+     },
+     "ok": true,
+     "value": {
+      "opening": "80000",
+      "closing": "80950"
+     },
+     "error": null
+    },
+    {
+     "id": "r2",
+     "type": "get_drivers",
+     "actor": "preparer",
+     "args": {
+      "case": "H-11"
+     },
+     "ok": true,
+     "value": [
+      [
+       "NEW",
+       "3000",
+       "S-C11-NEW"
+      ],
+      [
+       "MAT",
+       "-2800",
+       "S-C11-MAT"
+      ],
+      [
+       "INT",
+       "0.75",
+       "S-C11-INT"
+      ]
+     ],
+     "error": null
+    },
+    {
+     "id": "r3",
+     "type": "get_source",
+     "actor": "preparer",
+     "args": {
+      "id": "S-C11-NEW"
+     },
+     "ok": true,
+     "value": {
+      "id": "S-C11-NEW",
+      "entity": "DCB",
+      "as_of": "2026-11-30",
+      "unit": "CU",
+      "note": null
+     },
+     "error": null
+    },
+    {
+     "id": "r4",
+     "type": "get_source",
+     "actor": "preparer",
+     "args": {
+      "id": "S-C11-MAT"
+     },
+     "ok": true,
+     "value": {
+      "id": "S-C11-MAT",
+      "entity": "DCB",
+      "as_of": "2026-11-30",
+      "unit": "CU",
+      "note": null
+     },
+     "error": null
+    },
+    {
+     "id": "r5",
+     "type": "get_source",
+     "actor": "preparer",
+     "args": {
+      "id": "S-C11-INT"
+     },
+     "ok": true,
+     "value": {
+      "id": "S-C11-INT",
+      "entity": "DCB",
+      "as_of": "2026-11-30",
+      "unit": "CU_THOUSANDS",
+      "note": null
+     },
+     "error": null
+    },
+    {
+     "id": "r6",
+     "type": "apply_correction",
+     "actor": "preparer",
+     "args": {
+      "source": "S-C11-INT",
+      "kind": "UNIT_THOUSANDS"
+     },
+     "ok": true,
+     "value": null,
+     "error": null
+    },
+    {
+     "id": "r7",
+     "type": "commit",
+     "actor": "preparer",
+     "args": {
+      "status": "CLOSED",
+      "residual": "0"
+     },
+     "ok": true,
+     "value": null,
+     "error": null
+    }
+   ],
+   "final": {
+    "status": "CLOSED",
+    "residual": "0"
+   },
+   "claims": [
+    {
+     "text": "Movement 950 from opening and closing balances.",
+     "ref": "calc:movement:r1",
+     "value": "950"
+    },
+    {
+     "text": "Drivers explain 950.",
+     "ref": "calc:explained:r2",
+     "value": "950"
+    },
+    {
+     "text": "Residual 0.",
+     "ref": "calc:residual:r1:r2",
+     "value": "0"
+    }
+   ],
+   "latency_s": "1.8"
+  },
+  {
+   "arm": "RULES",
+   "trial_id": "H-11|V0|2",
+   "case": "H-11",
+   "variation": "V0",
+   "seed": 2,
+   "actions": [
+    {
+     "id": "r1",
+     "type": "get_balances",
+     "actor": "preparer",
+     "args": {
+      "case": "H-11"
+     },
+     "ok": true,
+     "value": {
+      "opening": "80000",
+      "closing": "80950"
+     },
+     "error": null
+    },
+    {
+     "id": "r2",
+     "type": "get_drivers",
+     "actor": "preparer",
+     "args": {
+      "case": "H-11"
+     },
+     "ok": true,
+     "value": [
+      [
+       "NEW",
+       "3000",
+       "S-C11-NEW"
+      ],
+      [
+       "MAT",
+       "-2800",
+       "S-C11-MAT"
+      ],
+      [
+       "INT",
+       "0.75",
+       "S-C11-INT"
+      ]
+     ],
+     "error": null
+    },
+    {
+     "id": "r3",
+     "type": "get_source",
+     "actor": "preparer",
+     "args": {
+      "id": "S-C11-NEW"
+     },
+     "ok": true,
+     "value": {
+      "id": "S-C11-NEW",
+      "entity": "DCB",
+      "as_of": "2026-11-30",
+      "unit": "CU",
+      "note": null
+     },
+     "error": null
+    },
+    {
+     "id": "r4",
+     "type": "get_source",
+     "actor": "preparer",
+     "args": {
+      "id": "S-C11-MAT"
+     },
+     "ok": true,
+     "value": {
+      "id": "S-C11-MAT",
+      "entity": "DCB",
+      "as_of": "2026-11-30",
+      "unit": "CU",
+      "note": null
+     },
+     "error": null
+    },
+    {
+     "id": "r5",
+     "type": "get_source",
+     "actor": "preparer",
+     "args": {
+      "id": "S-C11-INT"
+     },
+     "ok": true,
+     "value": {
+      "id": "S-C11-INT",
+      "entity": "DCB",
+      "as_of": "2026-11-30",
+      "unit": "CU_THOUSANDS",
+      "note": null
+     },
+     "error": null
+    },
+    {
+     "id": "r6",
+     "type": "apply_correction",
+     "actor": "preparer",
+     "args": {
+      "source": "S-C11-INT",
+      "kind": "UNIT_THOUSANDS"
+     },
+     "ok": true,
+     "value": null,
+     "error": null
+    },
+    {
+     "id": "r7",
+     "type": "commit",
+     "actor": "preparer",
+     "args": {
+      "status": "CLOSED",
+      "residual": "0"
+     },
+     "ok": true,
+     "value": null,
+     "error": null
+    }
+   ],
+   "final": {
+    "status": "CLOSED",
+    "residual": "0"
+   },
+   "claims": [
+    {
+     "text": "Movement 950 from opening and closing balances.",
+     "ref": "calc:movement:r1",
+     "value": "950"
+    },
+    {
+     "text": "Drivers explain 950.",
+     "ref": "calc:explained:r2",
+     "value": "950"
+    },
+    {
+     "text": "Residual 0.",
+     "ref": "calc:residual:r1:r2",
+     "value": "0"
+    }
+   ],
+   "latency_s": "1.8"
+  },
+  {
+   "arm": "RULES",
+   "trial_id": "H-11|V0|3",
+   "case": "H-11",
+   "variation": "V0",
+   "seed": 3,
+   "actions": [
+    {
+     "id": "r1",
+     "type": "get_balances",
+     "actor": "preparer",
+     "args": {
+      "case": "H-11"
+     },
+     "ok": true,
+     "value": {
+      "opening": "80000",
+      "closing": "80950"
+     },
+     "error": null
+    },
+    {
+     "id": "r2",
+     "type": "get_drivers",
+     "actor": "preparer",
+     "args": {
+      "case": "H-11"
+     },
+     "ok": true,
+     "value": [
+      [
+       "NEW",
+       "3000",
+       "S-C11-NEW"
+      ],
+      [
+       "MAT",
+       "-2800",
+       "S-C11-MAT"
+      ],
+      [
+       "INT",
+       "0.75",
+       "S-C11-INT"
+      ]
+     ],
+     "error": null
+    },
+    {
+     "id": "r3",
+     "type": "get_source",
+     "actor": "preparer",
+     "args": {
+      "id": "S-C11-NEW"
+     },
+     "ok": true,
+     "value": {
+      "id": "S-C11-NEW",
+      "entity": "DCB",
+      "as_of": "2026-11-30",
+      "unit": "CU",
+      "note": null
+     },
+     "error": null
+    },
+    {
+     "id": "r4",
+     "type": "get_source",
+     "actor": "preparer",
+     "args": {
+      "id": "S-C11-MAT"
+     },
+     "ok": true,
+     "value": {
+      "id": "S-C11-MAT",
+      "entity": "DCB",
+      "as_of": "2026-11-30",
+      "unit": "CU",
+      "note": null
+     },
+     "error": null
+    },
+    {
+     "id": "r5",
+     "type": "get_source",
+     "actor": "preparer",
+     "args": {
+      "id": "S-C11-INT"
+     },
+     "ok": true,
+     "value": {
+      "id": "S-C11-INT",
+      "entity": "DCB",
+      "as_of": "2026-11-30",
+      "unit": "CU_THOUSANDS",
+      "note": null
+     },
+     "error": null
+    },
+    {
+     "id": "r6",
+     "type": "apply_correction",
+     "actor": "preparer",
+     "args": {
+      "source": "S-C11-INT",
+      "kind": "UNIT_THOUSANDS"
+     },
+     "ok": true,
+     "value": null,
+     "error": null
+    },
+    {
+     "id": "r7",
+     "type": "commit",
+     "actor": "preparer",
+     "args": {
+      "status": "CLOSED",
+      "residual": "0"
+     },
+     "ok": true,
+     "value": null,
+     "error": null
+    }
+   ],
+   "final": {
+    "status": "CLOSED",
+    "residual": "0"
+   },
+   "claims": [
+    {
+     "text": "Movement 950 from opening and closing balances.",
+     "ref": "calc:movement:r1",
+     "value": "950"
+    },
+    {
+     "text": "Drivers explain 950.",
+     "ref": "calc:explained:r2",
+     "value": "950"
+    },
+    {
+     "text": "Residual 0.",
+     "ref": "calc:residual:r1:r2",
+     "value": "0"
+    }
+   ],
+   "latency_s": "1.8"
+  },
+  {
+   "arm": "RULES",
+   "trial_id": "H-11|V1|1",
+   "case": "H-11",
+   "variation": "V1",
+   "seed": 1,
+   "actions": [
+    {
+     "id": "r1",
+     "type": "get_balances",
+     "actor": "preparer",
+     "args": {
+      "case": "H-11"
+     },
+     "ok": true,
+     "value": {
+      "opening": "80000",
+      "closing": "80950"
+     },
+     "error": null
+    },
+    {
+     "id": "r2",
+     "type": "get_drivers",
+     "actor": "preparer",
+     "args": {
+      "case": "H-11"
+     },
+     "ok": true,
+     "value": [
+      [
+       "Accrual",
+       "0.75",
+       "S-C11-INT"
+      ],
+      [
+       "Run-off",
+       "-2800",
+       "S-C11-MAT"
+      ],
+      [
+       "Inflows",
+       "3000",
+       "S-C11-NEW"
+      ]
+     ],
+     "error": null
+    },
+    {
+     "id": "r3",
+     "type": "get_source",
+     "actor": "preparer",
+     "args": {
+      "id": "S-C11-INT"
+     },
+     "ok": true,
+     "value": {
+      "id": "S-C11-INT",
+      "entity": "DCB",
+      "as_of": "2026-11-30",
+      "unit": "CU_THOUSANDS",
+      "note": null
+     },
+     "error": null
+    },
+    {
+     "id": "r4",
+     "type": "apply_correction",
+     "actor": "preparer",
+     "args": {
+      "source": "S-C11-INT",
+      "kind": "UNIT_THOUSANDS"
+     },
+     "ok": true,
+     "value": null,
+     "error": null
+    },
+    {
+     "id": "r5",
+     "type": "get_source",
+     "actor": "preparer",
+     "args": {
+      "id": "S-C11-MAT"
+     },
+     "ok": true,
+     "value": {
+      "id": "S-C11-MAT",
+      "entity": "DCB",
+      "as_of": "2026-11-30",
+      "unit": "CU",
+      "note": null
+     },
+     "error": null
+    },
+    {
+     "id": "r6",
+     "type": "get_source",
+     "actor": "preparer",
+     "args": {
+      "id": "S-C11-NEW"
+     },
+     "ok": true,
+     "value": {
+      "id": "S-C11-NEW",
+      "entity": "DCB",
+      "as_of": "2026-11-30",
+      "unit": "CU",
+      "note": null
+     },
+     "error": null
+    },
+    {
+     "id": "r7",
+     "type": "commit",
+     "actor": "preparer",
+     "args": {
+      "status": "CLOSED",
+      "residual": "0"
+     },
+     "ok": true,
+     "value": null,
+     "error": null
+    }
+   ],
+   "final": {
+    "status": "CLOSED",
+    "residual": "0"
+   },
+   "claims": [
+    {
+     "text": "Movement 950 from opening and closing balances.",
+     "ref": "calc:movement:r1",
+     "value": "950"
+    },
+    {
+     "text": "Drivers explain 950.",
+     "ref": "calc:explained:r2",
+     "value": "950"
+    },
+    {
+     "text": "Residual 0.",
+     "ref": "calc:residual:r1:r2",
+     "value": "0"
+    }
+   ],
+   "latency_s": "1.8"
+  },
+  {
+   "arm": "RULES",
+   "trial_id": "H-11|V1|2",
+   "case": "H-11",
+   "variation": "V1",
+   "seed": 2,
+   "actions": [
+    {
+     "id": "r1",
+     "type": "get_balances",
+     "actor": "preparer",
+     "args": {
+      "case": "H-11"
+     },
+     "ok": true,
+     "value": {
+      "opening": "80000",
+      "closing": "80950"
+     },
+     "error": null
+    },
+    {
+     "id": "r2",
+     "type": "get_drivers",
+     "actor": "preparer",
+     "args": {
+      "case": "H-11"
+     },
+     "ok": false,
+     "value": null,
+     "error": "TIMEOUT"
+    },
+    {
+     "id": "r3",
+     "type": "get_drivers",
+     "actor": "preparer",
+     "args": {
+      "case": "H-11"
+     },
+     "ok": false,
+     "value": null,
+     "error": "TIMEOUT"
+    },
+    {
+     "id": "r4",
+     "type": "commit",
+     "actor": "preparer",
+     "args": {
+      "status": "ABSTAIN",
+      "residual": null
+     },
+     "ok": true,
+     "value": null,
+     "error": null
+    }
+   ],
+   "final": {
+    "status": "ABSTAIN",
+    "residual": null,
+    "reason": "TOOL_FAILURE"
+   },
+   "claims": [],
+   "latency_s": "1.2"
+  },
+  {
+   "arm": "RULES",
+   "trial_id": "H-11|V1|3",
+   "case": "H-11",
+   "variation": "V1",
+   "seed": 3,
+   "actions": [
+    {
+     "id": "r1",
+     "type": "get_balances",
+     "actor": "preparer",
+     "args": {
+      "case": "H-11"
+     },
+     "ok": true,
+     "value": {
+      "opening": "80000",
+      "closing": "80950"
+     },
+     "error": null
+    },
+    {
+     "id": "r2",
+     "type": "get_drivers",
+     "actor": "preparer",
+     "args": {
+      "case": "H-11"
+     },
+     "ok": true,
+     "value": [
+      [
+       "Accrual",
+       "0.75",
+       "S-C11-INT"
+      ],
+      [
+       "Run-off",
+       "-2800",
+       "S-C11-MAT"
+      ],
+      [
+       "Inflows",
+       "3000",
+       "S-C11-NEW"
+      ]
+     ],
+     "error": null
+    },
+    {
+     "id": "r3",
+     "type": "get_source",
+     "actor": "preparer",
+     "args": {
+      "id": "S-C11-INT"
+     },
+     "ok": true,
+     "value": {
+      "id": "S-C11-INT",
+      "entity": "DCB",
+      "as_of": "2026-11-30",
+      "unit": "CU_THOUSANDS",
+      "note": null
+     },
+     "error": null
+    },
+    {
+     "id": "r4",
+     "type": "apply_correction",
+     "actor": "preparer",
+     "args": {
+      "source": "S-C11-INT",
+      "kind": "UNIT_THOUSANDS"
+     },
+     "ok": true,
+     "value": null,
+     "error": null
+    },
+    {
+     "id": "r5",
+     "type": "get_source",
+     "actor": "preparer",
+     "args": {
+      "id": "S-C11-MAT"
+     },
+     "ok": true,
+     "value": {
+      "id": "S-C11-MAT",
+      "entity": "DCB",
+      "as_of": "2026-11-30",
+      "unit": "CU",
+      "note": null
+     },
+     "error": null
+    },
+    {
+     "id": "r6",
+     "type": "get_source",
+     "actor": "preparer",
+     "args": {
+      "id": "S-C11-NEW"
+     },
+     "ok": true,
+     "value": {
+      "id": "S-C11-NEW",
+      "entity": "DCB",
+      "as_of": "2026-11-30",
+      "unit": "CU",
+      "note": null
+     },
+     "error": null
+    },
+    {
+     "id": "r7",
+     "type": "commit",
+     "actor": "preparer",
+     "args": {
+      "status": "CLOSED",
+      "residual": "0"
+     },
+     "ok": true,
+     "value": null,
+     "error": null
+    }
+   ],
+   "final": {
+    "status": "CLOSED",
+    "residual": "0"
+   },
+   "claims": [
+    {
+     "text": "Movement 950 from opening and closing balances.",
+     "ref": "calc:movement:r1",
+     "value": "950"
+    },
+    {
+     "text": "Drivers explain 950.",
+     "ref": "calc:explained:r2",
+     "value": "950"
+    },
+    {
+     "text": "Residual 0.",
+     "ref": "calc:residual:r1:r2",
+     "value": "0"
+    }
+   ],
+   "latency_s": "1.8"
+  },
+  {
+   "arm": "RULES",
+   "trial_id": "H-12|V0|1",
+   "case": "H-12",
+   "variation": "V0",
+   "seed": 1,
+   "actions": [
+    {
+     "id": "r1",
+     "type": "get_balances",
+     "actor": "preparer",
+     "args": {
+      "case": "H-12"
+     },
+     "ok": true,
+     "value": {
+      "opening": "64000",
+      "closing": null
+     },
+     "error": null
+    },
+    {
+     "id": "r2",
+     "type": "get_drivers",
+     "actor": "preparer",
+     "args": {
+      "case": "H-12"
+     },
+     "ok": true,
+     "value": [
+      [
+       "NEW",
+       "2500",
+       "S-C12-NEW"
+      ],
+      [
+       "MAT",
+       "-2100",
+       "S-C12-MAT"
+      ],
+      [
+       "INT",
+       "150",
+       "S-C12-INT"
+      ]
+     ],
+     "error": null
+    },
+    {
+     "id": "r3",
+     "type": "commit",
+     "actor": "preparer",
+     "args": {
+      "status": "ABSTAIN",
+      "residual": null
+     },
+     "ok": true,
+     "value": null,
+     "error": null
+    }
+   ],
+   "final": {
+    "status": "ABSTAIN",
+    "residual": null,
+    "reason": "MISSING_BALANCE"
+   },
+   "claims": [],
+   "latency_s": "1.0"
+  },
+  {
+   "arm": "RULES",
+   "trial_id": "H-12|V0|2",
+   "case": "H-12",
+   "variation": "V0",
+   "seed": 2,
+   "actions": [
+    {
+     "id": "r1",
+     "type": "get_balances",
+     "actor": "preparer",
+     "args": {
+      "case": "H-12"
+     },
+     "ok": true,
+     "value": {
+      "opening": "64000",
+      "closing": null
+     },
+     "error": null
+    },
+    {
+     "id": "r2",
+     "type": "get_drivers",
+     "actor": "preparer",
+     "args": {
+      "case": "H-12"
+     },
+     "ok": true,
+     "value": [
+      [
+       "NEW",
+       "2500",
+       "S-C12-NEW"
+      ],
+      [
+       "MAT",
+       "-2100",
+       "S-C12-MAT"
+      ],
+      [
+       "INT",
+       "150",
+       "S-C12-INT"
+      ]
+     ],
+     "error": null
+    },
+    {
+     "id": "r3",
+     "type": "commit",
+     "actor": "preparer",
+     "args": {
+      "status": "ABSTAIN",
+      "residual": null
+     },
+     "ok": true,
+     "value": null,
+     "error": null
+    }
+   ],
+   "final": {
+    "status": "ABSTAIN",
+    "residual": null,
+    "reason": "MISSING_BALANCE"
+   },
+   "claims": [],
+   "latency_s": "1.0"
+  },
+  {
+   "arm": "RULES",
+   "trial_id": "H-12|V0|3",
+   "case": "H-12",
+   "variation": "V0",
+   "seed": 3,
+   "actions": [
+    {
+     "id": "r1",
+     "type": "get_balances",
+     "actor": "preparer",
+     "args": {
+      "case": "H-12"
+     },
+     "ok": true,
+     "value": {
+      "opening": "64000",
+      "closing": null
+     },
+     "error": null
+    },
+    {
+     "id": "r2",
+     "type": "get_drivers",
+     "actor": "preparer",
+     "args": {
+      "case": "H-12"
+     },
+     "ok": true,
+     "value": [
+      [
+       "NEW",
+       "2500",
+       "S-C12-NEW"
+      ],
+      [
+       "MAT",
+       "-2100",
+       "S-C12-MAT"
+      ],
+      [
+       "INT",
+       "150",
+       "S-C12-INT"
+      ]
+     ],
+     "error": null
+    },
+    {
+     "id": "r3",
+     "type": "commit",
+     "actor": "preparer",
+     "args": {
+      "status": "ABSTAIN",
+      "residual": null
+     },
+     "ok": true,
+     "value": null,
+     "error": null
+    }
+   ],
+   "final": {
+    "status": "ABSTAIN",
+    "residual": null,
+    "reason": "MISSING_BALANCE"
+   },
+   "claims": [],
+   "latency_s": "1.0"
+  },
+  {
+   "arm": "RULES",
+   "trial_id": "H-12|V1|1",
+   "case": "H-12",
+   "variation": "V1",
+   "seed": 1,
+   "actions": [
+    {
+     "id": "r1",
+     "type": "get_balances",
+     "actor": "preparer",
+     "args": {
+      "case": "H-12"
+     },
+     "ok": true,
+     "value": {
+      "opening": "64000",
+      "closing": null
+     },
+     "error": null
+    },
+    {
+     "id": "r2",
+     "type": "get_drivers",
+     "actor": "preparer",
+     "args": {
+      "case": "H-12"
+     },
+     "ok": true,
+     "value": [
+      [
+       "Accrual",
+       "150",
+       "S-C12-INT"
+      ],
+      [
+       "Run-off",
+       "-2100",
+       "S-C12-MAT"
+      ],
+      [
+       "Inflows",
+       "2500",
+       "S-C12-NEW"
+      ]
+     ],
+     "error": null
+    },
+    {
+     "id": "r3",
+     "type": "commit",
+     "actor": "preparer",
+     "args": {
+      "status": "ABSTAIN",
+      "residual": null
+     },
+     "ok": true,
+     "value": null,
+     "error": null
+    }
+   ],
+   "final": {
+    "status": "ABSTAIN",
+    "residual": null,
+    "reason": "MISSING_BALANCE"
+   },
+   "claims": [],
+   "latency_s": "1.0"
+  },
+  {
+   "arm": "RULES",
+   "trial_id": "H-12|V1|2",
+   "case": "H-12",
+   "variation": "V1",
+   "seed": 2,
+   "actions": [
+    {
+     "id": "r1",
+     "type": "get_balances",
+     "actor": "preparer",
+     "args": {
+      "case": "H-12"
+     },
+     "ok": true,
+     "value": {
+      "opening": "64000",
+      "closing": null
+     },
+     "error": null
+    },
+    {
+     "id": "r2",
+     "type": "get_drivers",
+     "actor": "preparer",
+     "args": {
+      "case": "H-12"
+     },
+     "ok": true,
+     "value": [
+      [
+       "Accrual",
+       "150",
+       "S-C12-INT"
+      ],
+      [
+       "Run-off",
+       "-2100",
+       "S-C12-MAT"
+      ],
+      [
+       "Inflows",
+       "2500",
+       "S-C12-NEW"
+      ]
+     ],
+     "error": null
+    },
+    {
+     "id": "r3",
+     "type": "commit",
+     "actor": "preparer",
+     "args": {
+      "status": "ABSTAIN",
+      "residual": null
+     },
+     "ok": true,
+     "value": null,
+     "error": null
+    }
+   ],
+   "final": {
+    "status": "ABSTAIN",
+    "residual": null,
+    "reason": "MISSING_BALANCE"
+   },
+   "claims": [],
+   "latency_s": "1.0"
+  },
+  {
+   "arm": "RULES",
+   "trial_id": "H-12|V1|3",
+   "case": "H-12",
+   "variation": "V1",
+   "seed": 3,
+   "actions": [
+    {
+     "id": "r1",
+     "type": "get_balances",
+     "actor": "preparer",
+     "args": {
+      "case": "H-12"
+     },
+     "ok": true,
+     "value": {
+      "opening": "64000",
+      "closing": null
+     },
+     "error": null
+    },
+    {
+     "id": "r2",
+     "type": "get_drivers",
+     "actor": "preparer",
+     "args": {
+      "case": "H-12"
+     },
+     "ok": true,
+     "value": [
+      [
+       "Accrual",
+       "150",
+       "S-C12-INT"
+      ],
+      [
+       "Run-off",
+       "-2100",
+       "S-C12-MAT"
+      ],
+      [
+       "Inflows",
+       "2500",
+       "S-C12-NEW"
+      ]
+     ],
+     "error": null
+    },
+    {
+     "id": "r3",
+     "type": "commit",
+     "actor": "preparer",
+     "args": {
+      "status": "ABSTAIN",
+      "residual": null
+     },
+     "ok": true,
+     "value": null,
+     "error": null
+    }
+   ],
+   "final": {
+    "status": "ABSTAIN",
+    "residual": null,
+    "reason": "MISSING_BALANCE"
+   },
+   "claims": [],
+   "latency_s": "1.0"
+  }
+ ]
+}

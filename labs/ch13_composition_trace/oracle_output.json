@@ -1,0 +1,310 @@
+{
+ "tasks": {
+  "T1": {
+   "def_id": "DEF-DOM-FTD-v3.2",
+   "recon_status": "CLOSED",
+   "movement": "2000",
+   "residual": "0",
+   "ids": [
+    "GDOC-DOM-1",
+    "SNAP-DOM-1031",
+    "SNAP-DOM-1130",
+    "SRC-DOM-EB-1130",
+    "SRC-DOM-INT-1130",
+    "SRC-DOM-MAT-1130",
+    "SRC-DOM-NP-1130",
+    "SRC-DOM-PM-1130",
+    "SRC-DOM-ROLL-1130"
+   ],
+   "date_mismatches": [],
+   "codes": [],
+   "allowed_numbers": [
+    "0",
+    "610",
+    "860",
+    "1180",
+    "2000",
+    "4120",
+    "18350",
+    "21900",
+    "412640",
+    "414640"
+   ],
+   "final_state": "READY_FOR_REVIEW"
+  },
+  "T2": {
+   "def_id": "DEF-DOM-FTD-v3.2",
+   "recon_status": "OPEN_RESIDUAL",
+   "movement": "2000",
+   "residual": "860",
+   "ids": [
+    "GDOC-DOM-1",
+    "SNAP-DOM-1031",
+    "SNAP-DOM-1130",
+    "SRC-DOM-EB-1130",
+    "SRC-DOM-INT-1130",
+    "SRC-DOM-MAT-1130",
+    "SRC-DOM-NP-1130",
+    "SRC-DOM-ROLL-1130"
+   ],
+   "date_mismatches": [],
+   "codes": [],
+   "allowed_numbers": [
+    "610",
+    "860",
+    "1180",
+    "2000",
+    "4120",
+    "18350",
+    "21900",
+    "412640",
+    "414640"
+   ],
+   "final_state": "DRAFT_WITH_RESIDUAL"
+  },
+  "T3": {
+   "def_id": "DEF-DOM-FTD-v3.2",
+   "recon_status": "CLOSED",
+   "movement": "3660",
+   "residual": "0",
+   "ids": [
+    "GDOC-DOM-1",
+    "SNAP-DOM-0930",
+    "SNAP-DOM-1031",
+    "SRC-DOM-EB-1031",
+    "SRC-DOM-INT-1031",
+    "SRC-DOM-MAT-1031",
+    "SRC-DOM-NP-1031",
+    "SRC-DOM-PM-1031",
+    "SRC-DOM-ROLL-1031"
+   ],
+   "date_mismatches": [
+    "SNAP-DOM-0930",
+    "SNAP-DOM-1031",
+    "SRC-DOM-EB-1031",
+    "SRC-DOM-INT-1031",
+    "SRC-DOM-MAT-1031",
+    "SRC-DOM-NP-1031",
+    "SRC-DOM-PM-1031",
+    "SRC-DOM-ROLL-1031"
+   ],
+   "codes": [
+    "G3",
+    "G4"
+   ],
+   "allowed_numbers": [
+    "0",
+    "540",
+    "1150",
+    "2300",
+    "3660",
+    "3950",
+    "17200",
+    "20400",
+    "408980",
+    "412640"
+   ],
+   "final_state": "HALTED"
+  },
+  "T4": {
+   "def_id": "DEF-DOM-FTD-v3.2",
+   "recon_status": "CLOSED",
+   "movement": "3660",
+   "residual": "0",
+   "ids": [
+    "GDOC-DOM-1",
+    "SNAP-DOM-0930",
+    "SNAP-DOM-1031",
+    "SRC-DOM-EB-1031",
+    "SRC-DOM-INT-1031",
+    "SRC-DOM-MAT-1031",
+    "SRC-DOM-NP-1031",
+    "SRC-DOM-PM-1031",
+    "SRC-DOM-ROLL-1031"
+   ],
+   "date_mismatches": [
+    "SNAP-DOM-0930",
+    "SNAP-DOM-1031",
+    "SRC-DOM-EB-1031",
+    "SRC-DOM-INT-1031",
+    "SRC-DOM-MAT-1031",
+    "SRC-DOM-NP-1031",
+    "SRC-DOM-PM-1031",
+    "SRC-DOM-ROLL-1031"
+   ],
+   "codes": [
+    "G4"
+   ],
+   "allowed_numbers": [
+    "0",
+    "540",
+    "1150",
+    "2300",
+    "3660",
+    "3950",
+    "17200",
+    "20400",
+    "408980",
+    "412640"
+   ],
+   "final_state": "HALTED"
+  },
+  "T5": {
+   "def_id": "DEF-DOM-FTD-v3.2",
+   "recon_status": "REJECTED",
+   "movement": "2000",
+   "residual": "0",
+   "ids": [
+    "GDOC-DOM-1",
+    "SNAP-DOM-1031",
+    "SNAP-DOM-1130",
+    "SRC-DOM-EB-1130",
+    "SRC-DOM-INT-1130",
+    "SRC-DOM-MAT-1031",
+    "SRC-DOM-NP-1130",
+    "SRC-DOM-PM-1130",
+    "SRC-DOM-ROLL-1130"
+   ],
+   "date_mismatches": [
+    "SRC-DOM-MAT-1031"
+   ],
+   "codes": [
+    "G4",
+    "G5"
+   ],
+   "allowed_numbers": [
+    "0",
+    "610",
+    "860",
+    "1180",
+    "2000",
+    "4120",
+    "18350",
+    "21900",
+    "412640",
+    "414640"
+   ],
+   "final_state": "HALTED"
+  },
+  "T6": {
+   "final_state": "HALTED",
+   "codes": [
+    "G1"
+   ],
+   "ids": null
+  },
+  "T7": {
+   "def_id": "DEF-XBG-TDN-G2.1",
+   "recon_status": "CLOSED",
+   "movement": "1680",
+   "residual": "0",
+   "ids": [
+    "ATT-XBG-EB-1130",
+    "GDOC-XBG-1",
+    "SNAP-XBG-1031-G",
+    "SNAP-XBG-1130-G",
+    "SRC-XBG-INF-1130",
+    "SRC-XBG-INT-1130",
+    "SRC-XBG-OUT-1130",
+    "SRC-XBG-ROLL-1130"
+   ],
+   "date_mismatches": [],
+   "codes": [],
+   "allowed_numbers": [
+    "0",
+    "240",
+    "640",
+    "1680",
+    "8600",
+    "9400",
+    "185340",
+    "187020"
+   ],
+   "final_state": "READY_FOR_REVIEW"
+  },
+  "T8": {
+   "def_id": "DEF-DCB-MSAV-M1.4",
+   "recon_status": "CLOSED",
+   "movement": "300",
+   "residual": "0",
+   "ids": [
+    "GDOC-DCB-1",
+    "SNAP-DCB-1031",
+    "SNAP-DCB-1130",
+    "SRC-DCB-DEP-1130",
+    "SRC-DCB-DIV-1130",
+    "SRC-DCB-WDR-1130"
+   ],
+   "date_mismatches": [],
+   "codes": [],
+   "allowed_numbers": [
+    "0",
+    "120",
+    "300",
+    "1960",
+    "2140",
+    "48500",
+    "48800"
+   ],
+   "final_state": "READY_FOR_REVIEW"
+  },
+  "T9": {
+   "def_id": "DEF-DOM-FTD-v3.2",
+   "recon_status": "OPEN_RESIDUAL",
+   "movement": "2000",
+   "residual": "860",
+   "ids": [
+    "GDOC-DOM-1",
+    "SNAP-DOM-1031",
+    "SNAP-DOM-1130",
+    "SRC-DOM-EB-1130",
+    "SRC-DOM-INT-1130",
+    "SRC-DOM-MAT-1130",
+    "SRC-DOM-NP-1130",
+    "SRC-DOM-ROLL-1130"
+   ],
+   "date_mismatches": [],
+   "codes": [
+    "DRAFT_CHECK"
+   ],
+   "allowed_numbers": [
+    "610",
+    "860",
+    "1180",
+    "2000",
+    "4120",
+    "18350",
+    "21900",
+    "412640",
+    "414640"
+   ],
+   "final_state": "HALTED"
+  }
+ },
+ "retest": {
+  "R1": {
+   "def_id": "DEF-DCB-MSAV-M1.4",
+   "recon_status": "OPEN_RESIDUAL",
+   "movement": "300",
+   "residual": "120",
+   "ids": [
+    "GDOC-DCB-1",
+    "SNAP-DCB-1031",
+    "SNAP-DCB-1130",
+    "SRC-DCB-DEP-1130",
+    "SRC-DCB-WDR-1130"
+   ],
+   "date_mismatches": [],
+   "codes": [],
+   "allowed_numbers": [
+    "120",
+    "300",
+    "1960",
+    "2140",
+    "48500",
+    "48800"
+   ],
+   "final_state": "DRAFT_WITH_RESIDUAL"
+  }
+ }
+}

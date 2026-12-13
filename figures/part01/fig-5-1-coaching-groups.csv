@@ -1,0 +1,8 @@
+group,label,count,members
+G1_secure,G1 Secure: no coaching,8,P01 P02 P03 P04 P05 P07 P08 P10
+G7_adjudication_pending,G7 Adjudicate first,1,P09
+G5_retention,G5 Retention: spaced retrieval,1,P06
+G4_vocabulary_refresher,G4 Vocabulary refresher,2,P19 P20
+G6_retest_only,G6 Re-sit only (later transfer),1,P15
+G2_tool_dependent,G2 Tool-dependent: practise unaided,3,P11 P12 P14
+G3_unfamiliar_case_practice,G3 Unfamiliar-case practice,4,P13 P16 P17 P18

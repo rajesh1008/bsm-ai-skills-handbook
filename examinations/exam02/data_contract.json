@@ -1,0 +1,70 @@
+{
+ "contract_id": "DC-XBGS-TD-1",
+ "owner": "XBG-South data steward",
+ "grain": "one row per ledger event (row_id), one entity, one month",
+ "fields": {
+  "row_id": {
+   "type": "text",
+   "key": true,
+   "nulls": "not allowed"
+  },
+  "product_label": {
+   "type": "text",
+   "allowed": {
+    "Term deposits": "IN_PERIMETER",
+    "Sight deposits": "OUT_OF_PERIMETER"
+   },
+   "otherwise": "EXC-LABEL: quarantine; do not guess; label owner XBG-South product control resolves",
+   "nulls": "EXC-LABEL"
+  },
+  "event": {
+   "type": "text",
+   "direction": {
+    "placement": 1,
+    "maturity": -1,
+    "early_break": -1,
+    "interest_cap": 1
+   },
+   "otherwise": "EXC-EVENT"
+  },
+  "amount": {
+   "type": "integer, positive magnitude; direction from event",
+   "nulls": "not allowed"
+  },
+  "unit": {
+   "type": "text",
+   "allowed": [
+    "CU thousands"
+   ],
+   "otherwise": "EXC-UNIT: quarantine; never infer a unit from the size of the number; data steward resolves",
+   "nulls": "EXC-UNIT (null means unknown, not default)"
+  },
+  "value_date": {
+   "type": "date",
+   "rule": "must fall inside the period",
+   "otherwise": "EXC-PERIOD"
+  },
+  "observed_at": {
+   "type": "timestamp",
+   "rule": "known-at: rows observed after the cutoff are EXC-LATE, preserved and reported, not in the as-at figure"
+  },
+  "status": {
+   "type": "text",
+   "allowed": [
+    "posted"
+   ],
+   "otherwise": "EXC-PENDING: preserved, not in the posted balance"
+  }
+ },
+ "reconciliation": "closing from rows must equal the control closing; any residual must be fully explained by preserved exceptions, otherwise HOLD as unexplained",
+ "required_contract_elements": [
+  "KEY",
+  "LABEL",
+  "UNIT",
+  "DIRECTION",
+  "VALUE_DATE",
+  "KNOWN_AT",
+  "STATUS",
+  "NULLS"
+ ]
+}

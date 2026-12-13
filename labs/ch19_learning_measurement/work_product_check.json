@@ -1,0 +1,12 @@
+{
+  "R1 independent baseline recorded unaided for every participant": true,
+  "R2 assisted immediate phase labelled assisted with the skill version": true,
+  "R3 delayed follow-up at least the minimum delay": true,
+  "R4 delayed task changed (unexposed form, different institution style)": true,
+  "R5 delayed follow-up unaided": true,
+  "R6 every missing observation has a reason code": true,
+  "R7 denominators stated for every rate (scheduled, observed, missing)": true,
+  "R8 attrition compared at baseline and bounds reported": true,
+  "R9 task difficulty recorded for every form from the calibration panel": true,
+  "R10 practice effect addressed (identical-repeat pilot and untrained comparison)": true
+}

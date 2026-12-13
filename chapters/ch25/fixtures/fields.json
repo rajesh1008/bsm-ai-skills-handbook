@@ -1,0 +1,116 @@
+[
+ {
+  "name": "use_id",
+  "class": "none",
+  "transform": null,
+  "purpose": "join the event to its review receipt"
+ },
+ {
+  "name": "timestamp",
+  "class": "behavioural",
+  "transform": "week",
+  "purpose": "place the use in a reporting period"
+ },
+ {
+  "name": "analyst_id",
+  "class": "personal",
+  "transform": "actor_token",
+  "purpose": "count distinct active users in a week without a stable identity"
+ },
+ {
+  "name": "analyst_name",
+  "class": "personal",
+  "transform": null,
+  "purpose": "show a named leaderboard"
+ },
+ {
+  "name": "institution",
+  "class": "none",
+  "transform": null,
+  "purpose": "separate the three settings"
+ },
+ {
+  "name": "unit",
+  "class": "none",
+  "transform": null,
+  "purpose": "separate desks and branches"
+ },
+ {
+  "name": "skill_version",
+  "class": "none",
+  "transform": null,
+  "purpose": "attribute a change to a release"
+ },
+ {
+  "name": "case_id",
+  "class": "business",
+  "transform": "case_ref",
+  "purpose": "count distinct cases and detect repeated runs"
+ },
+ {
+  "name": "outcome",
+  "class": "none",
+  "transform": null,
+  "purpose": "classify a use as result, abstention, escalation or abandonment"
+ },
+ {
+  "name": "claims",
+  "class": "none",
+  "transform": null,
+  "purpose": "denominator for the claim checker"
+ },
+ {
+  "name": "unsupported_claims",
+  "class": "none",
+  "transform": null,
+  "purpose": "count conclusions the evidence does not support"
+ },
+ {
+  "name": "override",
+  "class": "none",
+  "transform": null,
+  "purpose": "count reviewer rework of a result"
+ },
+ {
+  "name": "escalation_target",
+  "class": "none",
+  "transform": null,
+  "purpose": "see where unresolved cases go"
+ },
+ {
+  "name": "screen_seconds",
+  "class": "behavioural",
+  "transform": "duration_band",
+  "purpose": "separate probes from real work"
+ },
+ {
+  "name": "prompt_text",
+  "class": "free_text",
+  "transform": null,
+  "purpose": "read what the analyst typed"
+ },
+ {
+  "name": "response_text",
+  "class": "free_text",
+  "transform": null,
+  "purpose": "read what the tool answered"
+ },
+ {
+  "name": "keystroke_timing",
+  "class": "behavioural",
+  "transform": null,
+  "purpose": "measure typing effort"
+ },
+ {
+  "name": "device_id",
+  "class": "personal",
+  "transform": null,
+  "purpose": "identify the workstation"
+ },
+ {
+  "name": "ip_address",
+  "class": "personal",
+  "transform": null,
+  "purpose": "locate the user"
+ }
+]

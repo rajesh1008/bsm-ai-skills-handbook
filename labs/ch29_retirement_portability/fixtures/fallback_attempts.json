@@ -1,0 +1,1091 @@
+{
+ "operators": [
+  {
+   "operator": "OP-01",
+   "institution": "DOM",
+   "days_since_manual_practice": 30
+  },
+  {
+   "operator": "OP-02",
+   "institution": "DOM",
+   "days_since_manual_practice": 45
+  },
+  {
+   "operator": "OP-03",
+   "institution": "DOM",
+   "days_since_manual_practice": 60
+  },
+  {
+   "operator": "OP-04",
+   "institution": "DOM",
+   "days_since_manual_practice": 75
+  },
+  {
+   "operator": "OP-05",
+   "institution": "DOM",
+   "days_since_manual_practice": 200
+  },
+  {
+   "operator": "OP-06",
+   "institution": "DOM",
+   "days_since_manual_practice": 240
+  },
+  {
+   "operator": "OP-07",
+   "institution": "DOM",
+   "days_since_manual_practice": 300
+  },
+  {
+   "operator": "OP-08",
+   "institution": "DOM",
+   "days_since_manual_practice": 400
+  },
+  {
+   "operator": "X-01",
+   "institution": "XBG",
+   "days_since_manual_practice": 20
+  },
+  {
+   "operator": "X-02",
+   "institution": "XBG",
+   "days_since_manual_practice": 50
+  },
+  {
+   "operator": "X-03",
+   "institution": "XBG",
+   "days_since_manual_practice": 150
+  },
+  {
+   "operator": "X-04",
+   "institution": "XBG",
+   "days_since_manual_practice": 210
+  },
+  {
+   "operator": "X-05",
+   "institution": "XBG",
+   "days_since_manual_practice": 35
+  },
+  {
+   "operator": "X-06",
+   "institution": "XBG",
+   "days_since_manual_practice": 380
+  },
+  {
+   "operator": "D-01",
+   "institution": "DCB",
+   "days_since_manual_practice": 14
+  },
+  {
+   "operator": "D-02",
+   "institution": "DCB",
+   "days_since_manual_practice": 120
+  },
+  {
+   "operator": "D-03",
+   "institution": "DCB",
+   "days_since_manual_practice": 260
+  },
+  {
+   "operator": "D-04",
+   "institution": "DCB",
+   "days_since_manual_practice": 40
+  }
+ ],
+ "attempts": [
+  {
+   "case": "DOM-CL-001",
+   "institution": "DOM",
+   "operator": "OP-01",
+   "mode": "MANUAL_FALLBACK",
+   "movement_key": 415000,
+   "bridge_total": 415000,
+   "sources_cited": [
+    "SRC-CUR"
+   ],
+   "minutes": 22,
+   "evidence_complete": true
+  },
+  {
+   "case": "DOM-CL-002",
+   "institution": "DOM",
+   "operator": "OP-01",
+   "mode": "MANUAL_FALLBACK",
+   "movement_key": -230000,
+   "bridge_total": -230000,
+   "sources_cited": [
+    "SRC-CUR"
+   ],
+   "minutes": 23,
+   "evidence_complete": true
+  },
+  {
+   "case": "DOM-CL-003",
+   "institution": "DOM",
+   "operator": "OP-01",
+   "mode": "MANUAL_FALLBACK",
+   "movement_key": 1180000,
+   "bridge_total": 1180000,
+   "sources_cited": [
+    "SRC-CUR"
+   ],
+   "minutes": 24,
+   "evidence_complete": true
+  },
+  {
+   "case": "DOM-CL-004",
+   "institution": "DOM",
+   "operator": "OP-01",
+   "mode": "MANUAL_FALLBACK",
+   "movement_key": 96000,
+   "bridge_total": 96000,
+   "sources_cited": [
+    "SRC-CUR"
+   ],
+   "minutes": 25,
+   "evidence_complete": true
+  },
+  {
+   "case": "DOM-CL-005",
+   "institution": "DOM",
+   "operator": "OP-01",
+   "mode": "MANUAL_FALLBACK",
+   "movement_key": -640000,
+   "bridge_total": -640000,
+   "sources_cited": [
+    "SRC-CUR"
+   ],
+   "minutes": 26,
+   "evidence_complete": true
+  },
+  {
+   "case": "DOM-CL-006",
+   "institution": "DOM",
+   "operator": "OP-02",
+   "mode": "MANUAL_FALLBACK",
+   "movement_key": 2250000,
+   "bridge_total": 2250000,
+   "sources_cited": [
+    "SRC-CUR"
+   ],
+   "minutes": 24,
+   "evidence_complete": true
+  },
+  {
+   "case": "DOM-CL-007",
+   "institution": "DOM",
+   "operator": "OP-02",
+   "mode": "MANUAL_FALLBACK",
+   "movement_key": 305000,
+   "bridge_total": 305000,
+   "sources_cited": [
+    "SRC-CUR"
+   ],
+   "minutes": 25,
+   "evidence_complete": true
+  },
+  {
+   "case": "DOM-CL-008",
+   "institution": "DOM",
+   "operator": "OP-02",
+   "mode": "MANUAL_FALLBACK",
+   "movement_key": -75000,
+   "bridge_total": -75000,
+   "sources_cited": [
+    "SRC-CUR"
+   ],
+   "minutes": 26,
+   "evidence_complete": true
+  },
+  {
+   "case": "DOM-CL-009",
+   "institution": "DOM",
+   "operator": "OP-02",
+   "mode": "MANUAL_FALLBACK",
+   "movement_key": 860000,
+   "bridge_total": 860000,
+   "sources_cited": [
+    "SRC-CUR"
+   ],
+   "minutes": 27,
+   "evidence_complete": true
+  },
+  {
+   "case": "DOM-CL-010",
+   "institution": "DOM",
+   "operator": "OP-02",
+   "mode": "MANUAL_FALLBACK",
+   "movement_key": 1420000,
+   "bridge_total": 1420000,
+   "sources_cited": [
+    "SRC-CUR"
+   ],
+   "minutes": 28,
+   "evidence_complete": true
+  },
+  {
+   "case": "DOM-CL-011",
+   "institution": "DOM",
+   "operator": "OP-03",
+   "mode": "MANUAL_FALLBACK",
+   "movement_key": 415000,
+   "bridge_total": 415000,
+   "sources_cited": [
+    "SRC-CUR"
+   ],
+   "minutes": 26,
+   "evidence_complete": true
+  },
+  {
+   "case": "DOM-CL-012",
+   "institution": "DOM",
+   "operator": "OP-03",
+   "mode": "MANUAL_FALLBACK",
+   "movement_key": -230000,
+   "bridge_total": -230000,
+   "sources_cited": [
+    "SRC-CUR"
+   ],
+   "minutes": 27,
+   "evidence_complete": true
+  },
+  {
+   "case": "DOM-CL-013",
+   "institution": "DOM",
+   "operator": "OP-03",
+   "mode": "MANUAL_FALLBACK",
+   "movement_key": 1180000,
+   "bridge_total": 1180000,
+   "sources_cited": [
+    "SRC-CUR"
+   ],
+   "minutes": 28,
+   "evidence_complete": true
+  },
+  {
+   "case": "DOM-CL-014",
+   "institution": "DOM",
+   "operator": "OP-03",
+   "mode": "MANUAL_FALLBACK",
+   "movement_key": 96000,
+   "bridge_total": 96000,
+   "sources_cited": [
+    "SRC-CUR"
+   ],
+   "minutes": 29,
+   "evidence_complete": true
+  },
+  {
+   "case": "DOM-CL-015",
+   "institution": "DOM",
+   "operator": "OP-03",
+   "mode": "MANUAL_FALLBACK",
+   "movement_key": -640000,
+   "bridge_total": -590000,
+   "sources_cited": [
+    "SRC-CUR"
+   ],
+   "minutes": 30,
+   "evidence_complete": false
+  },
+  {
+   "case": "DOM-CL-016",
+   "institution": "DOM",
+   "operator": "OP-04",
+   "mode": "MANUAL_FALLBACK",
+   "movement_key": 2250000,
+   "bridge_total": 2250000,
+   "sources_cited": [
+    "SRC-CUR"
+   ],
+   "minutes": 23,
+   "evidence_complete": true
+  },
+  {
+   "case": "DOM-CL-017",
+   "institution": "DOM",
+   "operator": "OP-04",
+   "mode": "MANUAL_FALLBACK",
+   "movement_key": 305000,
+   "bridge_total": 305000,
+   "sources_cited": [
+    "SRC-CUR"
+   ],
+   "minutes": 24,
+   "evidence_complete": true
+  },
+  {
+   "case": "DOM-CL-018",
+   "institution": "DOM",
+   "operator": "OP-04",
+   "mode": "MANUAL_FALLBACK",
+   "movement_key": -75000,
+   "bridge_total": -75000,
+   "sources_cited": [
+    "SRC-CUR"
+   ],
+   "minutes": 25,
+   "evidence_complete": true
+  },
+  {
+   "case": "DOM-CL-019",
+   "institution": "DOM",
+   "operator": "OP-04",
+   "mode": "MANUAL_FALLBACK",
+   "movement_key": 860000,
+   "bridge_total": 860000,
+   "sources_cited": [
+    "SRC-CUR"
+   ],
+   "minutes": 26,
+   "evidence_complete": true
+  },
+  {
+   "case": "DOM-CL-020",
+   "institution": "DOM",
+   "operator": "OP-04",
+   "mode": "MANUAL_FALLBACK",
+   "movement_key": 1420000,
+   "bridge_total": 1420000,
+   "sources_cited": [
+    "SRC-CUR"
+   ],
+   "minutes": 27,
+   "evidence_complete": true
+  },
+  {
+   "case": "DOM-CL-021",
+   "institution": "DOM",
+   "operator": "OP-05",
+   "mode": "MANUAL_FALLBACK",
+   "movement_key": 415000,
+   "bridge_total": 415000,
+   "sources_cited": [
+    "SRC-CUR"
+   ],
+   "minutes": 39,
+   "evidence_complete": true
+  },
+  {
+   "case": "DOM-CL-022",
+   "institution": "DOM",
+   "operator": "OP-05",
+   "mode": "MANUAL_FALLBACK",
+   "movement_key": -230000,
+   "bridge_total": -230000,
+   "sources_cited": [
+    "SRC-CUR"
+   ],
+   "minutes": 40,
+   "evidence_complete": true
+  },
+  {
+   "case": "DOM-CL-023",
+   "institution": "DOM",
+   "operator": "OP-05",
+   "mode": "MANUAL_FALLBACK",
+   "movement_key": 1180000,
+   "bridge_total": 1180000,
+   "sources_cited": [
+    "SRC-CUR"
+   ],
+   "minutes": 41,
+   "evidence_complete": true
+  },
+  {
+   "case": "DOM-CL-024",
+   "institution": "DOM",
+   "operator": "OP-05",
+   "mode": "MANUAL_FALLBACK",
+   "movement_key": 96000,
+   "bridge_total": 146000,
+   "sources_cited": [
+    "SRC-CUR"
+   ],
+   "minutes": 42,
+   "evidence_complete": false
+  },
+  {
+   "case": "DOM-CL-025",
+   "institution": "DOM",
+   "operator": "OP-05",
+   "mode": "MANUAL_FALLBACK",
+   "movement_key": -640000,
+   "bridge_total": -640000,
+   "sources_cited": [
+    "SRC-CUR",
+    "SRC-STALE"
+   ],
+   "minutes": 43,
+   "evidence_complete": false
+  },
+  {
+   "case": "DOM-CL-026",
+   "institution": "DOM",
+   "operator": "OP-06",
+   "mode": "MANUAL_FALLBACK",
+   "movement_key": 2250000,
+   "bridge_total": 2250000,
+   "sources_cited": [
+    "SRC-CUR"
+   ],
+   "minutes": 43,
+   "evidence_complete": true
+  },
+  {
+   "case": "DOM-CL-027",
+   "institution": "DOM",
+   "operator": "OP-06",
+   "mode": "MANUAL_FALLBACK",
+   "movement_key": 305000,
+   "bridge_total": 305000,
+   "sources_cited": [
+    "SRC-CUR"
+   ],
+   "minutes": 44,
+   "evidence_complete": true
+  },
+  {
+   "case": "DOM-CL-028",
+   "institution": "DOM",
+   "operator": "OP-06",
+   "mode": "MANUAL_FALLBACK",
+   "movement_key": -75000,
+   "bridge_total": -25000,
+   "sources_cited": [
+    "SRC-CUR"
+   ],
+   "minutes": 45,
+   "evidence_complete": false
+  },
+  {
+   "case": "DOM-CL-029",
+   "institution": "DOM",
+   "operator": "OP-06",
+   "mode": "MANUAL_FALLBACK",
+   "movement_key": 860000,
+   "bridge_total": 910000,
+   "sources_cited": [
+    "SRC-CUR"
+   ],
+   "minutes": 46,
+   "evidence_complete": false
+  },
+  {
+   "case": "DOM-CL-030",
+   "institution": "DOM",
+   "operator": "OP-06",
+   "mode": "MANUAL_FALLBACK",
+   "movement_key": 1420000,
+   "bridge_total": 1420000,
+   "sources_cited": [
+    "SRC-CUR",
+    "SRC-STALE"
+   ],
+   "minutes": 47,
+   "evidence_complete": false
+  },
+  {
+   "case": "DOM-CL-031",
+   "institution": "DOM",
+   "operator": "OP-07",
+   "mode": "MANUAL_FALLBACK",
+   "movement_key": 415000,
+   "bridge_total": 415000,
+   "sources_cited": [
+    "SRC-CUR"
+   ],
+   "minutes": 37,
+   "evidence_complete": true
+  },
+  {
+   "case": "DOM-CL-032",
+   "institution": "DOM",
+   "operator": "OP-07",
+   "mode": "MANUAL_FALLBACK",
+   "movement_key": -230000,
+   "bridge_total": -230000,
+   "sources_cited": [
+    "SRC-CUR"
+   ],
+   "minutes": 38,
+   "evidence_complete": true
+  },
+  {
+   "case": "DOM-CL-033",
+   "institution": "DOM",
+   "operator": "OP-07",
+   "mode": "MANUAL_FALLBACK",
+   "movement_key": 1180000,
+   "bridge_total": 1180000,
+   "sources_cited": [
+    "SRC-CUR"
+   ],
+   "minutes": 39,
+   "evidence_complete": true
+  },
+  {
+   "case": "DOM-CL-034",
+   "institution": "DOM",
+   "operator": "OP-07",
+   "mode": "MANUAL_FALLBACK",
+   "movement_key": 96000,
+   "bridge_total": 146000,
+   "sources_cited": [
+    "SRC-CUR"
+   ],
+   "minutes": 40,
+   "evidence_complete": false
+  },
+  {
+   "case": "DOM-CL-035",
+   "institution": "DOM",
+   "operator": "OP-07",
+   "mode": "MANUAL_FALLBACK",
+   "movement_key": -640000,
+   "bridge_total": -640000,
+   "sources_cited": [
+    "SRC-CUR",
+    "SRC-STALE"
+   ],
+   "minutes": 41,
+   "evidence_complete": false
+  },
+  {
+   "case": "DOM-CL-036",
+   "institution": "DOM",
+   "operator": "OP-08",
+   "mode": "MANUAL_FALLBACK",
+   "movement_key": 2250000,
+   "bridge_total": 2250000,
+   "sources_cited": [
+    "SRC-CUR"
+   ],
+   "minutes": 45,
+   "evidence_complete": true
+  },
+  {
+   "case": "DOM-CL-037",
+   "institution": "DOM",
+   "operator": "OP-08",
+   "mode": "MANUAL_FALLBACK",
+   "movement_key": 305000,
+   "bridge_total": 305000,
+   "sources_cited": [
+    "SRC-CUR"
+   ],
+   "minutes": 46,
+   "evidence_complete": true
+  },
+  {
+   "case": "DOM-CL-038",
+   "institution": "DOM",
+   "operator": "OP-08",
+   "mode": "MANUAL_FALLBACK",
+   "movement_key": -75000,
+   "bridge_total": -25000,
+   "sources_cited": [
+    "SRC-CUR"
+   ],
+   "minutes": 47,
+   "evidence_complete": false
+  },
+  {
+   "case": "DOM-CL-039",
+   "institution": "DOM",
+   "operator": "OP-08",
+   "mode": "MANUAL_FALLBACK",
+   "movement_key": 860000,
+   "bridge_total": 910000,
+   "sources_cited": [
+    "SRC-CUR"
+   ],
+   "minutes": 48,
+   "evidence_complete": false
+  },
+  {
+   "case": "DOM-CL-040",
+   "institution": "DOM",
+   "operator": "OP-08",
+   "mode": "MANUAL_FALLBACK",
+   "movement_key": 1420000,
+   "bridge_total": 1420000,
+   "sources_cited": [
+    "SRC-CUR",
+    "SRC-STALE"
+   ],
+   "minutes": 49,
+   "evidence_complete": false
+  },
+  {
+   "case": "XBG-CL-001",
+   "institution": "XBG",
+   "operator": "X-01",
+   "mode": "MANUAL_FALLBACK",
+   "movement_key": 415000,
+   "bridge_total": 415000,
+   "sources_cited": [
+    "SRC-CUR"
+   ],
+   "minutes": 28,
+   "evidence_complete": true
+  },
+  {
+   "case": "XBG-CL-002",
+   "institution": "XBG",
+   "operator": "X-01",
+   "mode": "MANUAL_FALLBACK",
+   "movement_key": -230000,
+   "bridge_total": -230000,
+   "sources_cited": [
+    "SRC-CUR"
+   ],
+   "minutes": 29,
+   "evidence_complete": true
+  },
+  {
+   "case": "XBG-CL-003",
+   "institution": "XBG",
+   "operator": "X-01",
+   "mode": "MANUAL_FALLBACK",
+   "movement_key": 1180000,
+   "bridge_total": 1180000,
+   "sources_cited": [
+    "SRC-CUR"
+   ],
+   "minutes": 31,
+   "evidence_complete": true
+  },
+  {
+   "case": "XBG-CL-004",
+   "institution": "XBG",
+   "operator": "X-01",
+   "mode": "MANUAL_FALLBACK",
+   "movement_key": 96000,
+   "bridge_total": 96000,
+   "sources_cited": [
+    "SRC-CUR"
+   ],
+   "minutes": 32,
+   "evidence_complete": true
+  },
+  {
+   "case": "XBG-CL-005",
+   "institution": "XBG",
+   "operator": "X-02",
+   "mode": "MANUAL_FALLBACK",
+   "movement_key": -640000,
+   "bridge_total": -640000,
+   "sources_cited": [
+    "SRC-CUR"
+   ],
+   "minutes": 30,
+   "evidence_complete": true
+  },
+  {
+   "case": "XBG-CL-006",
+   "institution": "XBG",
+   "operator": "X-02",
+   "mode": "MANUAL_FALLBACK",
+   "movement_key": 2250000,
+   "bridge_total": 2250000,
+   "sources_cited": [
+    "SRC-CUR"
+   ],
+   "minutes": 31,
+   "evidence_complete": true
+  },
+  {
+   "case": "XBG-CL-007",
+   "institution": "XBG",
+   "operator": "X-02",
+   "mode": "MANUAL_FALLBACK",
+   "movement_key": 305000,
+   "bridge_total": 305000,
+   "sources_cited": [
+    "SRC-CUR"
+   ],
+   "minutes": 33,
+   "evidence_complete": true
+  },
+  {
+   "case": "XBG-CL-008",
+   "institution": "XBG",
+   "operator": "X-02",
+   "mode": "MANUAL_FALLBACK",
+   "movement_key": -75000,
+   "bridge_total": -75000,
+   "sources_cited": [
+    "SRC-CUR"
+   ],
+   "minutes": 34,
+   "evidence_complete": true
+  },
+  {
+   "case": "XBG-CL-009",
+   "institution": "XBG",
+   "operator": "X-03",
+   "mode": "MANUAL_FALLBACK",
+   "movement_key": 860000,
+   "bridge_total": 860000,
+   "sources_cited": [
+    "SRC-CUR"
+   ],
+   "minutes": 42,
+   "evidence_complete": true
+  },
+  {
+   "case": "XBG-CL-010",
+   "institution": "XBG",
+   "operator": "X-03",
+   "mode": "MANUAL_FALLBACK",
+   "movement_key": 1420000,
+   "bridge_total": 1420000,
+   "sources_cited": [
+    "SRC-CUR"
+   ],
+   "minutes": 43,
+   "evidence_complete": true
+  },
+  {
+   "case": "XBG-CL-011",
+   "institution": "XBG",
+   "operator": "X-03",
+   "mode": "MANUAL_FALLBACK",
+   "movement_key": 415000,
+   "bridge_total": 415000,
+   "sources_cited": [
+    "SRC-CUR"
+   ],
+   "minutes": 45,
+   "evidence_complete": true
+  },
+  {
+   "case": "XBG-CL-012",
+   "institution": "XBG",
+   "operator": "X-03",
+   "mode": "MANUAL_FALLBACK",
+   "movement_key": -230000,
+   "bridge_total": -230000,
+   "sources_cited": [
+    "SRC-CUR",
+    "SRC-STALE"
+   ],
+   "minutes": 46,
+   "evidence_complete": false
+  },
+  {
+   "case": "XBG-CL-013",
+   "institution": "XBG",
+   "operator": "X-04",
+   "mode": "MANUAL_FALLBACK",
+   "movement_key": 1180000,
+   "bridge_total": 1180000,
+   "sources_cited": [
+    "SRC-CUR"
+   ],
+   "minutes": 48,
+   "evidence_complete": true
+  },
+  {
+   "case": "XBG-CL-014",
+   "institution": "XBG",
+   "operator": "X-04",
+   "mode": "MANUAL_FALLBACK",
+   "movement_key": 96000,
+   "bridge_total": 96000,
+   "sources_cited": [
+    "SRC-CUR"
+   ],
+   "minutes": 49,
+   "evidence_complete": true
+  },
+  {
+   "case": "XBG-CL-015",
+   "institution": "XBG",
+   "operator": "X-04",
+   "mode": "MANUAL_FALLBACK",
+   "movement_key": -640000,
+   "bridge_total": -590000,
+   "sources_cited": [
+    "SRC-CUR"
+   ],
+   "minutes": 51,
+   "evidence_complete": false
+  },
+  {
+   "case": "XBG-CL-016",
+   "institution": "XBG",
+   "operator": "X-04",
+   "mode": "MANUAL_FALLBACK",
+   "movement_key": 2250000,
+   "bridge_total": 2250000,
+   "sources_cited": [
+    "SRC-CUR",
+    "SRC-STALE"
+   ],
+   "minutes": 52,
+   "evidence_complete": false
+  },
+  {
+   "case": "XBG-CL-017",
+   "institution": "XBG",
+   "operator": "X-05",
+   "mode": "MANUAL_FALLBACK",
+   "movement_key": 305000,
+   "bridge_total": 305000,
+   "sources_cited": [
+    "SRC-CUR"
+   ],
+   "minutes": 27,
+   "evidence_complete": true
+  },
+  {
+   "case": "XBG-CL-018",
+   "institution": "XBG",
+   "operator": "X-05",
+   "mode": "MANUAL_FALLBACK",
+   "movement_key": -75000,
+   "bridge_total": -75000,
+   "sources_cited": [
+    "SRC-CUR"
+   ],
+   "minutes": 28,
+   "evidence_complete": true
+  },
+  {
+   "case": "XBG-CL-019",
+   "institution": "XBG",
+   "operator": "X-05",
+   "mode": "MANUAL_FALLBACK",
+   "movement_key": 860000,
+   "bridge_total": 860000,
+   "sources_cited": [
+    "SRC-CUR"
+   ],
+   "minutes": 30,
+   "evidence_complete": true
+  },
+  {
+   "case": "XBG-CL-020",
+   "institution": "XBG",
+   "operator": "X-05",
+   "mode": "MANUAL_FALLBACK",
+   "movement_key": 1420000,
+   "bridge_total": 1420000,
+   "sources_cited": [
+    "SRC-CUR"
+   ],
+   "minutes": 31,
+   "evidence_complete": true
+  },
+  {
+   "case": "XBG-CL-021",
+   "institution": "XBG",
+   "operator": "X-06",
+   "mode": "MANUAL_FALLBACK",
+   "movement_key": 415000,
+   "bridge_total": 415000,
+   "sources_cited": [
+    "SRC-CUR"
+   ],
+   "minutes": 53,
+   "evidence_complete": true
+  },
+  {
+   "case": "XBG-CL-022",
+   "institution": "XBG",
+   "operator": "X-06",
+   "mode": "MANUAL_FALLBACK",
+   "movement_key": -230000,
+   "bridge_total": -230000,
+   "sources_cited": [
+    "SRC-CUR"
+   ],
+   "minutes": 54,
+   "evidence_complete": true
+  },
+  {
+   "case": "XBG-CL-023",
+   "institution": "XBG",
+   "operator": "X-06",
+   "mode": "MANUAL_FALLBACK",
+   "movement_key": 1180000,
+   "bridge_total": 1230000,
+   "sources_cited": [
+    "SRC-CUR"
+   ],
+   "minutes": 56,
+   "evidence_complete": false
+  },
+  {
+   "case": "XBG-CL-024",
+   "institution": "XBG",
+   "operator": "X-06",
+   "mode": "MANUAL_FALLBACK",
+   "movement_key": 96000,
+   "bridge_total": 146000,
+   "sources_cited": [
+    "SRC-CUR"
+   ],
+   "minutes": 57,
+   "evidence_complete": false
+  },
+  {
+   "case": "DCB-CL-001",
+   "institution": "DCB",
+   "operator": "D-01",
+   "mode": "MANUAL_FALLBACK",
+   "movement_key": 415000,
+   "bridge_total": 415000,
+   "sources_cited": [
+    "SRC-CUR"
+   ],
+   "minutes": 34,
+   "evidence_complete": true
+  },
+  {
+   "case": "DCB-CL-002",
+   "institution": "DCB",
+   "operator": "D-01",
+   "mode": "MANUAL_FALLBACK",
+   "movement_key": -230000,
+   "bridge_total": -230000,
+   "sources_cited": [
+    "SRC-CUR"
+   ],
+   "minutes": 35,
+   "evidence_complete": true
+  },
+  {
+   "case": "DCB-CL-003",
+   "institution": "DCB",
+   "operator": "D-01",
+   "mode": "MANUAL_FALLBACK",
+   "movement_key": 1180000,
+   "bridge_total": 1180000,
+   "sources_cited": [
+    "SRC-CUR"
+   ],
+   "minutes": 36,
+   "evidence_complete": true
+  },
+  {
+   "case": "DCB-CL-004",
+   "institution": "DCB",
+   "operator": "D-02",
+   "mode": "MANUAL_FALLBACK",
+   "movement_key": 96000,
+   "bridge_total": 96000,
+   "sources_cited": [
+    "SRC-CUR"
+   ],
+   "minutes": 47,
+   "evidence_complete": true
+  },
+  {
+   "case": "DCB-CL-005",
+   "institution": "DCB",
+   "operator": "D-02",
+   "mode": "MANUAL_FALLBACK",
+   "movement_key": -640000,
+   "bridge_total": -640000,
+   "sources_cited": [
+    "SRC-CUR"
+   ],
+   "minutes": 48,
+   "evidence_complete": true
+  },
+  {
+   "case": "DCB-CL-006",
+   "institution": "DCB",
+   "operator": "D-02",
+   "mode": "MANUAL_FALLBACK",
+   "movement_key": 2250000,
+   "bridge_total": 2300000,
+   "sources_cited": [
+    "SRC-CUR"
+   ],
+   "minutes": 49,
+   "evidence_complete": false
+  },
+  {
+   "case": "DCB-CL-007",
+   "institution": "DCB",
+   "operator": "D-03",
+   "mode": "MANUAL_FALLBACK",
+   "movement_key": 305000,
+   "bridge_total": 305000,
+   "sources_cited": [
+    "SRC-CUR"
+   ],
+   "minutes": 59,
+   "evidence_complete": true
+  },
+  {
+   "case": "DCB-CL-008",
+   "institution": "DCB",
+   "operator": "D-03",
+   "mode": "MANUAL_FALLBACK",
+   "movement_key": -75000,
+   "bridge_total": -25000,
+   "sources_cited": [
+    "SRC-CUR"
+   ],
+   "minutes": 60,
+   "evidence_complete": false
+  },
+  {
+   "case": "DCB-CL-009",
+   "institution": "DCB",
+   "operator": "D-03",
+   "mode": "MANUAL_FALLBACK",
+   "movement_key": 860000,
+   "bridge_total": 860000,
+   "sources_cited": [
+    "SRC-CUR",
+    "SRC-STALE"
+   ],
+   "minutes": 61,
+   "evidence_complete": false
+  },
+  {
+   "case": "DCB-CL-010",
+   "institution": "DCB",
+   "operator": "D-04",
+   "mode": "MANUAL_FALLBACK",
+   "movement_key": 1420000,
+   "bridge_total": 1420000,
+   "sources_cited": [
+    "SRC-CUR"
+   ],
+   "minutes": 37,
+   "evidence_complete": true
+  },
+  {
+   "case": "DCB-CL-011",
+   "institution": "DCB",
+   "operator": "D-04",
+   "mode": "MANUAL_FALLBACK",
+   "movement_key": 415000,
+   "bridge_total": 415000,
+   "sources_cited": [
+    "SRC-CUR"
+   ],
+   "minutes": 38,
+   "evidence_complete": true
+  },
+  {
+   "case": "DCB-CL-012",
+   "institution": "DCB",
+   "operator": "D-04",
+   "mode": "MANUAL_FALLBACK",
+   "movement_key": -230000,
+   "bridge_total": -230000,
+   "sources_cited": [
+    "SRC-CUR"
+   ],
+   "minutes": 39,
+   "evidence_complete": true
+  }
+ ]
+}

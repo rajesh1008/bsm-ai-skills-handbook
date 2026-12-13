@@ -1,0 +1,21 @@
+{
+  "id": "CH24-R",
+  "institution": "Digital Cooperative Bank",
+  "term": "member savings balance",
+  "disposition": "HOLD",
+  "rule": "CR3",
+  "escalation": [
+    "branch champion",
+    "trainer",
+    "member finance lead as definition owner"
+  ],
+  "driver_gap_cu": 150000,
+  "explained_share": {
+    "shares reading": 0.586,
+    "deposits reading": 0.371
+  },
+  "readings": [
+    "withdrawable member shares (DEF-DCB-WMS-v1)",
+    "member deposit accounts (DEF-DCB-MDA-v2)"
+  ]
+}

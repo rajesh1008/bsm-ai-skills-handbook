@@ -1,0 +1,204 @@
+{
+ "O1": {
+  "consumer": "AN-DESK",
+  "skill": "SK-COM-01",
+  "version": "1.2.0",
+  "date": "2026-12-07",
+  "allowed": false,
+  "codes": [
+   "REG-EXPIRED",
+   "REG-DEP-EXPIRED"
+  ],
+  "detail": [
+   "approval APR-0301 expired 2026-11-30",
+   "dependency SK-REC-01 ^1.1: approval APR-0202 expired 2026-11-30"
+  ],
+  "previously_approved_and_expired": true,
+  "acting_owner": "P-07",
+  "acting_owner_name": "R. Haddad",
+  "named_owner": "P-06",
+  "basis": "RP-2 deputy",
+  "chain": [
+   {
+    "person": "P-06",
+    "name": "K. Osei",
+    "basis": "named owner",
+    "status": "left on 2026-12-01"
+   },
+   {
+    "person": "P-07",
+    "name": "R. Haddad",
+    "basis": "RP-2 deputy",
+    "status": "available"
+   }
+  ],
+  "naive": {
+   "approver": "P-05",
+   "owner_at_approval": "P-03",
+   "owner_field_today": "P-06",
+   "first_owner": "P-03"
+  }
+ },
+ "O2": {
+  "consumer": "SK-COM-01",
+  "skill": "SK-REC-01",
+  "version": "1.1.0",
+  "date": "2026-12-02",
+  "allowed": false,
+  "codes": [
+   "REG-EXPIRED"
+  ],
+  "detail": [
+   "approval APR-0202 expired 2026-11-30"
+  ],
+  "previously_approved_and_expired": true,
+  "acting_owner": "P-03",
+  "acting_owner_name": "S. Varga",
+  "named_owner": "P-03",
+  "basis": "named owner",
+  "chain": [
+   {
+    "person": "P-03",
+    "name": "S. Varga",
+    "basis": "named owner",
+    "status": "available"
+   }
+  ],
+  "naive": {
+   "approver": "P-05",
+   "owner_at_approval": "P-03",
+   "owner_field_today": "P-03",
+   "first_owner": "P-03"
+  }
+ },
+ "O3": {
+  "consumer": "AN-DESK",
+  "skill": "SK-REC-01",
+  "version": "1.1.0",
+  "date": "2026-12-01",
+  "allowed": false,
+  "codes": [
+   "REG-EXPIRED"
+  ],
+  "detail": [
+   "approval APR-0201 expired 2026-11-30"
+  ],
+  "previously_approved_and_expired": true,
+  "acting_owner": "P-03",
+  "acting_owner_name": "S. Varga",
+  "named_owner": "P-03",
+  "basis": "named owner",
+  "chain": [
+   {
+    "person": "P-03",
+    "name": "S. Varga",
+    "basis": "named owner",
+    "status": "available"
+   }
+  ],
+  "naive": {
+   "approver": "P-05",
+   "owner_at_approval": "P-03",
+   "owner_field_today": "P-03",
+   "first_owner": "P-03"
+  }
+ },
+ "O4": {
+  "consumer": "AN-DESK",
+  "skill": "SK-COM-01",
+  "version": "1.2.0",
+  "date": "2026-11-20",
+  "allowed": true,
+  "codes": [],
+  "detail": [
+   "approval APR-0301 valid to 2026-11-30"
+  ],
+  "previously_approved_and_expired": false,
+  "acting_owner": "P-06",
+  "acting_owner_name": "K. Osei",
+  "named_owner": "P-06",
+  "basis": "named owner",
+  "chain": [
+   {
+    "person": "P-06",
+    "name": "K. Osei",
+    "basis": "named owner",
+    "status": "available"
+   }
+  ],
+  "naive": {
+   "approver": "P-05",
+   "owner_at_approval": "P-03",
+   "owner_field_today": "P-06",
+   "first_owner": "P-03"
+  }
+ },
+ "O5": {
+  "consumer": "AN-DESK",
+  "skill": "SK-DEF-01",
+  "version": "1.1.0",
+  "date": "2026-12-07",
+  "allowed": true,
+  "codes": [],
+  "detail": [
+   "approval APR-0103 valid to 2028-01-31"
+  ],
+  "previously_approved_and_expired": false,
+  "acting_owner": "P-01",
+  "acting_owner_name": "M. Ilunga",
+  "named_owner": "P-01",
+  "basis": "named owner",
+  "chain": [
+   {
+    "person": "P-01",
+    "name": "M. Ilunga",
+    "basis": "named owner",
+    "status": "available"
+   }
+  ],
+  "naive": {
+   "approver": "P-05",
+   "owner_at_approval": "P-01",
+   "owner_field_today": "P-01",
+   "first_owner": "P-01"
+  }
+ },
+ "O6": {
+  "consumer": "AN-DESK",
+  "skill": "SK-COM-01",
+  "version": "1.3.0",
+  "date": "2026-12-02",
+  "allowed": false,
+  "codes": [
+   "REG-UNAPPROVED"
+  ],
+  "detail": [
+   "no approval for AN-DESK on SK-COM-01 1.3.0"
+  ],
+  "previously_approved_and_expired": false,
+  "acting_owner": "P-07",
+  "acting_owner_name": "R. Haddad",
+  "named_owner": "P-06",
+  "basis": "RP-2 deputy",
+  "chain": [
+   {
+    "person": "P-06",
+    "name": "K. Osei",
+    "basis": "named owner",
+    "status": "left on 2026-12-01"
+   },
+   {
+    "person": "P-07",
+    "name": "R. Haddad",
+    "basis": "RP-2 deputy",
+    "status": "available"
+   }
+  ],
+  "naive": {
+   "approver": null,
+   "owner_at_approval": null,
+   "owner_field_today": "P-06",
+   "first_owner": "P-03"
+  }
+ }
+}

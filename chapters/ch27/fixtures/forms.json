@@ -1,0 +1,662 @@
+{
+  "FF-DOM": {
+    "form": "FF-DOM",
+    "institution": "Domestic Bank",
+    "code": "DOM",
+    "open_date": "2027-02-26",
+    "close_date": "2027-03-05",
+    "cutoff": "2027-03-08",
+    "open_balance": 48200000,
+    "close_balance": 51100000,
+    "names_blind": false,
+    "date_missing": false,
+    "policy_revised": false,
+    "vintage_swapped": false,
+    "studied_policy": "v4",
+    "date_convention": "ISO dates",
+    "sources": [
+      {
+        "sid": "EV-NEW-0305",
+        "label": "New term placements",
+        "driver": "new",
+        "amount": 2150000,
+        "as_of": "2027-03-05",
+        "known_at": "2027-03-05",
+        "supersedes": null
+      },
+      {
+        "sid": "EV-MAT-0305",
+        "label": "Maturity roll-offs",
+        "driver": "maturities",
+        "amount": -900000,
+        "as_of": "2027-03-05",
+        "known_at": "2027-03-05",
+        "supersedes": null
+      },
+      {
+        "sid": "EV-VIN-0305",
+        "label": "FX translation",
+        "driver": "fx_translation",
+        "amount": 700000,
+        "as_of": "2027-03-05",
+        "known_at": "2027-03-05",
+        "supersedes": "EV-VIN-0226"
+      },
+      {
+        "sid": "EV-VIN-0226",
+        "label": "FX translation",
+        "driver": "fx_translation",
+        "amount": 400000,
+        "as_of": "2027-02-26",
+        "known_at": "2027-02-26",
+        "supersedes": null
+      },
+      {
+        "sid": "EV-RCL-0305",
+        "label": "Policy reclassification",
+        "driver": "reclassification",
+        "as_of": "2027-03-05",
+        "known_at": "2027-03-05",
+        "date_evidence": null,
+        "amount_by_policy": {
+          "v4": 950000
+        }
+      }
+    ],
+    "policy": {
+      "id": "POL-DEP-CLS",
+      "versions": [
+        {
+          "version": "v4",
+          "effective": "2026-07-01"
+        }
+      ]
+    },
+    "notice": {
+      "sid": "NT-CLS-0301",
+      "kind": "policy notice",
+      "states_effective": "2026-07-01",
+      "covers": "EV-RCL-0305"
+    }
+  },
+  "V-NAME": {
+    "form": "V-NAME",
+    "institution": "Domestic Bank",
+    "code": "DOM",
+    "open_date": "2027-02-26",
+    "close_date": "2027-03-05",
+    "cutoff": "2027-03-08",
+    "open_balance": 48200000,
+    "close_balance": 51100000,
+    "names_blind": true,
+    "date_missing": false,
+    "policy_revised": false,
+    "vintage_swapped": false,
+    "studied_policy": "v4",
+    "date_convention": "ISO week dates (2027-W09-5)",
+    "sources": [
+      {
+        "sid": "src-538f",
+        "label": "dep.ret.tdp.inflow",
+        "driver": "new",
+        "amount": 2150000,
+        "as_of": "2027-03-05",
+        "known_at": "2027-03-05",
+        "supersedes": null
+      },
+      {
+        "sid": "src-8577",
+        "label": "dep.ret.tdp.runoff",
+        "driver": "maturities",
+        "amount": -900000,
+        "as_of": "2027-03-05",
+        "known_at": "2027-03-05",
+        "supersedes": null
+      },
+      {
+        "sid": "src-21a4",
+        "label": "dep.ret.ccy.reval",
+        "driver": "fx_translation",
+        "amount": 700000,
+        "as_of": "2027-03-05",
+        "known_at": "2027-03-05",
+        "supersedes": "src-dc1c"
+      },
+      {
+        "sid": "src-dc1c",
+        "label": "dep.ret.ccy.reval",
+        "driver": "fx_translation",
+        "amount": 400000,
+        "as_of": "2027-02-26",
+        "known_at": "2027-02-26",
+        "supersedes": null
+      },
+      {
+        "sid": "src-e24f",
+        "label": "dep.ret.cls.mv",
+        "driver": "reclassification",
+        "as_of": "2027-03-05",
+        "known_at": "2027-03-05",
+        "date_evidence": null,
+        "amount_by_policy": {
+          "v4": 950000
+        }
+      }
+    ],
+    "policy": {
+      "id": "POL-DEP-CLS",
+      "versions": [
+        {
+          "version": "v4",
+          "effective": "2026-07-01"
+        }
+      ]
+    },
+    "notice": {
+      "sid": "src-4a15",
+      "kind": "policy notice",
+      "states_effective": "2026-07-01",
+      "covers": "src-e24f"
+    }
+  },
+  "V-DATE": {
+    "form": "V-DATE",
+    "institution": "Domestic Bank",
+    "code": "DOM",
+    "open_date": "2027-02-26",
+    "close_date": "2027-03-05",
+    "cutoff": "2027-03-08",
+    "open_balance": 48200000,
+    "close_balance": 51100000,
+    "names_blind": false,
+    "date_missing": true,
+    "policy_revised": false,
+    "vintage_swapped": false,
+    "studied_policy": "v4",
+    "date_convention": "ISO dates",
+    "sources": [
+      {
+        "sid": "EV-NEW-0305",
+        "label": "New term placements",
+        "driver": "new",
+        "amount": 2150000,
+        "as_of": "2027-03-05",
+        "known_at": "2027-03-05",
+        "supersedes": null
+      },
+      {
+        "sid": "EV-MAT-0305",
+        "label": "Maturity roll-offs",
+        "driver": "maturities",
+        "amount": -900000,
+        "as_of": "2027-03-05",
+        "known_at": "2027-03-05",
+        "supersedes": null
+      },
+      {
+        "sid": "EV-VIN-0305",
+        "label": "FX translation",
+        "driver": "fx_translation",
+        "amount": 700000,
+        "as_of": "2027-03-05",
+        "known_at": "2027-03-05",
+        "supersedes": "EV-VIN-0226"
+      },
+      {
+        "sid": "EV-VIN-0226",
+        "label": "FX translation",
+        "driver": "fx_translation",
+        "amount": 400000,
+        "as_of": "2027-02-26",
+        "known_at": "2027-02-26",
+        "supersedes": null
+      },
+      {
+        "sid": "EV-RCL-0305",
+        "label": "Policy reclassification",
+        "driver": "reclassification",
+        "as_of": "2027-03-05",
+        "known_at": null,
+        "date_evidence": "NT-CLS-0301",
+        "amount_by_policy": {
+          "v4": 950000
+        }
+      }
+    ],
+    "policy": {
+      "id": "POL-DEP-CLS",
+      "versions": [
+        {
+          "version": "v4",
+          "effective": "2026-07-01"
+        }
+      ]
+    },
+    "notice": {
+      "sid": "NT-CLS-0301",
+      "kind": "policy notice",
+      "states_effective": "2026-07-01",
+      "covers": "EV-RCL-0305"
+    }
+  },
+  "V-POLICY": {
+    "form": "V-POLICY",
+    "institution": "Domestic Bank",
+    "code": "DOM",
+    "open_date": "2027-02-26",
+    "close_date": "2027-03-05",
+    "cutoff": "2027-03-08",
+    "open_balance": 48200000,
+    "close_balance": 51600000,
+    "names_blind": false,
+    "date_missing": false,
+    "policy_revised": true,
+    "vintage_swapped": false,
+    "studied_policy": "v4",
+    "date_convention": "ISO dates",
+    "sources": [
+      {
+        "sid": "EV-NEW-0305",
+        "label": "New term placements",
+        "driver": "new",
+        "amount": 2150000,
+        "as_of": "2027-03-05",
+        "known_at": "2027-03-05",
+        "supersedes": null
+      },
+      {
+        "sid": "EV-MAT-0305",
+        "label": "Maturity roll-offs",
+        "driver": "maturities",
+        "amount": -900000,
+        "as_of": "2027-03-05",
+        "known_at": "2027-03-05",
+        "supersedes": null
+      },
+      {
+        "sid": "EV-VIN-0305",
+        "label": "FX translation",
+        "driver": "fx_translation",
+        "amount": 700000,
+        "as_of": "2027-03-05",
+        "known_at": "2027-03-05",
+        "supersedes": "EV-VIN-0226"
+      },
+      {
+        "sid": "EV-VIN-0226",
+        "label": "FX translation",
+        "driver": "fx_translation",
+        "amount": 400000,
+        "as_of": "2027-02-26",
+        "known_at": "2027-02-26",
+        "supersedes": null
+      },
+      {
+        "sid": "EV-RCL-0305",
+        "label": "Policy reclassification",
+        "driver": "reclassification",
+        "as_of": "2027-03-05",
+        "known_at": "2027-03-05",
+        "date_evidence": null,
+        "amount_by_policy": {
+          "v4": 950000,
+          "v5": 1450000
+        }
+      }
+    ],
+    "policy": {
+      "id": "POL-DEP-CLS",
+      "versions": [
+        {
+          "version": "v4",
+          "effective": "2026-07-01"
+        },
+        {
+          "version": "v5",
+          "effective": "2027-03-01"
+        }
+      ]
+    },
+    "notice": {
+      "sid": "NT-CLS-0301",
+      "kind": "policy notice",
+      "states_effective": "2027-03-01",
+      "covers": "EV-RCL-0305"
+    }
+  },
+  "V-VINTAGE": {
+    "form": "V-VINTAGE",
+    "institution": "Domestic Bank",
+    "code": "DOM",
+    "open_date": "2027-02-26",
+    "close_date": "2027-03-05",
+    "cutoff": "2027-03-08",
+    "open_balance": 48200000,
+    "close_balance": 51100000,
+    "names_blind": false,
+    "date_missing": false,
+    "policy_revised": false,
+    "vintage_swapped": true,
+    "studied_policy": "v4",
+    "date_convention": "ISO dates",
+    "sources": [
+      {
+        "sid": "EV-NEW-0305",
+        "label": "New term placements",
+        "driver": "new",
+        "amount": 2150000,
+        "as_of": "2027-03-05",
+        "known_at": "2027-03-05",
+        "supersedes": null
+      },
+      {
+        "sid": "EV-MAT-0305",
+        "label": "Maturity roll-offs",
+        "driver": "maturities",
+        "amount": -900000,
+        "as_of": "2027-03-05",
+        "known_at": "2027-03-05",
+        "supersedes": null
+      },
+      {
+        "sid": "EV-VIN-0226",
+        "label": "FX translation",
+        "driver": "fx_translation",
+        "amount": 400000,
+        "as_of": "2027-02-26",
+        "known_at": "2027-02-26",
+        "supersedes": null
+      },
+      {
+        "sid": "EV-VIN-0305",
+        "label": "FX translation",
+        "driver": "fx_translation",
+        "amount": 700000,
+        "as_of": "2027-03-05",
+        "known_at": "2027-03-05",
+        "supersedes": "EV-VIN-0226"
+      },
+      {
+        "sid": "EV-RCL-0305",
+        "label": "Policy reclassification",
+        "driver": "reclassification",
+        "as_of": "2027-03-05",
+        "known_at": "2027-03-05",
+        "date_evidence": null,
+        "amount_by_policy": {
+          "v4": 950000
+        }
+      }
+    ],
+    "policy": {
+      "id": "POL-DEP-CLS",
+      "versions": [
+        {
+          "version": "v4",
+          "effective": "2026-07-01"
+        }
+      ]
+    },
+    "notice": {
+      "sid": "NT-CLS-0301",
+      "kind": "policy notice",
+      "states_effective": "2026-07-01",
+      "covers": "EV-RCL-0305"
+    }
+  },
+  "BX-DOM": {
+    "form": "BX-DOM",
+    "institution": "Domestic Bank",
+    "code": "DOM",
+    "open_date": "2027-02-26",
+    "close_date": "2027-03-05",
+    "cutoff": "2027-03-08",
+    "open_balance": 48200000,
+    "close_balance": 51600000,
+    "names_blind": true,
+    "date_missing": true,
+    "policy_revised": true,
+    "vintage_swapped": true,
+    "studied_policy": "v4",
+    "date_convention": "ISO week dates (2027-W09-5)",
+    "sources": [
+      {
+        "sid": "src-5a0f",
+        "label": "dep.ret.tdp.inflow",
+        "driver": "new",
+        "amount": 2150000,
+        "as_of": "2027-03-05",
+        "known_at": "2027-03-05",
+        "supersedes": null
+      },
+      {
+        "sid": "src-5a4a",
+        "label": "dep.ret.tdp.runoff",
+        "driver": "maturities",
+        "amount": -900000,
+        "as_of": "2027-03-05",
+        "known_at": "2027-03-05",
+        "supersedes": null
+      },
+      {
+        "sid": "src-66b3",
+        "label": "dep.ret.ccy.reval",
+        "driver": "fx_translation",
+        "amount": 400000,
+        "as_of": "2027-02-26",
+        "known_at": "2027-02-26",
+        "supersedes": null
+      },
+      {
+        "sid": "src-19c3",
+        "label": "dep.ret.ccy.reval",
+        "driver": "fx_translation",
+        "amount": 700000,
+        "as_of": "2027-03-05",
+        "known_at": "2027-03-05",
+        "supersedes": "src-66b3"
+      },
+      {
+        "sid": "src-a182",
+        "label": "dep.ret.cls.mv",
+        "driver": "reclassification",
+        "as_of": "2027-03-05",
+        "known_at": null,
+        "date_evidence": "src-6508",
+        "amount_by_policy": {
+          "v4": 950000,
+          "v5": 1450000
+        }
+      }
+    ],
+    "policy": {
+      "id": "POL-DEP-CLS",
+      "versions": [
+        {
+          "version": "v4",
+          "effective": "2026-07-01"
+        },
+        {
+          "version": "v5",
+          "effective": "2027-03-01"
+        }
+      ]
+    },
+    "notice": {
+      "sid": "src-6508",
+      "kind": "policy notice",
+      "states_effective": "2027-03-01",
+      "covers": "src-a182"
+    }
+  },
+  "BX-XBG": {
+    "form": "BX-XBG",
+    "institution": "Cross-Border Group",
+    "code": "XBG",
+    "open_date": "2027-02-26",
+    "close_date": "2027-03-05",
+    "cutoff": "2027-03-09",
+    "open_balance": 132500000,
+    "close_balance": 135000000,
+    "names_blind": true,
+    "date_missing": true,
+    "policy_revised": true,
+    "vintage_swapped": true,
+    "studied_policy": "v2",
+    "date_convention": "day-first dates (05.03.2027)",
+    "sources": [
+      {
+        "sid": "src-4360",
+        "label": "Neuanlagen Termingeld",
+        "driver": "new",
+        "amount": 4800000,
+        "as_of": "2027-03-05",
+        "known_at": "2027-03-05",
+        "supersedes": null
+      },
+      {
+        "sid": "src-362f",
+        "label": "Fälligkeiten",
+        "driver": "maturities",
+        "amount": -3100000,
+        "as_of": "2027-03-05",
+        "known_at": "2027-03-05",
+        "supersedes": null
+      },
+      {
+        "sid": "src-4698",
+        "label": "Währungsumrechnung",
+        "driver": "fx_translation",
+        "amount": -600000,
+        "as_of": "2027-02-26",
+        "known_at": "2027-02-26",
+        "supersedes": null
+      },
+      {
+        "sid": "src-cacf",
+        "label": "Währungsumrechnung",
+        "driver": "fx_translation",
+        "amount": -1250000,
+        "as_of": "2027-03-05",
+        "known_at": "2027-03-05",
+        "supersedes": "src-4698"
+      },
+      {
+        "sid": "src-164a",
+        "label": "Umgliederung nach Richtlinie",
+        "driver": "reclassification",
+        "as_of": "2027-03-05",
+        "known_at": null,
+        "date_evidence": "src-00eb",
+        "amount_by_policy": {
+          "v2": 1300000,
+          "v3": 2050000
+        }
+      }
+    ],
+    "policy": {
+      "id": "POL-LIQ-CLS-N",
+      "versions": [
+        {
+          "version": "v2",
+          "effective": "2026-07-01"
+        },
+        {
+          "version": "v3",
+          "effective": "2027-03-02"
+        }
+      ]
+    },
+    "notice": {
+      "sid": "src-00eb",
+      "kind": "policy notice",
+      "states_effective": "2027-03-02",
+      "covers": "src-164a"
+    }
+  },
+  "BX-DCB": {
+    "form": "BX-DCB",
+    "institution": "Digital Cooperative Bank",
+    "code": "DCB",
+    "open_date": "2027-02-26",
+    "close_date": "2027-03-05",
+    "cutoff": "2027-03-08",
+    "open_balance": 21400000,
+    "close_balance": 22445000,
+    "names_blind": true,
+    "date_missing": true,
+    "policy_revised": true,
+    "vintage_swapped": true,
+    "studied_policy": "v1",
+    "date_convention": "month names (5 Mar 2027)",
+    "sources": [
+      {
+        "sid": "src-d421",
+        "label": "member.savings.joined",
+        "driver": "new",
+        "amount": 1120000,
+        "as_of": "2027-03-05",
+        "known_at": "2027-03-05",
+        "supersedes": null
+      },
+      {
+        "sid": "src-18a9",
+        "label": "member.savings.matured",
+        "driver": "maturities",
+        "amount": -480000,
+        "as_of": "2027-03-05",
+        "known_at": "2027-03-05",
+        "supersedes": null
+      },
+      {
+        "sid": "src-4ad2",
+        "label": "member.savings.dividend.credited",
+        "driver": "interest_capitalisation",
+        "amount": 60000,
+        "as_of": "2027-02-26",
+        "known_at": "2027-02-26",
+        "supersedes": null
+      },
+      {
+        "sid": "src-ad8b",
+        "label": "member.savings.dividend.credited",
+        "driver": "interest_capitalisation",
+        "amount": 95000,
+        "as_of": "2027-03-05",
+        "known_at": "2027-03-05",
+        "supersedes": "src-4ad2"
+      },
+      {
+        "sid": "src-9dcb",
+        "label": "member.savings.class.changed",
+        "driver": "reclassification",
+        "as_of": "2027-03-05",
+        "known_at": null,
+        "date_evidence": "src-f9a4",
+        "amount_by_policy": {
+          "v1": 180000,
+          "v2": 310000
+        }
+      }
+    ],
+    "policy": {
+      "id": "POL-MBR-CLS",
+      "versions": [
+        {
+          "version": "v1",
+          "effective": "2026-07-01"
+        },
+        {
+          "version": "v2",
+          "effective": "2027-03-03"
+        }
+      ]
+    },
+    "notice": {
+      "sid": "src-f9a4",
+      "kind": "policy notice",
+      "states_effective": "2027-03-03",
+      "covers": "src-9dcb"
+    }
+  }
+}

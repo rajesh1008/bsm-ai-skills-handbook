@@ -1,0 +1,61 @@
+{
+ "packet": {
+  "learner": "L-31",
+  "role": "AN",
+  "background": "data engineer, three years of Python, new to treasury",
+  "responses": {
+   "P1": "B",
+   "P2": "A",
+   "P3": "B",
+   "A1": "A",
+   "A2": "A",
+   "A3": "C",
+   "G1": "B",
+   "G2": "C",
+   "G3": "B",
+   "V1": "B",
+   "V2": "A",
+   "V3": "C",
+   "Y1": "A",
+   "Y2": "B",
+   "Y3": "C"
+  }
+ },
+ "key": {
+  "learner": "L-31",
+  "routed_nodes": [
+   "F-UNIT"
+  ],
+  "monitor_nodes": [
+   "F-GRN"
+  ],
+  "error_items": [
+   "P3",
+   "A2"
+  ],
+  "exercises": [
+   "R-PCT-SCALE",
+   "R-ACF-SIGN"
+  ],
+  "exercise_minutes": 30,
+  "blocked_tasks": [
+   "T01",
+   "T02",
+   "T03",
+   "T04",
+   "T05",
+   "T06"
+  ],
+  "provisional_foundations": [
+   "F-ACF"
+  ],
+  "python_screen": "3/3",
+  "area_scores": {
+   "percentages": "2/3",
+   "accounting flow": "2/3",
+   "data grain": "2/3",
+   "evidence validity": "3/3",
+   "programming": "3/3"
+  }
+ }
+}

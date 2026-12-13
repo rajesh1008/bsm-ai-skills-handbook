@@ -1,0 +1,113 @@
+{
+ "funding": {
+  "familiar": {
+   "opening": 22600000,
+   "closing": 22650000,
+   "movement": 50000,
+   "drivers": {
+    "customer_deposits_net_flows": -450000,
+    "intra_group_borrowing_net_flows": 500000
+   },
+   "residual": 0
+  },
+  "corrected": {
+   "opening": 22600000,
+   "closing": 24800000,
+   "movement": 2200000,
+   "drivers": {
+    "customer_deposits_net_flows": -450000,
+    "client_money_reclassification": 2200000,
+    "client_money_flows_after_reclassification": -50000,
+    "intra_group_borrowing_net_flows": 500000
+   },
+   "residual": 0
+  },
+  "naive_restated": {
+   "opening": 24650000,
+   "closing": 24800000,
+   "movement": 150000,
+   "drivers": {
+    "customer_deposits_net_flows": -450000,
+    "client_money_net_flows": 100000,
+    "intra_group_borrowing_net_flows": 500000
+   },
+   "residual": 0
+  }
+ },
+ "pilot": {
+  "crude": {
+   "tool": {
+    "k": 21,
+    "n": 130,
+    "rate": 0.1615
+   },
+   "no_tool": {
+    "k": 19,
+    "n": 120,
+    "rate": 0.1583
+   }
+  },
+  "within": {
+   "tool": {
+    "SIMPLE": 0.075,
+    "MULTI": 0.3
+   },
+   "no_tool": {
+    "SIMPLE": 0.1,
+    "MULTI": 0.3333
+   }
+  },
+  "standardised": {
+   "tool": 0.147,
+   "no_tool": 0.1747
+  },
+  "wilson": {
+   "tool:SIMPLE": [
+    0.0348,
+    0.1541
+   ],
+   "tool:MULTI": [
+    0.191,
+    0.4375
+   ],
+   "no_tool:SIMPLE": [
+    0.0535,
+    0.1792
+   ],
+   "no_tool:MULTI": [
+    0.1923,
+    0.5122
+   ]
+  },
+  "widths": {
+   "tool:SIMPLE": 0.1193,
+   "tool:MULTI": 0.2465,
+   "no_tool:SIMPLE": 0.1257,
+   "no_tool:MULTI": 0.3199
+  },
+  "least_reliable_cell": "no_tool:MULTI",
+  "crude_says_tool_worse": true,
+  "tool_better_in_every_stratum": true,
+  "mix_weights": {
+   "SIMPLE": "170/250",
+   "MULTI": "80/250"
+  }
+ },
+ "scale": {
+  "variable_cu_per_case": 36.0,
+  "fixed_cu_per_quarter": 1860,
+  "cases_full": 240,
+  "cases_small": 24,
+  "cost_per_case_full": 43.75,
+  "cost_per_case_small": 113.5,
+  "fixed_share_full": 0.1771,
+  "fixed_share_small": 0.6828,
+  "distinct_panellists_needed": 4
+ },
+ "notice": {
+  "id": "EX6-RN",
+  "text": "XBG-S relocated its licence to jurisdiction J2 on 2027-05-12; under J2 client money is recognised as customer deposits from that date",
+  "effective": "2027-05-12",
+  "known_from": "2027-05-12"
+ }
+}

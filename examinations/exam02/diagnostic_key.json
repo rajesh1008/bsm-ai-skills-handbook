@@ -1,0 +1,14 @@
+{
+ "DG1": {
+  "question": "Which rows of the base case does the contract keep out of the posted figure, and under which rule?",
+  "answer": "R06 out of perimeter (sight deposits); R07 EXC-PENDING"
+ },
+ "DG2": {
+  "question": "Under V-LATE, what is the as-at closing at the 2 February cutoff and after the re-issued control?",
+  "answer": "97,085 as at the cutoff; 97,585 when rerun known at 4 February 09:00"
+ },
+ "DG3": {
+  "question": "Under V-UNIT, what is the disposition and who resolves it?",
+  "answer": "HOLD; the XBG-South data steward confirms the unit; the figure is not inferred"
+ }
+}

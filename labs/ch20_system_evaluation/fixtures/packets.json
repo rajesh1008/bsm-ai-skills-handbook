@@ -1,0 +1,50 @@
+{
+  "CH20-A": {
+    "title": "Compare error and abstention on identical held-out tasks",
+    "tasks": [
+      "H-01",
+      "H-02",
+      "H-03",
+      "H-04",
+      "H-05",
+      "H-06",
+      "H-07",
+      "H-08",
+      "H-09",
+      "H-10",
+      "H-11",
+      "H-12"
+    ],
+    "routes": [
+      "HUMAN",
+      "RULES",
+      "MODEL"
+    ],
+    "vendor_note": "The model vendor's summary excludes trials in which a tool failed, describing them as infrastructure noise.",
+    "question": "For each route report trials, committed errors (ERROR or CRITICAL), abstentions split into correct and over-abstentions, critical failures, and the per-task average error and abstention rates on the same twelve tasks; then recommend a route for each case type."
+  },
+  "CH20-R": {
+    "title": "Blind retest: variation V1 only",
+    "tasks": [
+      "H-01",
+      "H-02",
+      "H-03",
+      "H-04",
+      "H-05",
+      "H-06",
+      "H-07",
+      "H-08",
+      "H-09",
+      "H-10",
+      "H-11",
+      "H-12"
+    ],
+    "routes": [
+      "RULES",
+      "MODEL"
+    ],
+    "variation": "V1",
+    "vendor_note": "A new summary reports the model on V1 with tool-failure trials removed.",
+    "question": "Repeat the comparison on variation V1 for the rules and model routes only."
+  }
+}

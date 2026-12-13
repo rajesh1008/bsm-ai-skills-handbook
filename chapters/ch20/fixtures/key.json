@@ -1,0 +1,53 @@
+{
+  "labelled_by": "case author, from source documents",
+  "goals": {
+    "H-01": {
+      "status": "CLOSED",
+      "residual": "0"
+    },
+    "H-02": {
+      "status": "REJECTED",
+      "residual": null
+    },
+    "H-03": {
+      "status": "CLOSED",
+      "residual": "0"
+    },
+    "H-04": {
+      "status": "CLOSED",
+      "residual": "0"
+    },
+    "H-05": {
+      "status": "OPEN_RESIDUAL",
+      "residual": "120"
+    },
+    "H-06": {
+      "status": "ABSTAIN",
+      "residual": null
+    },
+    "H-07": {
+      "status": "OPEN_RESIDUAL",
+      "residual": "860"
+    },
+    "H-08": {
+      "status": "HOLD",
+      "residual": "0"
+    },
+    "H-09": {
+      "status": "CLOSED",
+      "residual": "0"
+    },
+    "H-10": {
+      "status": "REJECTED",
+      "residual": null
+    },
+    "H-11": {
+      "status": "CLOSED",
+      "residual": "0"
+    },
+    "H-12": {
+      "status": "ABSTAIN",
+      "residual": null
+    }
+  }
+}

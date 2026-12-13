@@ -1,0 +1,14 @@
+{
+  "derivation": "Derived by hand from the generator's specification before either query was run: 20 enrolled; recall fails P19, P20; unaided transfer passes P01-P10, P19, P20 by the blinded reviewer RV-A; P13's later PASS is a non-blinded re-mark and does not govern; P11, P12, P14 passed only with the tool; P09's blinded second review (FAIL) is known from 2026-12-08; delayed transfer T-02: P01, P03, P15, P19 pass, P06, P11 fail.",
+  "cases": [
+    {"params": {"cohort_id": "C-DOM-2026-11", "task_family": "FTD_MOVEMENT", "phase": "POST", "cutoff": "2026-12-01T00:00:00"},
+     "expected": {"cohort_size": 20, "recall_attempted": 20, "recall_pass": 18, "transfer_attempted": 20, "transfer_pass": 12, "both_pass": 10}},
+    {"params": {"cohort_id": "C-DOM-2026-11", "task_family": "FTD_MOVEMENT", "phase": "POST", "cutoff": "2026-12-10T00:00:00"},
+     "expected": {"cohort_size": 20, "recall_attempted": 20, "recall_pass": 18, "transfer_attempted": 20, "transfer_pass": 11, "both_pass": 9}},
+    {"params": {"cohort_id": "C-DOM-2026-11", "task_family": "FTD_MOVEMENT", "phase": "DELAYED", "cutoff": "2026-12-10T00:00:00"},
+     "expected": {"cohort_size": 20, "recall_attempted": 0, "recall_pass": 0, "transfer_attempted": 6, "transfer_pass": 4, "both_pass": 0}},
+    {"params": {"cohort_id": "C-DOM-2026-11", "task_family": "FTD_MOVEMENT", "phase": "DELAYED", "cutoff": "2026-12-05T00:00:00"},
+     "expected": {"cohort_size": 20, "recall_attempted": 0, "recall_pass": 0, "transfer_attempted": 0, "transfer_pass": 0, "both_pass": 0}}
+  ],
+  "naive_failing_variant_post": {"cohort_size": 20, "recall_attempted": 20, "recall_pass": 18, "transfer_attempted": 20, "transfer_pass": 16, "both_pass": 14}
+}

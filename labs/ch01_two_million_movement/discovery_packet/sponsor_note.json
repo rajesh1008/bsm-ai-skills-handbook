@@ -1,0 +1,12 @@
+{
+  "id": "SN-1",
+  "title": "Sponsor note: BSM AI skills development and enhancement",
+  "from_role": "Head of Treasury",
+  "date": "2026-11-02",
+  "team_name": "Treasury - Balance Sheet Management",
+  "meaning_of_skills": "both",
+  "statement": "By skills I mean both: what my analysts can do unaided at month-end, and the small tools we let them use. I own staff development for the treasury team. I do not own tooling: Finance Systems builds, hosts and releases tools, and any release needs their change approval as well as mine.",
+  "sponsor_owns": {"staff_development": true, "tooling": false},
+  "tooling_owner": "Finance Systems",
+  "conflict_rule": "If two treasury documents disagree, the analyst stops and refers it to me. Nobody picks the more convenient one."
+}

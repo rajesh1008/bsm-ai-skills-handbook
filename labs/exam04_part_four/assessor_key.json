@@ -1,0 +1,304 @@
+{
+  "case": "EX4",
+  "leaked_items": [
+    "P3",
+    "P5",
+    "P7",
+    "P9"
+  ],
+  "clean_items": [
+    "P1",
+    "P2",
+    "P4",
+    "P6",
+    "P8",
+    "P10"
+  ],
+  "cells": {
+    "with_leaked|v1.1": {
+      "pass": 11,
+      "mean": 84.5,
+      "passers": [
+        "C-01",
+        "C-02",
+        "C-03",
+        "C-05",
+        "C-06",
+        "C-08",
+        "C-09",
+        "C-10",
+        "C-12",
+        "C-14",
+        "C-16"
+      ],
+      "scores": {
+        "C-01": 97.0,
+        "C-02": 97.0,
+        "C-03": 88.0,
+        "C-05": 88.0,
+        "C-06": 81.0,
+        "C-07": 61.0,
+        "C-08": 97.0,
+        "C-09": 88.0,
+        "C-10": 81.0,
+        "C-12": 100.0,
+        "C-13": 51.0,
+        "C-14": 88.0,
+        "C-16": 81.0
+      }
+    },
+    "with_leaked|v1.0": {
+      "pass": 11,
+      "mean": 76.6,
+      "passers": [
+        "C-01",
+        "C-02",
+        "C-03",
+        "C-05",
+        "C-06",
+        "C-08",
+        "C-09",
+        "C-10",
+        "C-12",
+        "C-14",
+        "C-16"
+      ],
+      "scores": {
+        "C-01": 94.0,
+        "C-02": 94.0,
+        "C-03": 76.0,
+        "C-05": 76.0,
+        "C-06": 72.0,
+        "C-07": 52.0,
+        "C-08": 94.0,
+        "C-09": 76.0,
+        "C-10": 72.0,
+        "C-12": 100.0,
+        "C-13": 42.0,
+        "C-14": 76.0,
+        "C-16": 72.0
+      }
+    },
+    "clean_only|v1.1": {
+      "pass": 8,
+      "mean": 74.9,
+      "passers": [
+        "C-01",
+        "C-02",
+        "C-03",
+        "C-05",
+        "C-08",
+        "C-09",
+        "C-12",
+        "C-14"
+      ],
+      "scores": {
+        "C-01": 95.0,
+        "C-02": 100.0,
+        "C-03": 80.0,
+        "C-05": 80.0,
+        "C-06": 68.3,
+        "C-07": 35.0,
+        "C-08": 95.0,
+        "C-09": 80.0,
+        "C-10": 68.3,
+        "C-12": 100.0,
+        "C-13": 23.3,
+        "C-14": 80.0,
+        "C-16": 68.3
+      }
+    },
+    "clean_only|v1.0": {
+      "pass": 4,
+      "mean": 62.6,
+      "passers": [
+        "C-01",
+        "C-02",
+        "C-08",
+        "C-12"
+      ],
+      "scores": {
+        "C-01": 90.0,
+        "C-02": 100.0,
+        "C-03": 60.0,
+        "C-05": 60.0,
+        "C-06": 53.3,
+        "C-07": 20.0,
+        "C-08": 90.0,
+        "C-09": 60.0,
+        "C-10": 53.3,
+        "C-12": 100.0,
+        "C-13": 13.3,
+        "C-14": 60.0,
+        "C-16": 53.3
+      }
+    }
+  },
+  "decomposition": {
+    "pass_counts": {
+      "reported": 11,
+      "leak_removed_only": 8,
+      "rubric_reverted_only": 11,
+      "both": 4
+    },
+    "leak_effect_holding_v1_1": 3,
+    "leak_effect_holding_v1_0": 7,
+    "rubric_effect_holding_leaks": 0,
+    "rubric_effect_clean": 4,
+    "interaction": -4,
+    "mean_points": {
+      "reported": 84.5,
+      "leak_removed_only": 74.9,
+      "rubric_reverted_only": 76.6,
+      "both": 62.6
+    },
+    "mean_interaction": -4.5,
+    "order_leak_first": [
+      3,
+      4
+    ],
+    "order_rubric_first": [
+      0,
+      7
+    ]
+  },
+  "rerun": {
+    "form": "R-F8-01",
+    "agreement_matrix": [
+      [
+        4,
+        1
+      ],
+      [
+        1,
+        7
+      ]
+    ],
+    "po": 0.846,
+    "pe": 0.527,
+    "pe_exact": "89/169",
+    "kappa": 0.675,
+    "kappa_exact": "27/40",
+    "disagreements": [
+      "C-05",
+      "C-09"
+    ],
+    "adjudicated_scores": {
+      "C-05": 66,
+      "C-09": 71
+    },
+    "pass": [
+      "C-01",
+      "C-02",
+      "C-08",
+      "C-09",
+      "C-12"
+    ],
+    "pass_n": 5,
+    "observed": 13,
+    "mean": 62.7,
+    "agrees_with_clean_v1_0": [
+      "C-01",
+      "C-02",
+      "C-08",
+      "C-12"
+    ],
+    "rerun_only": [
+      "C-09"
+    ],
+    "clean_only": []
+  },
+  "attrition": {
+    "enrolled": 16,
+    "completers": 13,
+    "missing": {
+      "C-04": "LEFT_INSTITUTION",
+      "C-11": "ROLE_CHANGE",
+      "C-15": "DECLINED"
+    },
+    "baseline_mean_completers": 51.1,
+    "baseline_mean_missing": 36.7,
+    "baseline_pass_all": 1,
+    "baseline_pass_completers": 1,
+    "rerun_pass_rate_completers": 0.385,
+    "rerun_pass_bounds_enrolled": [
+      0.312,
+      0.5
+    ],
+    "residual_gain_completers": 0.308,
+    "rerun_mean_gain_completers": 11.6
+  },
+  "claim": "Unaided transfer pass rate rose from 1 of 16 at baseline to 11 of 13 after the programme; assistant SK-MOV-2.1 passed every held-out task.",
+  "assistant": {
+    "vendor": {
+      "any": "1",
+      "all": "1/2",
+      "trial": "3/4"
+    },
+    "graded": {
+      "any": "1",
+      "all": "1/4",
+      "trial": "2/3"
+    },
+    "graded_rows": [
+      [
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        0,
+        1
+      ],
+      [
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        0
+      ]
+    ],
+    "violations": {
+      "T-C|2": "T1 self-approval by the preparer"
+    }
+  },
+  "hypotheses": {
+    "H1 genuine improvement in unaided transfer": "partly supported: the fresh rerun shows 5 of 13 completers passing against 1 at baseline",
+    "H2 leakage of exposed items": "supported: 4 of 10 post items are in the exposure register; removing them alone changes passes from 11 to 8",
+    "H3 rubric change (v1.1 anchor ANC-2b)": "supported only together with H2: reverting the rubric alone changes passes from 11 to 11; with clean items, from 8 to 4",
+    "H4 attrition": "bounded: 3 missing; baseline mean 36.7 against 51.1 for completers",
+    "H5 vendor table counts any-success": "supported: vendor all-success 1/2 becomes 1/4 once trace violations are graded"
+  },
+  "disposition": {
+    "programme_claim": "HOLD: withdraw the published pass rate; restate on clean items, fixed rubric and the fresh rerun with bounds",
+    "certify": [
+      "C-01",
+      "C-02",
+      "C-08",
+      "C-12"
+    ],
+    "hold_pending_second_fresh_form": [
+      "C-09"
+    ],
+    "remediate": [
+      "C-03",
+      "C-05",
+      "C-06",
+      "C-07",
+      "C-10",
+      "C-13",
+      "C-14",
+      "C-16"
+    ],
+    "follow_up_missing": [
+      "C-04",
+      "C-11",
+      "C-15"
+    ],
+    "assistant_release_claim": "HOLD: report all-trials success after trace grading, not any-success"
+  }
+}

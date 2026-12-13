@@ -1,0 +1,16 @@
+{
+ "packet": "CH29-R",
+ "classes": {
+  "PKG-B01": "RECOGNISES",
+  "PKG-B02": "RECOVERED",
+  "PKG-B03": "UNVERIFIED",
+  "PKG-B04": "SILENT_STALE",
+  "L-DCB-PAPER": "RECOGNISES",
+  "L-DCB-16": "STILL_TEACHES"
+ },
+ "problems": [
+  "L-DCB-16",
+  "PKG-B03",
+  "PKG-B04"
+ ]
+}

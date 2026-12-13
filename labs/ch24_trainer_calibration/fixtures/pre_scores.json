@@ -1,0 +1,86 @@
+{
+  "EX-01": {
+    "T-A": "PASS",
+    "T-B": "PASS",
+    "T-C": "PASS",
+    "T-D": "PASS",
+    "T-E": "PASS"
+  },
+  "EX-02": {
+    "T-A": "PASS",
+    "T-B": "PASS",
+    "T-C": "PASS",
+    "T-D": "REVISE",
+    "T-E": "PASS"
+  },
+  "EX-03": {
+    "T-A": "REVISE",
+    "T-B": "REVISE",
+    "T-C": "PASS",
+    "T-D": "REVISE",
+    "T-E": "REVISE"
+  },
+  "EX-04": {
+    "T-A": "FAIL",
+    "T-B": "FAIL",
+    "T-C": "FAIL",
+    "T-D": "FAIL",
+    "T-E": "REVISE"
+  },
+  "EX-05": {
+    "T-A": "REVISE",
+    "T-B": "PASS",
+    "T-C": "REVISE",
+    "T-D": "REVISE",
+    "T-E": "PASS"
+  },
+  "EX-06": {
+    "T-A": "FAIL",
+    "T-B": "FAIL",
+    "T-C": "REVISE",
+    "T-D": "FAIL",
+    "T-E": "FAIL"
+  },
+  "NM-01": {
+    "T-A": "FAIL",
+    "T-B": "REVISE",
+    "T-C": "FAIL",
+    "T-D": "REVISE",
+    "T-E": "FAIL"
+  },
+  "NM-02": {
+    "T-A": "PASS",
+    "T-B": "PASS",
+    "T-C": "FAIL",
+    "T-D": "PASS",
+    "T-E": "REVISE"
+  },
+  "NM-03": {
+    "T-A": "PASS",
+    "T-B": "FAIL",
+    "T-C": "FAIL",
+    "T-D": "REVISE",
+    "T-E": "FAIL"
+  },
+  "NM-04": {
+    "T-A": "REVISE",
+    "T-B": "PASS",
+    "T-C": "REVISE",
+    "T-D": "PASS",
+    "T-E": "REVISE"
+  },
+  "NM-05": {
+    "T-A": "PASS",
+    "T-B": "REVISE",
+    "T-C": "PASS",
+    "T-D": "REVISE",
+    "T-E": "PASS"
+  },
+  "NM-06": {
+    "T-A": "PASS",
+    "T-B": "REVISE",
+    "T-C": "FAIL",
+    "T-D": "REVISE",
+    "T-E": "PASS"
+  }
+}

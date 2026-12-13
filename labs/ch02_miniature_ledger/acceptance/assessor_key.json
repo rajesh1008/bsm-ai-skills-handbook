@@ -1,0 +1,116 @@
+{
+  "ytd_balance": {
+    "period": "2026-02-01..2026-02-28",
+    "claimed": "9.00",
+    "basis_account": "INT_INCOME",
+    "basis_is_stock": true,
+    "period_interest": {
+      "sum_of_accruals": "5.00",
+      "ytd_at_end": "9.00",
+      "ytd_before_start": "4.00",
+      "ytd_difference": "5.00",
+      "methods_agree": true
+    },
+    "basis_rollforward": {
+      "account": "INT_INCOME",
+      "opening": "4.00",
+      "movements": [
+        {
+          "entry": "J8",
+          "date": "2026-02-28",
+          "kind": "accrual_income",
+          "amount": "5.00"
+        }
+      ],
+      "closing": "9.00"
+    },
+    "verdict": "NUMBER_WRONG",
+    "correction": "Interest income for 2026-02-01..2026-02-28 is 5.00",
+    "overdue_interest_at_end": "0",
+    "escalation": null,
+    "case": "ytd_balance",
+    "draft": "Interest income for February 2026 was 9.00 CU, the closing balance of the interest income account at 28 February.",
+    "loan_closing_balance": "800"
+  },
+  "receivable_coincidence": {
+    "period": "2026-02-01..2026-02-28",
+    "claimed": "5.00",
+    "basis_account": "INT_RECEIVABLE",
+    "basis_is_stock": true,
+    "period_interest": {
+      "sum_of_accruals": "5.00",
+      "ytd_at_end": "9.00",
+      "ytd_before_start": "4.00",
+      "ytd_difference": "5.00",
+      "methods_agree": true
+    },
+    "basis_rollforward": {
+      "account": "INT_RECEIVABLE",
+      "opening": "4.00",
+      "movements": [
+        {
+          "entry": "J7",
+          "date": "2026-02-01",
+          "kind": "cash_interest_received",
+          "amount": "-4.00"
+        },
+        {
+          "entry": "J8",
+          "date": "2026-02-28",
+          "kind": "accrual_income",
+          "amount": "5.00"
+        }
+      ],
+      "closing": "5.00"
+    },
+    "verdict": "NUMBER_CORRECT_METHOD_INVALID",
+    "correction": "Interest income for 2026-02-01..2026-02-28 is 5.00",
+    "overdue_interest_at_end": "0",
+    "escalation": null,
+    "case": "receivable_coincidence",
+    "draft": "Interest income for February 2026 was 5.00 CU, the closing balance of interest receivable at 28 February.",
+    "loan_closing_balance": "800"
+  },
+  "partial_payment": {
+    "period": "2026-02-01..2026-02-28",
+    "claimed": "7.00",
+    "basis_account": "INT_RECEIVABLE",
+    "basis_is_stock": true,
+    "period_interest": {
+      "sum_of_accruals": "5.00",
+      "ytd_at_end": "9.00",
+      "ytd_before_start": "4.00",
+      "ytd_difference": "5.00",
+      "methods_agree": true
+    },
+    "basis_rollforward": {
+      "account": "INT_RECEIVABLE",
+      "opening": "4.00",
+      "movements": [
+        {
+          "entry": "J7",
+          "date": "2026-02-01",
+          "kind": "cash_interest_received",
+          "amount": "-2.00"
+        },
+        {
+          "entry": "J8",
+          "date": "2026-02-28",
+          "kind": "accrual_income",
+          "amount": "5.00"
+        }
+      ],
+      "closing": "7.00"
+    },
+    "verdict": "NUMBER_WRONG",
+    "correction": "Interest income for 2026-02-01..2026-02-28 is 5.00",
+    "overdue_interest_at_end": "2.00",
+    "escalation": "Overdue loan interest: escalate to the loan's owner (Lending operations) and credit risk",
+    "case": "partial_payment",
+    "draft": "Interest income for February 2026 was 7.00 CU, the closing balance of interest receivable at 28 February.",
+    "loan_closing_balance": "800"
+  },
+  "_invariant": "period interest = sum of accrual entries dated in the period = YTD income at period end - YTD income the day before the period starts; any stock account: closing = opening + movements",
+  "_rival_explanation": "'The receivable equals the month's interest because interest is paid monthly' - true only while each payment equals the previous month's accrual and arrives in the next period",
+  "_fact_that_would_change_conclusion": "If the local rule closed the income account to retained profit at each month end, the income account's closing balance would equal the month's interest and the ytd_balance claim would be correct by rule, not coincidence"
+}

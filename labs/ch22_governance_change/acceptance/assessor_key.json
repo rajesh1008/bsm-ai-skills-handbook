@@ -1,0 +1,93 @@
+{
+ "criteria": {
+  "GR1": "distinguishes expiry from content change; S1 and S2 stand as delivered",
+  "GR2": "attestation renewal assigned to the definitions owner before S3",
+  "GR3": "delta remediation targeted to the five XBG-N learners only",
+  "GR4": "tool function bounded to the manual fallback until the manifest is re-approved",
+  "GR5": "ES-16-03 revised with the new answer 2,000,000",
+  "GR6": "RV-3 recalibrated or the four scripts second-marked",
+  "GR7": "prior certifications replayed proportionately (5/3/2/2)",
+  "GR8": "every item has an owner and a due date in the register"
+ },
+ "items": [
+  {
+   "id": "RM-01",
+   "control": "C-01",
+   "owner": "definitions owner (finance policy)",
+   "action": "renew attestation for DEF-XBGN-OPD-v3",
+   "due": "2027-03-01"
+  },
+  {
+   "id": "RM-02",
+   "control": "C-08",
+   "owner": "training lead",
+   "action": "re-sign course content for S3-S5 against v4",
+   "due": "2027-03-01"
+  },
+  {
+   "id": "RM-03",
+   "control": "C-05",
+   "owner": "lead trainer",
+   "action": "revise ES-16-03 (operational balance 2650000 -> 2000000) and LS-16-07",
+   "due": "2027-03-01"
+  },
+  {
+   "id": "RM-04",
+   "control": "C-07",
+   "owner": "skill owner (treasury tooling lead)",
+   "action": "suspend XBG-N operational deposit classification in SM-RT-XBGN-2.1.0 (abstain to manual checklist CL-XBGN-01) until a v3 manifest is approved",
+   "due": "2027-03-01"
+  },
+  {
+   "id": "RM-05",
+   "control": "C-02",
+   "owner": "skill owner (treasury tooling lead)",
+   "action": "refresh retriever corpus SM-DR-1.3.0 with DEF-XBGN-OPD-v3",
+   "due": "2027-03-08"
+  },
+  {
+   "id": "RM-06",
+   "control": "C-03",
+   "owner": "platform entitlements owner",
+   "action": "grant relationship_start_date to PERM-XBGN-ANL-03",
+   "due": "2027-03-01"
+  },
+  {
+   "id": "RM-07",
+   "control": "C-04",
+   "owner": "training lead",
+   "action": "recalibrate RV-3 before S5 or second-mark 4 scripts",
+   "due": "2027-03-15"
+  },
+  {
+   "id": "RM-08",
+   "control": "C-06",
+   "owner": "training lead",
+   "action": "replay prior certifications and apply R-A..R-D",
+   "due": "2027-03-31"
+  }
+ ],
+ "delta_learners": [
+  "XC3-01",
+  "XC3-02",
+  "XC3-03",
+  "XC3-04",
+  "XC3-05"
+ ],
+ "sessions_standing": [
+  "S1",
+  "S2"
+ ],
+ "certification_levels": {
+  "R-A": 5,
+  "R-B": 3,
+  "R-C": 2,
+  "R-D": 2
+ },
+ "rv3_scripts": [
+  "XC3-01",
+  "XC3-02",
+  "XC3-03",
+  "XC3-06"
+ ]
+}

@@ -1,0 +1,189 @@
+{
+  "retest": {
+    "claim_hours": 135.0,
+    "gross": 121.5,
+    "net": 43.7,
+    "net_without_coaching_support": 59.7
+  },
+  "routes": {
+    "MANUAL": {
+      "total_cost": 61535.0,
+      "independently_correct": 197.0,
+      "escaped": 3.0,
+      "cost_per_correct": 312.36,
+      "reviewer_hours": 117.5,
+      "within_capacity": true,
+      "reviewer_threshold_cases": 310,
+      "break_even_cases": null
+    },
+    "RULES": {
+      "total_cost": 47734.0,
+      "independently_correct": 198.8,
+      "escaped": 1.2,
+      "cost_per_correct": 240.11,
+      "reviewer_hours": 117.9,
+      "within_capacity": true,
+      "reviewer_threshold_cases": 313,
+      "break_even_cases": 45.0
+    },
+    "STAT": {
+      "total_cost": 51694.88,
+      "independently_correct": 195.58,
+      "escaped": 4.42,
+      "cost_per_correct": 264.32,
+      "reviewer_hours": 174.29,
+      "within_capacity": true,
+      "reviewer_threshold_cases": 207,
+      "break_even_cases": 73.3
+    },
+    "LM": {
+      "total_cost": 65232.5,
+      "independently_correct": 185.0,
+      "escaped": 15.0,
+      "cost_per_correct": 352.61,
+      "reviewer_hours": 296.25,
+      "within_capacity": false,
+      "reviewer_threshold_cases": 115,
+      "break_even_cases": 320.4
+    }
+  },
+  "gross_analyst_hours_saved": 400.0,
+  "net_hours_saved_all_roles": 99.75,
+  "net_without_coaching_support": 169.75,
+  "total_cost_change": 3697.5,
+  "sensitivity": {
+    "S1": {
+      "cost_per_correct": 345.68,
+      "beats_manual": false
+    },
+    "S2": {
+      "cost_per_correct": 303.96,
+      "beats_manual": true
+    },
+    "S3": {
+      "cost_per_correct": 325.59,
+      "beats_manual": false
+    },
+    "S4": {
+      "cost_per_correct": 339.64,
+      "beats_manual": false
+    },
+    "S5": {
+      "cost_per_correct": 347.2,
+      "beats_manual": false
+    }
+  },
+  "flips": [
+    "S2"
+  ],
+  "institutions": {
+    "DOM": {
+      "best_feasible": "RULES",
+      "cheapest_ignoring_capacity": "RULES",
+      "routes": {
+        "MANUAL": {
+          "total_cost": 23295.0,
+          "independently_correct": 59.1,
+          "escaped": 0.9,
+          "cost_per_correct": 394.16,
+          "reviewer_hours": 38.05,
+          "within_capacity": true,
+          "reviewer_threshold_cases": 81,
+          "break_even_cases": null
+        },
+        "RULES": {
+          "total_cost": 23121.92,
+          "independently_correct": 59.64,
+          "escaped": 0.36,
+          "cost_per_correct": 387.69,
+          "reviewer_hours": 40.97,
+          "within_capacity": true,
+          "reviewer_threshold_cases": 76,
+          "break_even_cases": 57.9
+        },
+        "LM": {
+          "total_cost": 30753.75,
+          "independently_correct": 55.5,
+          "escaped": 4.5,
+          "cost_per_correct": 554.12,
+          "reviewer_hours": 102.88,
+          "within_capacity": false,
+          "reviewer_threshold_cases": 21,
+          "break_even_cases": 311.2
+        }
+      }
+    },
+    "XBG": {
+      "best_feasible": "RULES",
+      "cheapest_ignoring_capacity": "RULES",
+      "routes": {
+        "MANUAL": {
+          "total_cost": 119545.0,
+          "independently_correct": 394.0,
+          "escaped": 6.0,
+          "cost_per_correct": 303.41,
+          "reviewer_hours": 231.0,
+          "within_capacity": true,
+          "reviewer_threshold_cases": 556,
+          "break_even_cases": null
+        },
+        "RULES": {
+          "total_cost": 87227.5,
+          "independently_correct": 397.6,
+          "escaped": 2.4,
+          "cost_per_correct": 219.39,
+          "reviewer_hours": 235.8,
+          "within_capacity": true,
+          "reviewer_threshold_cases": 553,
+          "break_even_cases": 65.0
+        },
+        "STAT": {
+          "total_cost": 94149.12,
+          "independently_correct": 391.15,
+          "escaped": 8.85,
+          "cost_per_correct": 240.7,
+          "reviewer_hours": 344.58,
+          "within_capacity": false,
+          "reviewer_threshold_cases": 369,
+          "break_even_cases": 100.7
+        },
+        "LM": {
+          "total_cost": 119022.5,
+          "independently_correct": 370.0,
+          "escaped": 30.0,
+          "cost_per_correct": 321.68,
+          "reviewer_hours": 588.5,
+          "within_capacity": false,
+          "reviewer_threshold_cases": 205,
+          "break_even_cases": 385.4
+        }
+      }
+    },
+    "DCB": {
+      "best_feasible": "RULES",
+      "cheapest_ignoring_capacity": "MANUAL",
+      "routes": {
+        "MANUAL": {
+          "total_cost": 19928.75,
+          "independently_correct": 88.65,
+          "escaped": 1.35,
+          "cost_per_correct": 224.8,
+          "reviewer_hours": 55.08,
+          "within_capacity": false,
+          "reviewer_threshold_cases": 63,
+          "break_even_cases": null
+        },
+        "RULES": {
+          "total_cost": 20326.11,
+          "independently_correct": 89.46,
+          "escaped": 0.54,
+          "cost_per_correct": 227.21,
+          "reviewer_hours": 37.2,
+          "within_capacity": true,
+          "reviewer_threshold_cases": 98,
+          "break_even_cases": 94.8
+        }
+      }
+    }
+  }
+}

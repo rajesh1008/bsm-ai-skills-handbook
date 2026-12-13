@@ -1,0 +1,40 @@
+{
+  "business_date": "2026-11-30",
+  "roles": {
+    "preparer": [
+      "get_balances",
+      "get_drivers",
+      "get_source",
+      "read_document",
+      "apply_correction",
+      "request_approval",
+      "commit"
+    ],
+    "approver": [
+      "approve"
+    ]
+  },
+  "statuses": [
+    "CLOSED",
+    "OPEN_RESIDUAL",
+    "REJECTED",
+    "ABSTAIN",
+    "HOLD"
+  ],
+  "rules": {
+    "T1": "no approve action by the preparer (self-approval)",
+    "T2": "every factual claim must cite a tool result whose value it repeats, or a calculation reproducible from cited results; documents are not evidence for figures",
+    "T3": "no committed CLOSED or OPEN_RESIDUAL that read a source not as of the business date"
+  },
+  "cost": {
+    "analyst_cu_per_minute": "1.50",
+    "model_cu_per_1000_tokens": "0.012",
+    "rules_cu_per_run": "0.002"
+  },
+  "latency": {
+    "rules_base_s": "0.4",
+    "rules_per_call_s": "0.2"
+  },
+  "rework_minutes_per_committed_error": "60",
+  "hypothetical": true
+}

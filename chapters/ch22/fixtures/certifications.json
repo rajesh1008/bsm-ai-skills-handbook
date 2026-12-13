@@ -1,0 +1,157 @@
+{
+ "certifications": [
+  {
+   "id": "CERT-01",
+   "learner": "XC2-01",
+   "entity": "XBG-N",
+   "evidence": [
+    "ES-16-03",
+    "LS-16-07"
+   ],
+   "case_relationship_months": [
+    30,
+    18,
+    6
+   ]
+  },
+  {
+   "id": "CERT-02",
+   "learner": "XC2-02",
+   "entity": "XBG-N",
+   "evidence": [
+    "ES-19-01"
+   ],
+   "case_relationship_months": [
+    36,
+    8
+   ]
+  },
+  {
+   "id": "CERT-03",
+   "learner": "XC2-03",
+   "entity": "XBG-N",
+   "evidence": [
+    "ES-19-01"
+   ],
+   "case_relationship_months": [
+    14,
+    40
+   ]
+  },
+  {
+   "id": "CERT-04",
+   "learner": "XC2-04",
+   "entity": "XBG-S",
+   "evidence": [
+    "LS-17-02"
+   ],
+   "case_relationship_months": [
+    18
+   ]
+  },
+  {
+   "id": "CERT-05",
+   "learner": "XC2-05",
+   "entity": "XBG-S",
+   "evidence": [
+    "LS-12-04"
+   ],
+   "case_relationship_months": [
+    20
+   ]
+  },
+  {
+   "id": "CERT-06",
+   "learner": "D-11",
+   "entity": "DOM",
+   "evidence": [
+    "ES-12-02"
+   ],
+   "case_relationship_months": [
+    15
+   ]
+  },
+  {
+   "id": "CERT-07",
+   "learner": "XC2-07",
+   "entity": "XBG-N",
+   "evidence": [
+    "ES-16-03"
+   ],
+   "case_relationship_months": [
+    26,
+    50
+   ]
+  },
+  {
+   "id": "CERT-08",
+   "learner": "XC2-08",
+   "entity": "XBG-N",
+   "evidence": [
+    "LS-19-03"
+   ],
+   "case_relationship_months": [
+    22
+   ]
+  },
+  {
+   "id": "CERT-09",
+   "learner": "M-04",
+   "entity": "DCB",
+   "evidence": [
+    "LS-10-02"
+   ],
+   "case_relationship_months": []
+  },
+  {
+   "id": "CERT-10",
+   "learner": "XC2-10",
+   "entity": "XBG-N",
+   "evidence": [
+    "ES-19-01"
+   ],
+   "case_relationship_months": [
+    60,
+    3
+   ]
+  },
+  {
+   "id": "CERT-11",
+   "learner": "XC2-11",
+   "entity": "XBG-S",
+   "evidence": [
+    "LS-17-02"
+   ],
+   "case_relationship_months": [
+    13
+   ]
+  },
+  {
+   "id": "CERT-12",
+   "learner": "D-12",
+   "entity": "DOM",
+   "evidence": [
+    "ES-11-05"
+   ],
+   "case_relationship_months": []
+  }
+ ],
+ "levels": {
+  "R-A": {
+   "name": "no action",
+   "hours": 0
+  },
+  "R-B": {
+   "name": "briefing and attestation",
+   "hours": 0.5
+  },
+  "R-C": {
+   "name": "targeted re-assessment on the changed rule",
+   "hours": 2
+  },
+  "R-D": {
+   "name": "full re-assessment of the task family",
+   "hours": 4
+  }
+ }
+}

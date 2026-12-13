@@ -1,0 +1,46 @@
+{
+  "MANUAL": {
+    "label": "trained analyst, no tool",
+    "analyst_h": "3.0",
+    "review_h": "0.5",
+    "exec_cu": "0",
+    "abstain": "0",
+    "correct": "0.85",
+    "detect": "0.90",
+    "rework_analyst_h": "2.0",
+    "rework_review_h": "0.5"
+  },
+  "RULES": {
+    "label": "deterministic rules skill plus review",
+    "analyst_h": "1.5",
+    "review_h": "0.5",
+    "exec_cu": "0.5",
+    "abstain": "0.10",
+    "correct": "0.90",
+    "detect": "0.95",
+    "rework_analyst_h": "1.5",
+    "rework_review_h": "0.5"
+  },
+  "STAT": {
+    "label": "statistical driver ranking plus review",
+    "analyst_h": "1.25",
+    "review_h": "0.75",
+    "exec_cu": "2",
+    "abstain": "0.05",
+    "correct": "0.85",
+    "detect": "0.85",
+    "rework_analyst_h": "2.0",
+    "rework_review_h": "0.5"
+  },
+  "LM": {
+    "label": "language-model drafted explanation plus review",
+    "analyst_h": "1.0",
+    "review_h": "1.25",
+    "exec_cu": "6",
+    "abstain": "0",
+    "correct": "0.75",
+    "detect": "0.70",
+    "rework_analyst_h": "2.5",
+    "rework_review_h": "0.75"
+  }
+}

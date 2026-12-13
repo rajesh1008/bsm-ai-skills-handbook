@@ -1,0 +1,70 @@
+{
+ "EX6": {
+  "familiar": {
+   "opening": 46250000,
+   "closing": 46100000,
+   "movement": -150000,
+   "reclassification": 0
+  },
+  "corrected": {
+   "opening": 46250000,
+   "closing": 52585000,
+   "movement": 6335000,
+   "reclassification": 6480000
+  },
+  "naive_restated": {
+   "opening": 52650000,
+   "movement": -65000
+  },
+  "pilot": {
+   "crude_tool_worse": true,
+   "tool_better_within": true,
+   "standardised": {
+    "tool": 0.1175,
+    "no_tool": 0.1536
+   }
+  },
+  "scale": {
+   "full": 50.025,
+   "small": 95.25
+  },
+  "tool_matches_familiar": true,
+  "results": {
+   "X-01": "PASS",
+   "X-02": "FAIL",
+   "X-03": "FAIL",
+   "X-04": "FAIL",
+   "X-05": "PASS"
+  }
+ },
+ "EX6-R": {
+  "familiar": {
+   "opening": 22600000,
+   "closing": 22650000,
+   "movement": 50000,
+   "reclassification": 0
+  },
+  "corrected": {
+   "opening": 22600000,
+   "closing": 24800000,
+   "movement": 2200000,
+   "reclassification": 2200000
+  },
+  "naive_restated": {
+   "opening": 24650000,
+   "movement": 150000
+  },
+  "pilot": {
+   "crude_tool_worse": true,
+   "tool_better_within": true,
+   "standardised": {
+    "tool": 0.147,
+    "no_tool": 0.1747
+   }
+  },
+  "scale": {
+   "full": 43.75,
+   "small": 113.5
+  }
+ }
+}

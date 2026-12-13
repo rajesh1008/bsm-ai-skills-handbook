@@ -1,0 +1,51 @@
+{
+  "skill": "SK-MOV-2.3",
+  "institution": "Cross-Border Group",
+  "glossary_terms": 24,
+  "desks": {
+    "HUB": {
+      "language": "English",
+      "learners": 10,
+      "fluent_reviewers": 4,
+      "terms_mapped": 24,
+      "eval_passes": 12,
+      "eval_cases": 12,
+      "critical": 0,
+      "question_multiplier": "1",
+      "champion_minutes": 60
+    },
+    "DESK-DE": {
+      "language": "German",
+      "learners": 6,
+      "fluent_reviewers": 2,
+      "terms_mapped": 24,
+      "eval_passes": 11,
+      "eval_cases": 12,
+      "critical": 0,
+      "question_multiplier": "5/4",
+      "champion_minutes": 60
+    },
+    "DESK-FR": {
+      "language": "French",
+      "learners": 5,
+      "fluent_reviewers": 1,
+      "terms_mapped": 21,
+      "eval_passes": 8,
+      "eval_cases": 12,
+      "critical": 1,
+      "question_multiplier": "3/2",
+      "champion_minutes": 30
+    },
+    "DESK-ES": {
+      "language": "Spanish",
+      "learners": 3,
+      "fluent_reviewers": 0,
+      "terms_mapped": 22,
+      "eval_passes": 10,
+      "eval_cases": 12,
+      "critical": 0,
+      "question_multiplier": "3/2",
+      "champion_minutes": 0
+    }
+  }
+}

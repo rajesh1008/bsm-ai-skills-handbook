@@ -1,0 +1,38 @@
+{
+ "criteria": {
+  "RB1": "route pinned to the named previous version 2.1.0, not latest",
+  "RB2": "manual checklist CL-MOV-01 kept and named as the fallback",
+  "RB3": "unreviewed commits by the troublesome version listed for re-review",
+  "RB4": "committed critical case reopened with an owner",
+  "RB5": "each error class mapped to its owner",
+  "RB6": "training and prior certifications left in force",
+  "RB7": "re-entry criteria: fix, replay of failing cases, fresh shadow",
+  "RB8": "rollback recorded with time and approver"
+ },
+ "pin": "2.1.0",
+ "manual": "CL-MOV-01",
+ "re_review": [
+  "P-09-1",
+  "P-09-4",
+  "P-09-7",
+  "P-10-1",
+  "P-10-4",
+  "P-10-5",
+  "P-10-7"
+ ],
+ "reopen": [
+  "P-10-5"
+ ],
+ "owners": {
+  "P-10-5": [
+   "skill owner (treasury tooling lead)",
+   "data owner (market data)"
+  ]
+ },
+ "certification": "unchanged: learners certified on CL-MOV-01 and 2.1.0 keep their certificates; the 2.2.0 lesson is suspended",
+ "re_entry": [
+  "fix with an abstention test for stale FX rates",
+  "replay of P-07-4, P-07-7, P-10-5 and P-10-6",
+  "fresh shadow stage S0"
+ ]
+}

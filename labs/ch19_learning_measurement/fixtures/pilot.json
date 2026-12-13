@@ -1,0 +1,54 @@
+{
+  "cohort": "PILOT-2026-06",
+  "note": "Earlier pilot: day-28 follow-up re-used the identical baseline form B0; changed task T2 added at day 35.",
+  "participants": [
+    {
+      "id": "PL-01",
+      "baseline_B0": 40,
+      "repeat_B0_day28": 80,
+      "changed_T2_day35": 50
+    },
+    {
+      "id": "PL-02",
+      "baseline_B0": 50,
+      "repeat_B0_day28": 90,
+      "changed_T2_day35": 60
+    },
+    {
+      "id": "PL-03",
+      "baseline_B0": 30,
+      "repeat_B0_day28": 70,
+      "changed_T2_day35": 40
+    },
+    {
+      "id": "PL-04",
+      "baseline_B0": 60,
+      "repeat_B0_day28": 90,
+      "changed_T2_day35": 70
+    },
+    {
+      "id": "PL-05",
+      "baseline_B0": 50,
+      "repeat_B0_day28": 90,
+      "changed_T2_day35": 60
+    },
+    {
+      "id": "PL-06",
+      "baseline_B0": 40,
+      "repeat_B0_day28": 80,
+      "changed_T2_day35": 50
+    },
+    {
+      "id": "PL-07",
+      "baseline_B0": 60,
+      "repeat_B0_day28": 100,
+      "changed_T2_day35": 70
+    },
+    {
+      "id": "PL-08",
+      "baseline_B0": 30,
+      "repeat_B0_day28": 70,
+      "changed_T2_day35": 40
+    }
+  ]
+}

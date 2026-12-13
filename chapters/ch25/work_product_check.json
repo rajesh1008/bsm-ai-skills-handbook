@@ -1,0 +1,10 @@
+{
+  "D1_every_rate_has_declared_denominator": true,
+  "D2_uses_separated_from_distinct_cases": true,
+  "D3_quality_from_independent_sample_with_n_and_interval": true,
+  "D4_no_personal_or_free_text_field_stored_raw": true,
+  "D5_small_and_complementary_cells_suppressed": true,
+  "D6_late_events_flagged_provisional": true,
+  "D7_alerts_pooled_with_minimum_denominator": true,
+  "D8_escalation_floor_monitored": true
+}

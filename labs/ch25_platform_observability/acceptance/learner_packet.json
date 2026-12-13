@@ -1,0 +1,69 @@
+{
+  "id": "CH25-A",
+  "claim": "Adoption drive AD-25 has improved staff capability: usage more than doubled.",
+  "institution": "Domestic Bank",
+  "unit": "DOM-T2",
+  "weekly_panel": {
+    "1": {
+      "uses": 24,
+      "distinct_cases": 24,
+      "result": 20,
+      "escalate": 2,
+      "override": 1
+    },
+    "2": {
+      "uses": 26,
+      "distinct_cases": 26,
+      "result": 21,
+      "escalate": 2,
+      "override": 1
+    },
+    "3": {
+      "uses": 25,
+      "distinct_cases": 25,
+      "result": 21,
+      "escalate": 2,
+      "override": 2
+    },
+    "4": {
+      "uses": 27,
+      "distinct_cases": 25,
+      "result": 20,
+      "escalate": 2,
+      "override": 1
+    },
+    "5": {
+      "uses": 48,
+      "distinct_cases": 26,
+      "result": 23,
+      "escalate": 1,
+      "override": 2
+    },
+    "6": {
+      "uses": 55,
+      "distinct_cases": 26,
+      "result": 23,
+      "escalate": 1,
+      "override": 2
+    },
+    "7": {
+      "uses": 58,
+      "distinct_cases": 26,
+      "result": 23,
+      "escalate": 1,
+      "override": 3
+    },
+    "8": {
+      "uses": 61,
+      "distinct_cases": 26,
+      "result": 23,
+      "escalate": 0,
+      "override": 3
+    }
+  },
+  "blind_sample": {
+    "before": "26/32",
+    "after": "26/32"
+  },
+  "task": "Decide whether the claim is supported. Compare increased usage with independently assessed quality and state what would change your view."
+}

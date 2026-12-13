@@ -1,0 +1,7 @@
+{
+  "id": "fig-e2-1-exam-residuals",
+  "caption": "Figure E2.1: Residual against the ledger control under each examiner change when the data contract is applied. Each residual equals a preserved exception, or cannot be explained and forces a hold. Below the axis: the residual if the contract is relaxed, which hides the label and late-row changes and turns the missing unit into a residual of millions.",
+  "alt": "Bar chart of residuals: base 0, release; ambiguous label 1,250, hold; late observation 500, release as at cutoff with a restatement note; missing unit 2,400, hold. With the contract relaxed the residuals are 0, 0, 0 and -2,397,600.",
+  "source": "labs/exam02_part_two/exam.py",
+  "data": "fig-e2-1-exam-residuals.csv"
+}

@@ -1,0 +1,585 @@
+{
+ "headline": {
+  "P0": {
+   "cases": 400,
+   "tool_uses": 0,
+   "exceptions": {
+    "k": 70,
+    "n": 400,
+    "rate": 0.175
+   },
+   "evidence": {
+    "k": 365,
+    "n": 400,
+    "rate": 0.9125
+   },
+   "hard_share": 0.25
+  },
+  "P1": {
+   "cases": 400,
+   "tool_uses": 200,
+   "exceptions": {
+    "k": 82,
+    "n": 400,
+    "rate": 0.205
+   },
+   "evidence": {
+    "k": 334,
+    "n": 400,
+    "rate": 0.835
+   },
+   "hard_share": 0.5
+  },
+  "P2": {
+   "cases": 400,
+   "tool_uses": 400,
+   "exceptions": {
+    "k": 79,
+    "n": 400,
+    "rate": 0.1975
+   },
+   "evidence": {
+    "k": 330,
+    "n": 400,
+    "rate": 0.825
+   },
+   "hard_share": 0.5
+  }
+ },
+ "weekly": [
+  {
+   "week": 1,
+   "uses": 0,
+   "exception_rate": 0.1881,
+   "evidence_rate": 0.9109
+  },
+  {
+   "week": 2,
+   "uses": 0,
+   "exception_rate": 0.1584,
+   "evidence_rate": 0.9208
+  },
+  {
+   "week": 3,
+   "uses": 0,
+   "exception_rate": 0.1717,
+   "evidence_rate": 0.9091
+  },
+  {
+   "week": 4,
+   "uses": 0,
+   "exception_rate": 0.1818,
+   "evidence_rate": 0.9091
+  },
+  {
+   "week": 5,
+   "uses": 50,
+   "exception_rate": 0.21,
+   "evidence_rate": 0.83
+  },
+  {
+   "week": 6,
+   "uses": 50,
+   "exception_rate": 0.2,
+   "evidence_rate": 0.84
+  },
+  {
+   "week": 7,
+   "uses": 50,
+   "exception_rate": 0.2,
+   "evidence_rate": 0.84
+  },
+  {
+   "week": 8,
+   "uses": 50,
+   "exception_rate": 0.21,
+   "evidence_rate": 0.83
+  },
+  {
+   "week": 9,
+   "uses": 100,
+   "exception_rate": 0.22,
+   "evidence_rate": 0.8
+  },
+  {
+   "week": 10,
+   "uses": 100,
+   "exception_rate": 0.18,
+   "evidence_rate": 0.84
+  },
+  {
+   "week": 11,
+   "uses": 100,
+   "exception_rate": 0.19,
+   "evidence_rate": 0.84
+  },
+  {
+   "week": 12,
+   "uses": 100,
+   "exception_rate": 0.2,
+   "evidence_rate": 0.82
+  }
+ ],
+ "DOM": {
+  "naive_before_after": {
+   "p0": {
+    "k": 70,
+    "n": 400,
+    "rate": 0.175
+   },
+   "p1": {
+    "k": 82,
+    "n": 400,
+    "rate": 0.205
+   },
+   "change_points": 3.0
+  },
+  "mix": {
+   "P0": {
+    "EASY": 0.75,
+    "HARD": 0.25
+   },
+   "P1": {
+    "EASY": 0.5,
+    "HARD": 0.5
+   },
+   "P2": {
+    "EASY": 0.5,
+    "HARD": 0.5
+   }
+  },
+  "stratum_rates_all_cases": {
+   "P0": {
+    "EASY": 0.1,
+    "HARD": 0.4
+   },
+   "P1": {
+    "EASY": 0.09,
+    "HARD": 0.32
+   }
+  },
+  "p1_standardised_to_p0_mix": 0.1475,
+  "p0_standardised_to_p1_mix": 0.25,
+  "selection": {
+   "vol_p0": {
+    "EASY": {
+     "k": 12,
+     "n": 150,
+     "rate": 0.08
+    },
+    "HARD": {
+     "k": 23,
+     "n": 60,
+     "rate": 0.3833
+    }
+   },
+   "non_p0": {
+    "EASY": {
+     "k": 18,
+     "n": 150,
+     "rate": 0.12
+    },
+    "HARD": {
+     "k": 17,
+     "n": 40,
+     "rate": 0.425
+    }
+   },
+   "vol_hard_share": {
+    "P0": 0.2857,
+    "P1": 0.8,
+    "P2": 0.5
+   },
+   "non_hard_share": {
+    "P0": 0.2105,
+    "P1": 0.2,
+    "P2": 0.5
+   }
+  },
+  "selection_gaps": {
+   "EASY": {
+    "p0_gap_vol_minus_non": -0.04,
+    "p1_gap_tool_minus_no_tool": -0.05
+   },
+   "HARD": {
+    "p0_gap_vol_minus_non": -0.0417,
+    "p1_gap_tool_minus_no_tool": -0.1
+   }
+  },
+  "simpson_p1": {
+   "crude_tool": {
+    "k": 50,
+    "n": 200,
+    "rate": 0.25
+   },
+   "crude_no_tool": {
+    "k": 32,
+    "n": 200,
+    "rate": 0.16
+   },
+   "within": {
+    "EASY": {
+     "tool": {
+      "k": 2,
+      "n": 40,
+      "rate": 0.05
+     },
+     "no_tool": {
+      "k": 16,
+      "n": 160,
+      "rate": 0.1
+     }
+    },
+    "HARD": {
+     "tool": {
+      "k": 48,
+      "n": 160,
+      "rate": 0.3
+     },
+     "no_tool": {
+      "k": 16,
+      "n": 40,
+      "rate": 0.4
+     }
+    }
+   },
+   "standardised_pooled_mix": {
+    "tool": 0.175,
+    "no_tool": 0.25
+   },
+   "reversal": true
+  },
+  "evidence_within_p1": {
+   "EASY": {
+    "tool": {
+     "k": 38,
+     "n": 40,
+     "rate": 0.95
+    },
+    "no_tool": {
+     "k": 152,
+     "n": 160,
+     "rate": 0.95
+    }
+   },
+   "HARD": {
+    "tool": {
+     "k": 112,
+     "n": 160,
+     "rate": 0.7
+    },
+    "no_tool": {
+     "k": 32,
+     "n": 40,
+     "rate": 0.8
+    }
+   }
+  },
+  "did_first_rollout": {
+   "EASY": -0.01,
+   "HARD": -0.0583
+  },
+  "did_staggered": {
+   "EASY": -0.01,
+   "HARD": -0.05
+  },
+  "evidence_did_first_rollout": {
+   "EASY": -0.0066,
+   "HARD": -0.1
+  },
+  "evidence_did_staggered": {
+   "EASY": 0.0,
+   "HARD": -0.1
+  },
+  "staggered_p2_within": {
+   "VOL": {
+    "EASY": {
+     "k": 5,
+     "n": 100,
+     "rate": 0.05
+    },
+    "HARD": {
+     "k": 30,
+     "n": 100,
+     "rate": 0.3
+    }
+   },
+   "NON": {
+    "EASY": {
+     "k": 9,
+     "n": 100,
+     "rate": 0.09
+    },
+    "HARD": {
+     "k": 35,
+     "n": 100,
+     "rate": 0.35
+    }
+   }
+  }
+ },
+ "XBG": {
+  "crude_tool": {
+   "k": 30,
+   "n": 150,
+   "rate": 0.2
+  },
+  "crude_no_tool": {
+   "k": 21,
+   "n": 150,
+   "rate": 0.14
+  },
+  "mix": {
+   "SIMPLE": 0.5,
+   "MULTI": 0.5
+  },
+  "tool_mix": {
+   "SIMPLE": 0.4,
+   "MULTI": 0.6
+  },
+  "within": {
+   "SIMPLE": {
+    "tool": {
+     "k": 3,
+     "n": 60,
+     "rate": 0.05
+    },
+    "no_tool": {
+     "k": 9,
+     "n": 90,
+     "rate": 0.1
+    }
+   },
+   "MULTI": {
+    "tool": {
+     "k": 27,
+     "n": 90,
+     "rate": 0.3
+    },
+    "no_tool": {
+     "k": 12,
+     "n": 60,
+     "rate": 0.2
+    }
+   }
+  },
+  "evidence_within": {
+   "SIMPLE": {
+    "tool": {
+     "k": 57,
+     "n": 60,
+     "rate": 0.95
+    },
+    "no_tool": {
+     "k": 86,
+     "n": 90,
+     "rate": 0.9556
+    }
+   },
+   "MULTI": {
+    "tool": {
+     "k": 72,
+     "n": 90,
+     "rate": 0.8
+    },
+    "no_tool": {
+     "k": 48,
+     "n": 60,
+     "rate": 0.8
+    }
+   }
+  },
+  "differences_points": {
+   "SIMPLE": -5.0,
+   "MULTI": 10.0
+  },
+  "standardised_pooled_mix": {
+   "tool": 0.175,
+   "no_tool": 0.15
+  },
+  "min_arm_n": 60,
+  "positivity_ok": true,
+  "wilson95": {
+   "SIMPLE": {
+    "tool": [
+     0.017,
+     0.137
+    ],
+    "no_tool": [
+     0.054,
+     0.179
+    ]
+   },
+   "MULTI": {
+    "tool": [
+     0.215,
+     0.401
+    ],
+    "no_tool": [
+     0.118,
+     0.318
+    ]
+   }
+  },
+  "intervals_overlap": {
+   "SIMPLE": true,
+   "MULTI": true
+  },
+  "two_prop_z": {
+   "SIMPLE": -1.106,
+   "MULTI": 1.368
+  }
+ },
+ "DCB": {
+  "crude_tool": {
+   "k": 4,
+   "n": 20,
+   "rate": 0.2
+  },
+  "crude_no_tool": {
+   "k": 3,
+   "n": 20,
+   "rate": 0.15
+  },
+  "mix": {
+   "STANDARD": 0.75,
+   "COMPLEX": 0.25
+  },
+  "tool_mix": {
+   "STANDARD": 0.6,
+   "COMPLEX": 0.4
+  },
+  "within": {
+   "STANDARD": {
+    "tool": {
+     "k": 1,
+     "n": 12,
+     "rate": 0.0833
+    },
+    "no_tool": {
+     "k": 2,
+     "n": 18,
+     "rate": 0.1111
+    }
+   },
+   "COMPLEX": {
+    "tool": {
+     "k": 3,
+     "n": 8,
+     "rate": 0.375
+    },
+    "no_tool": {
+     "k": 1,
+     "n": 2,
+     "rate": 0.5
+    }
+   }
+  },
+  "evidence_within": {
+   "STANDARD": {
+    "tool": {
+     "k": 11,
+     "n": 12,
+     "rate": 0.9167
+    },
+    "no_tool": {
+     "k": 17,
+     "n": 18,
+     "rate": 0.9444
+    }
+   },
+   "COMPLEX": {
+    "tool": {
+     "k": 6,
+     "n": 8,
+     "rate": 0.75
+    },
+    "no_tool": {
+     "k": 2,
+     "n": 2,
+     "rate": 1.0
+    }
+   }
+  },
+  "differences_points": {
+   "STANDARD": -2.78,
+   "COMPLEX": -12.5
+  },
+  "standardised_pooled_mix": {
+   "tool": 0.1562,
+   "no_tool": 0.2083
+  },
+  "min_arm_n": 2,
+  "positivity_ok": false,
+  "wilson95": {
+   "STANDARD": {
+    "tool": [
+     0.015,
+     0.354
+    ],
+    "no_tool": [
+     0.031,
+     0.328
+    ]
+   },
+   "COMPLEX": {
+    "tool": [
+     0.137,
+     0.694
+    ],
+    "no_tool": [
+     0.095,
+     0.905
+    ]
+   }
+  },
+  "intervals_overlap": {
+   "STANDARD": true,
+   "COMPLEX": true
+  },
+  "two_prop_z": {
+   "STANDARD": -0.248,
+   "COMPLEX": -0.323
+  }
+ },
+ "assumptions": {
+  "AC1_consistency": {
+   "status": "STATED",
+   "note": "tool use means the same SK-MOV-2.4 release in every arm"
+  },
+  "AC2_exchangeability_within_stratum": {
+   "status": "DOUBTFUL_DOM",
+   "note": "volunteers were better before the pilot (selection gaps)"
+  },
+  "AC3_positivity": {
+   "DOM": true,
+   "XBG": true,
+   "DCB": false
+  },
+  "AC4_stratum_fixed_before_tool": true,
+  "AC5_parallel_trends": {
+   "status": "ASSUMED",
+   "note": "one pre-period only; supported, not proved, by agreement of the two rollouts"
+  },
+  "AC6_no_spillover": {
+   "status": "ASSUMED",
+   "note": "volunteers and non-volunteers share a reviewer; spillover would bias toward zero"
+  }
+ },
+ "diagnosis": {
+  "DOM": {
+   "finding": "MIX_EXPLAINS_RISE_EVIDENCE_WEAKER_ON_HARD",
+   "exceptions": "rise from P0 to P1 is case mix; within strata the tool is modestly better after allowing for selection",
+   "evidence": "hard-case evidence completeness falls by 0.10 in both rollouts",
+   "action": "keep SK-MOV-2.4; require source attachments on HARD cases; do not report the crude rise as harm"
+  },
+  "XBG": {
+   "finding": "PARTLY_MIX_HARM_SIGNAL_ON_MULTI",
+   "action": "restrict SK-MOV-2.4 to SIMPLE cases pending investigation of multi-currency handling"
+  },
+  "DCB": {
+   "finding": "INCONCLUSIVE_SMALL_CELLS",
+   "action": "make no attribution; extend observation until each arm of each stratum has 20 cases"
+  }
+ }
+}

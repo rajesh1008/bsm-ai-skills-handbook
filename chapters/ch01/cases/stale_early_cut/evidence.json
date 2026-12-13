@@ -1,0 +1,81 @@
+{
+  "case_id": "stale_early_cut",
+  "title": "Stale: extract pulled before the period closed",
+  "line_id": "DEP_RET_FTD",
+  "opening_date": "2026-10-31",
+  "closing_date": "2026-11-30",
+  "evidence": [
+    {
+      "driver_code": "NEW_PLACEMENTS",
+      "description": "New fixed-term placements (excluding renewals)",
+      "line_id": "DEP_RET_FTD",
+      "claimed_amount_k": 18350,
+      "source_system": "DEPOSIT_ORIGINATION",
+      "owner": "Retail Deposits Product Control",
+      "extract_path": "extracts/new_placements.csv",
+      "sha256": "086e52ed1addda2b03e0babac2a9f1fafc6ddc8297d0bcb01964143fcde7efca",
+      "as_of_date": "2026-11-30",
+      "extracted_at": "2026-11-28T18:00:00"
+    },
+    {
+      "driver_code": "MATURITIES",
+      "description": "Gross contractual maturities removed (including renewals)",
+      "line_id": "DEP_RET_FTD",
+      "claimed_amount_k": -21900,
+      "source_system": "DEPOSIT_SERVICING",
+      "owner": "Retail Deposits Product Control",
+      "extract_path": "extracts/maturities.csv",
+      "sha256": "3390f58adcf3d60d0052f9d088e9a4f0fde7fc4d7567f9beb7f02ed929346d2c",
+      "as_of_date": "2026-11-30",
+      "extracted_at": "2026-12-02T08:30:00"
+    },
+    {
+      "driver_code": "ROLLOVERS",
+      "description": "Maturing principal rebooked into a new term (rollovers)",
+      "line_id": "DEP_RET_FTD",
+      "claimed_amount_k": 4120,
+      "source_system": "DEPOSIT_SERVICING",
+      "owner": "Retail Deposits Product Control",
+      "extract_path": "extracts/rollovers.csv",
+      "sha256": "cc12857c134375a752d6ea603ec2b37dcb1e6f72ebbae2eb08cd3fda949ffa9d",
+      "as_of_date": "2026-11-30",
+      "extracted_at": "2026-12-02T08:30:00"
+    },
+    {
+      "driver_code": "INT_CAP",
+      "description": "Interest capitalised to balances",
+      "line_id": "DEP_RET_FTD",
+      "claimed_amount_k": 1180,
+      "source_system": "INTEREST_ENGINE",
+      "owner": "Finance - Interest Accounting",
+      "extract_path": "extracts/int_cap.csv",
+      "sha256": "d0bb65aa25bd141f8b3738647b0dd420d724b33c2969e9a6a51944cda339aa43",
+      "as_of_date": "2026-11-30",
+      "extracted_at": "2026-12-02T08:30:00"
+    },
+    {
+      "driver_code": "EARLY_BREAK",
+      "description": "Early withdrawals (term broken)",
+      "line_id": "DEP_RET_FTD",
+      "claimed_amount_k": -610,
+      "source_system": "DEPOSIT_SERVICING",
+      "owner": "Retail Deposits Product Control",
+      "extract_path": "extracts/early_break.csv",
+      "sha256": "ba7552f022953c80ffb2d4d0c08436c0a361264240dcf46fd42870d7b754fe3a",
+      "as_of_date": "2026-11-30",
+      "extracted_at": "2026-12-02T08:30:00"
+    },
+    {
+      "driver_code": "PRODUCT_MIGRATION",
+      "description": "Reclassification in from instant-access savings",
+      "line_id": "DEP_RET_FTD",
+      "claimed_amount_k": 860,
+      "source_system": "PRODUCT_REFERENCE",
+      "owner": "Finance - Product Hierarchy",
+      "extract_path": "extracts/product_migration.csv",
+      "sha256": "0b8f737ebc18dd93fc73a9637ad695a46b442955147c2576fe6b9c29691668a3",
+      "as_of_date": "2026-11-30",
+      "extracted_at": "2026-12-02T08:30:00"
+    }
+  ]
+}

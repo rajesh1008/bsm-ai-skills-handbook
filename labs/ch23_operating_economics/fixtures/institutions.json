@@ -1,0 +1,87 @@
+{
+  "DOM": {
+    "name": "Domestic Bank",
+    "volume": 60,
+    "reviewer_capacity_h": "50",
+    "routes": [
+      "MANUAL",
+      "RULES",
+      "LM"
+    ],
+    "rates": {
+      "analyst": "55",
+      "reviewer": "80",
+      "instructor": "55",
+      "engineer": "75"
+    },
+    "overrides": {},
+    "decision_owner": "head of treasury (single sign-off with second-person review)"
+  },
+  "XBG": {
+    "name": "Cross-Border Group",
+    "volume": 400,
+    "reviewer_capacity_h": "320",
+    "routes": [
+      "MANUAL",
+      "RULES",
+      "STAT",
+      "LM"
+    ],
+    "rates": {
+      "analyst": "65",
+      "reviewer": "95",
+      "instructor": "85",
+      "engineer": "80"
+    },
+    "overrides": {
+      "RULES": {
+        "maintenance_engineer_h": "40",
+        "governance_h": "16"
+      },
+      "STAT": {
+        "maintenance_engineer_h": "50",
+        "governance_h": "24"
+      },
+      "LM": {
+        "maintenance_engineer_h": "60",
+        "governance_h": "36"
+      }
+    },
+    "decision_owner": "group treasury change board with local desk heads"
+  },
+  "DCB": {
+    "name": "Digital Cooperative Bank",
+    "volume": 90,
+    "reviewer_capacity_h": "40",
+    "routes": [
+      "MANUAL",
+      "RULES"
+    ],
+    "route_overrides": {
+      "RULES": {
+        "review_h": "0.25"
+      }
+    },
+    "rates": {
+      "analyst": "45",
+      "reviewer": "70",
+      "instructor": "50",
+      "engineer": "70"
+    },
+    "overrides": {
+      "MANUAL": {
+        "instructor_prep_h": "16",
+        "delivery_h": "8",
+        "learner_h": "4",
+        "retest_learners": 1
+      },
+      "RULES": {
+        "instructor_prep_h": "12",
+        "delivery_h": "6",
+        "learner_h": "3",
+        "retest_learners": 1
+      }
+    },
+    "decision_owner": "member finance lead with board risk committee notification"
+  }
+}

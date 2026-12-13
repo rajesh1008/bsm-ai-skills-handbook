@@ -1,0 +1,7 @@
+{
+  "id": "fig-15-1-compatibility-matrix",
+  "caption": "Figure 15.1: Compatibility matrix CM-RT-01. Each consumer passes on the route it has contracted (outlined). The in-place units change is without raising a flag misread by DOM-PACK; the rounding translator loses precision for three consumers; the native 2.0.0 encoding is refused loudly by every 1.x consumer.",
+  "alt": "Five by five grid. Rows DOM-PACK, DOM-REVIEW, XBG-CONSOL, XBG-NORTH, DCB-OFFLINE; columns 1.0.0 translated, 1.1.0 translated, 1.2.0 in place, 2.0.0 native, 1.0.0 rounding. DOM-PACK: pass, pass, misread, reject, lossy. DOM-REVIEW: pass, pass, pass, reject, lossy. XBG-CONSOL: reject, reject, reject, pass, reject. XBG-NORTH: reject, pass, pass, reject, reject. DCB-OFFLINE: pass, reject, reject, reject, lossy. Contracted cells outlined: DOM-PACK 1.0.0, DOM-REVIEW 1.1.0, XBG-CONSOL 2.0.0, XBG-NORTH 1.1.0, DCB-OFFLINE 1.0.0, all pass.",
+  "source": "labs/ch15_versioning/versioning.py",
+  "data": "fig-15-1-compatibility-matrix.csv"
+}

@@ -1,0 +1,62 @@
+{
+  "id": "SC-MOV-01",
+  "version": "1.1.0",
+  "owner": "Movement skill maintainers (software)",
+  "operation": "explain_movement",
+  "implementation": "labs/ch04_two_skill_cards/contract.py:operate_v1",
+  "request": {
+    "line_id": "<class 'str'>",
+    "case_id": "<class 'str'>",
+    "opening_date": "<class 'datetime.date'>",
+    "closing_date": "<class 'datetime.date'>"
+  },
+  "response": {
+    "contract_version": "<class 'str'>",
+    "case_id": "<class 'str'>",
+    "line_id": "<class 'str'>",
+    "opening_balance_k": "<class 'int'>",
+    "closing_balance_k": "<class 'int'>",
+    "movement_k": "<class 'int'>",
+    "explained_k": "<class 'int'>",
+    "residual_k": "<class 'int'>",
+    "drivers": "list[dict]",
+    "findings": "list[dict]",
+    "comparability_failures": "list[str]",
+    "verdict": "Literal['RELEASABLE', 'NOT_RELEASABLE']",
+    "provenance": "list[dict] | None"
+  },
+  "postconditions": [
+    {
+      "id": "P1",
+      "statement": "movement_k equals closing_balance_k minus opening_balance_k"
+    },
+    {
+      "id": "P2",
+      "statement": "explained_k equals the sum of drivers[].amount_k"
+    },
+    {
+      "id": "P3",
+      "statement": "residual_k equals movement_k minus explained_k"
+    },
+    {
+      "id": "P4",
+      "statement": "verdict is RELEASABLE if and only if residual_k is 0 and findings and comparability_failures are empty"
+    },
+    {
+      "id": "P5",
+      "statement": "every driver code appears at most once in drivers"
+    }
+  ],
+  "changelog": [
+    {
+      "version": "1.0.0",
+      "class": "initial",
+      "change": "First publication."
+    },
+    {
+      "version": "1.1.0",
+      "class": "minor",
+      "change": "Optional provenance list (driver, owner, as-of date) added to the response."
+    }
+  ]
+}

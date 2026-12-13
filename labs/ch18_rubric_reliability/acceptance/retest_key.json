@@ -1,0 +1,18 @@
+{
+  "case": "MS-R1",
+  "original": {
+    "REV-C": 3,
+    "REV-D": 1
+  },
+  "disputed": "SRC-DCB-511",
+  "vintage": "2026-10-31",
+  "reconciles": true,
+  "final": 3,
+  "clause": "E3",
+  "anchor": "ANC-3",
+  "rubric": "RR-MOV-01 v1.1",
+  "reviewers": [
+    "REV-C",
+    "REV-D"
+  ]
+}

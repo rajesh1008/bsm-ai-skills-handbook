@@ -1,0 +1,40 @@
+{
+ "design": {
+  "id": "D5",
+  "routes": {
+   "ROUTE-P": {
+    "objective": "PO-10",
+    "instrument": "AS-DCB-11",
+    "institution": "DCB",
+    "aids": [
+     "DCB crosswalk",
+     "paper and calculator",
+     "own notes from the session"
+    ],
+    "days_after": 1
+   },
+   "ROUTE-T": {
+    "objective": "PO-10",
+    "instrument": "AS-DCB-11",
+    "institution": "DCB",
+    "aids": [
+     "DCB crosswalk",
+     "paper and calculator",
+     "own notes from the session",
+     "running the movement kit on the DCB rows"
+    ],
+    "days_after": 1
+   }
+  },
+  "reviewer": {
+   "blinded": true,
+   "facilitated": null
+  }
+ },
+ "key": {
+  "verdict": "INVALID",
+  "failed": [
+   "C5"
+  ]
+ }
+}

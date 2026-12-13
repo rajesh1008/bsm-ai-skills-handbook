@@ -1,0 +1,10 @@
+{
+ "W1 deterministic: two runs give identical result IDs": true,
+ "W2 every non-rejected component carries a registered source ID": true,
+ "W3 residual always labelled and never attributed": true,
+ "W4 only CLOSED is releasable": true,
+ "W5 float amount rejected (K5)": true,
+ "W6 unit mismatch rejected without conversion (K4)": true,
+ "W7 exact tie with one wrong source rejected (K3)": true,
+ "W8 missing required driver abstains (K6) and nil attestation accepted only where policy allows (K10)": true
+}

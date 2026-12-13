@@ -1,0 +1,70 @@
+{
+  "sketch_id": "DOM-2026-02-depositor",
+  "institution": "Domestic Bank (DOM) customer, synthetic",
+  "perspective": "depositor",
+  "partial": true,
+  "partial_reason": "Only the depositor's claim on the bank and the interest it earns are shown.",
+  "unit": "CU, whole units (not thousands)",
+  "sign_convention": "amounts shown positive on the depositor's own side",
+  "period": {
+    "start": "2026-02-01",
+    "end": "2026-02-28"
+  },
+  "opening": {
+    "as_of": "2026-01-31"
+  },
+  "closing": {
+    "as_of": "2026-02-28"
+  },
+  "accounts": [
+    {
+      "account": "DEPOSIT_CLAIM_ON_BANK",
+      "side": "asset",
+      "opening": {
+        "as_of": "2026-01-31",
+        "amount": "900"
+      },
+      "flows": [],
+      "closing": {
+        "as_of": "2026-02-28",
+        "amount": "900"
+      }
+    },
+    {
+      "account": "INTEREST_DUE_FROM_BANK",
+      "side": "asset",
+      "opening": {
+        "as_of": "2026-01-31",
+        "amount": "0.00"
+      },
+      "flows": [
+        {
+          "entry": "accrual",
+          "date": "2026-02-28",
+          "kind": "accrual_income",
+          "amount": "2.25",
+          "period": "2026-02-01..2026-02-28"
+        },
+        {
+          "entry": "receipt",
+          "date": "2026-02-28",
+          "kind": "cash_interest_received",
+          "amount": "-2.25",
+          "period": "2026-02-01..2026-02-28"
+        }
+      ],
+      "closing": {
+        "as_of": "2026-02-28",
+        "amount": "0.00"
+      }
+    }
+  ],
+  "measures": {
+    "cash_interest_received": "2.25",
+    "accrued_interest_income": "2.25",
+    "period": "2026-02-01..2026-02-28"
+  },
+  "limitations": [
+    "Partial sketch of one relationship; the depositor's other assets and liabilities are unknown."
+  ]
+}

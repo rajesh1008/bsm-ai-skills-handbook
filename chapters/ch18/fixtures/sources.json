@@ -1,0 +1,50 @@
+{
+  "report_date": "2026-10-31",
+  "sources": [
+    {
+      "id": "SRC-DOM-401",
+      "vintage": "2026-10-31",
+      "reconciles": true
+    },
+    {
+      "id": "SRC-DOM-341",
+      "vintage": "2026-09-30",
+      "reconciles": true
+    },
+    {
+      "id": "SRC-DOM-402",
+      "vintage": "2026-10-31",
+      "reconciles": false
+    },
+    {
+      "id": "SRC-XBG-388",
+      "vintage": "2026-10-31",
+      "reconciles": false
+    },
+    {
+      "id": "SRC-XBG-390",
+      "vintage": "2026-10-31",
+      "reconciles": true
+    },
+    {
+      "id": "SRC-XBG-322",
+      "vintage": "2026-09-30",
+      "reconciles": true
+    },
+    {
+      "id": "SRC-DCB-510",
+      "vintage": "2026-10-31",
+      "reconciles": true
+    },
+    {
+      "id": "SRC-DCB-511",
+      "vintage": "2026-10-31",
+      "reconciles": true
+    },
+    {
+      "id": "SRC-DCB-470",
+      "vintage": "2026-09-30",
+      "reconciles": true
+    }
+  ]
+}

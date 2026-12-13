@@ -1,0 +1,121 @@
+{
+  "id": "CH23-A",
+  "desk": "DOM-T2",
+  "claim": "The model-assisted route saves 400 analyst hours a quarter",
+  "volume": 200,
+  "route_parameters": {
+    "MANUAL": {
+      "label": "trained analyst, no tool",
+      "analyst_h": "3.0",
+      "review_h": "0.5",
+      "exec_cu": "0",
+      "abstain": "0",
+      "correct": "0.85",
+      "detect": "0.90",
+      "rework_analyst_h": "2.0",
+      "rework_review_h": "0.5"
+    },
+    "RULES": {
+      "label": "deterministic rules skill plus review",
+      "analyst_h": "1.5",
+      "review_h": "0.5",
+      "exec_cu": "0.5",
+      "abstain": "0.10",
+      "correct": "0.90",
+      "detect": "0.95",
+      "rework_analyst_h": "1.5",
+      "rework_review_h": "0.5"
+    },
+    "STAT": {
+      "label": "statistical driver ranking plus review",
+      "analyst_h": "1.25",
+      "review_h": "0.75",
+      "exec_cu": "2",
+      "abstain": "0.05",
+      "correct": "0.85",
+      "detect": "0.85",
+      "rework_analyst_h": "2.0",
+      "rework_review_h": "0.5"
+    },
+    "LM": {
+      "label": "language-model drafted explanation plus review",
+      "analyst_h": "1.0",
+      "review_h": "1.25",
+      "exec_cu": "6",
+      "abstain": "0",
+      "correct": "0.75",
+      "detect": "0.70",
+      "rework_analyst_h": "2.5",
+      "rework_review_h": "0.75"
+    }
+  },
+  "fixed_parameters": {
+    "MANUAL": {
+      "learners": 8,
+      "instructor_prep_h": "40",
+      "delivery_h": "24",
+      "learner_h": "12",
+      "retest_learners": 3,
+      "retest_instructor_h": "2",
+      "retest_learner_h": "2",
+      "build_engineer_h": "0",
+      "maintenance_engineer_h": "0",
+      "governance_h": "4",
+      "coaching_h": "0",
+      "support_h": "0",
+      "platform_cu": "0"
+    },
+    "RULES": {
+      "learners": 8,
+      "instructor_prep_h": "24",
+      "delivery_h": "12",
+      "learner_h": "6",
+      "retest_learners": 2,
+      "retest_instructor_h": "2",
+      "retest_learner_h": "2",
+      "build_engineer_h": "320",
+      "maintenance_engineer_h": "24",
+      "governance_h": "8",
+      "coaching_h": "10",
+      "support_h": "6",
+      "platform_cu": "0"
+    },
+    "STAT": {
+      "learners": 8,
+      "instructor_prep_h": "28",
+      "delivery_h": "14",
+      "learner_h": "7",
+      "retest_learners": 2,
+      "retest_instructor_h": "2",
+      "retest_learner_h": "2",
+      "build_engineer_h": "240",
+      "maintenance_engineer_h": "30",
+      "governance_h": "14",
+      "coaching_h": "16",
+      "support_h": "12",
+      "platform_cu": "300"
+    },
+    "LM": {
+      "learners": 8,
+      "instructor_prep_h": "32",
+      "delivery_h": "16",
+      "learner_h": "8",
+      "retest_learners": 3,
+      "retest_instructor_h": "2",
+      "retest_learner_h": "2",
+      "build_engineer_h": "120",
+      "maintenance_engineer_h": "36",
+      "governance_h": "20",
+      "coaching_h": "40",
+      "support_h": "30",
+      "platform_cu": "1200"
+    }
+  },
+  "rates": {
+    "analyst": "60",
+    "reviewer": "90",
+    "instructor": "80",
+    "engineer": "75"
+  },
+  "task": "Estimate hours saved by LM against MANUAL for one quarter including coaching and support; state the cost per independently correct case and a recommendation."
+}

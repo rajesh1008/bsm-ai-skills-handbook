@@ -1,0 +1,14 @@
+{
+ "classes": {
+  "E-01": "HUMAN_TRANSFER",
+  "E-02": "CONTAMINATED",
+  "E-03": "SYSTEM_RELEASE",
+  "E-04": "CONTAMINATED",
+  "E-05": "HUMAN_TRANSFER",
+  "E-06": "SYSTEM_RELEASE",
+  "E-07": "CONTAMINATED",
+  "E-08": "HUMAN_TRANSFER",
+  "E-09": "SYSTEM_RELEASE",
+  "E-10": "CONTAMINATED"
+ }
+}

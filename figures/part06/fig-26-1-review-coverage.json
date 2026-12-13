@@ -1,0 +1,7 @@
+{
+  "id": "fig-26-1-review-coverage",
+  "caption": "Figure 26.1: Blind-review coverage at the three institutions. The Domestic Bank has more than twice the independent hours it needs and the Cross-Border Group has a thin margin; the Digital Cooperative Bank, at 0.593, cannot certify all nine learners in one cycle and needs two, rather than certifying the remainder by attendance.",
+  "alt": "Paired bars for three institutions. Domestic Bank: 3.75 hours needed, 8 available, coverage 2.133. Cross-Border Group: 18 needed, 21 available, coverage 1.167. Digital Cooperative Bank: 6.75 needed, 4 available, coverage 0.593.",
+  "source": "labs/ch26_delivery_scales/delivery.py",
+  "data": "fig-26-1-review-coverage.csv"
+}

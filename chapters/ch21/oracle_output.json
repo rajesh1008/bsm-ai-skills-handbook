@@ -1,0 +1,80 @@
+{
+ "shadow": [
+  2,
+  32
+ ],
+ "predeclared_day": 7,
+ "predeclared_trigger": "T4",
+ "t2_fired": 12,
+ "outcome_only_day": 10,
+ "exposure": [
+  24,
+  2
+ ],
+ "classes": {
+  "E-DATA": 1,
+  "E-DEF": 1,
+  "E-SKILL": 4,
+  "E-USE": 1
+ },
+ "factorial": {
+  "naive": 16,
+  "did": 12,
+  "training": 6,
+  "tool": 7,
+  "interaction": -1,
+  "tool_off": {
+   "G1": 5,
+   "G2": 8,
+   "G3": -1,
+   "G4": 2
+  }
+ },
+ "dcb_detect": [
+  0.25,
+  0.438,
+  0.578,
+  0.684
+ ],
+ "dcb_exposure": 108,
+ "acceptance": {
+  "pin": "2.1.0",
+  "manual": "CL-MOV-01",
+  "re_review": [
+   "P-09-1",
+   "P-09-4",
+   "P-09-7",
+   "P-10-1",
+   "P-10-4",
+   "P-10-5",
+   "P-10-7"
+  ],
+  "reopen": [
+   "P-10-5"
+  ]
+ },
+ "retest": {
+  "pin": "1.3.2",
+  "manual": "CL-DCB-02",
+  "branches": [
+   "B-01",
+   "B-02",
+   "B-03",
+   "B-04"
+  ],
+  "cases": {
+   "B-01": 16,
+   "B-02": 16,
+   "B-03": 12,
+   "B-04": 8
+  },
+  "total": 52,
+  "halt_sync": [
+   "B-05",
+   "B-06",
+   "B-07",
+   "B-08",
+   "B-09"
+  ]
+ }
+}

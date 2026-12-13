@@ -1,0 +1,15 @@
+{
+  "id": "CP-1.4",
+  "title": "Month-end commentary procedure",
+  "version": "1.4",
+  "effective_from": "2026-05-01",
+  "owner": "Head of Treasury",
+  "steps": [
+    "Confirm the line definition and version for both month-ends.",
+    "Obtain driver extracts from the systems of record.",
+    "Extracts must be taken after month-end close and no later than the end of the third business day after month-end.",
+    "Build the bridge and resolve any residual before drafting.",
+    "Draft commentary and pass it for approval under the approval matrix in force."
+  ],
+  "extract_window": {"basis": "business_days", "after_close": 3, "boundary": "end of day"}
+}

@@ -1,0 +1,96 @@
+{
+ "sources": [
+  {
+   "source_id": "SNAP-DOM-0930",
+   "entity": "DOM",
+   "line_id": "DEP_RET_FTD",
+   "driver_code": null,
+   "as_of_date": "2026-09-30",
+   "extracted_at": "2026-10-02T07:00",
+   "status": "FINAL",
+   "kind": "SNAPSHOT",
+   "unit": "CU thousands",
+   "sign_convention": "liability_positive",
+   "rows": [
+    "408980"
+   ]
+  },
+  {
+   "source_id": "SRC-DOM-NP-1031",
+   "entity": "DOM",
+   "line_id": "DEP_RET_FTD",
+   "driver_code": "NEW_PLACEMENTS",
+   "as_of_date": "2026-10-31",
+   "extracted_at": "2026-11-02T08:30",
+   "status": "FINAL",
+   "kind": "EXTRACT",
+   "unit": "CU thousands",
+   "sign_convention": "liability_positive",
+   "rows": [
+    "9100",
+    "8100"
+   ]
+  },
+  {
+   "source_id": "SRC-DOM-ROLL-1031",
+   "entity": "DOM",
+   "line_id": "DEP_RET_FTD",
+   "driver_code": "ROLLOVERS",
+   "as_of_date": "2026-10-31",
+   "extracted_at": "2026-11-02T08:30",
+   "status": "FINAL",
+   "kind": "EXTRACT",
+   "unit": "CU thousands",
+   "sign_convention": "liability_positive",
+   "rows": [
+    "2450",
+    "1500"
+   ]
+  },
+  {
+   "source_id": "SRC-DOM-INT-1031",
+   "entity": "DOM",
+   "line_id": "DEP_RET_FTD",
+   "driver_code": "INT_CAP",
+   "as_of_date": "2026-10-31",
+   "extracted_at": "2026-11-02T08:30",
+   "status": "FINAL",
+   "kind": "EXTRACT",
+   "unit": "CU thousands",
+   "sign_convention": "liability_positive",
+   "rows": [
+    "1150"
+   ]
+  },
+  {
+   "source_id": "SRC-DOM-EB-1031",
+   "entity": "DOM",
+   "line_id": "DEP_RET_FTD",
+   "driver_code": "EARLY_BREAK",
+   "as_of_date": "2026-10-31",
+   "extracted_at": "2026-11-02T08:30",
+   "status": "FINAL",
+   "kind": "EXTRACT",
+   "unit": "CU thousands",
+   "sign_convention": "liability_positive",
+   "rows": [
+    "-540"
+   ]
+  },
+  {
+   "source_id": "SRC-DOM-PM-1031",
+   "entity": "DOM",
+   "line_id": "DEP_RET_FTD",
+   "driver_code": "PRODUCT_MIGRATION",
+   "as_of_date": "2026-10-31",
+   "extracted_at": "2026-11-02T08:30",
+   "status": "FINAL",
+   "kind": "EXTRACT",
+   "unit": "CU thousands",
+   "sign_convention": "liability_positive",
+   "rows": [
+    "2300"
+   ]
+  }
+ ]
+}

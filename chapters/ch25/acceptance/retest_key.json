@@ -1,0 +1,41 @@
+{
+  "id": "CH25-R",
+  "institution": "Digital Cooperative Bank",
+  "region": "R-N",
+  "uses_ratio": 1.393,
+  "distinct_cases": [
+    240,
+    244
+  ],
+  "extra_uses": 99,
+  "extra_from_cases": 4,
+  "quality": [
+    "30/40",
+    "29/40"
+  ],
+  "intervals": [
+    [
+      0.598,
+      0.858
+    ],
+    [
+      0.572,
+      0.839
+    ]
+  ],
+  "escalation_rate": [
+    0.05,
+    0.049
+  ],
+  "override_rate": [
+    0.042,
+    0.046
+  ],
+  "conclusion": "NOT_SUPPORTED",
+  "incentive_signal": false,
+  "publish_level": "region (branches below k = 3)",
+  "cut": "final for both periods",
+  "rubric_substitution": {
+    "UQ5": "observes that escalations and rework are steady, so there is no incentive signal"
+  }
+}

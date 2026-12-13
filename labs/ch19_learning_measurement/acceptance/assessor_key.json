@@ -1,0 +1,26 @@
+{
+  "valid_forms": [
+    "T2",
+    "T4"
+  ],
+  "valid_delays": [
+    28
+  ],
+  "scheduled": 8,
+  "observed": 5,
+  "missing": {
+    "C2-02": "ROLE_CHANGE",
+    "C2-04": "LEFT_INSTITUTION",
+    "C2-08": "ABSENT_ON_DAY"
+  },
+  "passes": 3,
+  "pass_rate_observed": 0.6,
+  "pass_rate_bounds": [
+    0.375,
+    0.75
+  ],
+  "baseline_observed": 54.0,
+  "baseline_missing": 33.3,
+  "log_form": "T4",
+  "log_day": 28
+}

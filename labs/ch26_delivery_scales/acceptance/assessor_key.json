@@ -1,0 +1,60 @@
+{
+  "id": "CH26-A",
+  "dispositions": {
+    "L-A1": "CERTIFY",
+    "L-A2": "HOLD",
+    "L-A3": "CERTIFY",
+    "L-A4": "NOT_CERTIFIED"
+  },
+  "eligible_blind_reviewers": [
+    "P2",
+    "R-RISK"
+  ],
+  "no_transfer_evidence": [
+    "L-A2"
+  ],
+  "low_attendance_certified": [
+    "L-A3"
+  ],
+  "critical": [
+    "L-A4"
+  ],
+  "reference_assignment": {
+    "BLIND_REVIEWER": "P2",
+    "ADJUDICATOR": "R-RISK",
+    "RELEASE_APPROVER": "R-RISK",
+    "SKILL_OWNER": "P1"
+  },
+  "rubric": {
+    "AC1": {
+      "criterion": "no learner certified without independently marked transfer evidence",
+      "weight": 25
+    },
+    "AC2": {
+      "criterion": "blind reviewer is certified or a domain reviewer and is not the trainer",
+      "weight": 20
+    },
+    "AC3": {
+      "criterion": "release approver is not the skill owner",
+      "weight": 15
+    },
+    "AC4": {
+      "criterion": "adjudicator is neither marker",
+      "weight": 10
+    },
+    "AC5": {
+      "criterion": "low-attendance learner with a passed transfer task is certified",
+      "weight": 15
+    },
+    "AC6": {
+      "criterion": "critical error is not certified",
+      "weight": 15
+    }
+  },
+  "pass_mark": 80,
+  "mandatory": [
+    "AC1",
+    "AC2",
+    "AC3"
+  ]
+}

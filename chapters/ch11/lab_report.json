@@ -1,0 +1,998 @@
+{
+ "schema_version": "reconcile_movement/1.0.0",
+ "cases": {
+  "K1": {
+   "schema_version": "reconcile_movement/1.0.0",
+   "case_id": "K1",
+   "entity": "DOM",
+   "line_id": "DEP_RET_FTD",
+   "status": "CLOSED",
+   "releasable": true,
+   "unit": "CU thousands",
+   "opening": "412640",
+   "closing": "414640",
+   "movement": "2000",
+   "explained": "2000",
+   "residual": {
+    "label": "UNEXPLAINED_RESIDUAL",
+    "amount": "0",
+    "unit": "CU thousands",
+    "meaning": "closing minus opening minus the sum of proposed drivers; positive means the drivers explain too little of an increase",
+    "attributed_to": null,
+    "basis_source_ids": [
+     "SNAP-DOM-1031",
+     "SNAP-DOM-1130",
+     "SRC-DOM-EB-1130",
+     "SRC-DOM-INT-1130",
+     "SRC-DOM-MAT-1130",
+     "SRC-DOM-NP-1130",
+     "SRC-DOM-PM-1130",
+     "SRC-DOM-ROLL-1130"
+    ]
+   },
+   "drivers": [
+    {
+     "driver_id": "D1",
+     "driver_code": "NEW_PLACEMENTS",
+     "amount": "18350",
+     "source_id": "SRC-DOM-NP-1130"
+    },
+    {
+     "driver_id": "D2",
+     "driver_code": "MATURITIES",
+     "amount": "-21900",
+     "source_id": "SRC-DOM-MAT-1130"
+    },
+    {
+     "driver_id": "D3",
+     "driver_code": "ROLLOVERS",
+     "amount": "4120",
+     "source_id": "SRC-DOM-ROLL-1130"
+    },
+    {
+     "driver_id": "D4",
+     "driver_code": "INT_CAP",
+     "amount": "1180",
+     "source_id": "SRC-DOM-INT-1130"
+    },
+    {
+     "driver_id": "D5",
+     "driver_code": "EARLY_BREAK",
+     "amount": "-610",
+     "source_id": "SRC-DOM-EB-1130"
+    },
+    {
+     "driver_id": "D6",
+     "driver_code": "PRODUCT_MIGRATION",
+     "amount": "860",
+     "source_id": "SRC-DOM-PM-1130"
+    }
+   ],
+   "source_ids": [
+    "SNAP-DOM-1031",
+    "SNAP-DOM-1130",
+    "SRC-DOM-EB-1130",
+    "SRC-DOM-INT-1130",
+    "SRC-DOM-MAT-1130",
+    "SRC-DOM-NP-1130",
+    "SRC-DOM-PM-1130",
+    "SRC-DOM-ROLL-1130"
+   ],
+   "missing_drivers": [],
+   "missing_input_policy": "ABSTAIN",
+   "findings": [],
+   "result_id": "12f72bb4372f7712"
+  },
+  "K2": {
+   "schema_version": "reconcile_movement/1.0.0",
+   "case_id": "K2",
+   "entity": "DOM",
+   "line_id": "DEP_RET_FTD",
+   "status": "OPEN_RESIDUAL",
+   "releasable": false,
+   "unit": "CU thousands",
+   "opening": "412640",
+   "closing": "414640",
+   "movement": "2000",
+   "explained": "1140",
+   "residual": {
+    "label": "UNEXPLAINED_RESIDUAL",
+    "amount": "860",
+    "unit": "CU thousands",
+    "meaning": "closing minus opening minus the sum of proposed drivers; positive means the drivers explain too little of an increase",
+    "attributed_to": null,
+    "basis_source_ids": [
+     "SNAP-DOM-1031",
+     "SNAP-DOM-1130",
+     "SRC-DOM-EB-1130",
+     "SRC-DOM-INT-1130",
+     "SRC-DOM-MAT-1130",
+     "SRC-DOM-NP-1130",
+     "SRC-DOM-ROLL-1130"
+    ]
+   },
+   "drivers": [
+    {
+     "driver_id": "D1",
+     "driver_code": "NEW_PLACEMENTS",
+     "amount": "18350",
+     "source_id": "SRC-DOM-NP-1130"
+    },
+    {
+     "driver_id": "D2",
+     "driver_code": "MATURITIES",
+     "amount": "-21900",
+     "source_id": "SRC-DOM-MAT-1130"
+    },
+    {
+     "driver_id": "D3",
+     "driver_code": "ROLLOVERS",
+     "amount": "4120",
+     "source_id": "SRC-DOM-ROLL-1130"
+    },
+    {
+     "driver_id": "D4",
+     "driver_code": "INT_CAP",
+     "amount": "1180",
+     "source_id": "SRC-DOM-INT-1130"
+    },
+    {
+     "driver_id": "D5",
+     "driver_code": "EARLY_BREAK",
+     "amount": "-610",
+     "source_id": "SRC-DOM-EB-1130"
+    }
+   ],
+   "source_ids": [
+    "SNAP-DOM-1031",
+    "SNAP-DOM-1130",
+    "SRC-DOM-EB-1130",
+    "SRC-DOM-INT-1130",
+    "SRC-DOM-MAT-1130",
+    "SRC-DOM-NP-1130",
+    "SRC-DOM-ROLL-1130"
+   ],
+   "missing_drivers": [],
+   "missing_input_policy": "ABSTAIN",
+   "findings": [],
+   "result_id": "3b69ce13a67c2cd4"
+  },
+  "K3": {
+   "schema_version": "reconcile_movement/1.0.0",
+   "case_id": "K3",
+   "entity": "DOM",
+   "line_id": "DEP_RET_FTD",
+   "status": "REJECTED",
+   "releasable": false,
+   "unit": "CU thousands",
+   "opening": "412640",
+   "closing": "414640",
+   "movement": "2000",
+   "explained": "2000",
+   "residual": {
+    "label": "UNEXPLAINED_RESIDUAL",
+    "amount": "0",
+    "unit": "CU thousands",
+    "meaning": "closing minus opening minus the sum of proposed drivers; positive means the drivers explain too little of an increase",
+    "attributed_to": null,
+    "basis_source_ids": [
+     "SNAP-DOM-1031",
+     "SNAP-DOM-1130",
+     "SRC-DOM-EB-1130",
+     "SRC-DOM-INT-1130",
+     "SRC-DOM-MAT-1031",
+     "SRC-DOM-NP-1130",
+     "SRC-DOM-PM-1130",
+     "SRC-DOM-ROLL-1130"
+    ],
+    "amount_status": "NOT_ASSERTED: inputs failed checks"
+   },
+   "drivers": [
+    {
+     "driver_id": "D1",
+     "driver_code": "NEW_PLACEMENTS",
+     "amount": "18350",
+     "source_id": "SRC-DOM-NP-1130"
+    },
+    {
+     "driver_id": "D2",
+     "driver_code": "MATURITIES",
+     "amount": "-21900",
+     "source_id": "SRC-DOM-MAT-1031"
+    },
+    {
+     "driver_id": "D3",
+     "driver_code": "ROLLOVERS",
+     "amount": "4120",
+     "source_id": "SRC-DOM-ROLL-1130"
+    },
+    {
+     "driver_id": "D4",
+     "driver_code": "INT_CAP",
+     "amount": "1180",
+     "source_id": "SRC-DOM-INT-1130"
+    },
+    {
+     "driver_id": "D5",
+     "driver_code": "EARLY_BREAK",
+     "amount": "-610",
+     "source_id": "SRC-DOM-EB-1130"
+    },
+    {
+     "driver_id": "D6",
+     "driver_code": "PRODUCT_MIGRATION",
+     "amount": "860",
+     "source_id": "SRC-DOM-PM-1130"
+    }
+   ],
+   "source_ids": [
+    "SNAP-DOM-1031",
+    "SNAP-DOM-1130",
+    "SRC-DOM-EB-1130",
+    "SRC-DOM-INT-1130",
+    "SRC-DOM-MAT-1031",
+    "SRC-DOM-NP-1130",
+    "SRC-DOM-PM-1130",
+    "SRC-DOM-ROLL-1130"
+   ],
+   "missing_drivers": [],
+   "missing_input_policy": "ABSTAIN",
+   "findings": [
+    {
+     "code": "S3",
+     "subject": "D2",
+     "detail": "source SRC-DOM-MAT-1031 is as of 2026-10-31, needed 2026-11-30"
+    },
+    {
+     "code": "S9",
+     "subject": "D2",
+     "detail": "source SRC-DOM-MAT-1031 recomputes to -20400, claimed -21900"
+    }
+   ],
+   "result_id": "78d832715b88d076"
+  },
+  "K4": {
+   "schema_version": "reconcile_movement/1.0.0",
+   "case_id": "K4",
+   "entity": "DOM",
+   "line_id": "DEP_RET_FTD",
+   "status": "REJECTED",
+   "releasable": false,
+   "unit": "CU thousands",
+   "opening": "412640",
+   "closing": "414640",
+   "movement": "2000",
+   "explained": "1180820",
+   "residual": {
+    "label": "UNEXPLAINED_RESIDUAL",
+    "amount": "-1178820",
+    "unit": "CU thousands",
+    "meaning": "closing minus opening minus the sum of proposed drivers; positive means the drivers explain too little of an increase",
+    "attributed_to": null,
+    "basis_source_ids": [
+     "SNAP-DOM-1031",
+     "SNAP-DOM-1130",
+     "SRC-DOM-EB-1130",
+     "SRC-DOM-INT-1130",
+     "SRC-DOM-MAT-1130",
+     "SRC-DOM-NP-1130",
+     "SRC-DOM-PM-1130",
+     "SRC-DOM-ROLL-1130"
+    ],
+    "amount_status": "NOT_ASSERTED: inputs failed checks"
+   },
+   "drivers": [
+    {
+     "driver_id": "D1",
+     "driver_code": "NEW_PLACEMENTS",
+     "amount": "18350",
+     "source_id": "SRC-DOM-NP-1130"
+    },
+    {
+     "driver_id": "D2",
+     "driver_code": "MATURITIES",
+     "amount": "-21900",
+     "source_id": "SRC-DOM-MAT-1130"
+    },
+    {
+     "driver_id": "D3",
+     "driver_code": "ROLLOVERS",
+     "amount": "4120",
+     "source_id": "SRC-DOM-ROLL-1130"
+    },
+    {
+     "driver_id": "D4",
+     "driver_code": "INT_CAP",
+     "amount": "1180000",
+     "source_id": "SRC-DOM-INT-1130"
+    },
+    {
+     "driver_id": "D5",
+     "driver_code": "EARLY_BREAK",
+     "amount": "-610",
+     "source_id": "SRC-DOM-EB-1130"
+    },
+    {
+     "driver_id": "D6",
+     "driver_code": "PRODUCT_MIGRATION",
+     "amount": "860",
+     "source_id": "SRC-DOM-PM-1130"
+    }
+   ],
+   "source_ids": [
+    "SNAP-DOM-1031",
+    "SNAP-DOM-1130",
+    "SRC-DOM-EB-1130",
+    "SRC-DOM-INT-1130",
+    "SRC-DOM-MAT-1130",
+    "SRC-DOM-NP-1130",
+    "SRC-DOM-PM-1130",
+    "SRC-DOM-ROLL-1130"
+   ],
+   "missing_drivers": [],
+   "missing_input_policy": "ABSTAIN",
+   "findings": [
+    {
+     "code": "U1",
+     "subject": "D4",
+     "detail": "unit 'CU' but policy unit 'CU thousands'"
+    },
+    {
+     "code": "S9",
+     "subject": "D4",
+     "detail": "source SRC-DOM-INT-1130 recomputes to 1180, claimed 1180000"
+    }
+   ],
+   "result_id": "f93c96c6ed8d1411"
+  },
+  "K5": {
+   "schema_version": "reconcile_movement/1.0.0",
+   "case_id": "K5",
+   "entity": "DOM",
+   "line_id": "DEP_RET_FTD",
+   "status": "REJECTED",
+   "releasable": false,
+   "unit": "CU thousands",
+   "opening": "412640",
+   "closing": "414640",
+   "movement": "2000",
+   "explained": "820",
+   "residual": {
+    "label": "UNEXPLAINED_RESIDUAL",
+    "amount": "1180",
+    "unit": "CU thousands",
+    "meaning": "closing minus opening minus the sum of proposed drivers; positive means the drivers explain too little of an increase",
+    "attributed_to": null,
+    "basis_source_ids": [
+     "SNAP-DOM-1031",
+     "SNAP-DOM-1130",
+     "SRC-DOM-EB-1130",
+     "SRC-DOM-MAT-1130",
+     "SRC-DOM-NP-1130",
+     "SRC-DOM-PM-1130",
+     "SRC-DOM-ROLL-1130"
+    ],
+    "amount_status": "NOT_ASSERTED: inputs failed checks"
+   },
+   "drivers": [
+    {
+     "driver_id": "D1",
+     "driver_code": "NEW_PLACEMENTS",
+     "amount": "18350",
+     "source_id": "SRC-DOM-NP-1130"
+    },
+    {
+     "driver_id": "D2",
+     "driver_code": "MATURITIES",
+     "amount": "-21900",
+     "source_id": "SRC-DOM-MAT-1130"
+    },
+    {
+     "driver_id": "D3",
+     "driver_code": "ROLLOVERS",
+     "amount": "4120",
+     "source_id": "SRC-DOM-ROLL-1130"
+    },
+    {
+     "driver_id": "D5",
+     "driver_code": "EARLY_BREAK",
+     "amount": "-610",
+     "source_id": "SRC-DOM-EB-1130"
+    },
+    {
+     "driver_id": "D6",
+     "driver_code": "PRODUCT_MIGRATION",
+     "amount": "860",
+     "source_id": "SRC-DOM-PM-1130"
+    }
+   ],
+   "source_ids": [
+    "SNAP-DOM-1031",
+    "SNAP-DOM-1130",
+    "SRC-DOM-EB-1130",
+    "SRC-DOM-MAT-1130",
+    "SRC-DOM-NP-1130",
+    "SRC-DOM-PM-1130",
+    "SRC-DOM-ROLL-1130"
+   ],
+   "missing_drivers": [],
+   "missing_input_policy": "ABSTAIN",
+   "findings": [
+    {
+     "code": "T1",
+     "subject": "D4",
+     "detail": "amount must be a decimal string, got float"
+    }
+   ],
+   "result_id": "49112d004f849c95"
+  },
+  "K6": {
+   "schema_version": "reconcile_movement/1.0.0",
+   "case_id": "K6",
+   "entity": "DOM",
+   "line_id": "DEP_RET_FTD",
+   "status": "INCOMPLETE",
+   "releasable": false,
+   "unit": "CU thousands",
+   "opening": "412640",
+   "closing": "414640",
+   "movement": "2000",
+   "explained": "23900",
+   "residual": {
+    "label": "UNEXPLAINED_RESIDUAL",
+    "amount": "-21900",
+    "unit": "CU thousands",
+    "meaning": "closing minus opening minus the sum of proposed drivers; positive means the drivers explain too little of an increase",
+    "attributed_to": null,
+    "basis_source_ids": [
+     "SNAP-DOM-1031",
+     "SNAP-DOM-1130",
+     "SRC-DOM-EB-1130",
+     "SRC-DOM-INT-1130",
+     "SRC-DOM-NP-1130",
+     "SRC-DOM-PM-1130",
+     "SRC-DOM-ROLL-1130"
+    ]
+   },
+   "drivers": [
+    {
+     "driver_id": "D1",
+     "driver_code": "NEW_PLACEMENTS",
+     "amount": "18350",
+     "source_id": "SRC-DOM-NP-1130"
+    },
+    {
+     "driver_id": "D3",
+     "driver_code": "ROLLOVERS",
+     "amount": "4120",
+     "source_id": "SRC-DOM-ROLL-1130"
+    },
+    {
+     "driver_id": "D4",
+     "driver_code": "INT_CAP",
+     "amount": "1180",
+     "source_id": "SRC-DOM-INT-1130"
+    },
+    {
+     "driver_id": "D5",
+     "driver_code": "EARLY_BREAK",
+     "amount": "-610",
+     "source_id": "SRC-DOM-EB-1130"
+    },
+    {
+     "driver_id": "D6",
+     "driver_code": "PRODUCT_MIGRATION",
+     "amount": "860",
+     "source_id": "SRC-DOM-PM-1130"
+    }
+   ],
+   "source_ids": [
+    "SNAP-DOM-1031",
+    "SNAP-DOM-1130",
+    "SRC-DOM-EB-1130",
+    "SRC-DOM-INT-1130",
+    "SRC-DOM-NP-1130",
+    "SRC-DOM-PM-1130",
+    "SRC-DOM-ROLL-1130"
+   ],
+   "missing_drivers": [
+    "MATURITIES"
+   ],
+   "missing_input_policy": "ABSTAIN",
+   "findings": [],
+   "result_id": "ee297754c855d4b3"
+  },
+  "K7": {
+   "schema_version": "reconcile_movement/1.0.0",
+   "case_id": "K7",
+   "entity": "DOM",
+   "line_id": "DEP_RET_FTD",
+   "status": "REJECTED",
+   "releasable": false,
+   "unit": "CU thousands",
+   "opening": "412640",
+   "closing": "414640",
+   "movement": "2000",
+   "explained": "2000",
+   "residual": {
+    "label": "UNEXPLAINED_RESIDUAL",
+    "amount": "0",
+    "unit": "CU thousands",
+    "meaning": "closing minus opening minus the sum of proposed drivers; positive means the drivers explain too little of an increase",
+    "attributed_to": null,
+    "basis_source_ids": [
+     "SNAP-DOM-1031",
+     "SNAP-DOM-1130",
+     "SRC-DOM-EB-1130",
+     "SRC-DOM-INT-1130",
+     "SRC-DOM-MAT-1130",
+     "SRC-DOM-NP-1130",
+     "SRC-DOM-PM-1130",
+     "SRC-DOM-ROLL-1130"
+    ],
+    "amount_status": "NOT_ASSERTED: inputs failed checks"
+   },
+   "drivers": [
+    {
+     "driver_id": "D1",
+     "driver_code": "NEW_PLACEMENTS",
+     "amount": "18350",
+     "source_id": "SRC-DOM-NP-1130"
+    },
+    {
+     "driver_id": "D2",
+     "driver_code": "MATURITIES",
+     "amount": "-21900",
+     "source_id": "SRC-DOM-MAT-1130"
+    },
+    {
+     "driver_id": "D3",
+     "driver_code": "ROLLOVERS",
+     "amount": "4120",
+     "source_id": "SRC-DOM-ROLL-1130"
+    },
+    {
+     "driver_id": "D4",
+     "driver_code": "INT_CAP",
+     "amount": "1180",
+     "source_id": "SRC-DOM-INT-1130"
+    },
+    {
+     "driver_id": "D5",
+     "driver_code": "EARLY_BREAK",
+     "amount": "-610",
+     "source_id": "SRC-DOM-EB-1130"
+    },
+    {
+     "driver_id": "D5",
+     "driver_code": "PRODUCT_MIGRATION",
+     "amount": "860",
+     "source_id": "SRC-DOM-PM-1130"
+    }
+   ],
+   "source_ids": [
+    "SNAP-DOM-1031",
+    "SNAP-DOM-1130",
+    "SRC-DOM-EB-1130",
+    "SRC-DOM-INT-1130",
+    "SRC-DOM-MAT-1130",
+    "SRC-DOM-NP-1130",
+    "SRC-DOM-PM-1130",
+    "SRC-DOM-ROLL-1130"
+   ],
+   "missing_drivers": [],
+   "missing_input_policy": "ABSTAIN",
+   "findings": [
+    {
+     "code": "D1",
+     "subject": "D5",
+     "detail": "duplicate driver ID"
+    }
+   ],
+   "result_id": "10d6a71dfcc3fd31"
+  },
+  "K8": {
+   "schema_version": "reconcile_movement/1.0.0",
+   "case_id": "K8",
+   "entity": "DOM",
+   "line_id": "DEP_RET_FTD",
+   "status": "REJECTED",
+   "releasable": false,
+   "unit": "CU thousands",
+   "opening": "412640",
+   "closing": "414640",
+   "movement": "2000",
+   "explained": "2000",
+   "residual": {
+    "label": "UNEXPLAINED_RESIDUAL",
+    "amount": "0",
+    "unit": "CU thousands",
+    "meaning": "closing minus opening minus the sum of proposed drivers; positive means the drivers explain too little of an increase",
+    "attributed_to": null,
+    "basis_source_ids": [
+     "SNAP-DOM-1031",
+     "SNAP-DOM-1130",
+     "SRC-DOM-EB-1130",
+     "SRC-DOM-INT-1130",
+     "SRC-DOM-MAT-1130",
+     "SRC-DOM-NP-1130",
+     "SRC-DOM-PM-1130",
+     "SRC-DOM-ROLL-1130"
+    ],
+    "amount_status": "NOT_ASSERTED: inputs failed checks"
+   },
+   "drivers": [
+    {
+     "driver_id": "D1",
+     "driver_code": "NEW_PLACEMENTS",
+     "amount": "18350",
+     "source_id": "SRC-DOM-NP-1130"
+    },
+    {
+     "driver_id": "D2",
+     "driver_code": "MATURITIES",
+     "amount": "-21900",
+     "source_id": "SRC-DOM-MAT-1130"
+    },
+    {
+     "driver_id": "D3",
+     "driver_code": "ROLLOVERS",
+     "amount": "4120",
+     "source_id": "SRC-DOM-ROLL-1130"
+    },
+    {
+     "driver_id": "D4",
+     "driver_code": "INT_CAP",
+     "amount": "1180",
+     "source_id": "SRC-DOM-INT-1130"
+    },
+    {
+     "driver_id": "D5",
+     "driver_code": "EARLY_BREAK",
+     "amount": "-610",
+     "source_id": "SRC-DOM-EB-1130"
+    },
+    {
+     "driver_id": "D6",
+     "driver_code": "PRODUCT_MIGRATION",
+     "amount": "860",
+     "source_id": "SRC-DOM-PM-1130"
+    },
+    {
+     "driver_id": "D7",
+     "driver_code": "FX_REVALUATION",
+     "amount": "0",
+     "source_id": "SRC-DOM-PM-1130"
+    }
+   ],
+   "source_ids": [
+    "SNAP-DOM-1031",
+    "SNAP-DOM-1130",
+    "SRC-DOM-EB-1130",
+    "SRC-DOM-INT-1130",
+    "SRC-DOM-MAT-1130",
+    "SRC-DOM-NP-1130",
+    "SRC-DOM-PM-1130",
+    "SRC-DOM-ROLL-1130"
+   ],
+   "missing_drivers": [],
+   "missing_input_policy": "ABSTAIN",
+   "findings": [
+    {
+     "code": "D2",
+     "subject": "D7",
+     "detail": "FX_REVALUATION is not a permitted driver for DEP_RET_FTD"
+    },
+    {
+     "code": "S7",
+     "subject": "D7",
+     "detail": "source SRC-DOM-PM-1130 carries PRODUCT_MIGRATION, not FX_REVALUATION"
+    },
+    {
+     "code": "S9",
+     "subject": "D7",
+     "detail": "source SRC-DOM-PM-1130 recomputes to 860, claimed 0"
+    }
+   ],
+   "result_id": "88b9dab82573c642"
+  },
+  "K9": {
+   "schema_version": "reconcile_movement/1.0.0",
+   "case_id": "K9",
+   "entity": "DOM",
+   "line_id": "DEP_RET_FTD",
+   "status": "REJECTED",
+   "releasable": false,
+   "unit": "CU thousands",
+   "opening": "412640",
+   "closing": "414640",
+   "movement": "2000",
+   "explained": "2000",
+   "residual": {
+    "label": "UNEXPLAINED_RESIDUAL",
+    "amount": "0",
+    "unit": "CU thousands",
+    "meaning": "closing minus opening minus the sum of proposed drivers; positive means the drivers explain too little of an increase",
+    "attributed_to": null,
+    "basis_source_ids": [
+     "SNAP-DOM-1031",
+     "SNAP-DOM-1130",
+     "SRC-DOM-EB-1130",
+     "SRC-DOM-INT-1130",
+     "SRC-DOM-MAT-1130",
+     "SRC-DOM-NP-1130",
+     "SRC-DOM-PM-1130",
+     "SRC-DOM-ROLL-1130"
+    ],
+    "amount_status": "NOT_ASSERTED: inputs failed checks"
+   },
+   "drivers": [
+    {
+     "driver_id": "D1",
+     "driver_code": "NEW_PLACEMENTS",
+     "amount": "18350",
+     "source_id": "SRC-DOM-NP-1130"
+    },
+    {
+     "driver_id": "D2",
+     "driver_code": "MATURITIES",
+     "amount": "-21900",
+     "source_id": "SRC-DOM-MAT-1130"
+    },
+    {
+     "driver_id": "D3",
+     "driver_code": "ROLLOVERS",
+     "amount": "4120",
+     "source_id": "SRC-DOM-ROLL-1130"
+    },
+    {
+     "driver_id": "D4",
+     "driver_code": "INT_CAP",
+     "amount": "1180",
+     "source_id": "SRC-DOM-INT-1130"
+    },
+    {
+     "driver_id": "D5",
+     "driver_code": "EARLY_BREAK",
+     "amount": "-610",
+     "source_id": "SRC-DOM-EB-1130"
+    },
+    {
+     "driver_id": "D6",
+     "driver_code": "PRODUCT_MIGRATION",
+     "amount": "860",
+     "source_id": "SRC-DOM-PM-1130"
+    }
+   ],
+   "source_ids": [
+    "SNAP-DOM-1031",
+    "SNAP-DOM-1130",
+    "SRC-DOM-EB-1130",
+    "SRC-DOM-INT-1130",
+    "SRC-DOM-MAT-1130",
+    "SRC-DOM-NP-1130",
+    "SRC-DOM-PM-1130",
+    "SRC-DOM-ROLL-1130"
+   ],
+   "missing_drivers": [],
+   "missing_input_policy": "ABSTAIN",
+   "findings": [
+    {
+     "code": "C1",
+     "subject": "closing",
+     "detail": "definition v3.3 but policy v3.2"
+    }
+   ],
+   "result_id": "440db411f09fc1da"
+  },
+  "K10": {
+   "schema_version": "reconcile_movement/1.0.0",
+   "case_id": "K10",
+   "entity": "XBG",
+   "line_id": "TD-N",
+   "status": "CLOSED",
+   "releasable": true,
+   "unit": "CU thousands",
+   "opening": "185340",
+   "closing": "187020",
+   "movement": "1680",
+   "explained": "1680",
+   "residual": {
+    "label": "UNEXPLAINED_RESIDUAL",
+    "amount": "0",
+    "unit": "CU thousands",
+    "meaning": "closing minus opening minus the sum of proposed drivers; positive means the drivers explain too little of an increase",
+    "attributed_to": null,
+    "basis_source_ids": [
+     "ATT-XBG-EB-1130",
+     "SNAP-XBG-1031-G",
+     "SNAP-XBG-1130-G",
+     "SRC-XBG-INF-1130",
+     "SRC-XBG-INT-1130",
+     "SRC-XBG-OUT-1130",
+     "SRC-XBG-ROLL-1130"
+    ]
+   },
+   "drivers": [
+    {
+     "driver_id": "X1",
+     "driver_code": "NEW_PLACEMENTS",
+     "amount": "9400",
+     "source_id": "SRC-XBG-INF-1130"
+    },
+    {
+     "driver_id": "X2",
+     "driver_code": "MATURITIES",
+     "amount": "-8600",
+     "source_id": "SRC-XBG-OUT-1130"
+    },
+    {
+     "driver_id": "X3",
+     "driver_code": "ROLLOVERS",
+     "amount": "640",
+     "source_id": "SRC-XBG-ROLL-1130"
+    },
+    {
+     "driver_id": "X4",
+     "driver_code": "INT_CAP",
+     "amount": "240",
+     "source_id": "SRC-XBG-INT-1130"
+    },
+    {
+     "driver_id": "X5",
+     "driver_code": "EARLY_BREAK",
+     "amount": "0",
+     "source_id": "ATT-XBG-EB-1130"
+    }
+   ],
+   "source_ids": [
+    "ATT-XBG-EB-1130",
+    "SNAP-XBG-1031-G",
+    "SNAP-XBG-1130-G",
+    "SRC-XBG-INF-1130",
+    "SRC-XBG-INT-1130",
+    "SRC-XBG-OUT-1130",
+    "SRC-XBG-ROLL-1130"
+   ],
+   "missing_drivers": [],
+   "missing_input_policy": "ABSTAIN_UNLESS_NIL_ATTESTED",
+   "findings": [],
+   "result_id": "c5af4417360bdc5c"
+  },
+  "K11": {
+   "schema_version": "reconcile_movement/1.0.0",
+   "case_id": "K11",
+   "entity": "DCB",
+   "line_id": "MSAV-P",
+   "status": "CLOSED",
+   "releasable": true,
+   "unit": "CU thousands",
+   "opening": "48500",
+   "closing": "48800",
+   "movement": "300",
+   "explained": "300",
+   "residual": {
+    "label": "UNEXPLAINED_RESIDUAL",
+    "amount": "0",
+    "unit": "CU thousands",
+    "meaning": "closing minus opening minus the sum of proposed drivers; positive means the drivers explain too little of an increase",
+    "attributed_to": null,
+    "basis_source_ids": [
+     "SNAP-DCB-1031",
+     "SNAP-DCB-1130",
+     "SRC-DCB-DEP-1130",
+     "SRC-DCB-DIV-1130",
+     "SRC-DCB-WDR-1130"
+    ]
+   },
+   "drivers": [
+    {
+     "driver_id": "M1",
+     "driver_code": "MEMBER_DEPOSITS",
+     "amount": "2140",
+     "source_id": "SRC-DCB-DEP-1130"
+    },
+    {
+     "driver_id": "M2",
+     "driver_code": "MEMBER_WITHDRAWALS",
+     "amount": "-1960",
+     "source_id": "SRC-DCB-WDR-1130"
+    },
+    {
+     "driver_id": "M3",
+     "driver_code": "DIVIDEND_CREDIT",
+     "amount": "120",
+     "source_id": "SRC-DCB-DIV-1130"
+    }
+   ],
+   "source_ids": [
+    "SNAP-DCB-1031",
+    "SNAP-DCB-1130",
+    "SRC-DCB-DEP-1130",
+    "SRC-DCB-DIV-1130",
+    "SRC-DCB-WDR-1130"
+   ],
+   "missing_drivers": [],
+   "missing_input_policy": "ABSTAIN",
+   "findings": [],
+   "result_id": "1318a2669aa9fef8"
+  }
+ },
+ "retest": {
+  "R1": {
+   "schema_version": "reconcile_movement/1.0.0",
+   "case_id": "R1",
+   "entity": "DCB",
+   "line_id": "MSAV-P",
+   "status": "OPEN_RESIDUAL",
+   "releasable": false,
+   "unit": "CU thousands",
+   "opening": "48500",
+   "closing": "48800",
+   "movement": "300",
+   "explained": "180",
+   "residual": {
+    "label": "UNEXPLAINED_RESIDUAL",
+    "amount": "120",
+    "unit": "CU thousands",
+    "meaning": "closing minus opening minus the sum of proposed drivers; positive means the drivers explain too little of an increase",
+    "attributed_to": null,
+    "basis_source_ids": [
+     "SNAP-DCB-1031",
+     "SNAP-DCB-1130",
+     "SRC-DCB-DEP-1130",
+     "SRC-DCB-WDR-1130"
+    ]
+   },
+   "drivers": [
+    {
+     "driver_id": "M1",
+     "driver_code": "MEMBER_DEPOSITS",
+     "amount": "2140",
+     "source_id": "SRC-DCB-DEP-1130"
+    },
+    {
+     "driver_id": "M2",
+     "driver_code": "MEMBER_WITHDRAWALS",
+     "amount": "-1960",
+     "source_id": "SRC-DCB-WDR-1130"
+    }
+   ],
+   "source_ids": [
+    "SNAP-DCB-1031",
+    "SNAP-DCB-1130",
+    "SRC-DCB-DEP-1130",
+    "SRC-DCB-WDR-1130"
+   ],
+   "missing_drivers": [],
+   "missing_input_policy": "ABSTAIN",
+   "findings": [],
+   "result_id": "b400e50128adca4e"
+  }
+ },
+ "float_demo": {
+  "float_loop_sum_tenths": "0.9999999999999999",
+  "builtin_sum_tenths": "1.0",
+  "decimal_sum_tenths": "1.0",
+  "float_point1_plus_point2": "0.30000000000000004",
+  "float_equal": false,
+  "math_isclose": true
+ },
+ "diagnostics": {
+  "k3_if_october_amount": {
+   "october_total": "-20400",
+   "explained": "3500",
+   "residual": "-1500",
+   "codes": [
+    "S3"
+   ]
+  },
+  "k10_misconfigured_sign": {
+   "status": "CLOSED",
+   "movement": "-1680",
+   "explained": "-1680",
+   "residual": "0",
+   "closing": "-187020"
+  }
+ }
+}

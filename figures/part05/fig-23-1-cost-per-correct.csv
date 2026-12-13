@@ -1,0 +1,5 @@
+route,total_cost_cu,independently_correct,escaped,cost_per_correct,reviewer_hours
+MANUAL,61535.0,197.0,3.0,312.36,117.5
+RULES,47734.0,198.8,1.2,240.11,117.9
+STAT,51694.88,195.58,4.42,264.32,174.29
+LM,65232.5,185.0,15.0,352.61,296.25

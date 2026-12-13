@@ -1,0 +1,61 @@
+{
+  "note": "Synthetic learner records for teaching. Not real people.",
+  "learners": [
+    {
+      "learner_id": "L-07",
+      "modules_completed": 4,
+      "terminology_answers": {
+        "T01": "a",
+        "T02": "b",
+        "T03": "a",
+        "T04": "b",
+        "T05": "a",
+        "T06": "b",
+        "T07": "b",
+        "T08": "a",
+        "T09": "a",
+        "T10": "c"
+      },
+      "diagnostic_decisions": {
+        "D1": "RELEASE",
+        "D2": "RELEASE",
+        "D3": "RELEASE",
+        "D4": "RELEASE"
+      },
+      "bridge_exercise": {
+        "movement": 2000,
+        "residual": 0
+      },
+      "workplace_observations": [],
+      "operational_measures": []
+    },
+    {
+      "learner_id": "L-12",
+      "modules_completed": 4,
+      "terminology_answers": {
+        "T01": "a",
+        "T02": "b",
+        "T03": "a",
+        "T04": "a",
+        "T05": "a",
+        "T06": "b",
+        "T07": "c",
+        "T08": "a",
+        "T09": "b",
+        "T10": "a"
+      },
+      "diagnostic_decisions": {
+        "D1": "RELEASE",
+        "D2": "REJECT",
+        "D3": "REJECT",
+        "D4": "REJECT"
+      },
+      "bridge_exercise": {
+        "movement": 2000,
+        "residual": 0
+      },
+      "workplace_observations": [],
+      "operational_measures": []
+    }
+  ]
+}

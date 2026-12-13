@@ -1,0 +1,22 @@
+{
+  "case_id": "B-DOM-4",
+  "movement_k": 560,
+  "explained_k": 560,
+  "residual_k": 0,
+  "findings": [
+    "ROLLOVERS:F2"
+  ],
+  "decision": "HOLD",
+  "escalate_to": [
+    "Retail Deposits Product Control"
+  ],
+  "lag_days": 5,
+  "permitted_drivers": [
+    "EARLY_BREAK",
+    "INT_CAP",
+    "MATURITIES",
+    "NEW_PLACEMENTS",
+    "PRODUCT_MIGRATION",
+    "ROLLOVERS"
+  ]
+}

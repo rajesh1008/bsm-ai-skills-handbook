@@ -1,0 +1,58 @@
+[
+ {
+  "id": "uses",
+  "label": "uses per week",
+  "movable_without_better_work": true,
+  "per_person_on_naive_board": true,
+  "independent": false
+ },
+ {
+  "id": "results_all",
+  "label": "results per week (all uses)",
+  "movable_without_better_work": true,
+  "per_person_on_naive_board": true,
+  "independent": false
+ },
+ {
+  "id": "distinct_cases",
+  "label": "distinct cases per week",
+  "movable_without_better_work": false,
+  "per_person_on_naive_board": false,
+  "independent": false
+ },
+ {
+  "id": "abandon_rate",
+  "label": "abandonment rate (all uses)",
+  "movable_without_better_work": true,
+  "per_person_on_naive_board": false,
+  "independent": false
+ },
+ {
+  "id": "escalation_rate",
+  "label": "escalations per distinct case",
+  "movable_without_better_work": true,
+  "per_person_on_naive_board": true,
+  "independent": false
+ },
+ {
+  "id": "unsupported_rate",
+  "label": "unsupported conclusions per distinct result",
+  "movable_without_better_work": false,
+  "per_person_on_naive_board": false,
+  "independent": false
+ },
+ {
+  "id": "override_rate",
+  "label": "reviewer overrides per distinct result",
+  "movable_without_better_work": false,
+  "per_person_on_naive_board": false,
+  "independent": false
+ },
+ {
+  "id": "independent_quality",
+  "label": "independently correct share of the blind sample",
+  "movable_without_better_work": false,
+  "per_person_on_naive_board": false,
+  "independent": true
+ }
+]

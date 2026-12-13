@@ -1,0 +1,253 @@
+{
+  "map": {
+    "T01": {
+      "R": [
+        "AN"
+      ],
+      "A": [],
+      "C": [],
+      "assumed": []
+    },
+    "T02": {
+      "R": [
+        "AN"
+      ],
+      "A": [],
+      "C": [],
+      "assumed": []
+    },
+    "T03": {
+      "R": [
+        "AN:program"
+      ],
+      "A": [],
+      "C": [],
+      "assumed": [
+        {
+          "by": "AN",
+          "other": "RV",
+          "mode": "fallback",
+          "statement": "AN-3"
+        },
+        {
+          "by": "RV",
+          "other": "AN",
+          "mode": "fallback",
+          "statement": "RV-2"
+        }
+      ]
+    },
+    "T04": {
+      "R": [
+        "AN"
+      ],
+      "A": [],
+      "C": [
+        "RV"
+      ],
+      "assumed": []
+    },
+    "T05": {
+      "R": [
+        "AN"
+      ],
+      "A": [],
+      "C": [],
+      "assumed": []
+    },
+    "T06": {
+      "R": [
+        "AN"
+      ],
+      "A": [],
+      "C": [],
+      "assumed": []
+    },
+    "T07": {
+      "R": [],
+      "A": [
+        "RV"
+      ],
+      "C": [],
+      "assumed": []
+    },
+    "T08": {
+      "R": [],
+      "A": [
+        "EX"
+      ],
+      "C": [],
+      "assumed": []
+    },
+    "T09": {
+      "R": [
+        "DS"
+      ],
+      "A": [],
+      "C": [],
+      "assumed": []
+    },
+    "T10": {
+      "R": [
+        "DS"
+      ],
+      "A": [],
+      "C": [],
+      "assumed": []
+    },
+    "T11": {
+      "R": [
+        "EN"
+      ],
+      "A": [],
+      "C": [],
+      "assumed": []
+    },
+    "T12": {
+      "R": [],
+      "A": [
+        "EX",
+        "PO"
+      ],
+      "C": [],
+      "assumed": []
+    },
+    "T13": {
+      "R": [
+        "EX"
+      ],
+      "A": [],
+      "C": [],
+      "assumed": []
+    }
+  },
+  "checks": {
+    "M1": [],
+    "M2": [],
+    "M3": [],
+    "M4": [
+      {
+        "task": "T03",
+        "assumed_by": "AN",
+        "assumes": "RV",
+        "mode": "fallback",
+        "statement": "AN-3"
+      },
+      {
+        "task": "T03",
+        "assumed_by": "RV",
+        "assumes": "AN",
+        "mode": "fallback",
+        "statement": "RV-2"
+      }
+    ],
+    "M5": [],
+    "M6": []
+  },
+  "gap_size": {
+    "month_ends": 6,
+    "fallback_month_ends": 2,
+    "released_without_any_check_record": 2,
+    "share_released_unchecked": "1/3",
+    "dates": [
+      "2026-07-31",
+      "2026-09-30"
+    ]
+  },
+  "requirements": [
+    {
+      "id": "IR-1",
+      "kind": "interface",
+      "task": "T03",
+      "mode": "fallback",
+      "text": "Every pack submitted for release carries a check receipt listing each freshness and provenance rule in the governing definition set, who or what ran it (program version or named analyst) and its result; the release step refuses a pack without one.",
+      "derived_from": [
+        "AN-3",
+        "RV-2",
+        "review_log"
+      ],
+      "evidence": {
+        "month_ends": 6,
+        "fallback_month_ends": 2,
+        "released_without_any_check_record": 2,
+        "share_released_unchecked": "1/3",
+        "dates": [
+          "2026-07-31",
+          "2026-09-30"
+        ]
+      }
+    },
+    {
+      "id": "TR-1",
+      "kind": "training",
+      "task": "T03",
+      "mode": "fallback",
+      "text": "Reviewers recognise a missing or partial check receipt and can perform an unaided freshness and label spot check on any one driver (CC-MOV-01 standard item H3, assessed under MR-MOV-01 conditions).",
+      "derived_from": [
+        "AN-3",
+        "RV-2"
+      ],
+      "evidence": {
+        "month_ends": 6,
+        "fallback_month_ends": 2,
+        "released_without_any_check_record": 2,
+        "share_released_unchecked": "1/3",
+        "dates": [
+          "2026-07-31",
+          "2026-09-30"
+        ]
+      }
+    }
+  ],
+  "settings": {
+    "DOM": {
+      "trainer_is_blind_assessor": true,
+      "control": "Trainer may not be the blinded assessor of their own trainees: assessment marked by the head of treasury's nominee from another team, or blind exchange with a peer institution."
+    },
+    "XBG": {
+      "trainer_is_blind_assessor": false,
+      "control": "Customer-level extracts stay in the subsidiary: the group sees aggregated drivers only, so T03 must be performed locally and the receipt sent to group."
+    },
+    "DCB": {
+      "trainer_is_blind_assessor": false,
+      "control": "With one part-time reviewer, the offline tool must print the check receipt before the reviewer sees the pack, and an alternate approver is named for absence."
+    }
+  },
+  "receipt_rules": [
+    "F1",
+    "F2",
+    "F3",
+    "F4",
+    "P1",
+    "P2",
+    "P3"
+  ],
+  "receipt_tests": {
+    "PK-A program receipt": {
+      "decision": "ACCEPT",
+      "reasons": []
+    },
+    "PK-B manual receipt, named analyst": {
+      "decision": "ACCEPT",
+      "reasons": []
+    },
+    "PK-C no receipt": {
+      "decision": "REFUSE",
+      "reasons": [
+        "no check receipt"
+      ]
+    },
+    "PK-D manual receipt, two rules missing": {
+      "decision": "REFUSE",
+      "reasons": [
+        "rules missing: F3, P1"
+      ]
+    },
+    "PK-E complete rules, nobody named": {
+      "decision": "REFUSE",
+      "reasons": [
+        "ran_by not stated"
+      ]
+    }
+  }
+}

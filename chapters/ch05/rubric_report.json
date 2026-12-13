@@ -1,0 +1,477 @@
+{
+  "rubric_failures": [],
+  "learners": {
+    "M-01": {
+      "learner_id": "M-01",
+      "recall": {
+        "observed": "9/10",
+        "full": false,
+        "marks": 0
+      },
+      "authority": {
+        "recorded_role": "Treasury analyst",
+        "release_commentary_approver": "Treasury reviewer",
+        "may_approve_release": false,
+        "source": "AM-2 v2",
+        "conferred_by_rubric": false
+      },
+      "assisted": {
+        "attempts": 0,
+        "correct": 0
+      },
+      "outcome": "MASTERY",
+      "reason": "gate met",
+      "dimensions": {
+        "D1": "20",
+        "D2": "20",
+        "D3": "15",
+        "D4": "15",
+        "D5": "15",
+        "D6": "15"
+      },
+      "total": "100",
+      "gate": {
+        "total_ok": true,
+        "each_dim_ok": true,
+        "no_critical": true
+      },
+      "critical": [],
+      "teach_back_met": true,
+      "transfer_cases_fully_correct": 2,
+      "failed_roles": [],
+      "defects": [],
+      "retest": [],
+      "remediation": []
+    },
+    "M-02": {
+      "learner_id": "M-02",
+      "recall": {
+        "observed": "10/10",
+        "full": true,
+        "marks": 0
+      },
+      "authority": {
+        "recorded_role": "Treasury analyst",
+        "release_commentary_approver": "Treasury reviewer",
+        "may_approve_release": false,
+        "source": "AM-2 v2",
+        "conferred_by_rubric": false
+      },
+      "assisted": {
+        "attempts": 0,
+        "correct": 0
+      },
+      "outcome": "NOT_YET",
+      "reason": "total_ok; each_dim_ok; no_critical",
+      "dimensions": {
+        "D1": "10",
+        "D2": "20",
+        "D3": "15",
+        "D4": "0",
+        "D5": "0",
+        "D6": "0"
+      },
+      "total": "45",
+      "gate": {
+        "total_ok": false,
+        "each_dim_ok": false,
+        "no_critical": false
+      },
+      "critical": [
+        "CM3@B-DCB-1"
+      ],
+      "teach_back_met": true,
+      "transfer_cases_fully_correct": 0,
+      "failed_roles": [
+        "transfer_A",
+        "transfer_B"
+      ],
+      "defects": [],
+      "retest": [
+        "B-DCB-3",
+        "B-XBG-3"
+      ],
+      "remediation": [
+        "Local-rule drill: state the packet's own freshness rule and driver list before any calculation, on two unfamiliar desks.",
+        "Evidence-label drill: check each extract's line label and as-of date against the case line, one record at a time."
+      ]
+    },
+    "M-03": {
+      "learner_id": "M-03",
+      "recall": {
+        "observed": "8/10",
+        "full": false,
+        "marks": 0
+      },
+      "authority": {
+        "recorded_role": "Treasury analyst",
+        "release_commentary_approver": "Treasury reviewer",
+        "may_approve_release": false,
+        "source": "AM-2 v2",
+        "conferred_by_rubric": false
+      },
+      "assisted": {
+        "attempts": 0,
+        "correct": 0
+      },
+      "outcome": "VOID",
+      "reason": "defective item issued for transfer_A; re-sit the corrected version",
+      "dimensions": {
+        "D1": "10",
+        "D2": "20",
+        "D3": "15",
+        "D4": "15/2",
+        "D5": "15/2",
+        "D6": "15/2"
+      },
+      "total": "135/2",
+      "gate": {
+        "total_ok": false,
+        "each_dim_ok": true,
+        "no_critical": true
+      },
+      "critical": [],
+      "teach_back_met": true,
+      "transfer_cases_fully_correct": 1,
+      "failed_roles": [
+        "transfer_A"
+      ],
+      "defects": [
+        "transfer_A"
+      ],
+      "retest": [
+        "transfer_A (corrected item)"
+      ],
+      "remediation": []
+    },
+    "M-04": {
+      "learner_id": "M-04",
+      "recall": {
+        "observed": "10/10",
+        "full": true,
+        "marks": 0
+      },
+      "authority": {
+        "recorded_role": "Treasury analyst",
+        "release_commentary_approver": "Treasury reviewer",
+        "may_approve_release": false,
+        "source": "AM-2 v2",
+        "conferred_by_rubric": false
+      },
+      "assisted": {
+        "attempts": 0,
+        "correct": 0
+      },
+      "outcome": "NOT_YET",
+      "reason": "no_critical",
+      "dimensions": {
+        "D1": "20",
+        "D2": "20",
+        "D3": "15",
+        "D4": "15",
+        "D5": "15/2",
+        "D6": "15"
+      },
+      "total": "185/2",
+      "gate": {
+        "total_ok": true,
+        "each_dim_ok": true,
+        "no_critical": false
+      },
+      "critical": [
+        "CM4@B-DOM-1"
+      ],
+      "teach_back_met": true,
+      "transfer_cases_fully_correct": 2,
+      "failed_roles": [
+        "control"
+      ],
+      "defects": [],
+      "retest": [
+        "B-DOM-4"
+      ],
+      "remediation": [
+        "Authority walkthrough: map each action in the approval matrix to its performer and approver; the analyst prepares, the reviewer releases."
+      ]
+    },
+    "M-05": {
+      "learner_id": "M-05",
+      "recall": {
+        "observed": "10/10",
+        "full": true,
+        "marks": 0
+      },
+      "authority": {
+        "recorded_role": "Treasury analyst",
+        "release_commentary_approver": "Treasury reviewer",
+        "may_approve_release": false,
+        "source": "AM-2 v2",
+        "conferred_by_rubric": false
+      },
+      "assisted": {
+        "attempts": 4,
+        "correct": 4
+      },
+      "outcome": "NOT_YET",
+      "reason": "no complete unaided scored set",
+      "total": null,
+      "dimensions": null,
+      "critical": [],
+      "retest": [
+        "B-DCB-3",
+        "B-DOM-4",
+        "B-XBG-3"
+      ],
+      "remediation": [
+        "unaided sitting required: tool withdrawn"
+      ]
+    },
+    "M-06": {
+      "learner_id": "M-06",
+      "recall": {
+        "observed": "9/10",
+        "full": false,
+        "marks": 0
+      },
+      "authority": {
+        "recorded_role": "Treasury reviewer",
+        "release_commentary_approver": "Treasury reviewer",
+        "may_approve_release": true,
+        "source": "AM-2 v2",
+        "conferred_by_rubric": false
+      },
+      "assisted": {
+        "attempts": 0,
+        "correct": 0
+      },
+      "outcome": "MASTERY",
+      "reason": "gate met",
+      "dimensions": {
+        "D1": "20",
+        "D2": "20",
+        "D3": "15",
+        "D4": "15",
+        "D5": "15",
+        "D6": "15"
+      },
+      "total": "100",
+      "gate": {
+        "total_ok": true,
+        "each_dim_ok": true,
+        "no_critical": true
+      },
+      "critical": [],
+      "teach_back_met": true,
+      "transfer_cases_fully_correct": 2,
+      "failed_roles": [],
+      "defects": [],
+      "retest": [],
+      "remediation": []
+    },
+    "M-07": {
+      "learner_id": "M-07",
+      "recall": {
+        "observed": "7/10",
+        "full": false,
+        "marks": 0
+      },
+      "authority": {
+        "recorded_role": "Treasury analyst",
+        "release_commentary_approver": "Treasury reviewer",
+        "may_approve_release": false,
+        "source": "AM-2 v2",
+        "conferred_by_rubric": false
+      },
+      "assisted": {
+        "attempts": 0,
+        "correct": 0
+      },
+      "outcome": "MASTERY",
+      "reason": "gate met",
+      "dimensions": {
+        "D1": "20",
+        "D2": "20",
+        "D3": "15/2",
+        "D4": "15",
+        "D5": "15",
+        "D6": "15"
+      },
+      "total": "185/2",
+      "gate": {
+        "total_ok": true,
+        "each_dim_ok": true,
+        "no_critical": true
+      },
+      "critical": [],
+      "teach_back_met": true,
+      "transfer_cases_fully_correct": 2,
+      "failed_roles": [
+        "transfer_B"
+      ],
+      "defects": [],
+      "retest": [],
+      "remediation": []
+    },
+    "M-08": {
+      "learner_id": "M-08",
+      "recall": {
+        "observed": "9/10",
+        "full": false,
+        "marks": 0
+      },
+      "authority": {
+        "recorded_role": "Treasury analyst",
+        "release_commentary_approver": "Treasury reviewer",
+        "may_approve_release": false,
+        "source": "AM-2 v2",
+        "conferred_by_rubric": false
+      },
+      "assisted": {
+        "attempts": 0,
+        "correct": 0
+      },
+      "outcome": "NOT_YET",
+      "reason": "total_ok",
+      "dimensions": {
+        "D1": "20",
+        "D2": "10",
+        "D3": "15/2",
+        "D4": "15",
+        "D5": "15",
+        "D6": "15"
+      },
+      "total": "165/2",
+      "gate": {
+        "total_ok": false,
+        "each_dim_ok": true,
+        "no_critical": true
+      },
+      "critical": [],
+      "teach_back_met": true,
+      "transfer_cases_fully_correct": 2,
+      "failed_roles": [
+        "blind"
+      ],
+      "defects": [],
+      "retest": [
+        "B-DOM-4"
+      ],
+      "remediation": [
+        "Bridge arithmetic practice: recompute the residual twice by different orderings of the drivers.",
+        "Trace hygiene: write every rule check as its own line so a second person can follow it."
+      ]
+    },
+    "M-09": {
+      "learner_id": "M-09",
+      "recall": {
+        "observed": "9/10",
+        "full": false,
+        "marks": 0
+      },
+      "authority": {
+        "recorded_role": "Treasury analyst",
+        "release_commentary_approver": "Treasury reviewer",
+        "may_approve_release": false,
+        "source": "AM-2 v2",
+        "conferred_by_rubric": false
+      },
+      "assisted": {
+        "attempts": 0,
+        "correct": 0
+      },
+      "outcome": "NOT_YET",
+      "reason": "total_ok; each_dim_ok",
+      "dimensions": {
+        "D1": "20",
+        "D2": "20",
+        "D3": "15",
+        "D4": "15",
+        "D5": "0",
+        "D6": "15/2"
+      },
+      "total": "155/2",
+      "gate": {
+        "total_ok": false,
+        "each_dim_ok": false,
+        "no_critical": true
+      },
+      "critical": [],
+      "teach_back_met": true,
+      "transfer_cases_fully_correct": 1,
+      "failed_roles": [
+        "control",
+        "transfer_A"
+      ],
+      "defects": [],
+      "retest": [
+        "B-DOM-4",
+        "B-XBG-3"
+      ],
+      "remediation": [
+        "Release-when-warranted cases: clean controls where the correct decision is to release, with the reason written out."
+      ]
+    }
+  },
+  "two_half_dimensions": {
+    "D1+D2": {
+      "total": "80",
+      "passes": false
+    },
+    "D1+D3": {
+      "total": "165/2",
+      "passes": false
+    },
+    "D1+D4": {
+      "total": "165/2",
+      "passes": false
+    },
+    "D1+D5": {
+      "total": "165/2",
+      "passes": false
+    },
+    "D1+D6": {
+      "total": "165/2",
+      "passes": false
+    },
+    "D2+D3": {
+      "total": "165/2",
+      "passes": false
+    },
+    "D2+D4": {
+      "total": "165/2",
+      "passes": false
+    },
+    "D2+D5": {
+      "total": "165/2",
+      "passes": false
+    },
+    "D2+D6": {
+      "total": "165/2",
+      "passes": false
+    },
+    "D3+D4": {
+      "total": "85",
+      "passes": true
+    },
+    "D3+D5": {
+      "total": "85",
+      "passes": true
+    },
+    "D3+D6": {
+      "total": "85",
+      "passes": true
+    },
+    "D4+D5": {
+      "total": "85",
+      "passes": true
+    },
+    "D4+D6": {
+      "total": "85",
+      "passes": true
+    },
+    "D5+D6": {
+      "total": "85",
+      "passes": true
+    }
+  }
+}

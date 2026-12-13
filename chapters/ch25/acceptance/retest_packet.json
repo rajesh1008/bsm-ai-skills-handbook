@@ -1,0 +1,25 @@
+{
+  "id": "CH25-R",
+  "institution": "Digital Cooperative Bank",
+  "region": "R-N",
+  "change": "mobile reminder push from week 5; no named leaderboard",
+  "cut": "final for both periods",
+  "before": {
+    "uses": 252,
+    "distinct_cases": 240,
+    "sample": 40,
+    "correct": 30,
+    "escalations": 12,
+    "overrides": 9,
+    "results": 214
+  },
+  "after": {
+    "uses": 351,
+    "distinct_cases": 244,
+    "sample": 40,
+    "correct": 29,
+    "escalations": 12,
+    "overrides": 10,
+    "results": 219
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "custodian": "Assessment office (not a reviewer)",
+  "key": {
+    "MS-01": "L-01",
+    "MS-02": "L-02",
+    "MS-03": "L-03",
+    "MS-04": "L-04",
+    "MS-05": "L-05",
+    "MS-06": "L-06",
+    "MS-07": "L-07",
+    "MS-08": "L-08",
+    "MS-09": "L-09",
+    "MS-10": "L-10",
+    "MS-11": "L-11",
+    "MS-12": "L-12",
+    "MS-13": "L-13",
+    "MS-14": "L-14",
+    "MS-15": "L-15",
+    "MS-16": "L-16",
+    "MS-17": "L-17",
+    "MS-18": "L-18",
+    "MS-19": "L-19",
+    "MS-20": "L-20",
+    "MS-21": "L-21",
+    "MS-22": "L-22",
+    "MS-23": "L-23",
+    "MS-24": "L-24"
+  },
+  "note": "Learner identities are held here and never enter the reviewer packet."
+}

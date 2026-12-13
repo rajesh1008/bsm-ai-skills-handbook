@@ -1,0 +1,224 @@
+{
+ "packet": "EX3",
+ "institution": "Digital Cooperative Bank",
+ "entity": "DCB",
+ "line_id": "MFS",
+ "unit": "CU",
+ "business_date": "2027-01-31",
+ "prior_date": "2026-12-31",
+ "known_at_cutoff": "2027-02-02T12:00",
+ "tolerance": "0",
+ "sign_convention": "liability_positive",
+ "required_drivers": [
+  "NEW_FIXED",
+  "MATURITIES",
+  "INT_CREDIT",
+  "EARLY_WITHDRAWAL"
+ ],
+ "opening": {
+  "source_id": "SNAP-MFS-1231",
+  "balance": "22400000"
+ },
+ "closing": {
+  "source_id": "SNAP-MFS-0131",
+  "balance": "22731650"
+ },
+ "drivers": [
+  {
+   "driver_id": "F1",
+   "driver_code": "NEW_FIXED",
+   "amount": "1240300",
+   "source_id": "SRC-MFS-NEW-0131"
+  },
+  {
+   "driver_id": "F2",
+   "driver_code": "MATURITIES",
+   "amount": "-905150",
+   "source_id": "SRC-MFS-MAT-0131"
+  },
+  {
+   "driver_id": "F3",
+   "driver_code": "INT_CREDIT",
+   "amount": "46500",
+   "source_id": "SRC-MFS-INT-0131"
+  },
+  {
+   "driver_id": "F4",
+   "driver_code": "EARLY_WITHDRAWAL",
+   "amount": "-50000",
+   "source_id": "SRC-MFS-EW-0131"
+  }
+ ],
+ "sources": [
+  {
+   "source_id": "SNAP-MFS-1231",
+   "entity": "DCB",
+   "line_id": "MFS",
+   "driver_code": null,
+   "as_of_date": "2026-12-31",
+   "unit": "CU",
+   "extracted_at": "2027-01-02T05:00",
+   "status": "FINAL",
+   "rows": [
+    "22400000"
+   ]
+  },
+  {
+   "source_id": "SNAP-MFS-0131",
+   "entity": "DCB",
+   "line_id": "MFS",
+   "driver_code": null,
+   "as_of_date": "2027-01-31",
+   "unit": "CU",
+   "extracted_at": "2027-02-01T05:00",
+   "status": "FINAL",
+   "rows": [
+    "22731650"
+   ]
+  },
+  {
+   "source_id": "SRC-MFS-NEW-0131",
+   "entity": "DCB",
+   "line_id": "MFS",
+   "driver_code": "NEW_FIXED",
+   "as_of_date": "2027-01-31",
+   "unit": "CU",
+   "extracted_at": "2027-02-02T05:20",
+   "status": "FINAL",
+   "rows": [
+    "702100",
+    "538200"
+   ]
+  },
+  {
+   "source_id": "SRC-MFS-MAT-0131",
+   "entity": "DCB",
+   "line_id": "MFS",
+   "driver_code": "MATURITIES",
+   "as_of_date": "2027-01-31",
+   "unit": "CU",
+   "extracted_at": "2027-02-02T05:20",
+   "status": "FINAL",
+   "rows": [
+    "-611400",
+    "-293750"
+   ]
+  },
+  {
+   "source_id": "SRC-MFS-INT-0131",
+   "entity": "DCB",
+   "line_id": "MFS",
+   "driver_code": "INT_CREDIT",
+   "as_of_date": "2027-01-31",
+   "unit": "CU",
+   "extracted_at": "2027-02-02T05:20",
+   "status": "FINAL",
+   "rows": [
+    "46500"
+   ]
+  },
+  {
+   "source_id": "SRC-MFS-EW-0131",
+   "entity": "DCB",
+   "line_id": "MFS",
+   "driver_code": "EARLY_WITHDRAWAL",
+   "as_of_date": "2027-01-31",
+   "unit": "CU",
+   "extracted_at": "2027-02-02T05:20",
+   "status": "FINAL",
+   "rows": [
+    "-50000"
+   ]
+  },
+  {
+   "source_id": "SRC-MFS-MAT-1231",
+   "entity": "DCB",
+   "line_id": "MFS",
+   "driver_code": "MATURITIES",
+   "as_of_date": "2026-12-31",
+   "unit": "CU",
+   "extracted_at": "2027-01-02T05:20",
+   "status": "FINAL",
+   "rows": [
+    "-500000",
+    "-405150"
+   ]
+  }
+ ],
+ "glossary": [
+  {
+   "term": "fixed savings balance",
+   "entry_id": "GL-MFS-1",
+   "entity": "DCB",
+   "effective_from": "2025-04-01",
+   "effective_to": "2027-01-31",
+   "definition": "Principal plus credited interest on member fixed savings with a contractual term; excludes notice accounts."
+  },
+  {
+   "term": "fixed savings balance",
+   "entry_id": "GL-MFS-2",
+   "entity": "DCB",
+   "effective_from": "2027-01-31",
+   "effective_to": null,
+   "definition": "Principal plus credited interest on member fixed savings and 35-day notice accounts."
+  }
+ ],
+ "users": {
+  "U-DCB-03": {
+   "role": "duty_officer",
+   "entity_scope": [
+    "DCB"
+   ],
+   "may": [
+    "PREPARE",
+    "APPROVE"
+   ]
+  },
+  "U-DCB-02": {
+   "role": "finance_lead",
+   "entity_scope": [
+    "DCB"
+   ],
+   "may": [
+    "REVIEW",
+    "APPROVE"
+   ]
+  },
+  "U-DCB-05": {
+   "role": "member_services_analyst",
+   "entity_scope": [
+    "DCB"
+   ],
+   "may": [
+    "PREPARE"
+   ]
+  }
+ },
+ "result_log": {
+  "prepared_by": "U-DCB-03"
+ },
+ "consumers": [
+  {
+   "consumer_id": "DCB-OFFLINE",
+   "contracted_version": "1.0",
+   "amount_form": "string",
+   "scale": 3
+  },
+  {
+   "consumer_id": "DCB-BOARD-PACK",
+   "contracted_version": "2.0",
+   "amount_form": "object",
+   "scale": 0
+  }
+ ],
+ "time_allowed_minutes": 150,
+ "permitted_aids": [
+  "the book's labs and tests",
+  "Python 3 standard library",
+  "a calculator"
+ ],
+ "prerequisites": [
+  "Chapters 11-15",
+  "Examination 2 or its diagnostic route"
+ ]
+}

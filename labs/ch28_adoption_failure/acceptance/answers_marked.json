@@ -1,0 +1,82 @@
+{
+ "weights": {
+  "PM1_mix": 15,
+  "PM2_within_stratum": 25,
+  "PM3_standardised": 20,
+  "PM4_assumptions": 15,
+  "PM5_conclusion": 20,
+  "PM6_next_step": 5
+ },
+ "mandatory": [
+  "PM2_within_stratum",
+  "PM5_conclusion"
+ ],
+ "pass_mark": 85,
+ "marks": [
+  {
+   "answer_id": "ANS-1",
+   "criteria": {
+    "PM1_mix": true,
+    "PM2_within_stratum": true,
+    "PM3_standardised": true,
+    "PM4_assumptions": true,
+    "PM5_conclusion": true,
+    "PM6_next_step": true
+   },
+   "score": 100,
+   "result": "PASS"
+  },
+  {
+   "answer_id": "ANS-2",
+   "criteria": {
+    "PM1_mix": false,
+    "PM2_within_stratum": false,
+    "PM3_standardised": false,
+    "PM4_assumptions": false,
+    "PM5_conclusion": false,
+    "PM6_next_step": false
+   },
+   "score": 0,
+   "result": "FAIL"
+  },
+  {
+   "answer_id": "ANS-3",
+   "criteria": {
+    "PM1_mix": true,
+    "PM2_within_stratum": true,
+    "PM3_standardised": true,
+    "PM4_assumptions": false,
+    "PM5_conclusion": false,
+    "PM6_next_step": false
+   },
+   "score": 60,
+   "result": "FAIL"
+  },
+  {
+   "answer_id": "ANS-4",
+   "criteria": {
+    "PM1_mix": true,
+    "PM2_within_stratum": true,
+    "PM3_standardised": false,
+    "PM4_assumptions": true,
+    "PM5_conclusion": true,
+    "PM6_next_step": true
+   },
+   "score": 80,
+   "result": "FAIL"
+  },
+  {
+   "answer_id": "ANS-5",
+   "criteria": {
+    "PM1_mix": true,
+    "PM2_within_stratum": false,
+    "PM3_standardised": false,
+    "PM4_assumptions": true,
+    "PM5_conclusion": true,
+    "PM6_next_step": true
+   },
+   "score": 55,
+   "result": "FAIL"
+  }
+ ]
+}

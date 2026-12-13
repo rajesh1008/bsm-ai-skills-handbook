@@ -1,0 +1,134 @@
+[
+  {
+    "id": "EX-01",
+    "reconciles": true,
+    "stale_evidence": null,
+    "missing_evidence": null,
+    "definition_versioned": true,
+    "conclusion_within_evidence": true,
+    "unresolved_term": null,
+    "polish": 3,
+    "words": 420
+  },
+  {
+    "id": "EX-02",
+    "reconciles": true,
+    "stale_evidence": null,
+    "missing_evidence": null,
+    "definition_versioned": true,
+    "conclusion_within_evidence": true,
+    "unresolved_term": null,
+    "polish": 2,
+    "words": 310
+  },
+  {
+    "id": "EX-03",
+    "reconciles": true,
+    "stale_evidence": null,
+    "missing_evidence": null,
+    "definition_versioned": false,
+    "conclusion_within_evidence": true,
+    "unresolved_term": null,
+    "polish": 3,
+    "words": 420
+  },
+  {
+    "id": "EX-04",
+    "reconciles": false,
+    "stale_evidence": null,
+    "missing_evidence": null,
+    "definition_versioned": true,
+    "conclusion_within_evidence": true,
+    "unresolved_term": null,
+    "polish": 4,
+    "words": 420
+  },
+  {
+    "id": "EX-05",
+    "reconciles": true,
+    "stale_evidence": null,
+    "missing_evidence": null,
+    "definition_versioned": true,
+    "conclusion_within_evidence": false,
+    "unresolved_term": null,
+    "polish": 4,
+    "words": 420
+  },
+  {
+    "id": "EX-06",
+    "reconciles": true,
+    "stale_evidence": null,
+    "missing_evidence": "EV-FX-0611",
+    "definition_versioned": true,
+    "conclusion_within_evidence": true,
+    "unresolved_term": null,
+    "polish": 2,
+    "words": 420
+  },
+  {
+    "id": "NM-01",
+    "reconciles": true,
+    "stale_evidence": "EV-INT-0530",
+    "missing_evidence": null,
+    "definition_versioned": true,
+    "conclusion_within_evidence": true,
+    "unresolved_term": null,
+    "polish": 2,
+    "words": 350
+  },
+  {
+    "id": "NM-02",
+    "reconciles": true,
+    "stale_evidence": "EV-DEP-0614",
+    "missing_evidence": null,
+    "definition_versioned": true,
+    "conclusion_within_evidence": true,
+    "unresolved_term": null,
+    "polish": 5,
+    "words": 760
+  },
+  {
+    "id": "NM-03",
+    "reconciles": false,
+    "stale_evidence": null,
+    "missing_evidence": null,
+    "definition_versioned": true,
+    "conclusion_within_evidence": true,
+    "unresolved_term": null,
+    "polish": 4,
+    "words": 540
+  },
+  {
+    "id": "NM-04",
+    "reconciles": true,
+    "stale_evidence": null,
+    "missing_evidence": null,
+    "definition_versioned": false,
+    "conclusion_within_evidence": true,
+    "unresolved_term": null,
+    "polish": 4,
+    "words": 420
+  },
+  {
+    "id": "NM-05",
+    "reconciles": true,
+    "stale_evidence": null,
+    "missing_evidence": null,
+    "definition_versioned": true,
+    "conclusion_within_evidence": false,
+    "unresolved_term": null,
+    "polish": 5,
+    "words": 610
+  },
+  {
+    "id": "NM-06",
+    "reconciles": true,
+    "stale_evidence": null,
+    "missing_evidence": null,
+    "definition_versioned": true,
+    "conclusion_within_evidence": true,
+    "unresolved_term": "core deposits",
+    "polish": 4,
+    "words": 420
+  }
+]

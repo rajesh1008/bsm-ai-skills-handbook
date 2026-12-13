@@ -1,0 +1,95 @@
+{
+ "entity": "XBG-South",
+ "institution": "XBG",
+ "period": "2027-01",
+ "period_end": "2027-01-31",
+ "cutoff": "2027-02-02T00:00",
+ "opening": 96000,
+ "control": {
+  "closing": 97085,
+  "produced_at": "2027-02-02T00:00",
+  "source": "XBG-South general ledger control total, term deposits"
+ },
+ "rows": [
+  {
+   "row_id": "R01",
+   "product_label": "Term deposits",
+   "event": "placement",
+   "amount": 2400,
+   "unit": "CU thousands",
+   "value_date": "2027-01-05",
+   "observed_at": "2027-01-05T18:00",
+   "status": "posted"
+  },
+  {
+   "row_id": "R02",
+   "product_label": "Term deposits",
+   "event": "maturity",
+   "amount": 1800,
+   "unit": "CU thousands",
+   "value_date": "2027-01-11",
+   "observed_at": "2027-01-11T18:00",
+   "status": "posted"
+  },
+  {
+   "row_id": "R03",
+   "product_label": "Term deposits",
+   "event": "placement",
+   "amount": 1250,
+   "unit": "CU thousands",
+   "value_date": "2027-01-18",
+   "observed_at": "2027-01-18T18:00",
+   "status": "posted"
+  },
+  {
+   "row_id": "R04",
+   "product_label": "Term deposits",
+   "event": "interest_cap",
+   "amount": 85,
+   "unit": "CU thousands",
+   "value_date": "2027-01-31",
+   "observed_at": "2027-02-01T06:00",
+   "status": "posted"
+  },
+  {
+   "row_id": "R05",
+   "product_label": "Term deposits",
+   "event": "maturity",
+   "amount": 700,
+   "unit": "CU thousands",
+   "value_date": "2027-01-25",
+   "observed_at": "2027-01-25T18:00",
+   "status": "posted"
+  },
+  {
+   "row_id": "R06",
+   "product_label": "Sight deposits",
+   "event": "placement",
+   "amount": 900,
+   "unit": "CU thousands",
+   "value_date": "2027-01-14",
+   "observed_at": "2027-01-14T18:00",
+   "status": "posted"
+  },
+  {
+   "row_id": "R07",
+   "product_label": "Term deposits",
+   "event": "placement",
+   "amount": 300,
+   "unit": "CU thousands",
+   "value_date": "2027-01-29",
+   "observed_at": "2027-01-29T18:00",
+   "status": "pending"
+  },
+  {
+   "row_id": "R08",
+   "product_label": "Term deposits",
+   "event": "early_break",
+   "amount": 150,
+   "unit": "CU thousands",
+   "value_date": "2027-01-21",
+   "observed_at": "2027-01-21T18:00",
+   "status": "posted"
+  }
+ ]
+}

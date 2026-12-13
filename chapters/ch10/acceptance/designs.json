@@ -1,0 +1,126 @@
+{
+ "D1": {
+  "id": "D1",
+  "routes": {
+   "ROUTE-P": {
+    "objective": "PO-10",
+    "instrument": "AS-DCB-11",
+    "institution": "DCB",
+    "aids": [
+     "DCB crosswalk",
+     "paper and calculator",
+     "own notes from the session"
+    ],
+    "days_after": 1
+   },
+   "ROUTE-T": {
+    "objective": "PO-10",
+    "instrument": "AS-DCB-11",
+    "institution": "DCB",
+    "aids": [
+     "DCB crosswalk",
+     "paper and calculator",
+     "own notes from the session"
+    ],
+    "days_after": 1
+   }
+  },
+  "reviewer": {
+   "blinded": true,
+   "facilitated": null
+  }
+ },
+ "D2": {
+  "id": "D2",
+  "routes": {
+   "ROUTE-P": {
+    "objective": "PO-10",
+    "instrument": "AS-DCB-11",
+    "institution": "DCB",
+    "aids": [
+     "DCB crosswalk",
+     "paper and calculator",
+     "own notes from the session"
+    ],
+    "days_after": 1
+   },
+   "ROUTE-T": {
+    "objective": "kit technical correctness",
+    "instrument": "KIT-CHECKS K1-K6",
+    "institution": "DCB",
+    "aids": [
+     "DCB crosswalk",
+     "paper and calculator",
+     "own notes from the session"
+    ],
+    "days_after": 1
+   }
+  },
+  "reviewer": {
+   "blinded": true,
+   "facilitated": null
+  }
+ },
+ "D3": {
+  "id": "D3",
+  "routes": {
+   "ROUTE-P": {
+    "objective": "PO-10",
+    "instrument": "AS-DCB-11",
+    "institution": "DOM",
+    "aids": [
+     "DCB crosswalk",
+     "paper and calculator",
+     "own notes from the session"
+    ],
+    "days_after": 1
+   },
+   "ROUTE-T": {
+    "objective": "PO-10",
+    "instrument": "AS-DCB-11",
+    "institution": "DOM",
+    "aids": [
+     "DCB crosswalk",
+     "paper and calculator",
+     "own notes from the session"
+    ],
+    "days_after": 1
+   }
+  },
+  "reviewer": {
+   "blinded": true,
+   "facilitated": null
+  }
+ },
+ "D4": {
+  "id": "D4",
+  "routes": {
+   "ROUTE-P": {
+    "objective": "PO-10",
+    "instrument": "AS-DCB-11",
+    "institution": "DCB",
+    "aids": [
+     "DCB crosswalk",
+     "paper and calculator",
+     "own notes from the session"
+    ],
+    "days_after": 1
+   },
+   "ROUTE-T": {
+    "objective": "PO-10",
+    "instrument": "AS-DCB-11",
+    "institution": "DCB",
+    "aids": [
+     "DCB crosswalk",
+     "paper and calculator",
+     "own notes from the session"
+    ],
+    "days_after": 1
+   }
+  },
+  "reviewer": {
+   "blinded": false,
+   "facilitated": "ROUTE-T"
+  }
+ }
+}

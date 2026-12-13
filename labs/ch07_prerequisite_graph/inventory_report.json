@@ -1,0 +1,790 @@
+{
+ "inventory": "PG-MOV-01",
+ "checks": {
+  "G1_missing_prerequisite": [],
+  "G2_cycle": [],
+  "G3_no_failure_recognition": [],
+  "G4_uncovered_task": [],
+  "G5_dead_node": [],
+  "G6_unmapped_code": []
+ },
+ "levels": {
+  "F-PCT": 0,
+  "F-UNIT": 0,
+  "F-ACF": 1,
+  "F-GRN": 0,
+  "F-EVD": 0,
+  "F-PY": 0,
+  "C-DEF": 2,
+  "C-EXT": 1,
+  "C-FRS": 2,
+  "C-BRG": 3,
+  "C-INT": 4,
+  "C-ESC": 4,
+  "C-REV": 5,
+  "C-WVR": 4,
+  "C-STW": 1,
+  "C-PRG": 4,
+  "C-PAP": 3
+ },
+ "max_level": 5,
+ "role_closures": {
+  "AN": [
+   "F-EVD",
+   "F-GRN",
+   "F-PCT",
+   "F-UNIT",
+   "C-EXT",
+   "F-ACF",
+   "C-DEF",
+   "C-FRS",
+   "C-BRG",
+   "C-ESC",
+   "C-INT"
+  ],
+  "RV": [
+   "F-EVD",
+   "F-GRN",
+   "F-PCT",
+   "F-UNIT",
+   "C-EXT",
+   "F-ACF",
+   "C-DEF",
+   "C-FRS",
+   "C-BRG",
+   "C-ESC",
+   "C-INT",
+   "C-REV"
+  ],
+  "DS": [
+   "F-EVD",
+   "F-GRN",
+   "F-UNIT",
+   "C-STW"
+  ],
+  "EN": [
+   "F-EVD",
+   "F-GRN",
+   "F-PY",
+   "F-UNIT",
+   "C-EXT",
+   "F-ACF",
+   "C-DEF",
+   "C-FRS",
+   "C-BRG",
+   "C-PRG"
+  ],
+  "PO": [
+   "F-EVD",
+   "F-GRN",
+   "F-PY",
+   "F-UNIT",
+   "C-EXT",
+   "C-FRS",
+   "C-PAP"
+  ],
+  "EX": [
+   "F-EVD",
+   "F-GRN",
+   "F-UNIT",
+   "C-EXT",
+   "F-ACF",
+   "C-DEF",
+   "C-FRS",
+   "C-BRG",
+   "C-WVR"
+  ]
+ },
+ "role_closure_sizes": {
+  "AN": 11,
+  "RV": 12,
+  "DS": 4,
+  "EN": 10,
+  "PO": 7,
+  "EX": 9
+ },
+ "descendants_of_F-UNIT": [
+  "C-BRG",
+  "C-DEF",
+  "C-ESC",
+  "C-EXT",
+  "C-FRS",
+  "C-INT",
+  "C-PAP",
+  "C-PRG",
+  "C-REV",
+  "C-STW",
+  "C-WVR",
+  "F-ACF"
+ ],
+ "cohort": {
+  "L-20": {
+   "role": "AN",
+   "area_scores": {
+    "percentages": "3/3",
+    "accounting flow": "3/3",
+    "data grain": "3/3",
+    "evidence validity": "3/3",
+    "programming": "3/3"
+   },
+   "errors": [],
+   "routed_nodes": [],
+   "monitor_nodes": [],
+   "out_of_role_nodes": [],
+   "exercises": [],
+   "exercise_minutes": 0,
+   "blocked_competencies": [],
+   "provisional_foundations": [],
+   "blocked_tasks": [],
+   "status": "ready",
+   "naive": {
+    "packs": [],
+    "minutes": 0
+   }
+  },
+  "L-21": {
+   "role": "AN",
+   "area_scores": {
+    "percentages": "0/3",
+    "accounting flow": "2/3",
+    "data grain": "3/3",
+    "evidence validity": "3/3",
+    "programming": "3/3"
+   },
+   "errors": [
+    {
+     "item": "P1",
+     "code": "E-PCT-PP",
+     "node": "F-PCT"
+    },
+    {
+     "item": "P2",
+     "code": "E-UNIT-SCALE",
+     "node": "F-UNIT"
+    },
+    {
+     "item": "P3",
+     "code": "E-UNIT-PERIOD",
+     "node": "F-UNIT"
+    },
+    {
+     "item": "A2",
+     "code": "E-ACF-SIGN",
+     "node": "F-UNIT"
+    }
+   ],
+   "routed_nodes": [
+    "F-UNIT"
+   ],
+   "monitor_nodes": [
+    "F-PCT"
+   ],
+   "out_of_role_nodes": [],
+   "exercises": [
+    "R-UNIT-SCALE",
+    "R-UNIT-PERIOD",
+    "R-ACF-SIGN"
+   ],
+   "exercise_minutes": 55,
+   "blocked_competencies": [
+    "F-UNIT",
+    "C-EXT",
+    "F-ACF",
+    "C-DEF",
+    "C-FRS",
+    "C-BRG",
+    "C-ESC",
+    "C-INT"
+   ],
+   "provisional_foundations": [
+    "F-ACF"
+   ],
+   "blocked_tasks": [
+    "T01",
+    "T02",
+    "T03",
+    "T04",
+    "T05",
+    "T06"
+   ],
+   "status": "routed",
+   "naive": {
+    "packs": [
+     "accounting flow",
+     "percentages"
+    ],
+    "minutes": 120
+   }
+  },
+  "L-22": {
+   "role": "AN",
+   "area_scores": {
+    "percentages": "3/3",
+    "accounting flow": "1/3",
+    "data grain": "3/3",
+    "evidence validity": "3/3",
+    "programming": "0/3"
+   },
+   "errors": [
+    {
+     "item": "A1",
+     "code": "E-ACF-CLASS",
+     "node": "F-ACF"
+    },
+    {
+     "item": "A3",
+     "code": "E-ACF-STOCKFLOW",
+     "node": "F-ACF"
+    },
+    {
+     "item": "Y1",
+     "code": "E-PY-FILTER",
+     "node": "F-PY"
+    },
+    {
+     "item": "Y2",
+     "code": "E-PY-RANGE",
+     "node": "F-PY"
+    },
+    {
+     "item": "Y3",
+     "code": "E-PY-FLOAT",
+     "node": "F-PY"
+    }
+   ],
+   "routed_nodes": [
+    "F-ACF"
+   ],
+   "monitor_nodes": [],
+   "out_of_role_nodes": [
+    "F-PY"
+   ],
+   "exercises": [
+    "R-ACF-CLASS",
+    "R-ACF-STOCKFLOW"
+   ],
+   "exercise_minutes": 40,
+   "blocked_competencies": [
+    "F-ACF",
+    "C-DEF",
+    "C-BRG",
+    "C-ESC",
+    "C-INT"
+   ],
+   "provisional_foundations": [],
+   "blocked_tasks": [
+    "T01",
+    "T04",
+    "T05",
+    "T06"
+   ],
+   "status": "routed",
+   "naive": {
+    "packs": [
+     "accounting flow",
+     "programming"
+    ],
+    "minutes": 150
+   }
+  },
+  "L-23": {
+   "role": "AN",
+   "area_scores": {
+    "percentages": "3/3",
+    "accounting flow": "3/3",
+    "data grain": "0/3",
+    "evidence validity": "3/3",
+    "programming": "3/3"
+   },
+   "errors": [
+    {
+     "item": "G1",
+     "code": "E-GRN-TIME",
+     "node": "F-GRN"
+    },
+    {
+     "item": "G2",
+     "code": "E-GRN-FANOUT",
+     "node": "F-GRN"
+    },
+    {
+     "item": "G3",
+     "code": "E-GRN-FANOUT",
+     "node": "F-GRN"
+    }
+   ],
+   "routed_nodes": [
+    "F-GRN"
+   ],
+   "monitor_nodes": [],
+   "out_of_role_nodes": [],
+   "exercises": [
+    "R-GRN-TIME",
+    "R-GRN-FANOUT"
+   ],
+   "exercise_minutes": 40,
+   "blocked_competencies": [
+    "F-GRN",
+    "C-EXT",
+    "C-FRS",
+    "C-BRG",
+    "C-ESC",
+    "C-INT"
+   ],
+   "provisional_foundations": [],
+   "blocked_tasks": [
+    "T02",
+    "T03",
+    "T04",
+    "T05",
+    "T06"
+   ],
+   "status": "routed",
+   "naive": {
+    "packs": [
+     "data grain"
+    ],
+    "minutes": 60
+   }
+  },
+  "L-24": {
+   "role": "AN",
+   "area_scores": {
+    "percentages": "3/3",
+    "accounting flow": "3/3",
+    "data grain": "3/3",
+    "evidence validity": "0/3",
+    "programming": "3/3"
+   },
+   "errors": [
+    {
+     "item": "V1",
+     "code": "E-EVD-LABEL",
+     "node": "F-EVD"
+    },
+    {
+     "item": "V2",
+     "code": "E-EVD-TIE",
+     "node": "F-EVD"
+    },
+    {
+     "item": "V3",
+     "code": "E-EVD-TIE",
+     "node": "F-EVD"
+    }
+   ],
+   "routed_nodes": [
+    "F-EVD"
+   ],
+   "monitor_nodes": [],
+   "out_of_role_nodes": [],
+   "exercises": [
+    "R-EVD-LABEL",
+    "R-EVD-TIE"
+   ],
+   "exercise_minutes": 30,
+   "blocked_competencies": [
+    "F-EVD",
+    "C-FRS",
+    "C-ESC"
+   ],
+   "provisional_foundations": [],
+   "blocked_tasks": [
+    "T03",
+    "T06"
+   ],
+   "status": "routed",
+   "naive": {
+    "packs": [
+     "evidence validity"
+    ],
+    "minutes": 60
+   }
+  },
+  "L-25": {
+   "role": "AN",
+   "area_scores": {
+    "percentages": "3/3",
+    "accounting flow": "3/3",
+    "data grain": "2/3",
+    "evidence validity": "3/3",
+    "programming": "3/3"
+   },
+   "errors": [
+    {
+     "item": "G1",
+     "code": "E-GRN-TIME",
+     "node": "F-GRN"
+    }
+   ],
+   "routed_nodes": [],
+   "monitor_nodes": [
+    "F-GRN"
+   ],
+   "out_of_role_nodes": [],
+   "exercises": [],
+   "exercise_minutes": 0,
+   "blocked_competencies": [],
+   "provisional_foundations": [],
+   "blocked_tasks": [],
+   "status": "monitor",
+   "naive": {
+    "packs": [
+     "data grain"
+    ],
+    "minutes": 60
+   }
+  },
+  "L-26": {
+   "role": "AN",
+   "area_scores": {
+    "percentages": "2/3",
+    "accounting flow": "2/3",
+    "data grain": "3/3",
+    "evidence validity": "1/3",
+    "programming": "3/3"
+   },
+   "errors": [
+    {
+     "item": "P2",
+     "code": "E-UNIT-SCALE",
+     "node": "F-UNIT"
+    },
+    {
+     "item": "A2",
+     "code": "E-ACF-STOCKFLOW",
+     "node": "F-ACF"
+    },
+    {
+     "item": "V1",
+     "code": "E-EVD-TIE",
+     "node": "F-EVD"
+    },
+    {
+     "item": "V3",
+     "code": "E-EVD-REF",
+     "node": "F-EVD"
+    }
+   ],
+   "routed_nodes": [
+    "F-EVD"
+   ],
+   "monitor_nodes": [
+    "F-UNIT",
+    "F-ACF"
+   ],
+   "out_of_role_nodes": [],
+   "exercises": [
+    "R-EVD-TIE",
+    "R-EVD-REF"
+   ],
+   "exercise_minutes": 25,
+   "blocked_competencies": [
+    "F-EVD",
+    "C-FRS",
+    "C-ESC"
+   ],
+   "provisional_foundations": [],
+   "blocked_tasks": [
+    "T03",
+    "T06"
+   ],
+   "status": "routed",
+   "naive": {
+    "packs": [
+     "accounting flow",
+     "evidence validity",
+     "percentages"
+    ],
+    "minutes": 180
+   }
+  },
+  "L-27": {
+   "role": "RV",
+   "area_scores": {
+    "percentages": "2/3",
+    "accounting flow": "3/3",
+    "data grain": "3/3",
+    "evidence validity": "3/3",
+    "programming": "3/3"
+   },
+   "errors": [
+    {
+     "item": "P1",
+     "code": "E-PCT-REL",
+     "node": "F-PCT"
+    }
+   ],
+   "routed_nodes": [],
+   "monitor_nodes": [
+    "F-PCT"
+   ],
+   "out_of_role_nodes": [],
+   "exercises": [],
+   "exercise_minutes": 0,
+   "blocked_competencies": [],
+   "provisional_foundations": [],
+   "blocked_tasks": [],
+   "status": "monitor",
+   "naive": {
+    "packs": [
+     "percentages"
+    ],
+    "minutes": 60
+   }
+  },
+  "L-28": {
+   "role": "EN",
+   "area_scores": {
+    "percentages": "2/3",
+    "accounting flow": "2/3",
+    "data grain": "2/3",
+    "evidence validity": "3/3",
+    "programming": "3/3"
+   },
+   "errors": [
+    {
+     "item": "P2",
+     "code": "E-UNIT-SCALE",
+     "node": "F-UNIT"
+    },
+    {
+     "item": "A2",
+     "code": "E-ACF-SIGN",
+     "node": "F-UNIT"
+    },
+    {
+     "item": "G2",
+     "code": "E-GRN-FANOUT",
+     "node": "F-GRN"
+    }
+   ],
+   "routed_nodes": [
+    "F-UNIT"
+   ],
+   "monitor_nodes": [
+    "F-GRN"
+   ],
+   "out_of_role_nodes": [],
+   "exercises": [
+    "R-UNIT-SCALE",
+    "R-ACF-SIGN"
+   ],
+   "exercise_minutes": 35,
+   "blocked_competencies": [
+    "F-UNIT",
+    "C-EXT",
+    "F-ACF",
+    "C-DEF",
+    "C-FRS",
+    "C-BRG",
+    "C-PRG"
+   ],
+   "provisional_foundations": [
+    "F-ACF"
+   ],
+   "blocked_tasks": [
+    "T11"
+   ],
+   "status": "routed",
+   "naive": {
+    "packs": [
+     "accounting flow",
+     "data grain",
+     "percentages"
+    ],
+    "minutes": 180
+   }
+  },
+  "L-29": {
+   "role": "DS",
+   "area_scores": {
+    "percentages": "3/3",
+    "accounting flow": "3/3",
+    "data grain": "2/3",
+    "evidence validity": "2/3",
+    "programming": "3/3"
+   },
+   "errors": [
+    {
+     "item": "G3",
+     "code": "E-GRN-MEAS",
+     "node": "F-GRN"
+    },
+    {
+     "item": "V1",
+     "code": "E-EVD-LABEL",
+     "node": "F-EVD"
+    }
+   ],
+   "routed_nodes": [],
+   "monitor_nodes": [
+    "F-EVD",
+    "F-GRN"
+   ],
+   "out_of_role_nodes": [],
+   "exercises": [],
+   "exercise_minutes": 0,
+   "blocked_competencies": [],
+   "provisional_foundations": [],
+   "blocked_tasks": [],
+   "status": "monitor",
+   "naive": {
+    "packs": [
+     "data grain",
+     "evidence validity"
+    ],
+    "minutes": 120
+   }
+  }
+ },
+ "summary": {
+  "learners": 10,
+  "status_counts": {
+   "monitor": 3,
+   "ready": 1,
+   "routed": 6
+  },
+  "routed_learners": [
+   "L-21",
+   "L-22",
+   "L-23",
+   "L-24",
+   "L-26",
+   "L-28"
+  ],
+  "error_code_frequency": {
+   "E-EVD-TIE": 3,
+   "E-GRN-FANOUT": 3,
+   "E-UNIT-SCALE": 3,
+   "E-ACF-SIGN": 2,
+   "E-ACF-STOCKFLOW": 2,
+   "E-EVD-LABEL": 2,
+   "E-GRN-TIME": 2,
+   "E-ACF-CLASS": 1,
+   "E-EVD-REF": 1,
+   "E-GRN-MEAS": 1,
+   "E-PCT-PP": 1,
+   "E-PCT-REL": 1,
+   "E-PY-FILTER": 1,
+   "E-PY-FLOAT": 1,
+   "E-PY-RANGE": 1,
+   "E-UNIT-PERIOD": 1
+  },
+  "item_wrong_counts": {
+   "A1": 1,
+   "A2": 3,
+   "A3": 1,
+   "G1": 2,
+   "G2": 2,
+   "G3": 2,
+   "P1": 2,
+   "P2": 3,
+   "P3": 1,
+   "V1": 3,
+   "V2": 1,
+   "V3": 2,
+   "Y1": 1,
+   "Y2": 1,
+   "Y3": 1
+  },
+  "error_routing_minutes": 225,
+  "naive_routing_minutes": 990,
+  "naive_learners_assigned": 9,
+  "error_learners_assigned": 6
+ },
+ "retest": {
+  "L-31": {
+   "role": "AN",
+   "area_scores": {
+    "percentages": "2/3",
+    "accounting flow": "2/3",
+    "data grain": "2/3",
+    "evidence validity": "3/3",
+    "programming": "3/3"
+   },
+   "errors": [
+    {
+     "item": "P3",
+     "code": "E-PCT-SCALE",
+     "node": "F-UNIT"
+    },
+    {
+     "item": "A2",
+     "code": "E-ACF-SIGN",
+     "node": "F-UNIT"
+    },
+    {
+     "item": "G1",
+     "code": "E-GRN-TIME",
+     "node": "F-GRN"
+    }
+   ],
+   "routed_nodes": [
+    "F-UNIT"
+   ],
+   "monitor_nodes": [
+    "F-GRN"
+   ],
+   "out_of_role_nodes": [],
+   "exercises": [
+    "R-PCT-SCALE",
+    "R-ACF-SIGN"
+   ],
+   "exercise_minutes": 30,
+   "blocked_competencies": [
+    "F-UNIT",
+    "C-EXT",
+    "F-ACF",
+    "C-DEF",
+    "C-FRS",
+    "C-BRG",
+    "C-ESC",
+    "C-INT"
+   ],
+   "provisional_foundations": [
+    "F-ACF"
+   ],
+   "blocked_tasks": [
+    "T01",
+    "T02",
+    "T03",
+    "T04",
+    "T05",
+    "T06"
+   ],
+   "status": "routed"
+  }
+ },
+ "settings": {
+  "python_roles": [
+   "EN",
+   "PO"
+  ],
+  "items_taken_total": 123,
+  "DOM": {
+   "marking_minutes": "184.5",
+   "second_person_minutes": 60,
+   "total_minutes": "244.5"
+  },
+  "XBG": {
+   "localised_items": [
+    "A2",
+    "G3",
+    "P2"
+   ],
+   "codes_preserved": true,
+   "crosswalk_terms": 4,
+   "unchanged_items": 12
+  },
+  "DCB": {
+   "review_capacity_learners": 4,
+   "routed_learners": 6,
+   "unreviewed_routed": 2,
+   "exercises_over_session_limit": [
+    "R-GRN-FANOUT",
+    "R-PY-BASICS"
+   ]
+  }
+ }
+}

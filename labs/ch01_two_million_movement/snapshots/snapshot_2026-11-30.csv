@@ -1,0 +1,6 @@
+snapshot_date,entity,line_id,line_name,currency,unit,definition_version,scope,balance
+2026-11-30,Domestic Bank,DEP_RET_CUR,Retail current accounts,CU,thousands,v3.2,solo,897450
+2026-11-30,Domestic Bank,DEP_RET_IAS,Retail instant-access savings,CU,thousands,v3.2,solo,1291950
+2026-11-30,Domestic Bank,DEP_RET_FTD,Retail fixed-term deposits,CU,thousands,v3.2,solo,414640
+2026-11-30,Domestic Bank,LOAN_MTG,Residential mortgages,CU,thousands,v3.2,solo,2151880
+2026-11-30,Domestic Bank,HQLA_L1,Level 1 high-quality liquid assets,CU,thousands,v3.2,solo,609300

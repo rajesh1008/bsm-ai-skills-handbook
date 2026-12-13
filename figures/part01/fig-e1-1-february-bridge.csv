@@ -1,0 +1,10 @@
+step,event,amount,balance,included
+Opening 31 Jan,,,1200,yes
+E1 NEW_PLACEMENTS (02-03),E1,250,1450,yes
+E2 MATURITIES (02-14),E2,-400,1050,yes
+E3 ROLLOVERS (02-14),E3,150,1200,yes
+E4 EARLY_BREAK (02-20),E4,-300,900,yes
+E5 PRODUCT_MIGRATION (02-25),E5,-50,850,yes
+E6 INT_CAP (02-28),E6,6,856,yes
+E7 NEW_PLACEMENTS (03-01),E7,80,856,no (March)
+Closing 28 Feb,,,856,yes

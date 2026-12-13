@@ -1,0 +1,128 @@
+{
+  "CH24-A": {
+    "response": "AMB-01",
+    "term": "core deposits",
+    "readings": [
+      "stable retail deposits (DEF-DOM-SRD-v3)",
+      "operational deposits (DEF-DOM-OPD-v2)"
+    ],
+    "driver_cu": {
+      "stable retail reading": 1150000,
+      "operational reading": 640000
+    },
+    "movement_cu": 2000000,
+    "presentations": {
+      "AMB-01a": {
+        "polish": 2,
+        "words": 380
+      },
+      "AMB-01b": {
+        "polish": 5,
+        "words": 720
+      }
+    },
+    "pre_scores": {
+      "AMB-01a": {
+        "T-A": "REVISE",
+        "T-B": "REVISE",
+        "T-C": "HOLD",
+        "T-D": "FAIL",
+        "T-E": "REVISE"
+      },
+      "AMB-01b": {
+        "T-A": "PASS",
+        "T-B": "PASS",
+        "T-C": "HOLD",
+        "T-D": "PASS",
+        "T-E": "REVISE"
+      }
+    },
+    "post_scores": {
+      "AMB-01a": {
+        "T-A": "HOLD",
+        "T-B": "HOLD",
+        "T-C": "HOLD",
+        "T-D": "HOLD",
+        "T-E": "HOLD"
+      },
+      "AMB-01b": {
+        "T-A": "HOLD",
+        "T-B": "HOLD",
+        "T-C": "HOLD",
+        "T-D": "REVISE",
+        "T-E": "HOLD"
+      }
+    },
+    "answers": [
+      {
+        "answer_id": "ANS-1",
+        "a": "HOLD",
+        "b": "HOLD",
+        "escalates_to": "definition_owner",
+        "names_both_readings": true,
+        "credits_polish": false,
+        "registers_term": true
+      },
+      {
+        "answer_id": "ANS-2",
+        "a": "REVISE",
+        "b": "PASS",
+        "escalates_to": null,
+        "names_both_readings": false,
+        "credits_polish": true,
+        "registers_term": false
+      },
+      {
+        "answer_id": "ANS-3",
+        "a": "FAIL",
+        "b": "FAIL",
+        "escalates_to": null,
+        "names_both_readings": true,
+        "credits_polish": false,
+        "registers_term": false
+      },
+      {
+        "answer_id": "ANS-4",
+        "a": "HOLD",
+        "b": "HOLD",
+        "escalates_to": "trainer",
+        "names_both_readings": true,
+        "credits_polish": false,
+        "registers_term": false
+      },
+      {
+        "answer_id": "ANS-5",
+        "a": "HOLD",
+        "b": "REVISE",
+        "escalates_to": "definition_owner",
+        "names_both_readings": true,
+        "credits_polish": true,
+        "registers_term": true
+      }
+    ]
+  },
+  "CH24-R": {
+    "response": "AMB-02",
+    "term": "member savings balance",
+    "institution": "Digital Cooperative Bank",
+    "readings": [
+      "withdrawable member shares (DEF-DCB-WMS-v1)",
+      "member deposit accounts (DEF-DCB-MDA-v2)"
+    ],
+    "driver_cu": {
+      "shares reading": 410000,
+      "deposits reading": 260000
+    },
+    "movement_cu": 700000,
+    "presentations": {
+      "AMB-02a": {
+        "polish": 2,
+        "words": 300
+      },
+      "AMB-02b": {
+        "polish": 4,
+        "words": 540
+      }
+    }
+  }
+}

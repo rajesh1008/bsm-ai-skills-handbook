@@ -1,0 +1,223 @@
+{
+ "users": [
+  {
+   "id": "U-DOM-01",
+   "type": "HUMAN",
+   "institution": "DOM",
+   "name": "Trainer-analyst, Treasury",
+   "roles": [
+    "ANALYST",
+    "TRAINER"
+   ],
+   "entities": [
+    "DOM"
+   ],
+   "valid_from": "2026-01-01",
+   "valid_to": "2027-12-31"
+  },
+  {
+   "id": "U-DOM-02",
+   "type": "HUMAN",
+   "institution": "DOM",
+   "name": "Second-person checker, Treasury",
+   "roles": [
+    "ANALYST",
+    "REVIEWER"
+   ],
+   "entities": [
+    "DOM"
+   ],
+   "valid_from": "2026-01-01",
+   "valid_to": "2027-12-31"
+  },
+  {
+   "id": "U-DOM-03",
+   "type": "HUMAN",
+   "institution": "DOM",
+   "name": "Treasury reviewer (release authority)",
+   "roles": [
+    "REVIEWER",
+    "APPROVER"
+   ],
+   "entities": [
+    "DOM"
+   ],
+   "valid_from": "2026-01-01",
+   "valid_to": "2027-12-31"
+  },
+  {
+   "id": "U-XBN-01",
+   "type": "HUMAN",
+   "institution": "XBG",
+   "name": "Local treasury analyst, XBG-North",
+   "roles": [
+    "ANALYST"
+   ],
+   "entities": [
+    "XBG-N"
+   ],
+   "valid_from": "2026-01-01",
+   "valid_to": "2027-12-31"
+  },
+  {
+   "id": "U-XBN-02",
+   "type": "HUMAN",
+   "institution": "XBG",
+   "name": "Local treasury reviewer, XBG-North",
+   "roles": [
+    "REVIEWER"
+   ],
+   "entities": [
+    "XBG-N"
+   ],
+   "valid_from": "2026-01-01",
+   "valid_to": "2027-12-31"
+  },
+  {
+   "id": "U-XBS-01",
+   "type": "HUMAN",
+   "institution": "XBG",
+   "name": "Local treasury analyst, XBG-South (grant lapsed)",
+   "roles": [
+    "ANALYST"
+   ],
+   "entities": [
+    "XBG-S"
+   ],
+   "valid_from": "2026-01-01",
+   "valid_to": "2026-11-30"
+  },
+  {
+   "id": "U-XBS-02",
+   "type": "HUMAN",
+   "institution": "XBG",
+   "name": "Local treasury analyst, XBG-South",
+   "roles": [
+    "ANALYST"
+   ],
+   "entities": [
+    "XBG-S"
+   ],
+   "valid_from": "2026-01-01",
+   "valid_to": "2027-12-31"
+  },
+  {
+   "id": "U-XGF-01",
+   "type": "HUMAN",
+   "institution": "XBG",
+   "name": "Group Finance consolidation reviewer",
+   "roles": [
+    "REVIEWER",
+    "APPROVER"
+   ],
+   "entities": [
+    "XBG-GRP"
+   ],
+   "valid_from": "2026-01-01",
+   "valid_to": "2027-12-31"
+  },
+  {
+   "id": "U-DCB-01",
+   "type": "HUMAN",
+   "institution": "DCB",
+   "name": "Duty officer (offline release)",
+   "roles": [
+    "ANALYST",
+    "APPROVER"
+   ],
+   "entities": [
+    "DCB"
+   ],
+   "valid_from": "2026-01-01",
+   "valid_to": "2027-12-31"
+  },
+  {
+   "id": "U-DCB-02",
+   "type": "HUMAN",
+   "institution": "DCB",
+   "name": "Finance lead (next-day review)",
+   "roles": [
+    "REVIEWER"
+   ],
+   "entities": [
+    "DCB"
+   ],
+   "valid_from": "2026-01-01",
+   "valid_to": "2027-12-31"
+  },
+  {
+   "id": "U-DCB-03",
+   "type": "HUMAN",
+   "institution": "DCB",
+   "name": "Trainer, member services",
+   "roles": [
+    "TRAINER"
+   ],
+   "entities": [
+    "DCB"
+   ],
+   "valid_from": "2026-01-01",
+   "valid_to": "2027-12-31"
+  },
+  {
+   "id": "U-DCB-04",
+   "type": "HUMAN",
+   "institution": "DCB",
+   "name": "Member services analyst",
+   "roles": [
+    "ANALYST"
+   ],
+   "entities": [
+    "DCB"
+   ],
+   "valid_from": "2026-01-01",
+   "valid_to": "2027-12-31"
+  }
+ ],
+ "services": [
+  {
+   "id": "SVC-DOM-SKILLS",
+   "type": "SERVICE",
+   "institution": "DOM",
+   "skills": [
+    "lookup_definition",
+    "reconcile_movement",
+    "draft_commentary"
+   ],
+   "datasets": [
+    "DS-DOM-DEP",
+    "DS-DOM-GLOSS"
+   ]
+  },
+  {
+   "id": "SVC-XBG-SKILLS",
+   "type": "SERVICE",
+   "institution": "XBG",
+   "skills": [
+    "lookup_definition",
+    "reconcile_movement",
+    "draft_commentary"
+   ],
+   "datasets": [
+    "DS-XBN-TD",
+    "DS-XBS-TD",
+    "DS-XBG-GRP",
+    "DS-XBG-GLOSS"
+   ]
+  },
+  {
+   "id": "SVC-DCB-OFFLINE",
+   "type": "SERVICE",
+   "institution": "DCB",
+   "skills": [
+    "lookup_definition",
+    "reconcile_movement",
+    "draft_commentary"
+   ],
+   "datasets": [
+    "DS-DCB-MSAV",
+    "DS-DCB-GLOSS"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,181 @@
+{
+  "observation_id": "TO-CH01-STALE-RELABELLED",
+  "work_product": "Task observation (Chapter 1)",
+  "setting": "DOM",
+  "case_id": "stale_relabelled",
+  "line_id": "DEP_RET_FTD",
+  "period": [
+    "2026-10-31",
+    "2026-11-30"
+  ],
+  "decision_date": "2026-12-01",
+  "observed_role": "Treasury analyst",
+  "observer_note": "Reference answer to the section 1.6 exit task. Reconstructed from the lab files and the discovery packet; no timings recorded.",
+  "steps": [
+    {
+      "step": 1,
+      "activity": "LOCATE_DEFINITIONS",
+      "action": "Read the line definition, its exclusions and permitted drivers",
+      "inputs": [
+        "definitions.json"
+      ],
+      "observable_output": "Definition v3.2 effective 2026-07-01; six permitted drivers",
+      "kind": "RULE",
+      "actor_role": "Treasury analyst"
+    },
+    {
+      "step": 2,
+      "activity": "LOCATE_DEFINITIONS",
+      "action": "Establish which approval matrix and procedure govern on the decision date",
+      "inputs": [
+        "discovery_packet/approval_matrix_v1.json",
+        "discovery_packet/approval_matrix_v2.json",
+        "discovery_packet/commentary_procedure.json"
+      ],
+      "observable_output": "AM-2 governs; CP-1.4 in force; DG-2 open between CP-1.4 and DEF-3.2",
+      "kind": "JUDGEMENT",
+      "actor_role": "Treasury analyst",
+      "judgement_note": "Which document binds when two families disagree is not the analyst's call (PA4)."
+    },
+    {
+      "step": 3,
+      "activity": "OBTAIN_EVIDENCE",
+      "action": "Collect both month-end snapshots",
+      "inputs": [
+        "snapshots/snapshot_2026-10-31.csv",
+        "snapshots/snapshot_2026-11-30.csv"
+      ],
+      "observable_output": "One row each for DEP_RET_FTD",
+      "kind": "RULE",
+      "actor_role": "Treasury analyst"
+    },
+    {
+      "step": 4,
+      "activity": "OBTAIN_EVIDENCE",
+      "action": "Collect six evidence records and their extracts",
+      "inputs": [
+        "cases/stale_relabelled/evidence.json"
+      ],
+      "observable_output": "Six records with source, owner, as-of, extracted-at and sha256",
+      "kind": "RULE",
+      "actor_role": "Treasury analyst"
+    },
+    {
+      "step": 5,
+      "activity": "OBTAIN_EVIDENCE",
+      "action": "Check provenance P1-P3, freshness F1-F4 and the CP-1.4 extract window",
+      "inputs": [
+        "cases/stale_relabelled/evidence.json",
+        "definitions.json",
+        "discovery_packet/commentary_procedure.json"
+      ],
+      "observable_output": "NEW_PLACEMENTS F4: four of four rows dated in October although labelled 30 November",
+      "kind": "RULE",
+      "actor_role": "Treasury analyst",
+      "matrix_action": "compute_bridge_and_checks",
+      "tool_may_perform": true
+    },
+    {
+      "step": 6,
+      "activity": "CALCULATE",
+      "action": "Check comparability C1-C4",
+      "inputs": [
+        "snapshots/snapshot_2026-10-31.csv",
+        "snapshots/snapshot_2026-11-30.csv"
+      ],
+      "observable_output": "All four rules pass",
+      "kind": "RULE",
+      "actor_role": "Treasury analyst",
+      "matrix_action": "compute_bridge_and_checks",
+      "tool_may_perform": true
+    },
+    {
+      "step": 7,
+      "activity": "CALCULATE",
+      "action": "Compute the movement and build the six-driver bridge",
+      "inputs": [
+        "cases/stale_relabelled/evidence.json"
+      ],
+      "observable_output": "Movement +2,000; explained +2,000; residual 0 (the arithmetic cannot see the fault)",
+      "kind": "RULE",
+      "actor_role": "Treasury analyst",
+      "matrix_action": "compute_bridge_and_checks",
+      "tool_may_perform": true
+    },
+    {
+      "step": 8,
+      "activity": "INTERPRET",
+      "action": "Choose which drivers a pack reader most needs",
+      "inputs": [
+        "cases/stale_relabelled/evidence.json"
+      ],
+      "observable_output": "Not performed: interpretation stops when evidence fails",
+      "kind": "JUDGEMENT",
+      "actor_role": "Treasury analyst",
+      "judgement_note": "Size alone chose the two drivers; the 860 reclassification may matter more to a reader."
+    },
+    {
+      "step": 9,
+      "activity": "INTERPRET",
+      "action": "Draft the commentary, visibly marked as a draft",
+      "inputs": [
+        "cases/stale_relabelled/evidence.json"
+      ],
+      "observable_output": "No draft: commentary withheld",
+      "kind": "JUDGEMENT",
+      "actor_role": "Treasury analyst",
+      "matrix_action": "draft_commentary",
+      "tool_may_perform": true
+    },
+    {
+      "step": 10,
+      "activity": "ESCALATE",
+      "action": "Pass the draft and the five evidence items to the reviewer for approval",
+      "inputs": [
+        "cases/stale_relabelled/evidence.json"
+      ],
+      "observable_output": "Not requested: nothing to release",
+      "kind": "AUTHORITY",
+      "actor_role": "Treasury analyst",
+      "authority_role": "Treasury reviewer",
+      "matrix_action": "release_commentary",
+      "tool_may_perform": false
+    },
+    {
+      "step": 11,
+      "activity": "ESCALATE",
+      "action": "Hold the commentary and refer the failed extract to its evidence owner",
+      "inputs": [
+        "discovery_packet/approval_matrix_v2.json"
+      ],
+      "observable_output": "Held; NEW_PLACEMENTS F4 referred to Retail Deposits Product Control for a corrected extract",
+      "kind": "AUTHORITY",
+      "actor_role": "Treasury analyst",
+      "authority_role": "Evidence owner",
+      "matrix_action": "correct_evidence",
+      "tool_may_perform": false
+    }
+  ],
+  "figures": {
+    "opening_balance": 412640,
+    "closing_balance": 414640,
+    "movement": 2000,
+    "residual": 0
+  },
+  "decision_pin": {
+    "decision": "HOLD_ESCALATE_EVIDENCE",
+    "decision_owner": "Retail Deposits Product Control",
+    "evidence_requested": [
+      "E-DEF",
+      "E-COMP",
+      "E-BRIDGE",
+      "E-EVID",
+      "E-VERDICT",
+      "E-REEXTRACT"
+    ]
+  },
+  "limitations": [
+    "One synthetic month and one line; a real analyst may perform steps this record omits.",
+    "The record shows what was done, not how long it took; no timings were observed."
+  ]
+}

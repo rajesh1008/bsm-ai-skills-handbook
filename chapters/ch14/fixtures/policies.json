@@ -1,0 +1,93 @@
+{
+ "DOM": {
+  "name": "Domestic Bank",
+  "role_datasets": {
+   "ANALYST": [
+    "LEDGER",
+    "GLOSSARY"
+   ],
+   "REVIEWER": [
+    "LEDGER",
+    "GLOSSARY"
+   ],
+   "APPROVER": [
+    "LEDGER",
+    "GLOSSARY"
+   ],
+   "TRAINER": [
+    "ASSESSMENT"
+   ]
+  },
+  "invoke_roles": [
+   "ANALYST",
+   "REVIEWER",
+   "APPROVER",
+   "TRAINER"
+  ],
+  "approval_order": "REVIEW_THEN_APPROVE",
+  "approval_scope": {},
+  "note": "Small team: trainer-analyst prepares, a second person checks, the Treasury reviewer releases."
+ },
+ "XBG": {
+  "name": "Cross-Border Group",
+  "role_datasets": {
+   "ANALYST": [
+    "LEDGER",
+    "GLOSSARY"
+   ],
+   "REVIEWER": [
+    "LEDGER",
+    "GLOSSARY",
+    "CONSOLIDATION"
+   ],
+   "APPROVER": [
+    "CONSOLIDATION",
+    "GLOSSARY"
+   ]
+  },
+  "invoke_roles": [
+   "ANALYST",
+   "REVIEWER",
+   "APPROVER"
+  ],
+  "approval_order": "REVIEW_THEN_APPROVE",
+  "approval_scope": {
+   "XBG-GRP": [
+    "XBG-N",
+    "XBG-S",
+    "XBG-GRP"
+   ]
+  },
+  "note": "Entity-scoped data; local treasury owns sources; Group Finance approves local results without reading local rows."
+ },
+ "DCB": {
+  "name": "Digital Cooperative Bank",
+  "role_datasets": {
+   "ANALYST": [
+    "LEDGER",
+    "GLOSSARY"
+   ],
+   "REVIEWER": [
+    "LEDGER",
+    "GLOSSARY"
+   ],
+   "APPROVER": [
+    "LEDGER",
+    "GLOSSARY"
+   ],
+   "TRAINER": [
+    "ASSESSMENT",
+    "GLOSSARY"
+   ]
+  },
+  "invoke_roles": [
+   "ANALYST",
+   "REVIEWER",
+   "APPROVER",
+   "TRAINER"
+  ],
+  "approval_order": "APPROVE_THEN_REVIEW_NEXT_WORKING_DAY",
+  "approval_scope": {},
+  "note": "Thin reviewer coverage: the duty officer releases offline; the finance lead reviews the next working day."
+ }
+}

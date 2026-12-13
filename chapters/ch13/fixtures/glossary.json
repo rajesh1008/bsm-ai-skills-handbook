@@ -1,0 +1,147 @@
+{
+ "documents": [
+  {
+   "doc_id": "GDOC-DOM-0",
+   "title": "Domestic Bank Treasury Line Definitions",
+   "doc_type": "POLICY",
+   "entity": "DOM",
+   "version": "3.1",
+   "status": "SUPERSEDED",
+   "approved_by": "ALCO",
+   "effective_from": "2025-01-01",
+   "effective_to": "2026-03-31"
+  },
+  {
+   "doc_id": "GDOC-DOM-1",
+   "title": "Domestic Bank Treasury Line Definitions",
+   "doc_type": "POLICY",
+   "entity": "DOM",
+   "version": "3.2",
+   "status": "APPROVED",
+   "approved_by": "ALCO",
+   "effective_from": "2026-04-01",
+   "effective_to": null
+  },
+  {
+   "doc_id": "GDOC-DOM-LIQ",
+   "title": "Domestic Bank Liquidity Reporting Glossary",
+   "doc_type": "POLICY",
+   "entity": "DOM",
+   "version": "2.0",
+   "status": "APPROVED",
+   "approved_by": "ALCO",
+   "effective_from": "2026-01-01",
+   "effective_to": null
+  },
+  {
+   "doc_id": "GDOC-XBG-1",
+   "title": "Cross-Border Group Consolidation Line Definitions",
+   "doc_type": "POLICY",
+   "entity": "XBG",
+   "version": "G-2.1",
+   "status": "APPROVED",
+   "approved_by": "Group ALCO",
+   "effective_from": "2026-01-01",
+   "effective_to": null
+  },
+  {
+   "doc_id": "GDOC-DCB-1",
+   "title": "Digital Cooperative Bank Offline Glossary",
+   "doc_type": "POLICY",
+   "entity": "DCB",
+   "version": "M-1.4",
+   "status": "APPROVED",
+   "approved_by": "Board of the cooperative",
+   "effective_from": "2026-06-01",
+   "effective_to": null
+  }
+ ],
+ "entries": [
+  {
+   "def_id": "DEF-DOM-FTD-v3.1",
+   "doc_id": "GDOC-DOM-0",
+   "term": "retail fixed-term deposits",
+   "aliases": [
+    "fixed-term deposits",
+    "DEP_RET_FTD",
+    "deposits"
+   ],
+   "purpose": "MOVEMENT_ANALYSIS",
+   "entity": "DOM",
+   "kind": "DEFINITION",
+   "text": "Retail fixed-term deposits are contractual balances of retail term accounts excluding capitalised interest.",
+   "measure": {
+    "definition_version": "v3.1",
+    "line_id": "DEP_RET_FTD"
+   }
+  },
+  {
+   "def_id": "DEF-DOM-FTD-v3.2",
+   "doc_id": "GDOC-DOM-1",
+   "term": "retail fixed-term deposits",
+   "aliases": [
+    "fixed-term deposits",
+    "DEP_RET_FTD",
+    "deposits"
+   ],
+   "purpose": "MOVEMENT_ANALYSIS",
+   "entity": "DOM",
+   "kind": "DEFINITION",
+   "text": "Retail fixed-term deposits are contractual balances of retail term accounts including capitalised interest, at month-end close.",
+   "measure": {
+    "definition_version": "v3.2",
+    "line_id": "DEP_RET_FTD"
+   }
+  },
+  {
+   "def_id": "DEF-DOM-DEP-LIQ",
+   "doc_id": "GDOC-DOM-LIQ",
+   "term": "deposits",
+   "aliases": [
+    "retail deposits"
+   ],
+   "purpose": "LIQUIDITY_REPORTING",
+   "entity": "DOM",
+   "kind": "DEFINITION",
+   "text": "Retail deposits for liquidity reporting are all retail term and instant-access balances by residual maturity bucket.",
+   "measure": {
+    "definition_version": "L-2.0",
+    "line_id": "DEP_RET_ALL"
+   }
+  },
+  {
+   "def_id": "DEF-XBG-TDN-G2.1",
+   "doc_id": "GDOC-XBG-1",
+   "term": "term deposits north",
+   "aliases": [
+    "TD-N",
+    "deposits"
+   ],
+   "purpose": "MOVEMENT_ANALYSIS",
+   "entity": "XBG",
+   "kind": "DEFINITION",
+   "text": "Term deposits north are the northern subsidiary's term balances on the group clock, liabilities signed negative.",
+   "measure": {
+    "definition_version": "G-2.1",
+    "line_id": "TD-N"
+   }
+  },
+  {
+   "def_id": "DEF-DCB-MSAV-M1.4",
+   "doc_id": "GDOC-DCB-1",
+   "term": "member savings",
+   "aliases": [
+    "MSAV-P",
+    "deposits"
+   ],
+   "purpose": "MOVEMENT_ANALYSIS",
+   "entity": "DCB",
+   "kind": "DEFINITION",
+   "text": "Member savings are posted balances of member savings accounts; pending items are excluded.",
+   "measure": {
+    "definition_version": "M-1.4",
+    "line_id": "MSAV-P"
+   }
+  }
+ ]
+}

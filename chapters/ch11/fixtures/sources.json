@@ -1,0 +1,332 @@
+{
+ "sources": [
+  {
+   "source_id": "SRC-DOM-NP-1130",
+   "entity": "DOM",
+   "line_id": "DEP_RET_FTD",
+   "driver_code": "NEW_PLACEMENTS",
+   "as_of_date": "2026-11-30",
+   "extracted_at": "2026-12-02T08:30",
+   "status": "FINAL",
+   "kind": "EXTRACT",
+   "unit": "CU thousands",
+   "sign_convention": "liability_positive",
+   "rows": [
+    "6200",
+    "5450",
+    "4180",
+    "2520"
+   ]
+  },
+  {
+   "source_id": "SRC-DOM-MAT-1130",
+   "entity": "DOM",
+   "line_id": "DEP_RET_FTD",
+   "driver_code": "MATURITIES",
+   "as_of_date": "2026-11-30",
+   "extracted_at": "2026-12-02T08:30",
+   "status": "FINAL",
+   "kind": "EXTRACT",
+   "unit": "CU thousands",
+   "sign_convention": "liability_positive",
+   "rows": [
+    "-7300",
+    "-8050",
+    "-6550"
+   ]
+  },
+  {
+   "source_id": "SRC-DOM-ROLL-1130",
+   "entity": "DOM",
+   "line_id": "DEP_RET_FTD",
+   "driver_code": "ROLLOVERS",
+   "as_of_date": "2026-11-30",
+   "extracted_at": "2026-12-02T08:30",
+   "status": "FINAL",
+   "kind": "EXTRACT",
+   "unit": "CU thousands",
+   "sign_convention": "liability_positive",
+   "rows": [
+    "1640",
+    "1480",
+    "1000"
+   ]
+  },
+  {
+   "source_id": "SRC-DOM-INT-1130",
+   "entity": "DOM",
+   "line_id": "DEP_RET_FTD",
+   "driver_code": "INT_CAP",
+   "as_of_date": "2026-11-30",
+   "extracted_at": "2026-12-02T08:30",
+   "status": "FINAL",
+   "kind": "EXTRACT",
+   "unit": "CU thousands",
+   "sign_convention": "liability_positive",
+   "rows": [
+    "730",
+    "450"
+   ]
+  },
+  {
+   "source_id": "SRC-DOM-EB-1130",
+   "entity": "DOM",
+   "line_id": "DEP_RET_FTD",
+   "driver_code": "EARLY_BREAK",
+   "as_of_date": "2026-11-30",
+   "extracted_at": "2026-12-02T08:30",
+   "status": "FINAL",
+   "kind": "EXTRACT",
+   "unit": "CU thousands",
+   "sign_convention": "liability_positive",
+   "rows": [
+    "-260",
+    "-350"
+   ]
+  },
+  {
+   "source_id": "SRC-DOM-PM-1130",
+   "entity": "DOM",
+   "line_id": "DEP_RET_FTD",
+   "driver_code": "PRODUCT_MIGRATION",
+   "as_of_date": "2026-11-30",
+   "extracted_at": "2026-12-02T08:30",
+   "status": "FINAL",
+   "kind": "EXTRACT",
+   "unit": "CU thousands",
+   "sign_convention": "liability_positive",
+   "rows": [
+    "860"
+   ]
+  },
+  {
+   "source_id": "SRC-DOM-MAT-1031",
+   "entity": "DOM",
+   "line_id": "DEP_RET_FTD",
+   "driver_code": "MATURITIES",
+   "as_of_date": "2026-10-31",
+   "extracted_at": "2026-11-02T08:30",
+   "status": "FINAL",
+   "kind": "EXTRACT",
+   "unit": "CU thousands",
+   "sign_convention": "liability_positive",
+   "rows": [
+    "-7100",
+    "-6900",
+    "-6400"
+   ]
+  },
+  {
+   "source_id": "SNAP-DOM-1031",
+   "entity": "DOM",
+   "line_id": "DEP_RET_FTD",
+   "driver_code": null,
+   "as_of_date": "2026-10-31",
+   "extracted_at": "2026-11-02T07:00",
+   "status": "FINAL",
+   "kind": "SNAPSHOT",
+   "unit": "CU thousands",
+   "sign_convention": "liability_positive",
+   "rows": [
+    "412640"
+   ]
+  },
+  {
+   "source_id": "SNAP-DOM-1130",
+   "entity": "DOM",
+   "line_id": "DEP_RET_FTD",
+   "driver_code": null,
+   "as_of_date": "2026-11-30",
+   "extracted_at": "2026-12-02T07:00",
+   "status": "FINAL",
+   "kind": "SNAPSHOT",
+   "unit": "CU thousands",
+   "sign_convention": "liability_positive",
+   "rows": [
+    "414640"
+   ]
+  },
+  {
+   "source_id": "SNAP-XBG-1031-G",
+   "entity": "XBG",
+   "line_id": "TD-N",
+   "driver_code": null,
+   "as_of_date": "2026-10-31",
+   "extracted_at": "2026-11-01T06:00",
+   "status": "FINAL",
+   "kind": "SNAPSHOT",
+   "unit": "CU thousands",
+   "sign_convention": "liability_negative",
+   "rows": [
+    "-185340"
+   ]
+  },
+  {
+   "source_id": "SNAP-XBG-1130-G",
+   "entity": "XBG",
+   "line_id": "TD-N",
+   "driver_code": null,
+   "as_of_date": "2026-11-30",
+   "extracted_at": "2026-12-01T06:00",
+   "status": "FINAL",
+   "kind": "SNAPSHOT",
+   "unit": "CU thousands",
+   "sign_convention": "liability_negative",
+   "rows": [
+    "-187020"
+   ]
+  },
+  {
+   "source_id": "SRC-XBG-INF-1130",
+   "entity": "XBG",
+   "line_id": "TD-N",
+   "driver_code": "NEW_PLACEMENTS",
+   "as_of_date": "2026-11-30",
+   "extracted_at": "2026-12-01T06:30",
+   "status": "FINAL",
+   "kind": "EXTRACT",
+   "unit": "CU thousands",
+   "sign_convention": "liability_negative",
+   "rows": [
+    "-5100",
+    "-4300"
+   ]
+  },
+  {
+   "source_id": "SRC-XBG-OUT-1130",
+   "entity": "XBG",
+   "line_id": "TD-N",
+   "driver_code": "MATURITIES",
+   "as_of_date": "2026-11-30",
+   "extracted_at": "2026-12-01T06:30",
+   "status": "FINAL",
+   "kind": "EXTRACT",
+   "unit": "CU thousands",
+   "sign_convention": "liability_negative",
+   "rows": [
+    "4900",
+    "3700"
+   ]
+  },
+  {
+   "source_id": "SRC-XBG-ROLL-1130",
+   "entity": "XBG",
+   "line_id": "TD-N",
+   "driver_code": "ROLLOVERS",
+   "as_of_date": "2026-11-30",
+   "extracted_at": "2026-12-01T06:30",
+   "status": "FINAL",
+   "kind": "EXTRACT",
+   "unit": "CU thousands",
+   "sign_convention": "liability_negative",
+   "rows": [
+    "-640"
+   ]
+  },
+  {
+   "source_id": "SRC-XBG-INT-1130",
+   "entity": "XBG",
+   "line_id": "TD-N",
+   "driver_code": "INT_CAP",
+   "as_of_date": "2026-11-30",
+   "extracted_at": "2026-12-01T06:30",
+   "status": "FINAL",
+   "kind": "EXTRACT",
+   "unit": "CU thousands",
+   "sign_convention": "liability_negative",
+   "rows": [
+    "-240"
+   ]
+  },
+  {
+   "source_id": "ATT-XBG-EB-1130",
+   "entity": "XBG",
+   "line_id": "TD-N",
+   "driver_code": "EARLY_BREAK",
+   "as_of_date": "2026-11-30",
+   "extracted_at": "2026-12-01T09:10",
+   "status": "FINAL",
+   "kind": "NIL_ATTESTATION",
+   "unit": "CU thousands",
+   "sign_convention": "liability_negative",
+   "rows": []
+  },
+  {
+   "source_id": "SNAP-DCB-1031",
+   "entity": "DCB",
+   "line_id": "MSAV-P",
+   "driver_code": null,
+   "as_of_date": "2026-10-31",
+   "extracted_at": "2026-11-01T05:00",
+   "status": "FINAL",
+   "kind": "SNAPSHOT",
+   "unit": "CU thousands",
+   "sign_convention": "liability_positive",
+   "rows": [
+    "48500"
+   ]
+  },
+  {
+   "source_id": "SNAP-DCB-1130",
+   "entity": "DCB",
+   "line_id": "MSAV-P",
+   "driver_code": null,
+   "as_of_date": "2026-11-30",
+   "extracted_at": "2026-12-01T05:00",
+   "status": "FINAL",
+   "kind": "SNAPSHOT",
+   "unit": "CU thousands",
+   "sign_convention": "liability_positive",
+   "rows": [
+    "48800"
+   ]
+  },
+  {
+   "source_id": "SRC-DCB-DEP-1130",
+   "entity": "DCB",
+   "line_id": "MSAV-P",
+   "driver_code": "MEMBER_DEPOSITS",
+   "as_of_date": "2026-11-30",
+   "extracted_at": "2026-12-01T05:20",
+   "status": "FINAL",
+   "kind": "EXTRACT",
+   "unit": "CU thousands",
+   "sign_convention": "liability_positive",
+   "rows": [
+    "1310",
+    "830"
+   ]
+  },
+  {
+   "source_id": "SRC-DCB-WDR-1130",
+   "entity": "DCB",
+   "line_id": "MSAV-P",
+   "driver_code": "MEMBER_WITHDRAWALS",
+   "as_of_date": "2026-11-30",
+   "extracted_at": "2026-12-01T05:20",
+   "status": "FINAL",
+   "kind": "EXTRACT",
+   "unit": "CU thousands",
+   "sign_convention": "liability_positive",
+   "rows": [
+    "-1120",
+    "-840"
+   ]
+  },
+  {
+   "source_id": "SRC-DCB-DIV-1130",
+   "entity": "DCB",
+   "line_id": "MSAV-P",
+   "driver_code": "DIVIDEND_CREDIT",
+   "as_of_date": "2026-11-30",
+   "extracted_at": "2026-12-01T05:20",
+   "status": "FINAL",
+   "kind": "EXTRACT",
+   "unit": "CU thousands",
+   "sign_convention": "liability_positive",
+   "rows": [
+    "120"
+   ]
+  }
+ ]
+}

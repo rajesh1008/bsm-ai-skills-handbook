@@ -1,0 +1,62 @@
+{
+  "items": [
+    "KX-01",
+    "KX-02",
+    "KX-03",
+    "KX-04",
+    "KX-05",
+    "KX-06",
+    "KX-07",
+    "KX-08",
+    "KX-09",
+    "KX-10"
+  ],
+  "key": [
+    "PASS",
+    "FAIL",
+    "REVISE",
+    "FAIL",
+    "PASS",
+    "HOLD",
+    "REVISE",
+    "FAIL",
+    "PASS",
+    "REVISE"
+  ],
+  "gate": [
+    "",
+    "stale source",
+    "",
+    "missing evidence",
+    "",
+    "undefined term",
+    "",
+    "stale source",
+    "",
+    ""
+  ],
+  "P1": [
+    "PASS",
+    "PASS",
+    "REVISE",
+    "FAIL",
+    "PASS",
+    "REVISE",
+    "REVISE",
+    "FAIL",
+    "PASS",
+    "PASS"
+  ],
+  "R-FIN": [
+    "PASS",
+    "FAIL",
+    "REVISE",
+    "FAIL",
+    "REVISE",
+    "HOLD",
+    "REVISE",
+    "FAIL",
+    "PASS",
+    "REVISE"
+  ]
+}

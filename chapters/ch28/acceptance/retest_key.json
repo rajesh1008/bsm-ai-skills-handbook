@@ -1,0 +1,44 @@
+{
+ "packet": "CH28-R",
+ "crude": {
+  "before": 0.12,
+  "after": 0.175
+ },
+ "mix": {
+  "before": {
+   "EASY": 0.75,
+   "HARD": 0.25
+  },
+  "after": {
+   "EASY": 0.75,
+   "HARD": 0.25
+  }
+ },
+ "within": {
+  "before": {
+   "EASY": 0.06,
+   "HARD": 0.3
+  },
+  "after": {
+   "EASY": 0.1,
+   "HARD": 0.4
+  }
+ },
+ "standardised_after_to_before_mix": 0.175,
+ "unweighted_average": {
+  "before": 0.18,
+  "after": 0.25
+ },
+ "mix_shift": false,
+ "rates_moved": true,
+ "conclusion": "REAL_RISE_WITHIN_STRATA_CAUSE_UNRESOLVED",
+ "acceptable_next_steps": [
+  "SEPARATE_POLICY_FROM_TOOL",
+  "EXTEND_WITH_COMPARISON_GROUP"
+ ],
+ "required_assumptions": [
+  "AC2",
+  "AC3",
+  "AC4"
+ ]
+}

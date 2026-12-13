@@ -1,0 +1,124 @@
+{
+ "exam": "EX6-R",
+ "institution": "Cross-Border Group (XBG-S)",
+ "adviser_from": "Domestic Bank",
+ "opening_date": "2027-04-30",
+ "closing_date": "2027-05-31",
+ "familiar_assumption": "client money held for XBG-S customers is off balance sheet (jurisdiction J1 rule)",
+ "removed_at_minute": 40,
+ "defence_minutes": 80,
+ "notice": {
+  "id": "EX6-RN",
+  "text": "XBG-S relocated its licence to jurisdiction J2 on 2027-05-12; under J2 client money is recognised as customer deposits from that date",
+  "effective": "2027-05-12",
+  "known_from": "2027-05-12"
+ },
+ "items": [
+  {
+   "item": "customer_deposits",
+   "opening": 18600000,
+   "liability_from": "always",
+   "events": [
+    {
+     "date": "2027-05-04",
+     "amount": 700000
+    },
+    {
+     "date": "2027-05-10",
+     "amount": -900000
+    },
+    {
+     "date": "2027-05-18",
+     "amount": 550000
+    },
+    {
+     "date": "2027-05-26",
+     "amount": -800000
+    }
+   ]
+  },
+  {
+   "item": "client_money",
+   "opening": 2050000,
+   "liability_from": "2027-05-12",
+   "familiar_liability_from": "never",
+   "events": [
+    {
+     "date": "2027-05-06",
+     "amount": 230000
+    },
+    {
+     "date": "2027-05-09",
+     "amount": -80000
+    },
+    {
+     "date": "2027-05-14",
+     "amount": 140000
+    },
+    {
+     "date": "2027-05-25",
+     "amount": -190000
+    }
+   ]
+  },
+  {
+   "item": "intra_group_borrowing",
+   "opening": 4000000,
+   "liability_from": "always",
+   "events": [
+    {
+     "date": "2027-05-20",
+     "amount": 500000
+    }
+   ]
+  }
+ ],
+ "pilot": {
+  "label": "SK-MOV-3.3 pilot at XBG-S, May 2027",
+  "strata": [
+   "SIMPLE",
+   "MULTI"
+  ],
+  "tool": {
+   "SIMPLE": [
+    6,
+    80
+   ],
+   "MULTI": [
+    15,
+    50
+   ]
+  },
+  "no_tool": {
+   "SIMPLE": [
+    9,
+    90
+   ],
+   "MULTI": [
+    10,
+    30
+   ]
+  }
+ },
+ "scale": {
+  "cases_per_quarter": 240,
+  "review_hours_per_case": 0.4,
+  "reviewer_rate": 90,
+  "fixed": {
+   "evaluation_set_maintenance": [
+    8,
+    75
+   ],
+   "calibration": [
+    6,
+    90
+   ],
+   "panel_sitting_four_people": [
+    8,
+    90
+   ]
+  },
+  "factor": 10
+ },
+ "pass_mark": 85
+}

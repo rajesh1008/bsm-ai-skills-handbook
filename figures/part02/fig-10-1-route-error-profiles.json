@@ -1,0 +1,7 @@
+{
+  "id": "fig-10-1-route-error-profiles",
+  "caption": "Figure 10.1: Errors on the same Digital Cooperative Bank assessment by route. The pass counts barely differ; the error profiles do. Paper-route learners mostly missed the repeated export row; test-route learners mostly reversed the sign of the dividend credited.",
+  "alt": "Grouped bar chart of six error codes. Analyst-first: A2-DUP 1, A4-DUP 5, A6-AUTH 1, others 0. Engineer-first: A1-PEND 1, A3-SIGN 5, A5-PERIOD 1, A6-AUTH 1, others 0. Passes 6 of 8 and 5 of 8; exact two-sided p-value 1.000.",
+  "source": "labs/ch10_mixed_cohort/lesson.py",
+  "data": "fig-10-1-route-error-profiles.csv"
+}

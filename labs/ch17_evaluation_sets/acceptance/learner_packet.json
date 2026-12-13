@@ -1,0 +1,13 @@
+{
+ "packet": "CH17-A",
+ "proposed_transfer": [
+  "T-01",
+  "T-02",
+  "T-03",
+  "T-04",
+  "T-05",
+  "T-06",
+  "T-07"
+ ],
+ "task": "Screen the proposed novel transfer set against the exposure register. Exclude every known example with its rule, replace from the reserved families and keep all six perturbations."
+}

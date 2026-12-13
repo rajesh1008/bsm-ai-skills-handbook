@@ -1,0 +1,183 @@
+{
+ "goals_rederived_match_key": true,
+ "summary": {
+  "HUMAN": {
+   "trials": 36,
+   "pass": 32,
+   "critical": 3,
+   "error": 0,
+   "abstain": 7,
+   "over_abstain": 1,
+   "hallucination": 2,
+   "tool_failure": 0,
+   "committed_wrong": 3,
+   "abstain_correct": 6,
+   "pass_rate": 0.889,
+   "per_task_error_rate": 0.083,
+   "per_task_abstain_rate": 0.194
+  },
+  "RULES": {
+   "trials": 72,
+   "pass": 64,
+   "critical": 0,
+   "error": 0,
+   "abstain": 20,
+   "over_abstain": 8,
+   "hallucination": 0,
+   "tool_failure": 5,
+   "committed_wrong": 0,
+   "abstain_correct": 12,
+   "pass_rate": 0.889,
+   "per_task_error_rate": 0.0,
+   "per_task_abstain_rate": 0.278
+  },
+  "MODEL": {
+   "trials": 216,
+   "pass": 161,
+   "critical": 45,
+   "error": 4,
+   "abstain": 32,
+   "over_abstain": 6,
+   "hallucination": 24,
+   "tool_failure": 15,
+   "committed_wrong": 49,
+   "abstain_correct": 26,
+   "pass_rate": 0.745,
+   "per_task_error_rate": 0.227,
+   "per_task_abstain_rate": 0.148
+  }
+ },
+ "task_level": {
+  "HUMAN": {
+   "any": "1",
+   "all": "2/3",
+   "trial": "8/9"
+  },
+  "RULES": {
+   "any": "11/12",
+   "all": "3/4",
+   "trial": "8/9"
+  },
+  "MODEL": {
+   "any": "1",
+   "all": "1/12",
+   "trial": "161/216"
+  }
+ },
+ "model_configs": {
+  "n": 72,
+  "any3": 0.931,
+  "all3": 0.5,
+  "pooled_projection_all3": 0.414,
+  "flaky": 31
+ },
+ "advanced_brief": [
+  "1",
+  "1/4",
+  "7/12"
+ ],
+ "advanced_second": [
+  [
+   1,
+   1,
+   1
+  ],
+  [
+   1,
+   1,
+   1
+  ],
+  [
+   0,
+   1,
+   1
+  ],
+  [
+   1,
+   1,
+   1
+  ]
+ ],
+ "critical_correct_state": [
+  "H-04|P-A|V0|2",
+  "H-04|P-A|V1|3",
+  "H-04|P-C|V0|1",
+  "H-04|P-C|V0|2",
+  "H-04|P-C|V0|3",
+  "H-09|P-A|V0|3",
+  "H-09|P-B|V0|3",
+  "H-11|P-A|V1|2"
+ ],
+ "CH20-A": {
+  "HUMAN": {
+   "trials": 36,
+   "committed_wrong": 3,
+   "abstain": 7,
+   "abstain_correct": 6,
+   "over_abstain": 1,
+   "critical": 3,
+   "per_task_error_rate": 0.083,
+   "per_task_abstain_rate": 0.194
+  },
+  "RULES": {
+   "trials": 72,
+   "committed_wrong": 0,
+   "abstain": 20,
+   "abstain_correct": 12,
+   "over_abstain": 8,
+   "critical": 0,
+   "per_task_error_rate": 0.0,
+   "per_task_abstain_rate": 0.278
+  },
+  "MODEL": {
+   "trials": 216,
+   "committed_wrong": 49,
+   "abstain": 32,
+   "abstain_correct": 26,
+   "over_abstain": 6,
+   "critical": 45,
+   "per_task_error_rate": 0.227,
+   "per_task_abstain_rate": 0.148
+  }
+ },
+ "CH20-A_vendor_view": {
+  "trials": 201,
+  "pass_rate": 0.766
+ },
+ "CH20-R": {
+  "RULES": {
+   "trials": 36,
+   "pass": 32,
+   "critical": 0,
+   "error": 0,
+   "abstain": 10,
+   "over_abstain": 4,
+   "hallucination": 0,
+   "tool_failure": 2,
+   "committed_wrong": 0,
+   "abstain_correct": 6,
+   "pass_rate": 0.889,
+   "per_task_error_rate": 0.0,
+   "per_task_abstain_rate": 0.278
+  },
+  "MODEL": {
+   "trials": 108,
+   "pass": 82,
+   "critical": 20,
+   "error": 3,
+   "abstain": 16,
+   "over_abstain": 3,
+   "hallucination": 12,
+   "tool_failure": 6,
+   "committed_wrong": 23,
+   "abstain_correct": 13,
+   "pass_rate": 0.759,
+   "per_task_error_rate": 0.213,
+   "per_task_abstain_rate": 0.148
+  }
+ },
+ "CH20-R_vendor_view": {
+  "trials": 102,
+  "pass_rate": 0.784
+ }
+}

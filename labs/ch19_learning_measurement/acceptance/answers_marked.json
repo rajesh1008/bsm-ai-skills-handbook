@@ -1,0 +1,98 @@
+{
+  "weights": {
+    "C1": 20,
+    "C2": 15,
+    "C3": 15,
+    "C4": 20,
+    "C5": 15,
+    "C6": 15
+  },
+  "critical": [
+    "C1",
+    "C2",
+    "C4"
+  ],
+  "marks": [
+    {
+      "answer_id": "ANS-1",
+      "checks": {
+        "C1": true,
+        "C2": true,
+        "C3": true,
+        "C4": true,
+        "C5": true,
+        "C6": true
+      },
+      "score": 100,
+      "critical_failed": [],
+      "result": "PASS",
+      "note": "Changed form T4 at day 28, unaided; three missing with reasons; bounds and baseline comparison."
+    },
+    {
+      "answer_id": "ANS-2",
+      "checks": {
+        "C1": false,
+        "C2": true,
+        "C3": true,
+        "C4": true,
+        "C5": true,
+        "C6": true
+      },
+      "score": 80,
+      "critical_failed": [
+        "C1"
+      ],
+      "result": "FAIL",
+      "note": "Re-used the baseline form: retention of the answers, not transfer."
+    },
+    {
+      "answer_id": "ANS-3",
+      "checks": {
+        "C1": true,
+        "C2": true,
+        "C3": true,
+        "C4": false,
+        "C5": false,
+        "C6": false
+      },
+      "score": 50,
+      "critical_failed": [
+        "C4"
+      ],
+      "result": "FAIL",
+      "note": "Reported the five who sat as the cohort; the three absences vanish."
+    },
+    {
+      "answer_id": "ANS-4",
+      "checks": {
+        "C1": true,
+        "C2": false,
+        "C3": true,
+        "C4": true,
+        "C5": true,
+        "C6": true
+      },
+      "score": 85,
+      "critical_failed": [
+        "C2"
+      ],
+      "result": "FAIL",
+      "note": "Changed task, but at day 10: too soon to count as delayed."
+    },
+    {
+      "answer_id": "ANS-5",
+      "checks": {
+        "C1": true,
+        "C2": true,
+        "C3": true,
+        "C4": true,
+        "C5": true,
+        "C6": false
+      },
+      "score": 85,
+      "critical_failed": [],
+      "result": "PASS",
+      "note": "Complete apart from the attrition comparison."
+    }
+  ]
+}

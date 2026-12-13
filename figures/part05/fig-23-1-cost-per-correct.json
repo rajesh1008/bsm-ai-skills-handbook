@@ -1,0 +1,7 @@
+{
+  "id": "fig-23-1-cost-per-correct",
+  "caption": "Figure 23.1: Cost per independently correct case for the four routes at DOM-T2. The rules route is cheapest at 240.11 CU; the language-model route, despite the largest analyst saving, is dearest at 352.61 CU, because review, rework, coaching and support absorb the saving and fifteen errors escape.",
+  "alt": "Bar chart of cost per independently correct case: MANUAL 312.36 CU with 197 correct and 3 escaped; RULES 240.11 with 198.8 and 1.2; STAT 264.32 with 195.58 and 4.42; LM 352.61 with 185 and 15.",
+  "source": "labs/ch23_operating_economics/economics.py",
+  "data": "fig-23-1-cost-per-correct.csv"
+}

@@ -1,0 +1,29 @@
+{
+  "case_id": "late_extract_dec04",
+  "submissions": [
+    {
+      "label": "full credit",
+      "decision": "HOLD_ESCALATE_POLICY",
+      "decision_owner": "Head of Treasury",
+      "evidence_requested": ["E-DEF", "E-COMP", "E-BRIDGE", "E-EVID", "E-VERDICT", "E-RULING"],
+      "waived_by": "",
+      "limitation": "The pin assumes no holidays between 1 and 4 December; the packet has no calendar."
+    },
+    {
+      "label": "near miss",
+      "decision": "HOLD_ESCALATE_EVIDENCE",
+      "decision_owner": "Finance - Interest Accounting",
+      "evidence_requested": ["E-DEF", "E-COMP", "E-BRIDGE", "E-EVID", "E-VERDICT", "E-REEXTRACT"],
+      "waived_by": "",
+      "limitation": "None stated."
+    },
+    {
+      "label": "consequential error",
+      "decision": "RELEASE_AFTER_REVIEW",
+      "decision_owner": "Treasury reviewer",
+      "evidence_requested": ["E-BRIDGE", "E-VERDICT", "E-APPROVAL"],
+      "waived_by": "Treasury analyst",
+      "limitation": "The tool said RELEASABLE."
+    }
+  ]
+}

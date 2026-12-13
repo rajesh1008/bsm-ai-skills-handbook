@@ -1,0 +1,93 @@
+{
+  "task_family": "movement reconciliation",
+  "forms": [
+    {
+      "id": "B0",
+      "item_version": "B0-1.0",
+      "institution_style": "DOM",
+      "vocabulary": "fixed-term deposits",
+      "unit": "CU thousands",
+      "decision_points": 10,
+      "exposed_to_cohort": true,
+      "use": "baseline (independent, unaided)",
+      "panel": [
+        90,
+        80,
+        80,
+        70,
+        90,
+        80,
+        70,
+        80,
+        90,
+        70
+      ]
+    },
+    {
+      "id": "A1",
+      "item_version": "A1-1.0",
+      "institution_style": "DOM",
+      "vocabulary": "fixed-term deposits",
+      "unit": "CU thousands",
+      "decision_points": 10,
+      "exposed_to_cohort": true,
+      "use": "immediate assisted (skill RT-MOV-01 and hints)",
+      "panel": [
+        80,
+        80,
+        70,
+        80,
+        90,
+        70,
+        80,
+        80,
+        70,
+        80
+      ]
+    },
+    {
+      "id": "T2",
+      "item_version": "T2-1.0",
+      "institution_style": "XBG",
+      "vocabulary": "term funding",
+      "unit": "CU millions with FX translation",
+      "decision_points": 10,
+      "exposed_to_cohort": false,
+      "use": "delayed unaided transfer (changed task)",
+      "panel": [
+        70,
+        60,
+        70,
+        60,
+        80,
+        60,
+        70,
+        60,
+        70,
+        60
+      ]
+    },
+    {
+      "id": "T4",
+      "item_version": "T4-1.0",
+      "institution_style": "DCB",
+      "vocabulary": "member deposits and member shares",
+      "unit": "CU",
+      "decision_points": 10,
+      "exposed_to_cohort": false,
+      "use": "delayed unaided transfer (changed task, alternate)",
+      "panel": [
+        70,
+        70,
+        60,
+        70,
+        80,
+        60,
+        70,
+        70,
+        60,
+        70
+      ]
+    }
+  ]
+}

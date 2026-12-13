@@ -1,0 +1,23 @@
+{
+ "reference": [],
+ "cycle": [
+  [
+   "W3",
+   "cycle C-BRG -> C-DEF -> C-BRG"
+  ]
+ ],
+ "silent_freshness": [
+  [
+   "W4",
+   "C-FRS states no failure it recognises"
+  ],
+  [
+   "W6",
+   "task T03 has no competency"
+  ],
+  [
+   "W7",
+   "role AN task T03 cannot be assessed"
+  ]
+ ]
+}

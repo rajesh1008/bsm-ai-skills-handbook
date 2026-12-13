@@ -1,0 +1,109 @@
+{
+ "contract": "RT-MOV-01 reconcile_movement",
+ "versions": {
+  "1.0.0": {
+   "released": "2026-09-14",
+   "status": "SUPPORTED_UNTIL_RETIREMENT",
+   "amount_encoding": "string",
+   "scale": 3,
+   "unit_label": "CU thousands",
+   "added_fields": [],
+   "change": "Chapter 11 contract: decimal strings in CU thousands; unit stated once at the top level."
+  },
+  "1.1.0": {
+   "released": "2026-12-07",
+   "status": "SUPPORTED_UNTIL_RETIREMENT",
+   "amount_encoding": "string",
+   "scale": 3,
+   "unit_label": "CU thousands",
+   "added_fields": [
+    "unit_code",
+    "unit_scale"
+   ],
+   "change": "Additive: unit_code 'CU' and unit_scale 3 state the unit as data, in preparation for whole CU."
+  },
+  "1.2.0": {
+   "released": null,
+   "status": "WITHDRAWN_NEVER_RELEASED",
+   "amount_encoding": "string",
+   "scale": 0,
+   "unit_label": "CU",
+   "added_fields": [
+    "unit_code",
+    "unit_scale"
+   ],
+   "change": "Proposed in place: same fields, amounts now whole CU, unit_scale 0, labelled a minor version because the shape did not change."
+  },
+  "2.0.0": {
+   "released": "2027-01-11",
+   "status": "CURRENT",
+   "amount_encoding": "object",
+   "scale": 0,
+   "unit_label": "CU",
+   "added_fields": [
+    "contract_version"
+   ],
+   "removed_fields": [
+    "unit",
+    "residual.unit"
+   ],
+   "change": "Breaking: every amount is an object {value, unit}; whole CU; tolerance in CU; contract_version required on every request."
+  }
+ },
+ "routes": {
+  "R1.0": {
+   "label": "1.0.0 (translated from 2.0.0)",
+   "encoding_of": "1.0.0",
+   "translation": "exact"
+  },
+  "R1.1": {
+   "label": "1.1.0 (translated from 2.0.0)",
+   "encoding_of": "1.1.0",
+   "translation": "exact"
+  },
+  "R1.2": {
+   "label": "1.2.0 in-place units change",
+   "encoding_of": "1.2.0",
+   "translation": "none"
+  },
+  "R2.0": {
+   "label": "2.0.0 native",
+   "encoding_of": "2.0.0",
+   "translation": "none"
+  },
+  "R1.0N": {
+   "label": "1.0.0 with a rounding translator",
+   "encoding_of": "1.0.0",
+   "translation": "round_half_even_to_whole_thousands"
+  }
+ },
+ "router": {
+  "requires_explicit_version": true,
+  "supported_majors": {
+   "1": [
+    "1.0",
+    "1.1"
+   ],
+   "2": [
+    "2.0"
+   ]
+  },
+  "minor_to_route": {
+   "1.0": "R1.0",
+   "1.1": "R1.1",
+   "2.0": "R2.0"
+  },
+  "codes": {
+   "V0": "no contract_version on the request",
+   "V1": "unknown major version",
+   "V2": "major version retired",
+   "V3": "unknown minor within a supported major"
+  }
+ },
+ "deprecation": {
+  "major": "1",
+  "announced": "2027-01-11",
+  "planned_retirement": "2027-03-31",
+  "minimum_notice_days": 60
+ }
+}

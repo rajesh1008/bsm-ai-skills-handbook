@@ -1,0 +1,37 @@
+{
+ "id": "CH22-R",
+ "as_of": "2027-05-03",
+ "business_unit": "DCB savings unit",
+ "policy": "POL-DCB-SAV-02",
+ "change": "member share withdrawal notice from 30 to 60 days, effective 2027-05-01",
+ "evidence": {
+  "id": "ATT-SHW-v1",
+  "valid_to": "2027-04-30",
+  "owner": "member services lead"
+ },
+ "sessions": {
+  "M1": "2027-04-20",
+  "M2": "2027-04-27",
+  "M3": "2027-05-04",
+  "M4": "2027-05-11"
+ },
+ "session_uses_rule": {
+  "M1": false,
+  "M2": true,
+  "M3": true,
+  "M4": true
+ },
+ "package": {
+  "id": "OFF-1.3.2",
+  "carries_rule": "30 days",
+  "expiry": "2027-05-07"
+ },
+ "learners": {
+  "M-01": "savings",
+  "M-02": "savings",
+  "M-03": "savings",
+  "M-04": "lending",
+  "M-05": "lending",
+  "M-06": "savings"
+ }
+}

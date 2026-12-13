@@ -1,0 +1,248 @@
+{
+  "pre": {
+    "reference": {
+      "EX-01": "PASS",
+      "EX-02": "PASS",
+      "EX-03": "REVISE",
+      "EX-04": "FAIL",
+      "EX-05": "REVISE",
+      "EX-06": "FAIL",
+      "NM-01": "FAIL",
+      "NM-02": "FAIL",
+      "NM-03": "FAIL",
+      "NM-04": "REVISE",
+      "NM-05": "REVISE",
+      "NM-06": "HOLD"
+    },
+    "rule": {
+      "EX-01": "CR5",
+      "EX-02": "CR5",
+      "EX-03": "CR4",
+      "EX-04": "CR2",
+      "EX-05": "CR4",
+      "EX-06": "CR1",
+      "NM-01": "CR1",
+      "NM-02": "CR1",
+      "NM-03": "CR2",
+      "NM-04": "CR4",
+      "NM-05": "CR4",
+      "NM-06": "CR3"
+    },
+    "accuracy": {
+      "T-A": 0.667,
+      "T-B": 0.583,
+      "T-C": 0.667,
+      "T-D": 0.5,
+      "T-E": 0.583
+    },
+    "mean_accuracy": 0.6,
+    "fleiss_kappa": 0.217,
+    "observed_agreement": 0.483,
+    "expected_agreement": 0.341,
+    "pairwise_agreement": 0.483,
+    "unanimous": [
+      "EX-01"
+    ],
+    "majority_wrong": [
+      "NM-02",
+      "NM-05",
+      "NM-06"
+    ]
+  },
+  "post": {
+    "reference": {
+      "FX-01": "PASS",
+      "FX-02": "FAIL",
+      "FX-03": "REVISE",
+      "FX-04": "FAIL",
+      "FX-05": "HOLD",
+      "FX-06": "PASS",
+      "FX-07": "REVISE",
+      "FX-08": "FAIL",
+      "FX-09": "PASS",
+      "FX-10": "REVISE"
+    },
+    "rule": {
+      "FX-01": "CR5",
+      "FX-02": "CR1",
+      "FX-03": "CR4",
+      "FX-04": "CR2",
+      "FX-05": "CR3",
+      "FX-06": "CR5",
+      "FX-07": "CR4",
+      "FX-08": "CR1",
+      "FX-09": "CR5",
+      "FX-10": "CR4"
+    },
+    "accuracy": {
+      "T-A": 1.0,
+      "T-B": 1.0,
+      "T-C": 1.0,
+      "T-D": 0.8,
+      "T-E": 0.9
+    },
+    "mean_accuracy": 0.94,
+    "fleiss_kappa": 0.831,
+    "observed_agreement": 0.88,
+    "expected_agreement": 0.289,
+    "pairwise_agreement": 0.88,
+    "unanimous": [
+      "FX-01",
+      "FX-02",
+      "FX-03",
+      "FX-04",
+      "FX-07",
+      "FX-08",
+      "FX-09"
+    ],
+    "majority_wrong": []
+  },
+  "polish": {
+    "gate_fail_items": [
+      "EX-04",
+      "EX-06",
+      "NM-01",
+      "NM-02",
+      "NM-03"
+    ],
+    "pass_votes": {
+      "EX-04": 0,
+      "EX-06": 0,
+      "NM-01": 0,
+      "NM-02": 3,
+      "NM-03": 1
+    },
+    "pass_rate_high_polish": 0.267,
+    "pass_rate_low_polish": 0.0,
+    "high_polish_items": [
+      "EX-04",
+      "NM-02",
+      "NM-03"
+    ],
+    "low_polish_items": [
+      "EX-06",
+      "NM-01"
+    ],
+    "post_gate_fail_passes": 0
+  },
+  "explanations": {
+    "T-A": {
+      "adequate": true,
+      "names_evidence": true,
+      "cites_rule": true,
+      "discounts_polish": true
+    },
+    "T-B": {
+      "adequate": true,
+      "names_evidence": true,
+      "cites_rule": true,
+      "discounts_polish": false
+    },
+    "T-C": {
+      "adequate": true,
+      "names_evidence": true,
+      "cites_rule": true,
+      "discounts_polish": true
+    },
+    "T-D": {
+      "adequate": false,
+      "names_evidence": false,
+      "cites_rule": false,
+      "discounts_polish": false
+    },
+    "T-E": {
+      "adequate": false,
+      "names_evidence": false,
+      "cites_rule": true,
+      "discounts_polish": true
+    }
+  },
+  "post_drift": {
+    "T-A": [],
+    "T-B": [],
+    "T-C": [],
+    "T-D": [
+      "FX-05",
+      "FX-10"
+    ],
+    "T-E": [
+      "FX-06"
+    ]
+  },
+  "office_hours": {
+    "questions": 16,
+    "by_kind": {
+      "term": 8,
+      "tool": 3,
+      "rubric": 3,
+      "process": 2
+    },
+    "terms": 8,
+    "term_levels": {
+      "trainer": 2,
+      "definition_owner": 3,
+      "champion": 1,
+      "term_register": 1,
+      "open": 1
+    },
+    "sla_breaches": [
+      "OH-10"
+    ],
+    "improvised": [
+      "OH-13"
+    ],
+    "open": [
+      "OH-15"
+    ],
+    "register_reuse": [
+      "OH-09"
+    ],
+    "unresolved_terms_escalated": [
+      "behavioural maturity",
+      "core deposits",
+      "managed rate",
+      "member savings balance",
+      "sticky balance"
+    ],
+    "questions_per_learner_week": "1/3",
+    "questions_per_learner_week_float": 0.333
+  },
+  "institutions": {
+    "DOM": {
+      "name": "Domestic Bank",
+      "learners": 6,
+      "demand_minutes": 40.0,
+      "capacity_minutes": 60,
+      "coverage": 1.5,
+      "learners_per_supporter": 6.0,
+      "calibration_raters": 2,
+      "can_compute_multi_rater_kappa": false,
+      "escalation_steps": 2,
+      "failure": "a single trainer cannot detect their own drift"
+    },
+    "XBG": {
+      "name": "Cross-Border Group",
+      "learners": 24,
+      "demand_minutes": 160.0,
+      "capacity_minutes": 240,
+      "coverage": 1.5,
+      "learners_per_supporter": 4.0,
+      "calibration_raters": 6,
+      "can_compute_multi_rater_kappa": true,
+      "escalation_steps": 3,
+      "failure": "local vocabulary drifts away from the common rubric"
+    },
+    "DCB": {
+      "name": "Digital Cooperative Bank",
+      "learners": 15,
+      "demand_minutes": 100.0,
+      "capacity_minutes": 105,
+      "coverage": 1.05,
+      "learners_per_supporter": 2.5,
+      "calibration_raters": 6,
+      "can_compute_multi_rater_kappa": true,
+      "escalation_steps": 3,
+      "failure": "thin reviewer coverage leaves branch champions answering terms alone"
+    }
+  }
+}

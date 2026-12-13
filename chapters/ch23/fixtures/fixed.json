@@ -1,0 +1,62 @@
+{
+  "MANUAL": {
+    "learners": 8,
+    "instructor_prep_h": "40",
+    "delivery_h": "24",
+    "learner_h": "12",
+    "retest_learners": 3,
+    "retest_instructor_h": "2",
+    "retest_learner_h": "2",
+    "build_engineer_h": "0",
+    "maintenance_engineer_h": "0",
+    "governance_h": "4",
+    "coaching_h": "0",
+    "support_h": "0",
+    "platform_cu": "0"
+  },
+  "RULES": {
+    "learners": 8,
+    "instructor_prep_h": "24",
+    "delivery_h": "12",
+    "learner_h": "6",
+    "retest_learners": 2,
+    "retest_instructor_h": "2",
+    "retest_learner_h": "2",
+    "build_engineer_h": "320",
+    "maintenance_engineer_h": "24",
+    "governance_h": "8",
+    "coaching_h": "10",
+    "support_h": "6",
+    "platform_cu": "0"
+  },
+  "STAT": {
+    "learners": 8,
+    "instructor_prep_h": "28",
+    "delivery_h": "14",
+    "learner_h": "7",
+    "retest_learners": 2,
+    "retest_instructor_h": "2",
+    "retest_learner_h": "2",
+    "build_engineer_h": "240",
+    "maintenance_engineer_h": "30",
+    "governance_h": "14",
+    "coaching_h": "16",
+    "support_h": "12",
+    "platform_cu": "300"
+  },
+  "LM": {
+    "learners": 8,
+    "instructor_prep_h": "32",
+    "delivery_h": "16",
+    "learner_h": "8",
+    "retest_learners": 3,
+    "retest_instructor_h": "2",
+    "retest_learner_h": "2",
+    "build_engineer_h": "120",
+    "maintenance_engineer_h": "36",
+    "governance_h": "20",
+    "coaching_h": "40",
+    "support_h": "30",
+    "platform_cu": "1200"
+  }
+}

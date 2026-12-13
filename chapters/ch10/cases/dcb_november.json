@@ -1,0 +1,90 @@
+{
+ "institution": "DCB",
+ "note": "Assessment case: Digital Cooperative Bank, November 2026, in DCB's own terms. Amounts are positive magnitudes in CU thousands; direction is carried by the type.",
+ "opening": 48500,
+ "ledger_closing": 48800,
+ "pending_total_in_ledger_extract": 260,
+ "period_end": "2026-11-30",
+ "rows": [
+  {
+   "tx": "T01",
+   "type": "member deposit",
+   "amount": 1200,
+   "status": "posted",
+   "date": "2026-11-03"
+  },
+  {
+   "tx": "T02",
+   "type": "member deposit",
+   "amount": 635,
+   "status": "posted",
+   "date": "2026-11-10"
+  },
+  {
+   "tx": "T03",
+   "type": "member deposit",
+   "amount": 45,
+   "status": "posted",
+   "date": "2026-11-12"
+  },
+  {
+   "tx": "T03",
+   "type": "member deposit",
+   "amount": 45,
+   "status": "posted",
+   "date": "2026-11-12"
+  },
+  {
+   "tx": "T04",
+   "type": "member deposit",
+   "amount": 400,
+   "status": "posted",
+   "date": "2026-11-24"
+  },
+  {
+   "tx": "T05",
+   "type": "withdrawal",
+   "amount": 1100,
+   "status": "posted",
+   "date": "2026-11-05"
+  },
+  {
+   "tx": "T06",
+   "type": "withdrawal",
+   "amount": 910,
+   "status": "posted",
+   "date": "2026-11-20"
+  },
+  {
+   "tx": "T07",
+   "type": "dividend credited",
+   "amount": 120,
+   "status": "posted",
+   "date": "2026-11-30"
+  },
+  {
+   "tx": "T08",
+   "type": "transfer to term shares",
+   "amount": 90,
+   "status": "posted",
+   "date": "2026-11-16"
+  },
+  {
+   "tx": "T09",
+   "type": "member deposit",
+   "amount": 260,
+   "status": "pending",
+   "date": "2026-11-30"
+  }
+ ],
+ "cards": {
+  "A5": {
+   "claim": "Member savings rose by 300 CU thousands in November 2026",
+   "closing_as_of": "2026-10-31",
+   "opening_as_of": "2026-09-30"
+  }
+ },
+ "decision_rule": "DCB-DR-3: the duty officer reviews and releases month-end figures prepared by another person; a preparer may not release their own figure",
+ "preparer": "D-01",
+ "duty_officer": "D-02"
+}

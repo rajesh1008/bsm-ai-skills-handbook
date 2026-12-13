@@ -1,0 +1,16 @@
+{
+  "title": "Chapter 1 manual lesson rubric",
+  "bridge_expected_movement": 2000,
+  "bridge_expected_residual": 0,
+  "thresholds": {
+    "modules_required": 4,
+    "terminology_min_pct": 70
+  },
+  "principle": "Terminology is a floor, not a pass. Technical correctness requires every stale case rejected AND every clean case released AND the bridge reproduced. Completion, technical correctness, changed work behaviour and operational impact are reported separately and never inferred from one another.",
+  "levels": {
+    "completion": "All four lesson modules finished.",
+    "technical_correctness": "All gates in the scoring function pass.",
+    "changed_work_behaviour": "Requires workplace observation records (for example, reviewed month-end packs showing evidence checks performed). Not observable inside the lesson.",
+    "operational_impact": "Requires operational measures (for example, fewer restated commentaries or review rejections over several month-ends). Not observable inside the lesson."
+  }
+}

@@ -1,0 +1,15 @@
+{
+ "case_id": "R1",
+ "status": "OPEN_RESIDUAL",
+ "residual": "120",
+ "label": "UNEXPLAINED_RESIDUAL",
+ "attributed_to": null,
+ "releasable": false,
+ "source_ids": [
+  "SNAP-DCB-1031",
+  "SNAP-DCB-1130",
+  "SRC-DCB-DEP-1130",
+  "SRC-DCB-WDR-1130"
+ ],
+ "route": "Duty officer releases offline; finance lead reviews the next working day"
+}

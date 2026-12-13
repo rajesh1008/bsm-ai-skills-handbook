@@ -1,0 +1,41 @@
+{
+ "packet": "CH28-R",
+ "institution": "Domestic Bank",
+ "team": "DOM-T5",
+ "tool": "SK-MOV-2.4",
+ "strata": [
+  "EASY",
+  "HARD"
+ ],
+ "claim": "Exceptions rose from 12 per cent to 17.5 per cent after SK-MOV-2.4 went live on DOM-T5; it is surely case mix again.",
+ "concurrent_changes": [
+  {
+   "id": "POL-EXC-02",
+   "effective": "go-live day",
+   "summary": "exception threshold lowered from 50,000 CU to 25,000 CU"
+  }
+ ],
+ "cells": {
+  "before": {
+   "EASY": [
+    150,
+    9
+   ],
+   "HARD": [
+    50,
+    15
+   ]
+  },
+  "after": {
+   "EASY": [
+    150,
+    15
+   ],
+   "HARD": [
+    50,
+    20
+   ]
+  }
+ },
+ "note": "Queue rules unchanged."
+}

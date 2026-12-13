@@ -1,0 +1,7 @@
+step,amount,kind
+opening 31 March,46250000,level
+member deposits net flows,850000,flow
+wholesale borrowing repaid,-1000000,flow
+member shares reclassified 15 April,6480000,reclassification
+member share flows after 15 April,5000,flow
+closing 30 April,52585000,level

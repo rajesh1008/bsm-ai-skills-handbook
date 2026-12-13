@@ -1,0 +1,45 @@
+{
+ "marks": [
+  {
+   "answer_id": "ANS-1",
+   "score": 100,
+   "result": "PASS",
+   "lost": []
+  },
+  {
+   "answer_id": "ANS-2",
+   "score": 64,
+   "result": "FAIL",
+   "lost": [
+    "A: exclusions ['T-03', 'T-04', 'T-06'] against required ['T-03', 'T-04', 'T-05', 'T-06', 'T-07']",
+    "B: leak rules do not match the key"
+   ]
+  },
+  {
+   "answer_id": "ANS-3",
+   "score": 60,
+   "result": "FAIL",
+   "lost": [
+    "C: a replacement is itself exposed or not from a reserved family",
+    "D: final set misses missing_driver"
+   ]
+  },
+  {
+   "answer_id": "ANS-4",
+   "score": 80,
+   "result": "FAIL",
+   "lost": [
+    "D: final set misses missing_driver"
+   ]
+  },
+  {
+   "answer_id": "ANS-5",
+   "score": 72,
+   "result": "FAIL",
+   "lost": [
+    "A: exclusions ['T-02', 'T-03', 'T-04', 'T-05', 'T-06', 'T-07'] against required ['T-03', 'T-04', 'T-05', 'T-06', 'T-07']",
+    "B: leak rules do not match the key"
+   ]
+  }
+ ]
+}

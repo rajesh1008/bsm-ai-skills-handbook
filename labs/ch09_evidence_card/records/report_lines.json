@@ -1,0 +1,60 @@
+{
+ "lines": [
+  {
+   "id": "RL1",
+   "source_system": "GL-PACK",
+   "label": "Fixed-term deposits",
+   "value": "414640",
+   "period_end": "2026-11-30",
+   "perimeter": "DOM-RETAIL"
+  },
+  {
+   "id": "RL2",
+   "source_system": "TMI",
+   "label": "Term deposits",
+   "value": "414640",
+   "period_end": "2026-11-30",
+   "perimeter": "DOM-RETAIL"
+  },
+  {
+   "id": "RL3",
+   "source_system": "DWH",
+   "label": "TD_BAL",
+   "value": "414640",
+   "period_end": "2026-11-30",
+   "perimeter": "DOM-RETAIL"
+  },
+  {
+   "id": "RL4",
+   "source_system": "GL-PACK",
+   "label": "Deposits",
+   "value": "414640",
+   "period_end": "2026-11-30",
+   "perimeter": "DOM-RETAIL"
+  },
+  {
+   "id": "RL5",
+   "source_system": "TMI",
+   "label": "Deposits",
+   "value": "638140",
+   "period_end": "2026-11-30",
+   "perimeter": "DOM-RETAIL"
+  },
+  {
+   "id": "RL6",
+   "source_system": "TMI",
+   "label": "Loan-to-deposit ratio",
+   "value": "81.48",
+   "period_end": "2026-11-30",
+   "perimeter": "DOM-RETAIL"
+  },
+  {
+   "id": "RL7",
+   "source_system": "GL-PACK",
+   "label": "Loan-to-deposit ratio",
+   "value": "125.40",
+   "period_end": "2026-11-30",
+   "perimeter": "DOM-RETAIL"
+  }
+ ]
+}

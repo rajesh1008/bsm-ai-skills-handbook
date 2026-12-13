@@ -1,0 +1,7 @@
+{
+  "id": "fig-11-1-k2-residual",
+  "caption": "Figure 11.1: Case K2 as the tool reports it. The five proposed drivers run cumulatively from zero to +1,140; the hatched bar is the residual of +860, labelled UNEXPLAINED_RESIDUAL and attributed to no driver; together they reach the movement of +2,000.",
+  "alt": "Waterfall chart in CU thousands: new placements +18,350, maturities -21,900, rollovers +4,120, interest capitalised +1,180, early breaks -610, a hatched unexplained residual of +860, and a solid movement bar of +2,000.",
+  "source": "labs/ch11_reconcile_movement/reconcile.py",
+  "data": "fig-11-1-k2-residual.csv"
+}

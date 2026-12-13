@@ -1,0 +1,72 @@
+{
+  "id": "SC-MOV-01",
+  "version": "2.0.0",
+  "owner": "Movement skill maintainers (software)",
+  "operation": "explain_movement",
+  "implementation": "labs/ch04_two_skill_cards/contract.py:operate_v2",
+  "request": {
+    "line_id": "<class 'str'>",
+    "case_id": "<class 'str'>",
+    "opening_date": "<class 'datetime.date'>",
+    "closing_date": "<class 'datetime.date'>"
+  },
+  "response": {
+    "contract_version": "<class 'str'>",
+    "case_id": "<class 'str'>",
+    "line_id": "<class 'str'>",
+    "unit": "Literal['CU']",
+    "opening_balance": "<class 'str'>",
+    "closing_balance": "<class 'str'>",
+    "movement": "<class 'str'>",
+    "explained": "<class 'str'>",
+    "residual": "<class 'str'>",
+    "drivers": "list[dict]",
+    "evidence_exceptions": "list[dict]",
+    "comparability_failures": "list[str]",
+    "verdict": "Literal['RELEASABLE', 'NOT_RELEASABLE']",
+    "provenance": "list[dict]"
+  },
+  "postconditions": [
+    {
+      "id": "P1",
+      "statement": "movement equals closing_balance minus opening_balance, in CU"
+    },
+    {
+      "id": "P2",
+      "statement": "explained equals the sum of drivers[].amount"
+    },
+    {
+      "id": "P3",
+      "statement": "residual equals movement minus explained"
+    },
+    {
+      "id": "P4",
+      "statement": "verdict is RELEASABLE if and only if residual is 0 and evidence_exceptions and comparability_failures are empty"
+    },
+    {
+      "id": "P5",
+      "statement": "every driver code appears at most once in drivers"
+    },
+    {
+      "id": "P6",
+      "statement": "unit is CU and every amount is a whole-CU decimal string"
+    }
+  ],
+  "changelog": [
+    {
+      "version": "1.0.0",
+      "class": "initial",
+      "change": "First publication."
+    },
+    {
+      "version": "1.1.0",
+      "class": "minor",
+      "change": "Optional provenance list (driver, owner, as-of date) added to the response."
+    },
+    {
+      "version": "2.0.0",
+      "class": "major",
+      "change": "Amounts become whole-CU decimal strings with an explicit unit; findings renamed evidence_exceptions with keys driver and rule_id."
+    }
+  ]
+}

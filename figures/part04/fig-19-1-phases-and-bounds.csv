@@ -1,0 +1,5 @@
+phase,n,mean,low,high
+baseline (unaided),18,46.7,,
+assisted immediate,18,83.9,,
+"delayed transfer, observed",13,67.7,48.9,76.7
+"delayed transfer, assumption bounds",18,,57.2,68.3

@@ -1,0 +1,14 @@
+{
+ "status": "CONFLICT",
+ "def_ids": [
+  "DEF-DOM-EXP-v3",
+  "DEF-XBGN-EXP-v2"
+ ],
+ "fields": [
+  "undrawn_factor"
+ ],
+ "exposure": [
+  "6600",
+  "9000"
+ ]
+}

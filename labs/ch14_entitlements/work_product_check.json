@@ -1,0 +1,10 @@
+{
+ "W1 every request matches its pre-written expected decision and codes": true,
+ "W2 a registered skill still enforces the user's entity scope (E13, E14 denied E3; service-only baseline allows both)": true,
+ "W3 free text and claimed entities never change a decision (E14 equals E13; prompt-trusting baseline allows E14)": true,
+ "W4 review and approval only by separate humans (E03, E05, E07, E24, E26 denied)": true,
+ "W5 least privilege: a service without the dataset grant is denied even for an entitled user (E11)": true,
+ "W6 every invocation is checked: C-02 stops at call 3; a session-start check would have released it": true,
+ "W7 institutions differ: approval before review denied at Domestic Bank (E09), allowed with obligation at the cooperative (E22)": true,
+ "W8 audit chain verifies, detects tampering and is deterministic": true
+}

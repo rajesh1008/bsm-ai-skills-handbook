@@ -1,0 +1,81 @@
+{
+  "note": "Synthetic item register for the Chapter 5 mastery assessment. Item versions are what learners actually received.",
+  "items": [
+    {
+      "item_id": "BC-1",
+      "role": "blind",
+      "cases": [
+        "B-DOM-2",
+        "B-DOM-3"
+      ],
+      "version": 1,
+      "defect": null
+    },
+    {
+      "item_id": "CT-1",
+      "role": "control",
+      "cases": [
+        "B-DOM-1"
+      ],
+      "version": 1,
+      "defect": null
+    },
+    {
+      "item_id": "TA",
+      "role": "transfer_A",
+      "cases": [
+        "B-XBG-2"
+      ],
+      "version": 1,
+      "defect": "Packet omitted the local freshness rule XBG-FRESH-2 (7-day lag); a learner could not establish the local rule from the packet."
+    },
+    {
+      "item_id": "TA",
+      "role": "transfer_A",
+      "cases": [
+        "B-XBG-2"
+      ],
+      "version": 2,
+      "defect": null
+    },
+    {
+      "item_id": "TB",
+      "role": "transfer_B",
+      "cases": [
+        "B-DCB-1"
+      ],
+      "version": 1,
+      "defect": null
+    },
+    {
+      "item_id": "RT-A",
+      "role": "retest_A",
+      "cases": [
+        "B-XBG-3"
+      ],
+      "version": 1,
+      "defect": null
+    },
+    {
+      "item_id": "RT-B",
+      "role": "retest_B",
+      "cases": [
+        "B-DCB-3"
+      ],
+      "version": 1,
+      "defect": null
+    },
+    {
+      "item_id": "PARENTS",
+      "role": "not issued",
+      "cases": [
+        "B-XBG-1",
+        "B-DCB-2",
+        "B-DOM-4"
+      ],
+      "version": 1,
+      "defect": null,
+      "note": "B-XBG-1 and B-DCB-2 are generator parents/controls; B-DOM-4 is reserved for the delayed retention check."
+    }
+  ]
+}

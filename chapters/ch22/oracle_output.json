@@ -1,0 +1,153 @@
+{
+ "affected": [
+  "DEF-XBGN-OPD-v2",
+  "ES-16-03",
+  "ES-19-01",
+  "LS-12-04",
+  "LS-16-07",
+  "LS-19-03",
+  "PERM-XBGN-ANL-03",
+  "SM-DR-1.3.0",
+  "SM-RT-XBGN-2.1.0"
+ ],
+ "keyword": [
+  "DEF-DOM-OPD-v1",
+  "DEF-XBGN-OPD-v2",
+  "DEF-XBGS-OPD-v1",
+  "ES-12-02",
+  "LS-12-04",
+  "LS-17-02",
+  "SM-DR-1.3.0"
+ ],
+ "keyword_false": [
+  "DEF-DOM-OPD-v1",
+  "DEF-XBGS-OPD-v1",
+  "ES-12-02",
+  "LS-17-02"
+ ],
+ "keyword_missed": [
+  "ES-16-03",
+  "ES-19-01",
+  "LS-16-07",
+  "LS-19-03",
+  "PERM-XBGN-ANL-03",
+  "SM-RT-XBGN-2.1.0"
+ ],
+ "examples": {
+  "ES-16-03": [
+   2650000,
+   2000000
+  ],
+  "ES-19-01": [
+   1350000,
+   1350000
+  ]
+ },
+ "levels": {
+  "CERT-01": "R-D",
+  "CERT-02": "R-B",
+  "CERT-03": "R-C",
+  "CERT-04": "R-A",
+  "CERT-05": "R-B",
+  "CERT-06": "R-A",
+  "CERT-07": "R-D",
+  "CERT-08": "R-C",
+  "CERT-09": "R-A",
+  "CERT-10": "R-B",
+  "CERT-11": "R-A",
+  "CERT-12": "R-A"
+ },
+ "level_counts": {
+  "R-A": 5,
+  "R-B": 3,
+  "R-C": 2,
+  "R-D": 2
+ },
+ "hours": 13.5,
+ "approval_draft": [
+  [
+   "LATE",
+   "second line risk"
+  ],
+  [
+   "MISSING",
+   "training lead"
+  ],
+  [
+   "SEPARATION",
+   "policy owner"
+  ]
+ ],
+ "register": {
+  "S1": {
+   "C-01": "VALID",
+   "C-02": "VALID",
+   "C-08": "VALID"
+  },
+  "S2": {
+   "C-01": "VALID",
+   "C-05": "VALID",
+   "C-08": "VALID"
+  },
+  "S3": {
+   "C-01": "EXPIRED",
+   "C-05": "INVALIDATED_BY_CHANGE",
+   "C-07": "INVALIDATED_BY_CHANGE",
+   "C-08": "EXPIRED"
+  },
+  "S4": {
+   "C-01": "EXPIRED",
+   "C-02": "EXPIRED",
+   "C-05": "INVALIDATED_BY_CHANGE",
+   "C-08": "EXPIRED"
+  },
+  "S5": {
+   "C-01": "EXPIRED",
+   "C-04": "EXPIRED",
+   "C-08": "EXPIRED"
+  }
+ },
+ "snapshot": {
+  "C-01": "EXPIRED",
+  "C-02": "EXPIRED",
+  "C-03": "INVALIDATED_BY_CHANGE",
+  "C-04": "EXPIRED",
+  "C-05": "INVALIDATED_BY_CHANGE",
+  "C-06": "NOT_EVIDENCED",
+  "C-07": "INVALIDATED_BY_CHANGE",
+  "C-08": "EXPIRED"
+ },
+ "unclean_sessions": [
+  "S3",
+  "S4",
+  "S5"
+ ],
+ "acceptance": {
+  "delta_learners": [
+   "XC3-01",
+   "XC3-02",
+   "XC3-03",
+   "XC3-04",
+   "XC3-05"
+  ],
+  "rv3_scripts": 4
+ },
+ "retest": {
+  "stand": [
+   "M1"
+  ],
+  "delta": [
+   "M2"
+  ],
+  "hold": [
+   "M3",
+   "M4"
+  ],
+  "learners": [
+   "M-01",
+   "M-02",
+   "M-03",
+   "M-06"
+  ]
+ }
+}

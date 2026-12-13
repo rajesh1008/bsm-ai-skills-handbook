@@ -1,0 +1,22 @@
+{
+ "acceptance": {
+  "packet": "CH16-A",
+  "setting": "DOM",
+  "test_case": "GR-4",
+  "hints": [
+   "D7"
+  ],
+  "surface": "FAMILIAR",
+  "claim": "Certify the Domestic Bank cohort on the GR-4 worksheet: only one hint is left, so this is independent performance."
+ },
+ "retest": {
+  "packet": "CH16-R",
+  "setting": "DOM",
+  "test_case": "IV-XBG-01",
+  "hints": [
+   "D2"
+  ],
+  "surface": "VARIANT",
+  "claim": "Certify on the Cross-Border variant; learners may keep the laminated sign card because conventions are reference material."
+ }
+}

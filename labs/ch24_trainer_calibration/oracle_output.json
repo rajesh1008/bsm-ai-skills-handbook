@@ -1,0 +1,93 @@
+{
+  "reference_calibration": {
+    "EX-01": "PASS",
+    "EX-02": "PASS",
+    "EX-03": "REVISE",
+    "EX-04": "FAIL",
+    "EX-05": "REVISE",
+    "EX-06": "FAIL",
+    "NM-01": "FAIL",
+    "NM-02": "FAIL",
+    "NM-03": "FAIL",
+    "NM-04": "REVISE",
+    "NM-05": "REVISE",
+    "NM-06": "HOLD"
+  },
+  "reference_fresh": {
+    "FX-01": "PASS",
+    "FX-02": "FAIL",
+    "FX-03": "REVISE",
+    "FX-04": "FAIL",
+    "FX-05": "HOLD",
+    "FX-06": "PASS",
+    "FX-07": "REVISE",
+    "FX-08": "FAIL",
+    "FX-09": "PASS",
+    "FX-10": "REVISE"
+  },
+  "pre": {
+    "kappa": 0.217,
+    "observed": 0.483,
+    "accuracy": {
+      "T-A": 0.667,
+      "T-B": 0.583,
+      "T-C": 0.667,
+      "T-D": 0.5,
+      "T-E": 0.583
+    }
+  },
+  "post": {
+    "kappa": 0.831,
+    "observed": 0.88,
+    "accuracy": {
+      "T-A": 1.0,
+      "T-B": 1.0,
+      "T-C": 1.0,
+      "T-D": 0.8,
+      "T-E": 0.9
+    }
+  },
+  "nm02_pass_votes_pre": 3,
+  "adequate_explanations": [
+    "T-A",
+    "T-B",
+    "T-C"
+  ],
+  "office": {
+    "questions": 16,
+    "terms": 8,
+    "breaches": [
+      "OH-10"
+    ],
+    "open": [
+      "OH-15"
+    ]
+  },
+  "coverage": {
+    "DOM": 1.5,
+    "XBG": 1.5,
+    "DCB": 1.05
+  },
+  "ambiguous": {
+    "consistent_pre": [
+      "T-C",
+      "T-E"
+    ],
+    "consistent_post": [
+      "T-A",
+      "T-B",
+      "T-C",
+      "T-E"
+    ],
+    "hold_both_post": [
+      "T-A",
+      "T-B",
+      "T-C",
+      "T-E"
+    ],
+    "driver_gap_cu": 510000
+  },
+  "retest": {
+    "driver_gap_cu": 150000
+  }
+}

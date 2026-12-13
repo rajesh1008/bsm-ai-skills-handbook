@@ -1,0 +1,67 @@
+[
+  {
+    "item": "deterministic bridge computation",
+    "small": "REUSE",
+    "large": "REUSE"
+  },
+  {
+    "item": "schema validator and semantic checker",
+    "small": "REUSE",
+    "large": "REUSE"
+  },
+  {
+    "item": "certification evidence rule (C7)",
+    "small": "REUSE",
+    "large": "REUSE"
+  },
+  {
+    "item": "transfer task bank and assessor key",
+    "small": "REUSE",
+    "large": "CONFIGURE"
+  },
+  {
+    "item": "glossary crosswalk",
+    "small": "REUSE",
+    "large": "CONFIGURE"
+  },
+  {
+    "item": "permission scopes",
+    "small": "CONFIGURE",
+    "large": "CONFIGURE"
+  },
+  {
+    "item": "release thresholds",
+    "small": "REUSE",
+    "large": "CONFIGURE"
+  },
+  {
+    "item": "session format",
+    "small": "REDESIGN",
+    "large": "CONFIGURE"
+  },
+  {
+    "item": "role coverage",
+    "small": "REDESIGN",
+    "large": "CONFIGURE"
+  },
+  {
+    "item": "blind review sourcing",
+    "small": "REDESIGN",
+    "large": "REDESIGN"
+  },
+  {
+    "item": "office hours and champions",
+    "small": "REDESIGN",
+    "large": "CONFIGURE"
+  },
+  {
+    "item": "evaluation sample per language",
+    "small": "REUSE",
+    "large": "REDESIGN"
+  },
+  {
+    "item": "calibration statistic",
+    "small": "REDESIGN",
+    "large": "REUSE"
+  }
+]

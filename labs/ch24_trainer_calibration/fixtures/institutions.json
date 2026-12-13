@@ -1,0 +1,49 @@
+{
+  "DOM": {
+    "name": "Domestic Bank",
+    "learners": 6,
+    "trainers": 1,
+    "champions": 0,
+    "trainer_minutes_week": 60,
+    "champion_minutes_week": 0,
+    "calibration": "trainer plus second-person reviewer score the same 8 responses each quarter",
+    "calibration_raters": 2,
+    "escalation": [
+      "trainer",
+      "head of treasury as definition owner"
+    ],
+    "failure": "a single trainer cannot detect their own drift"
+  },
+  "XBG": {
+    "name": "Cross-Border Group",
+    "learners": 24,
+    "trainers": 2,
+    "champions": 4,
+    "trainer_minutes_week": 60,
+    "champion_minutes_week": 30,
+    "calibration": "both desks' trainers and champions score a shared set under the common rubric; local terms through the crosswalk",
+    "calibration_raters": 6,
+    "escalation": [
+      "trainer",
+      "desk champion",
+      "group definitions owner via crosswalk"
+    ],
+    "failure": "local vocabulary drifts away from the common rubric"
+  },
+  "DCB": {
+    "name": "Digital Cooperative Bank",
+    "learners": 15,
+    "trainers": 1,
+    "champions": 5,
+    "trainer_minutes_week": 30,
+    "champion_minutes_week": 15,
+    "calibration": "short monthly asynchronous calibration on 4 responses; champions submit scores offline",
+    "calibration_raters": 6,
+    "escalation": [
+      "branch champion",
+      "trainer",
+      "member finance lead as definition owner"
+    ],
+    "failure": "thin reviewer coverage leaves branch champions answering terms alone"
+  }
+}

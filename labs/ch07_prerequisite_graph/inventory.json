@@ -1,0 +1,397 @@
+{
+ "id": "PG-MOV-01",
+ "version": "1.0",
+ "owner": "Rajesh Ranjan Mahapatra (lesson designer role)",
+ "note": "Synthetic teaching inventory. Tasks T01-T13 and role codes come from the Chapter 6 role map (labs/ch06_role_map).",
+ "tasks_in_scope": [
+  "T01",
+  "T02",
+  "T03",
+  "T04",
+  "T05",
+  "T06",
+  "T07",
+  "T08",
+  "T09",
+  "T10",
+  "T11",
+  "T12"
+ ],
+ "excluded_tasks": {
+  "T13": "Sponsoring staff development and setting assessment policy is an authority exercised through governance; it is not assessed by diagnostic and has no competency node."
+ },
+ "roles": {
+  "AN": [
+   "T01",
+   "T02",
+   "T03",
+   "T04",
+   "T05",
+   "T06"
+  ],
+  "RV": [
+   "T07"
+  ],
+  "DS": [
+   "T09",
+   "T10"
+  ],
+  "EN": [
+   "T11"
+  ],
+  "PO": [
+   "T12"
+  ],
+  "EX": [
+   "T08"
+  ]
+ },
+ "route_threshold": 2,
+ "competencies": [
+  {
+   "id": "F-PCT",
+   "title": "Percentages, percentage points and basis points",
+   "domain": "percentages",
+   "prerequisites": [],
+   "supported_tasks": [],
+   "supported_actions": "State a rate change in basis points and a relative change against a named base.",
+   "failure_recognition": "Recognises a rate change reported as a relative percentage, or a percentage computed on an unstated base."
+  },
+  {
+   "id": "F-UNIT",
+   "title": "Financial units: scale, period basis and sign",
+   "domain": "percentages",
+   "prerequisites": [],
+   "supported_tasks": [],
+   "supported_actions": "Carry every figure with its scale (CU, CU thousands, CU millions), its period basis (per year, per month, at a date) and its sign convention.",
+   "failure_recognition": "Recognises a figure whose scale, period basis or sign has been silently changed between source and pack."
+  },
+  {
+   "id": "F-ACF",
+   "title": "Accounting flow: classification, double entry, stock and flow",
+   "domain": "accounting flow",
+   "prerequisites": [
+    "F-UNIT"
+   ],
+   "supported_tasks": [],
+   "supported_actions": "Record a customer event on both sides of the balance sheet and separate balances (stocks) from income and movements (flows).",
+   "failure_recognition": "Recognises an event booked to the wrong side, or a flow presented as if it were a balance."
+  },
+  {
+   "id": "F-GRN",
+   "title": "Data grain",
+   "domain": "data grain",
+   "prerequisites": [],
+   "supported_tasks": [],
+   "supported_actions": "Declare what one row represents before aggregating, joining or comparing.",
+   "failure_recognition": "Recognises double counting from a fan-out join, sums across dates, and counts presented as amounts."
+  },
+  {
+   "id": "F-EVD",
+   "title": "Evidence validity",
+   "domain": "evidence validity",
+   "prerequisites": [],
+   "supported_tasks": [],
+   "supported_actions": "Judge a piece of evidence by its owner, as-of date, known-at time and reference, not by its label or by the fact that totals tie.",
+   "failure_recognition": "Recognises stale, unlabelled, unreferenced or merely tying evidence."
+  },
+  {
+   "id": "F-PY",
+   "title": "Python fluency",
+   "domain": "programming",
+   "prerequisites": [],
+   "supported_tasks": [],
+   "supported_actions": "Read and write short Python scripts with exact arithmetic and tests.",
+   "failure_recognition": "Recognises a failing test, a float rounding hazard and an off-by-one filter."
+  },
+  {
+   "id": "C-DEF",
+   "title": "Locate and apply a line definition",
+   "domain": "movement job",
+   "prerequisites": [
+    "F-ACF"
+   ],
+   "supported_tasks": [
+    "T01"
+   ],
+   "supported_actions": "Find the governing definition and permitted drivers for a balance-sheet line at the business date.",
+   "failure_recognition": "Recognises a superseded or foreign definition and a driver the definition does not permit."
+  },
+  {
+   "id": "C-EXT",
+   "title": "Obtain extracts at the right grain and scale",
+   "domain": "movement job",
+   "prerequisites": [
+    "F-GRN",
+    "F-UNIT"
+   ],
+   "supported_tasks": [
+    "T02"
+   ],
+   "supported_actions": "Obtain the opening and closing snapshots and driver extracts and reduce them to line totals in one declared unit.",
+   "failure_recognition": "Recognises an extract at the wrong grain, date or scale before it enters the bridge."
+  },
+  {
+   "id": "C-FRS",
+   "title": "Check freshness, labels and provenance",
+   "domain": "movement job",
+   "prerequisites": [
+    "F-EVD",
+    "C-EXT"
+   ],
+   "supported_tasks": [
+    "T03"
+   ],
+   "supported_actions": "Apply each freshness and provenance rule to each driver and record the result.",
+   "failure_recognition": "Recognises an evidence fault even when the bridge ties."
+  },
+  {
+   "id": "C-BRG",
+   "title": "Build an exact bridge",
+   "domain": "movement job",
+   "prerequisites": [
+    "F-ACF",
+    "C-DEF",
+    "C-EXT"
+   ],
+   "supported_tasks": [
+    "T04"
+   ],
+   "supported_actions": "Bridge opening to closing balance exactly, stating and naming any residual.",
+   "failure_recognition": "Recognises a residual hidden by a plug, a sign flip or a scale mismatch."
+  },
+  {
+   "id": "C-INT",
+   "title": "Interpret and draft the commentary",
+   "domain": "movement job",
+   "prerequisites": [
+    "C-BRG",
+    "F-PCT"
+   ],
+   "supported_tasks": [
+    "T05"
+   ],
+   "supported_actions": "Explain why the balance moved in words a non-specialist can restate, with correct rates and relative changes.",
+   "failure_recognition": "Recognises a sentence that claims more than the bridge and evidence support."
+  },
+  {
+   "id": "C-ESC",
+   "title": "Escalate to the named owner",
+   "domain": "movement job",
+   "prerequisites": [
+    "C-FRS",
+    "C-BRG"
+   ],
+   "supported_tasks": [
+    "T06"
+   ],
+   "supported_actions": "Route each residual and evidence fault to the owner named in the approval matrix.",
+   "failure_recognition": "Recognises a finding that has been absorbed rather than escalated."
+  },
+  {
+   "id": "C-REV",
+   "title": "Review and approve release",
+   "domain": "review",
+   "prerequisites": [
+    "C-INT",
+    "C-ESC"
+   ],
+   "supported_tasks": [
+    "T07"
+   ],
+   "supported_actions": "Approve or refuse release on the bridge, the check receipt and the commentary, performing a spot check on one driver.",
+   "failure_recognition": "Recognises a missing or partial check receipt and a commentary that outruns its evidence."
+  },
+  {
+   "id": "C-WVR",
+   "title": "Judge a freshness waiver",
+   "domain": "authority",
+   "prerequisites": [
+    "C-FRS",
+    "C-BRG"
+   ],
+   "supported_tasks": [
+    "T08"
+   ],
+   "supported_actions": "Decide whether a freshness finding may be waived for release, stating the consequence for the bridge.",
+   "failure_recognition": "Recognises a waiver request that would hide a material residual."
+  },
+  {
+   "id": "C-STW",
+   "title": "Steward extract definitions and correct at source",
+   "domain": "stewardship",
+   "prerequisites": [
+    "F-GRN",
+    "F-UNIT",
+    "F-EVD"
+   ],
+   "supported_tasks": [
+    "T09",
+    "T10"
+   ],
+   "supported_actions": "Maintain extract definitions, labels and as-of conventions and correct faulty evidence at source.",
+   "failure_recognition": "Recognises a label change that alters meaning without a version change."
+  },
+  {
+   "id": "C-PRG",
+   "title": "Change and test the movement program",
+   "domain": "engineering",
+   "prerequisites": [
+    "F-PY",
+    "C-BRG",
+    "C-FRS"
+   ],
+   "supported_tasks": [
+    "T11"
+   ],
+   "supported_actions": "Change the movement program against its contract and prove the change with tests and an independent oracle.",
+   "failure_recognition": "Recognises a passing test suite that no longer tests the financial rule."
+  },
+  {
+   "id": "C-PAP",
+   "title": "Approve a program version for use",
+   "domain": "platform",
+   "prerequisites": [
+    "F-PY",
+    "C-FRS"
+   ],
+   "supported_tasks": [
+    "T12"
+   ],
+   "supported_actions": "Approve a new program version on its test evidence, contract change log and receipts.",
+   "failure_recognition": "Recognises a release whose test evidence does not cover the changed rule."
+  }
+ ],
+ "exercises": {
+  "R-PCT-REL": {
+   "title": "Rate change versus relative change: a five-line ladder",
+   "node": "F-PCT",
+   "minutes": 15
+  },
+  "R-PCT-PP": {
+   "title": "Percent, percentage point and basis point drill",
+   "node": "F-PCT",
+   "minutes": 15
+  },
+  "R-UNIT-SCALE": {
+   "title": "Scale tagging: rewrite five extract figures in pack units",
+   "node": "F-UNIT",
+   "minutes": 20
+  },
+  "R-UNIT-PERIOD": {
+   "title": "From an annual rate to a period flow, derived line by line",
+   "node": "F-UNIT",
+   "minutes": 20
+  },
+  "R-PCT-SCALE": {
+   "title": "Rates as fractions: 4.35 per cent is 0.0435",
+   "node": "F-UNIT",
+   "minutes": 15
+  },
+  "R-ACF-SIGN": {
+   "title": "Sign conventions on liability lines",
+   "node": "F-UNIT",
+   "minutes": 15
+  },
+  "R-ACF-CLASS": {
+   "title": "T-accounts for four customer events",
+   "node": "F-ACF",
+   "minutes": 20
+  },
+  "R-ACF-STOCKFLOW": {
+   "title": "Sorting stocks from flows",
+   "node": "F-ACF",
+   "minutes": 20
+  },
+  "R-GRN-TIME": {
+   "title": "Declare the grain: dates",
+   "node": "F-GRN",
+   "minutes": 15
+  },
+  "R-GRN-FANOUT": {
+   "title": "Repair a fan-out join",
+   "node": "F-GRN",
+   "minutes": 25
+  },
+  "R-GRN-MEAS": {
+   "title": "Measures versus counts",
+   "node": "F-GRN",
+   "minutes": 15
+  },
+  "R-EVD-LABEL": {
+   "title": "Label versus timestamp",
+   "node": "F-EVD",
+   "minutes": 15
+  },
+  "R-EVD-TIE": {
+   "title": "A tie is not evidence",
+   "node": "F-EVD",
+   "minutes": 15
+  },
+  "R-EVD-REF": {
+   "title": "Reference it or it did not happen",
+   "node": "F-EVD",
+   "minutes": 10
+  },
+  "R-PY-BASICS": {
+   "title": "Python primer: filters, exact arithmetic and tests",
+   "node": "F-PY",
+   "minutes": 45
+  }
+ },
+ "area_packs": {
+  "percentages": 60,
+  "accounting flow": 60,
+  "data grain": 60,
+  "evidence validity": 60,
+  "programming": 90
+ },
+ "settings": {
+  "DOM": {
+   "name": "Domestic Bank",
+   "delivery": "paper diagnostic marked by the treasury generalist who also trains",
+   "marking_minutes_per_item": 1.5,
+   "second_person_minutes_per_routed": 10,
+   "note": "Trainer marks; a second person from another team checks the routing of every routed learner."
+  },
+  "XBG": {
+   "name": "Cross-Border Group",
+   "delivery": "common item bank, localised wording per desk, common scoring rubric",
+   "diagnostic_version": "DIAG-MOV-01 v1.0-S2",
+   "crosswalk": [
+    {
+     "group_term": "bridge",
+     "local_term": "variance walk",
+     "condition": "same arithmetic: opening plus drivers equals closing"
+    },
+    {
+     "group_term": "driver extract",
+     "local_term": "movement feed",
+     "condition": "feed must carry owner and extraction timestamp"
+    },
+    {
+     "group_term": "pack unit CU millions",
+     "local_term": "reporting unit CU millions",
+     "condition": "subsidiary feeds arrive in CU thousands"
+    },
+    {
+     "group_term": "fixed-term deposits",
+     "local_term": "term placements",
+     "condition": "excludes notice accounts, which the subsidiary reports separately"
+    }
+   ],
+   "localised_items": {
+    "P2": "The movement feed is in CU thousands and shows 2,000. The local pack reports in CU millions. Write the movement in the pack's unit.",
+    "A2": "Opening 412,640 and closing 414,640 (CU thousands); the variance walk's named drivers sum to +1,140. What is the unexplained remainder?",
+    "G3": "Rollovers arrive as an account-level movement feed and maturities as a contract-level feed. How are they combined in the variance walk?"
+   }
+  },
+  "DCB": {
+   "name": "Digital Cooperative Bank",
+   "delivery": "offline tool scores the diagnostic; short task sessions",
+   "reviewer_minutes_per_month": 60,
+   "review_minutes_per_routed": 15,
+   "max_session_minutes": 20
+  }
+ }
+}

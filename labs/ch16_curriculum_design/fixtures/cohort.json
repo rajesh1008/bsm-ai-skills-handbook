@@ -1,0 +1,198 @@
+{
+ "cohort": "DOM-2027-Q1",
+ "learners": [
+  {
+   "id": "L-01",
+   "mastered": [
+    "D1",
+    "D2",
+    "D3",
+    "D4",
+    "D5",
+    "D6",
+    "D7"
+   ],
+   "hint_dependent": [],
+   "context_bound": [],
+   "sign_code": null
+  },
+  {
+   "id": "L-02",
+   "mastered": [
+    "D1",
+    "D2",
+    "D3",
+    "D4",
+    "D5",
+    "D6",
+    "D7"
+   ],
+   "hint_dependent": [],
+   "context_bound": [
+    "D3"
+   ],
+   "sign_code": null
+  },
+  {
+   "id": "L-03",
+   "mastered": [
+    "D1",
+    "D3",
+    "D4",
+    "D5",
+    "D6",
+    "D7"
+   ],
+   "hint_dependent": [
+    "D2"
+   ],
+   "context_bound": [],
+   "sign_code": "SIGN-P"
+  },
+  {
+   "id": "L-04",
+   "mastered": [
+    "D1",
+    "D2",
+    "D3",
+    "D4",
+    "D5",
+    "D6",
+    "D7"
+   ],
+   "hint_dependent": [],
+   "context_bound": [
+    "D2"
+   ],
+   "sign_code": "SIGN-P"
+  },
+  {
+   "id": "L-05",
+   "mastered": [
+    "D1",
+    "D2",
+    "D3",
+    "D4",
+    "D5",
+    "D6"
+   ],
+   "hint_dependent": [
+    "D7"
+   ],
+   "context_bound": [],
+   "sign_code": null
+  },
+  {
+   "id": "L-06",
+   "mastered": [
+    "D1",
+    "D2",
+    "D4",
+    "D5"
+   ],
+   "hint_dependent": [
+    "D3",
+    "D6",
+    "D7"
+   ],
+   "context_bound": [],
+   "sign_code": null
+  },
+  {
+   "id": "L-07",
+   "mastered": [
+    "D1",
+    "D2",
+    "D3",
+    "D4",
+    "D5",
+    "D6",
+    "D7"
+   ],
+   "hint_dependent": [],
+   "context_bound": [
+    "D2",
+    "D3"
+   ],
+   "sign_code": "SIGN-O"
+  },
+  {
+   "id": "L-08",
+   "mastered": [
+    "D1",
+    "D2",
+    "D3",
+    "D4",
+    "D5",
+    "D6",
+    "D7"
+   ],
+   "hint_dependent": [],
+   "context_bound": [],
+   "sign_code": null
+  },
+  {
+   "id": "L-09",
+   "mastered": [
+    "D1",
+    "D3",
+    "D4",
+    "D5",
+    "D7"
+   ],
+   "hint_dependent": [
+    "D2",
+    "D6"
+   ],
+   "context_bound": [],
+   "sign_code": "SIGN-D"
+  },
+  {
+   "id": "L-10",
+   "mastered": [
+    "D1",
+    "D2",
+    "D3",
+    "D4",
+    "D5",
+    "D6",
+    "D7"
+   ],
+   "hint_dependent": [],
+   "context_bound": [],
+   "sign_code": null
+  },
+  {
+   "id": "L-11",
+   "mastered": [
+    "D2",
+    "D3",
+    "D4",
+    "D5",
+    "D6",
+    "D7"
+   ],
+   "hint_dependent": [
+    "D1"
+   ],
+   "context_bound": [],
+   "sign_code": null
+  },
+  {
+   "id": "L-12",
+   "mastered": [
+    "D1",
+    "D4",
+    "D5",
+    "D6"
+   ],
+   "hint_dependent": [
+    "D2",
+    "D3",
+    "D7"
+   ],
+   "context_bound": [],
+   "sign_code": "SIGN-O"
+  }
+ ]
+}

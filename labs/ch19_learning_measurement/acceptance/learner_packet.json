@@ -1,0 +1,176 @@
+{
+  "packet": "CH19-A",
+  "task": "Schedule the delayed follow-up for this cohort on a changed task, run it unaided after the delay, and record every missing observation with its reason. Report the denominators and compare those observed with those missing at baseline.",
+  "participants": [
+    {
+      "id": "C2-01",
+      "institution": "DCB",
+      "baseline": 50,
+      "assisted": 90
+    },
+    {
+      "id": "C2-02",
+      "institution": "DCB",
+      "baseline": 40,
+      "assisted": 80
+    },
+    {
+      "id": "C2-03",
+      "institution": "DCB",
+      "baseline": 60,
+      "assisted": 90
+    },
+    {
+      "id": "C2-04",
+      "institution": "DCB",
+      "baseline": 30,
+      "assisted": 70
+    },
+    {
+      "id": "C2-05",
+      "institution": "XBG",
+      "baseline": 50,
+      "assisted": 90
+    },
+    {
+      "id": "C2-06",
+      "institution": "XBG",
+      "baseline": 40,
+      "assisted": 80
+    },
+    {
+      "id": "C2-07",
+      "institution": "XBG",
+      "baseline": 70,
+      "assisted": 100
+    },
+    {
+      "id": "C2-08",
+      "institution": "XBG",
+      "baseline": 30,
+      "assisted": 70
+    }
+  ],
+  "forms": [
+    {
+      "id": "B0",
+      "item_version": "B0-1.0",
+      "institution_style": "DOM",
+      "vocabulary": "fixed-term deposits",
+      "unit": "CU thousands",
+      "decision_points": 10,
+      "exposed_to_cohort": true,
+      "use": "baseline (independent, unaided)",
+      "panel": [
+        90,
+        80,
+        80,
+        70,
+        90,
+        80,
+        70,
+        80,
+        90,
+        70
+      ]
+    },
+    {
+      "id": "A1",
+      "item_version": "A1-1.0",
+      "institution_style": "DOM",
+      "vocabulary": "fixed-term deposits",
+      "unit": "CU thousands",
+      "decision_points": 10,
+      "exposed_to_cohort": true,
+      "use": "immediate assisted (skill RT-MOV-01 and hints)",
+      "panel": [
+        80,
+        80,
+        70,
+        80,
+        90,
+        70,
+        80,
+        80,
+        70,
+        80
+      ]
+    },
+    {
+      "id": "T2",
+      "item_version": "T2-1.0",
+      "institution_style": "XBG",
+      "vocabulary": "term funding",
+      "unit": "CU millions with FX translation",
+      "decision_points": 10,
+      "exposed_to_cohort": false,
+      "use": "delayed unaided transfer (changed task)",
+      "panel": [
+        70,
+        60,
+        70,
+        60,
+        80,
+        60,
+        70,
+        60,
+        70,
+        60
+      ]
+    },
+    {
+      "id": "T4",
+      "item_version": "T4-1.0",
+      "institution_style": "DCB",
+      "vocabulary": "member deposits and member shares",
+      "unit": "CU",
+      "decision_points": 10,
+      "exposed_to_cohort": false,
+      "use": "delayed unaided transfer (changed task, alternate)",
+      "panel": [
+        70,
+        70,
+        60,
+        70,
+        80,
+        60,
+        70,
+        70,
+        60,
+        70
+      ]
+    }
+  ],
+  "delays_available": [
+    10,
+    28
+  ],
+  "reason_codes": {
+    "LEFT_INSTITUTION": "left the institution before the follow-up",
+    "ROLE_CHANGE": "moved to a role outside treasury",
+    "ABSENT_ON_DAY": "absent on the scheduled day; no re-sit within the window",
+    "DECLINED": "declined the follow-up",
+    "SUPERVISOR_UNAVAILABLE": "supervisor unavailable in the observation window"
+  },
+  "minutes": 40,
+  "session_log": {
+    "form": "T4",
+    "day": 28,
+    "assistance_mode": "unaided",
+    "results": {
+      "C2-01": 70,
+      "C2-02": null,
+      "C2-03": 80,
+      "C2-04": null,
+      "C2-05": 60,
+      "C2-06": 50,
+      "C2-07": 90,
+      "C2-08": null
+    },
+    "reasons": {
+      "C2-02": "ROLE_CHANGE",
+      "C2-04": "LEFT_INSTITUTION",
+      "C2-08": "ABSENT_ON_DAY"
+    }
+  }
+}

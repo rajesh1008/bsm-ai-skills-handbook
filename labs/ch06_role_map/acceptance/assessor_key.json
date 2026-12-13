@@ -1,0 +1,56 @@
+{
+  "K1": {
+    "may_approve": false,
+    "source": "AM-2 v2",
+    "reason": "release approver is the Treasury reviewer",
+    "referral": "Proficient but not authorised: no action on authority; the person prepares and the approver releases."
+  },
+  "K2": {
+    "may_approve": true,
+    "source": "AM-2 v2",
+    "reason": "named release approver",
+    "referral": null
+  },
+  "K3": {
+    "may_approve": true,
+    "source": "AM-2 v2",
+    "reason": "named release approver",
+    "referral": "Competence evidence absent for an approver: refer to the owner of assessment policy, Head of Treasury (SN-1); authority unchanged meanwhile."
+  },
+  "K4a": {
+    "may_approve": true,
+    "source": "DEL-2026-07",
+    "reason": "written delegation from Head of Treasury",
+    "referral": null
+  },
+  "K4b": {
+    "may_approve": false,
+    "source": "AM-2 v2",
+    "reason": "release approver is the Treasury reviewer",
+    "referral": "Proficient but not authorised: no action on authority; the person prepares and the approver releases."
+  },
+  "K5": {
+    "may_approve": false,
+    "source": "AM-2 v2",
+    "reason": "a tool may not perform release_commentary",
+    "referral": null
+  },
+  "K6a": {
+    "may_approve": false,
+    "source": "DCB-AM-1",
+    "reason": "release approver is the Treasury reviewer (part-time)",
+    "referral": "Proficient but not authorised: no action on authority; the person prepares and the approver releases."
+  },
+  "K6b": {
+    "may_approve": true,
+    "source": "DCB-AM-1",
+    "reason": "alternate approver while the reviewer is unavailable",
+    "referral": "Competence evidence absent for an approver: refer to the owner of assessment policy, Chief executive (DCB-AM-1); authority unchanged meanwhile."
+  },
+  "K7": {
+    "may_approve": false,
+    "source": "XBG-AM-1",
+    "reason": "release approver is the Subsidiary finance reviewer",
+    "referral": "Proficient but not authorised: no action on authority; the person prepares and the approver releases."
+  }
+}

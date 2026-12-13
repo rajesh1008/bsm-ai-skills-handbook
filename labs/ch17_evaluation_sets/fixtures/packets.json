@@ -1,0 +1,25 @@
+{
+ "acceptance": {
+  "packet": "CH17-A",
+  "proposed_transfer": [
+   "T-01",
+   "T-02",
+   "T-03",
+   "T-04",
+   "T-05",
+   "T-06",
+   "T-07"
+  ]
+ },
+ "retest": {
+  "packet": "CH17-R",
+  "proposed_transfer": [
+   "T-08",
+   "T-09",
+   "T-12",
+   "T-13",
+   "T-10",
+   "T-14"
+  ]
+ }
+}

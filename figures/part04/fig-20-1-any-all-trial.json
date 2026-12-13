@@ -1,0 +1,7 @@
+{
+  "id": "fig-20-1-any-all-trial",
+  "caption": "Figure 20.1: The same twelve held-out tasks under three routes. The model-assisted route solves every task at least once but only one task on all eighteen trials; the rules skill solves eleven at least once and nine every time; the human analysts solve all twelve at least once and eight every time.",
+  "alt": "Grouped bars for three routes. Human only: any-success 1, trial rate 8/9, all-success 2/3. Rules skill: any-success 11/12, trial rate 8/9, all-success 3/4. Model-assisted: any-success 1, trial rate 161/216, all-success 1/12.",
+  "source": "labs/ch20_system_evaluation/harness.py",
+  "data": "fig-20-1-any-all-trial.csv"
+}

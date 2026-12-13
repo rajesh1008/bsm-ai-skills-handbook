@@ -1,0 +1,81 @@
+{
+ "packet": "CH29-A",
+ "institution": "Cross-Border Group",
+ "retired": "SK-MOV-3.1",
+ "replacement": "SK-MOV-3.2",
+ "retired_at": "2027-02-02T09:00",
+ "notice": "Retirement notice RN-31 sent to all registered owners on 2027-01-18.",
+ "items": [
+  {
+   "item": "CLI-XBG-CONSOL",
+   "kind": "client",
+   "probe": {
+    "response": "CAPABILITY_RETIRED",
+    "fallback_shown": true
+   }
+  },
+  {
+   "item": "CLI-XBG-NORTH",
+   "kind": "client",
+   "probe": {
+    "response": "OK",
+    "served_by": "SK-MOV-3.2"
+   }
+  },
+  {
+   "item": "CLI-XBG-SOUTH",
+   "kind": "client",
+   "probe": {
+    "response": "OK",
+    "served_by": "SK-MOV-3.1",
+    "cached_at": "2027-01-30"
+   }
+  },
+  {
+   "item": "L-16-02-EN",
+   "kind": "lesson",
+   "probe": {
+    "references": [
+     "SK-MOV-3.2"
+    ],
+    "obsolete_notice": true
+   }
+  },
+  {
+   "item": "L-16-02-DE",
+   "kind": "lesson",
+   "probe": {
+    "references": [
+     "SK-MOV-3.1"
+    ],
+    "obsolete_notice": false
+   }
+  },
+  {
+   "item": "EX-17-F6-XBG",
+   "kind": "exam_item",
+   "probe": {
+    "references": [
+     "SK-MOV-3.1"
+    ],
+    "obsolete_notice": false
+   }
+  },
+  {
+   "item": "RB-XBG-CLOSE",
+   "kind": "runbook",
+   "probe": {
+    "references": [
+     "SK-MOV-3.2"
+    ],
+    "obsolete_notice": false
+   }
+  },
+  {
+   "item": "CLI-XBG-TRAIN",
+   "kind": "client",
+   "probe": null,
+   "note": "training sandbox; owner on leave, not probed"
+  }
+ ]
+}

@@ -1,0 +1,7 @@
+{
+  "id": "fig-21-1-training-and-tool",
+  "caption": "Figure 21.1: The two-by-two design at the Domestic Bank. As delivered, the trained group with the tool gains fourteen correct decisions; with the tool switched off it keeps five, while the trained group without the tool keeps all eight. The tool-off probe separates what the analysts learned from what the tool was doing for them.",
+  "alt": "Paired bars for four groups. G1 trained with tool: 14 as delivered, 5 with the tool off. G2 trained without tool: 8 and 8. G3 untrained with tool: 9 and minus 1. G4 untrained without tool: 2 and 2.",
+  "source": "labs/ch21_deployment_pathways/canary.py",
+  "data": "fig-21-1-training-and-tool.csv"
+}

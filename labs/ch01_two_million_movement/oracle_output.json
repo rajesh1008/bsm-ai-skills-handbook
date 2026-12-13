@@ -1,0 +1,312 @@
+{
+  "cases": {
+    "base": {
+      "case_id": "base",
+      "closing_balance": 414640,
+      "comparability_failures": [],
+      "drivers": [
+        {
+          "amount_from_extract": -610,
+          "driver_code": "EARLY_BREAK"
+        },
+        {
+          "amount_from_extract": 1180,
+          "driver_code": "INT_CAP"
+        },
+        {
+          "amount_from_extract": -21900,
+          "driver_code": "MATURITIES"
+        },
+        {
+          "amount_from_extract": 18350,
+          "driver_code": "NEW_PLACEMENTS"
+        },
+        {
+          "amount_from_extract": 860,
+          "driver_code": "PRODUCT_MIGRATION"
+        },
+        {
+          "amount_from_extract": 4120,
+          "driver_code": "ROLLOVERS"
+        }
+      ],
+      "explained": 2000,
+      "findings": [],
+      "line_id": "DEP_RET_FTD",
+      "movement": 2000,
+      "opening_balance": 412640,
+      "residual": 0,
+      "verdict": "RELEASABLE"
+    },
+    "late_extract_dec03": {
+      "case_id": "late_extract_dec03",
+      "closing_balance": 414640,
+      "comparability_failures": [],
+      "drivers": [
+        {
+          "amount_from_extract": -610,
+          "driver_code": "EARLY_BREAK"
+        },
+        {
+          "amount_from_extract": 1180,
+          "driver_code": "INT_CAP"
+        },
+        {
+          "amount_from_extract": -21900,
+          "driver_code": "MATURITIES"
+        },
+        {
+          "amount_from_extract": 18350,
+          "driver_code": "NEW_PLACEMENTS"
+        },
+        {
+          "amount_from_extract": 860,
+          "driver_code": "PRODUCT_MIGRATION"
+        },
+        {
+          "amount_from_extract": 4120,
+          "driver_code": "ROLLOVERS"
+        }
+      ],
+      "explained": 2000,
+      "findings": [],
+      "line_id": "DEP_RET_FTD",
+      "movement": 2000,
+      "opening_balance": 412640,
+      "residual": 0,
+      "verdict": "RELEASABLE"
+    },
+    "late_extract_dec04": {
+      "case_id": "late_extract_dec04",
+      "closing_balance": 414640,
+      "comparability_failures": [],
+      "drivers": [
+        {
+          "amount_from_extract": -610,
+          "driver_code": "EARLY_BREAK"
+        },
+        {
+          "amount_from_extract": 1180,
+          "driver_code": "INT_CAP"
+        },
+        {
+          "amount_from_extract": -21900,
+          "driver_code": "MATURITIES"
+        },
+        {
+          "amount_from_extract": 18350,
+          "driver_code": "NEW_PLACEMENTS"
+        },
+        {
+          "amount_from_extract": 860,
+          "driver_code": "PRODUCT_MIGRATION"
+        },
+        {
+          "amount_from_extract": 4120,
+          "driver_code": "ROLLOVERS"
+        }
+      ],
+      "explained": 2000,
+      "findings": [],
+      "line_id": "DEP_RET_FTD",
+      "movement": 2000,
+      "opening_balance": 412640,
+      "residual": 0,
+      "verdict": "RELEASABLE"
+    },
+    "late_extract_dec07": {
+      "case_id": "late_extract_dec07",
+      "closing_balance": 414640,
+      "comparability_failures": [],
+      "drivers": [
+        {
+          "amount_from_extract": -610,
+          "driver_code": "EARLY_BREAK"
+        },
+        {
+          "amount_from_extract": 1180,
+          "driver_code": "INT_CAP"
+        },
+        {
+          "amount_from_extract": -21900,
+          "driver_code": "MATURITIES"
+        },
+        {
+          "amount_from_extract": 18350,
+          "driver_code": "NEW_PLACEMENTS"
+        },
+        {
+          "amount_from_extract": 860,
+          "driver_code": "PRODUCT_MIGRATION"
+        },
+        {
+          "amount_from_extract": 4120,
+          "driver_code": "ROLLOVERS"
+        }
+      ],
+      "explained": 2000,
+      "findings": [
+        {
+          "driver_code": "INT_CAP",
+          "rule": "F3"
+        }
+      ],
+      "line_id": "DEP_RET_FTD",
+      "movement": 2000,
+      "opening_balance": 412640,
+      "residual": 0,
+      "verdict": "NOT_RELEASABLE"
+    },
+    "stale_early_cut": {
+      "case_id": "stale_early_cut",
+      "closing_balance": 414640,
+      "comparability_failures": [],
+      "drivers": [
+        {
+          "amount_from_extract": -610,
+          "driver_code": "EARLY_BREAK"
+        },
+        {
+          "amount_from_extract": 1180,
+          "driver_code": "INT_CAP"
+        },
+        {
+          "amount_from_extract": -21900,
+          "driver_code": "MATURITIES"
+        },
+        {
+          "amount_from_extract": 18350,
+          "driver_code": "NEW_PLACEMENTS"
+        },
+        {
+          "amount_from_extract": 860,
+          "driver_code": "PRODUCT_MIGRATION"
+        },
+        {
+          "amount_from_extract": 4120,
+          "driver_code": "ROLLOVERS"
+        }
+      ],
+      "explained": 2000,
+      "findings": [
+        {
+          "driver_code": "NEW_PLACEMENTS",
+          "rule": "F2"
+        }
+      ],
+      "line_id": "DEP_RET_FTD",
+      "movement": 2000,
+      "opening_balance": 412640,
+      "residual": 0,
+      "verdict": "NOT_RELEASABLE"
+    },
+    "stale_prior_period": {
+      "case_id": "stale_prior_period",
+      "closing_balance": 414640,
+      "comparability_failures": [],
+      "drivers": [
+        {
+          "amount_from_extract": -610,
+          "driver_code": "EARLY_BREAK"
+        },
+        {
+          "amount_from_extract": 1180,
+          "driver_code": "INT_CAP"
+        },
+        {
+          "amount_from_extract": -21900,
+          "driver_code": "MATURITIES"
+        },
+        {
+          "amount_from_extract": 18350,
+          "driver_code": "NEW_PLACEMENTS"
+        },
+        {
+          "amount_from_extract": 860,
+          "driver_code": "PRODUCT_MIGRATION"
+        },
+        {
+          "amount_from_extract": 4120,
+          "driver_code": "ROLLOVERS"
+        }
+      ],
+      "explained": 2000,
+      "findings": [
+        {
+          "driver_code": "INT_CAP",
+          "rule": "F1"
+        },
+        {
+          "driver_code": "INT_CAP",
+          "rule": "F2"
+        },
+        {
+          "driver_code": "INT_CAP",
+          "rule": "F4"
+        },
+        {
+          "driver_code": "NEW_PLACEMENTS",
+          "rule": "F1"
+        },
+        {
+          "driver_code": "NEW_PLACEMENTS",
+          "rule": "F2"
+        },
+        {
+          "driver_code": "NEW_PLACEMENTS",
+          "rule": "F4"
+        }
+      ],
+      "line_id": "DEP_RET_FTD",
+      "movement": 2000,
+      "opening_balance": 412640,
+      "residual": 0,
+      "verdict": "NOT_RELEASABLE"
+    },
+    "stale_relabelled": {
+      "case_id": "stale_relabelled",
+      "closing_balance": 414640,
+      "comparability_failures": [],
+      "drivers": [
+        {
+          "amount_from_extract": -610,
+          "driver_code": "EARLY_BREAK"
+        },
+        {
+          "amount_from_extract": 1180,
+          "driver_code": "INT_CAP"
+        },
+        {
+          "amount_from_extract": -21900,
+          "driver_code": "MATURITIES"
+        },
+        {
+          "amount_from_extract": 18350,
+          "driver_code": "NEW_PLACEMENTS"
+        },
+        {
+          "amount_from_extract": 860,
+          "driver_code": "PRODUCT_MIGRATION"
+        },
+        {
+          "amount_from_extract": 4120,
+          "driver_code": "ROLLOVERS"
+        }
+      ],
+      "explained": 2000,
+      "findings": [
+        {
+          "driver_code": "NEW_PLACEMENTS",
+          "rule": "F4"
+        }
+      ],
+      "line_id": "DEP_RET_FTD",
+      "movement": 2000,
+      "opening_balance": 412640,
+      "residual": 0,
+      "verdict": "NOT_RELEASABLE"
+    }
+  },
+  "oracle": "ch01_two_million_movement/oracle.py",
+  "unit": "CU thousands"
+}

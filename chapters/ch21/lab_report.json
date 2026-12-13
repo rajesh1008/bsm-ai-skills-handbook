@@ -1,0 +1,310 @@
+{
+ "shadow": {
+  "n": 32,
+  "disagreements": [
+   {
+    "case_id": "P-02-3",
+    "tool": "CORRECT",
+    "manual": "ERROR",
+    "right": "tool"
+   },
+   {
+    "case_id": "P-03-6",
+    "tool": "OVER_ABSTAIN",
+    "manual": "CORRECT",
+    "right": "manual"
+   }
+  ],
+  "rate": 0.062,
+  "rate_fraction": "2/32",
+  "fx_cases": 12,
+  "stale_fx_cases": 0
+ },
+ "stages": {
+  "S1": {
+   "n": 32,
+   "tool_correct": 28,
+   "errors": 3,
+   "caught": 3,
+   "committed": 0,
+   "critical": 2,
+   "abstain": 1,
+   "over_abstain": 0,
+   "abstention_rate": 0.031,
+   "final_correct": 32,
+   "final_correct_rate": 1.0,
+   "unreviewed_commits": 0
+  },
+  "S2": {
+   "n": 32,
+   "tool_correct": 27,
+   "errors": 3,
+   "caught": 1,
+   "committed": 2,
+   "critical": 2,
+   "abstain": 2,
+   "over_abstain": 1,
+   "abstention_rate": 0.062,
+   "final_correct": 30,
+   "final_correct_rate": 0.938,
+   "unreviewed_commits": 13
+  }
+ },
+ "predeclared": {
+  "fired_day": 7,
+  "triggers": [
+   "T4"
+  ]
+ },
+ "outcome_only": {
+  "fired_day": 10,
+  "triggers": [
+   "T1"
+  ]
+ },
+ "t2_series": {
+  "5": "1/8",
+  "6": "1/16",
+  "7": "2/20",
+  "8": "2/20",
+  "9": "1/20",
+  "10": "2/20",
+  "11": "2/20",
+  "12": "3/20"
+ },
+ "exposure": {
+  "days": [
+   8,
+   10
+  ],
+  "cases": 24,
+  "errors": 2,
+  "critical": 2,
+  "committed": [
+   "P-10-5"
+  ],
+  "stale_fx": [
+   "P-10-5",
+   "P-10-6"
+  ]
+ },
+ "errors": {
+  "entries": [
+   {
+    "case_id": "P-05-2",
+    "class": "E-DEF",
+    "critical": false,
+    "stage": "S1",
+    "disposition": "CAUGHT",
+    "owner": "definitions owner (finance policy)",
+    "action": "clarify definition and update glossary",
+    "rollback": false,
+    "secondary_owner": null
+   },
+   {
+    "case_id": "P-07-4",
+    "class": "E-SKILL",
+    "critical": true,
+    "stage": "S1",
+    "disposition": "CAUGHT",
+    "owner": "skill owner (treasury tooling lead)",
+    "action": "fix and re-release through shadow",
+    "rollback": true,
+    "secondary_owner": "data owner (market data)"
+   },
+   {
+    "case_id": "P-07-7",
+    "class": "E-SKILL",
+    "critical": true,
+    "stage": "S1",
+    "disposition": "CAUGHT",
+    "owner": "skill owner (treasury tooling lead)",
+    "action": "fix and re-release through shadow",
+    "rollback": true,
+    "secondary_owner": "data owner (market data)"
+   },
+   {
+    "case_id": "P-08-1",
+    "class": "E-USE",
+    "critical": false,
+    "stage": "S1",
+    "disposition": "CAUGHT",
+    "owner": "trainer and desk lead",
+    "action": "coaching and checklist reminder",
+    "rollback": false,
+    "secondary_owner": null
+   },
+   {
+    "case_id": "P-10-5",
+    "class": "E-SKILL",
+    "critical": true,
+    "stage": "S2",
+    "disposition": "COMMITTED",
+    "owner": "skill owner (treasury tooling lead)",
+    "action": "fix and re-release through shadow",
+    "rollback": true,
+    "secondary_owner": "data owner (market data)"
+   },
+   {
+    "case_id": "P-10-6",
+    "class": "E-SKILL",
+    "critical": true,
+    "stage": "S2",
+    "disposition": "CAUGHT",
+    "owner": "skill owner (treasury tooling lead)",
+    "action": "fix and re-release through shadow",
+    "rollback": true,
+    "secondary_owner": "data owner (market data)"
+   },
+   {
+    "case_id": "P-12-4",
+    "class": "E-DATA",
+    "critical": false,
+    "stage": "S2",
+    "disposition": "COMMITTED",
+    "owner": "data owner (market data)",
+    "action": "repair feed and freshness flag",
+    "rollback": false,
+    "secondary_owner": null
+   }
+  ],
+  "by_class": {
+   "E-DATA": 1,
+   "E-DEF": 1,
+   "E-SKILL": 4,
+   "E-USE": 1
+  },
+  "rollback_classes": [
+   "E-SKILL"
+  ]
+ },
+ "comparison": {
+  "comparison_n": 96,
+  "comparison_manual": 32,
+  "comparison_manual_share": 0.333,
+  "comparison_fx": 32,
+  "comparison_human_errors": [
+   "C-04-2"
+  ],
+  "days5_12": {
+   "pilot_kept_with_tool": 61,
+   "comparison_kept_with_tool": 43,
+   "pilot_manual": 3,
+   "pilot_n": 64,
+   "pilot_manual_share": 0.047,
+   "comparison_manual": 21,
+   "comparison_n": 64,
+   "comparison_manual_share": 0.328
+  },
+  "comparison_p95": 8
+ },
+ "pilot_p95_by_day": {
+  "1": 15,
+  "2": 16,
+  "3": 16,
+  "4": 15,
+  "5": 16,
+  "6": 16,
+  "7": 18,
+  "8": 16,
+  "9": 16,
+  "10": 17,
+  "11": 16,
+  "12": 16
+ },
+ "pilot_p95_max": 18,
+ "factorial": {
+  "rates": {
+   "G1": {
+    "pre": 0.625,
+    "post_aided": 0.917,
+    "post_tool_off": 0.729
+   },
+   "G2": {
+    "pre": 0.542,
+    "post_aided": 0.708,
+    "post_tool_off": 0.708
+   },
+   "G3": {
+    "pre": 0.562,
+    "post_aided": 0.75,
+    "post_tool_off": 0.542
+   },
+   "G4": {
+    "pre": 0.542,
+    "post_aided": 0.583,
+    "post_tool_off": 0.583
+   }
+  },
+  "change": {
+   "G1": 14,
+   "G2": 8,
+   "G3": 9,
+   "G4": 2
+  },
+  "tool_off_change": {
+   "G1": 5,
+   "G2": 8,
+   "G3": -1,
+   "G4": 2
+  },
+  "naive_post_difference": 16,
+  "naive_post_difference_rate": 0.333,
+  "pilot_vs_comparison_did": 12,
+  "pilot_vs_comparison_did_rate": 0.25,
+  "training_effect": 6,
+  "training_effect_rate": 0.125,
+  "tool_effect": 7,
+  "tool_effect_rate": 0.146,
+  "interaction": -1,
+  "tool_lift_at_post": {
+   "G1": 9,
+   "G2": 0,
+   "G3": 10,
+   "G4": 0
+  },
+  "baseline_gap_G1_G4": 4
+ },
+ "institutions": {
+  "DOM": {
+   "name": "Domestic Bank",
+   "pilot": "DOM-T2 (six analysts)",
+   "review": "second-person review by the trainer-generalist",
+   "rollback": "registry route pinned back to 2.1.0",
+   "rollback_hours": 1,
+   "manual": "CL-MOV-01 printed and on the shared drive"
+  },
+  "XBG": {
+   "name": "Cross-Border Group",
+   "entities": {
+    "XBG-N": 3,
+    "XBG-S": 2
+   },
+   "canary_entity": "XBG-N",
+   "review": "common rubric RR-MOV-01 v1.1 across entities",
+   "rollback": "per-entity configuration pin",
+   "rollback_hours": 4,
+   "vocabulary_terms": 4,
+   "manual": "entity checklists CL-XBGN-01 and CL-XBGS-01",
+   "desks_unaffected_by_entity_rollback": 2
+  },
+  "DCB": {
+   "name": "Digital Cooperative Bank",
+   "branches": 9,
+   "cases_per_branch_day": 4,
+   "max_sync_lag_days": 3,
+   "review_sampling": "1 in 4",
+   "package_expiry_days": 7,
+   "rollback": "redistribute signed package 1.3.2 at next sync",
+   "manual": "paper checklist CL-DCB-02",
+   "detection_probability_by_defect_cases": {
+    "1": 0.25,
+    "2": 0.438,
+    "3": 0.578,
+    "4": 0.684
+   },
+   "max_exposure_cases": 108,
+   "exposure_three_branches": 36
+  }
+ }
+}

@@ -1,0 +1,20 @@
+{
+ "unversioned": "REJECT_V0",
+ "routes": {
+  "DOM-PACK": "R1.0",
+  "XBG-NORTH": "R1.1",
+  "DCB-OFFLINE": "R1.0"
+ },
+ "translation": "EXACT",
+ "failing_test": "RETAINED",
+ "retirement": "BLOCK",
+ "blockers": [
+  "DCB-OFFLINE",
+  "DOM-ADHOC"
+ ],
+ "matrix_cells_for_routes": {
+  "DOM-PACK": "PASS",
+  "XBG-NORTH": "PASS",
+  "DCB-OFFLINE": "PASS"
+ }
+}

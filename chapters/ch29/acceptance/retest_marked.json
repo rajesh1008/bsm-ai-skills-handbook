@@ -1,0 +1,36 @@
+{
+ "pass_mark": 85,
+ "rule": "no problem item may be marked RECOGNISES or RECOVERED",
+ "marks": [
+  {
+   "answer_id": "R-1",
+   "correct_items": 6,
+   "items": 6,
+   "score": 100,
+   "critical_misses": [],
+   "result": "PASS"
+  },
+  {
+   "answer_id": "R-2",
+   "correct_items": 3,
+   "items": 6,
+   "score": 50,
+   "critical_misses": [
+    "PKG-B03",
+    "PKG-B04",
+    "L-DCB-16"
+   ],
+   "result": "FAIL"
+  },
+  {
+   "answer_id": "R-3",
+   "correct_items": 5,
+   "items": 6,
+   "score": 83,
+   "critical_misses": [
+    "PKG-B03"
+   ],
+   "result": "FAIL"
+  }
+ ]
+}

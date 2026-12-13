@@ -1,0 +1,26 @@
+{
+  "note": "Synthetic settings. Neutral terms are used in code and prose; local labels are illustrative and must be verified per institution before any claim that a rule applies.",
+  "terms": [
+    {"neutral": "Fixed-term deposit", "definition": "Customer deposit repayable at the end of a stated term, with interest at a stated rate",
+     "DOM": "fixed-term deposit (30/360; interest paid monthly in cash)",
+     "XBG": "time deposit (actual/365; interest paid quarterly; local definition XBG-DEF-7 v2)",
+     "DCB": "not offered; see Member savings deposit"},
+    {"neutral": "Member savings deposit", "definition": "Variable-rate deposit of a member of a cooperative bank, interest credited to the balance",
+     "DOM": "not offered", "XBG": "not offered", "DCB": "member savings (reference rate minus 1.00 point; interest capitalised monthly)"},
+    {"neutral": "Interest receivable", "definition": "Interest earned (accrued) but not yet received in cash; an asset at a date",
+     "DOM": "accrued interest receivable", "XBG": "accrued income (local ledger)", "DCB": "interest due from borrowers"},
+    {"neutral": "Interest payable", "definition": "Interest incurred (accrued) but not yet paid or credited; a liability at a date",
+     "DOM": "accrued interest payable", "XBG": "accrued expense - deposits", "DCB": "not used: interest is credited to the deposit balance at month end"},
+    {"neutral": "Net interest income", "definition": "Accrued interest income less accrued interest expense for a stated period; a flow",
+     "DOM": "NII", "XBG": "net interest margin income (local pack label)", "DCB": "net interest result"},
+    {"neutral": "Equity", "definition": "Assets minus liabilities: the owners' (or members') residual claim at a date",
+     "DOM": "shareholders' equity", "XBG": "subsidiary equity", "DCB": "members' capital and reserves"},
+    {"neutral": "Economic value of equity", "definition": "Present value of assets less present value of liabilities under a stated discounting model, at a date",
+     "DOM": "EVE (teaching model)", "XBG": "not computed locally", "DCB": "not computed"}
+  ],
+  "decision_rights": {
+    "DOM": "Treasury reviewer releases the month-end interest commentary; Finance interest accounting owns accrual entries.",
+    "XBG": "Local finance owns the day-count and payment definitions (XBG-DEF-7 v2); group treasury owns the neutral metric and the common scoring rubric; customer-level data stays in the subsidiary, so group sees only aggregated accruals.",
+    "DCB": "The member savings rate is set by the rates committee under delegation from the board; one part-time reviewer covers treasury; the offline tool must check the deposit roll-forward before the reviewer sees the pack."
+  }
+}

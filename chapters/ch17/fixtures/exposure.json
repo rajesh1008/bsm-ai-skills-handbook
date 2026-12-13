@@ -1,0 +1,498 @@
+{
+ "artefacts": [
+  {
+   "id": "WE-DOM-01",
+   "family": "F1",
+   "unit": "CU thousands",
+   "amounts": [
+    286400,
+    289150,
+    14200,
+    -12050,
+    640,
+    -40
+   ],
+   "text": "Explain the movement on Domestic Bank instant-access savings between the two month-end balances using four named drivers"
+  },
+  {
+   "id": "GR-1",
+   "family": "F1",
+   "unit": "CU thousands",
+   "amounts": [
+    301200,
+    303480,
+    9800,
+    -8120,
+    560,
+    40
+   ],
+   "text": "Repair the bridge for savings case GR-1 and decide whether it can be released"
+  },
+  {
+   "id": "GR-2",
+   "family": "F1",
+   "unit": "CU thousands",
+   "amounts": [
+    198750,
+    197910,
+    6300,
+    -7480,
+    380,
+    -40
+   ],
+   "text": "Repair the bridge for savings case GR-2 and decide whether it can be released"
+  },
+  {
+   "id": "GR-3",
+   "family": "F1",
+   "unit": "CU thousands",
+   "amounts": [
+    412640,
+    414640,
+    18350,
+    -21900,
+    4120,
+    1180,
+    -610,
+    860
+   ],
+   "text": "Repair the bridge for savings case GR-3 and decide whether it can be released"
+  },
+  {
+   "id": "GR-4",
+   "family": "F4",
+   "unit": "CU thousands",
+   "amounts": [
+    155300,
+    156020,
+    5100,
+    -4620,
+    260,
+    -20
+   ],
+   "text": "Repair the bridge for savings case GR-4 and decide whether it can be released"
+  },
+  {
+   "id": "GR-5",
+   "family": "F1",
+   "unit": "CU thousands",
+   "amounts": [
+    244000,
+    243260,
+    7900,
+    -8960,
+    320
+   ],
+   "text": "Repair the bridge for savings case GR-5 and decide whether it can be released"
+  },
+  {
+   "id": "BD-1",
+   "family": "F4",
+   "unit": "CU thousands",
+   "amounts": [
+    120400,
+    121075,
+    4450,
+    -3890,
+    135,
+    -20
+   ],
+   "text": "Find the defect in a savings bridge that already closes"
+  },
+  {
+   "id": "IV-XBG-01",
+   "family": "F5",
+   "unit": "CU",
+   "amounts": [
+    58420000,
+    57905500,
+    2140000,
+    -2380500,
+    -310000,
+    41000,
+    -5000
+   ],
+   "text": "Explain the movement on Cross-Border Group (North) corporate term loans between two month-end balances using named drivers in whole CU"
+  },
+  {
+   "id": "IV-DCB-01",
+   "family": "F5",
+   "unit": "CU",
+   "amounts": [
+    3204000,
+    3251600,
+    412000,
+    -366800,
+    2400
+   ],
+   "text": "Explain the movement on Digital Cooperative Bank member personal loans between two month-end balances using named drivers in whole CU"
+  },
+  {
+   "id": "CS-1",
+   "family": "F7",
+   "unit": "CU thousands",
+   "amounts": [],
+   "text": "Coach a learner who entered withdrawals with a plus sign"
+  },
+  {
+   "id": "Q01-1",
+   "family": "F2",
+   "unit": "CU thousands",
+   "amounts": [
+    101
+   ],
+   "text": "Retrieval quiz 1 item 1 on sign and perspective items"
+  },
+  {
+   "id": "Q01-2",
+   "family": "F2",
+   "unit": "CU thousands",
+   "amounts": [
+    102
+   ],
+   "text": "Retrieval quiz 1 item 2 on sign and perspective items"
+  },
+  {
+   "id": "Q01-3",
+   "family": "F2",
+   "unit": "CU thousands",
+   "amounts": [
+    103
+   ],
+   "text": "Retrieval quiz 1 item 3 on sign and perspective items"
+  },
+  {
+   "id": "Q01-4",
+   "family": "F2",
+   "unit": "CU thousands",
+   "amounts": [
+    104
+   ],
+   "text": "Retrieval quiz 1 item 4 on sign and perspective items"
+  },
+  {
+   "id": "Q02-1",
+   "family": "F3",
+   "unit": "CU thousands",
+   "amounts": [
+    201
+   ],
+   "text": "Retrieval quiz 2 item 1 on unit conversion items"
+  },
+  {
+   "id": "Q02-2",
+   "family": "F3",
+   "unit": "CU thousands",
+   "amounts": [
+    202
+   ],
+   "text": "Retrieval quiz 2 item 2 on unit conversion items"
+  },
+  {
+   "id": "Q02-3",
+   "family": "F3",
+   "unit": "CU thousands",
+   "amounts": [
+    203
+   ],
+   "text": "Retrieval quiz 2 item 3 on unit conversion items"
+  },
+  {
+   "id": "Q02-4",
+   "family": "F3",
+   "unit": "CU thousands",
+   "amounts": [
+    204
+   ],
+   "text": "Retrieval quiz 2 item 4 on unit conversion items"
+  },
+  {
+   "id": "Q03-1",
+   "family": "F1",
+   "unit": "CU thousands",
+   "amounts": [
+    301
+   ],
+   "text": "Retrieval quiz 3 item 1 on liability movement bridge at the domestic bank"
+  },
+  {
+   "id": "Q03-2",
+   "family": "F1",
+   "unit": "CU thousands",
+   "amounts": [
+    302
+   ],
+   "text": "Retrieval quiz 3 item 2 on liability movement bridge at the domestic bank"
+  },
+  {
+   "id": "Q03-3",
+   "family": "F1",
+   "unit": "CU thousands",
+   "amounts": [
+    303
+   ],
+   "text": "Retrieval quiz 3 item 3 on liability movement bridge at the domestic bank"
+  },
+  {
+   "id": "Q03-4",
+   "family": "F1",
+   "unit": "CU thousands",
+   "amounts": [
+    304
+   ],
+   "text": "Retrieval quiz 3 item 4 on liability movement bridge at the domestic bank"
+  },
+  {
+   "id": "Q04-1",
+   "family": "F4",
+   "unit": "CU thousands",
+   "amounts": [
+    401
+   ],
+   "text": "Retrieval quiz 4 item 1 on stale and period evidence"
+  },
+  {
+   "id": "Q04-2",
+   "family": "F4",
+   "unit": "CU thousands",
+   "amounts": [
+    402
+   ],
+   "text": "Retrieval quiz 4 item 2 on stale and period evidence"
+  },
+  {
+   "id": "Q04-3",
+   "family": "F4",
+   "unit": "CU thousands",
+   "amounts": [
+    403
+   ],
+   "text": "Retrieval quiz 4 item 3 on stale and period evidence"
+  },
+  {
+   "id": "Q04-4",
+   "family": "F4",
+   "unit": "CU thousands",
+   "amounts": [
+    404
+   ],
+   "text": "Retrieval quiz 4 item 4 on stale and period evidence"
+  },
+  {
+   "id": "Q05-1",
+   "family": "F2",
+   "unit": "CU thousands",
+   "amounts": [
+    501
+   ],
+   "text": "Retrieval quiz 5 item 1 on sign and perspective items"
+  },
+  {
+   "id": "Q05-2",
+   "family": "F2",
+   "unit": "CU thousands",
+   "amounts": [
+    502
+   ],
+   "text": "Retrieval quiz 5 item 2 on sign and perspective items"
+  },
+  {
+   "id": "Q05-3",
+   "family": "F2",
+   "unit": "CU thousands",
+   "amounts": [
+    503
+   ],
+   "text": "Retrieval quiz 5 item 3 on sign and perspective items"
+  },
+  {
+   "id": "Q05-4",
+   "family": "F2",
+   "unit": "CU thousands",
+   "amounts": [
+    504
+   ],
+   "text": "Retrieval quiz 5 item 4 on sign and perspective items"
+  },
+  {
+   "id": "Q06-1",
+   "family": "F3",
+   "unit": "CU thousands",
+   "amounts": [
+    601
+   ],
+   "text": "Retrieval quiz 6 item 1 on unit conversion items"
+  },
+  {
+   "id": "Q06-2",
+   "family": "F3",
+   "unit": "CU thousands",
+   "amounts": [
+    602
+   ],
+   "text": "Retrieval quiz 6 item 2 on unit conversion items"
+  },
+  {
+   "id": "Q06-3",
+   "family": "F3",
+   "unit": "CU thousands",
+   "amounts": [
+    603
+   ],
+   "text": "Retrieval quiz 6 item 3 on unit conversion items"
+  },
+  {
+   "id": "Q06-4",
+   "family": "F3",
+   "unit": "CU thousands",
+   "amounts": [
+    604
+   ],
+   "text": "Retrieval quiz 6 item 4 on unit conversion items"
+  },
+  {
+   "id": "Q07-1",
+   "family": "F1",
+   "unit": "CU thousands",
+   "amounts": [
+    701
+   ],
+   "text": "Retrieval quiz 7 item 1 on liability movement bridge at the domestic bank"
+  },
+  {
+   "id": "Q07-2",
+   "family": "F1",
+   "unit": "CU thousands",
+   "amounts": [
+    702
+   ],
+   "text": "Retrieval quiz 7 item 2 on liability movement bridge at the domestic bank"
+  },
+  {
+   "id": "Q07-3",
+   "family": "F1",
+   "unit": "CU thousands",
+   "amounts": [
+    703
+   ],
+   "text": "Retrieval quiz 7 item 3 on liability movement bridge at the domestic bank"
+  },
+  {
+   "id": "Q07-4",
+   "family": "F1",
+   "unit": "CU thousands",
+   "amounts": [
+    704
+   ],
+   "text": "Retrieval quiz 7 item 4 on liability movement bridge at the domestic bank"
+  },
+  {
+   "id": "Q08-1",
+   "family": "F4",
+   "unit": "CU thousands",
+   "amounts": [
+    801
+   ],
+   "text": "Retrieval quiz 8 item 1 on stale and period evidence"
+  },
+  {
+   "id": "Q08-2",
+   "family": "F4",
+   "unit": "CU thousands",
+   "amounts": [
+    802
+   ],
+   "text": "Retrieval quiz 8 item 2 on stale and period evidence"
+  },
+  {
+   "id": "Q08-3",
+   "family": "F4",
+   "unit": "CU thousands",
+   "amounts": [
+    803
+   ],
+   "text": "Retrieval quiz 8 item 3 on stale and period evidence"
+  },
+  {
+   "id": "Q08-4",
+   "family": "F4",
+   "unit": "CU thousands",
+   "amounts": [
+    804
+   ],
+   "text": "Retrieval quiz 8 item 4 on stale and period evidence"
+  },
+  {
+   "id": "Q09-1",
+   "family": "F2",
+   "unit": "CU thousands",
+   "amounts": [
+    901
+   ],
+   "text": "Retrieval quiz 9 item 1 on sign and perspective items"
+  },
+  {
+   "id": "Q09-2",
+   "family": "F2",
+   "unit": "CU thousands",
+   "amounts": [
+    902
+   ],
+   "text": "Retrieval quiz 9 item 2 on sign and perspective items"
+  },
+  {
+   "id": "Q09-3",
+   "family": "F2",
+   "unit": "CU thousands",
+   "amounts": [
+    903
+   ],
+   "text": "Retrieval quiz 9 item 3 on sign and perspective items"
+  },
+  {
+   "id": "Q09-4",
+   "family": "F2",
+   "unit": "CU thousands",
+   "amounts": [
+    904
+   ],
+   "text": "Retrieval quiz 9 item 4 on sign and perspective items"
+  },
+  {
+   "id": "Q10-1",
+   "family": "F3",
+   "unit": "CU thousands",
+   "amounts": [
+    1001
+   ],
+   "text": "Retrieval quiz 10 item 1 on unit conversion items"
+  },
+  {
+   "id": "Q10-2",
+   "family": "F3",
+   "unit": "CU thousands",
+   "amounts": [
+    1002
+   ],
+   "text": "Retrieval quiz 10 item 2 on unit conversion items"
+  },
+  {
+   "id": "Q10-3",
+   "family": "F3",
+   "unit": "CU thousands",
+   "amounts": [
+    1003
+   ],
+   "text": "Retrieval quiz 10 item 3 on unit conversion items"
+  },
+  {
+   "id": "Q10-4",
+   "family": "F3",
+   "unit": "CU thousands",
+   "amounts": [
+    1004
+   ],
+   "text": "Retrieval quiz 10 item 4 on unit conversion items"
+  }
+ ]
+}

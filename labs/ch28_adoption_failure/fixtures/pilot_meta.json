@@ -1,0 +1,45 @@
+{
+ "pilot": "PD-25 pilot of SK-MOV-2.4 (movement explanation assistant)",
+ "institutions": {
+  "DOM": {
+   "name": "Domestic Bank",
+   "team": "DOM-T4",
+   "strata": [
+    "EASY",
+    "HARD"
+   ],
+   "phases": [
+    "P0",
+    "P1",
+    "P2"
+   ],
+   "design": "volunteer pilot in P1, staggered rollout to the non-volunteer group in P2"
+  },
+  "XBG": {
+   "name": "Cross-Border Group",
+   "team": "XBG-N",
+   "strata": [
+    "SIMPLE",
+    "MULTI"
+   ],
+   "phases": [
+    "P1"
+   ],
+   "design": "analyst chooses tool use per case"
+  },
+  "DCB": {
+   "name": "Digital Cooperative Bank",
+   "team": "region R-S",
+   "strata": [
+    "STANDARD",
+    "COMPLEX"
+   ],
+   "phases": [
+    "P1"
+   ],
+   "design": "analyst chooses tool use per case; small volumes"
+  }
+ },
+ "positivity_min_per_arm": 20,
+ "headline_claim": "Since SK-MOV-2.4 arrived, exceptions are up and evidence is weaker: the tool is making work worse."
+}

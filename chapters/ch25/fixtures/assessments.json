@@ -1,0 +1,386 @@
+[
+ {
+  "use_id": "U-0001",
+  "week": 1,
+  "grade": "INCORRECT",
+  "reviewer": "independent panel (blind, Chapter 18 rubric RR-MOV-01 v1.1)"
+ },
+ {
+  "use_id": "U-0003",
+  "week": 1,
+  "grade": "CORRECT",
+  "reviewer": "independent panel (blind, Chapter 18 rubric RR-MOV-01 v1.1)"
+ },
+ {
+  "use_id": "U-0005",
+  "week": 1,
+  "grade": "CORRECT",
+  "reviewer": "independent panel (blind, Chapter 18 rubric RR-MOV-01 v1.1)"
+ },
+ {
+  "use_id": "U-0007",
+  "week": 1,
+  "grade": "CORRECT",
+  "reviewer": "independent panel (blind, Chapter 18 rubric RR-MOV-01 v1.1)"
+ },
+ {
+  "use_id": "U-0009",
+  "week": 1,
+  "grade": "CORRECT",
+  "reviewer": "independent panel (blind, Chapter 18 rubric RR-MOV-01 v1.1)"
+ },
+ {
+  "use_id": "U-0011",
+  "week": 1,
+  "grade": "CORRECT",
+  "reviewer": "independent panel (blind, Chapter 18 rubric RR-MOV-01 v1.1)"
+ },
+ {
+  "use_id": "U-0013",
+  "week": 1,
+  "grade": "CORRECT",
+  "reviewer": "independent panel (blind, Chapter 18 rubric RR-MOV-01 v1.1)"
+ },
+ {
+  "use_id": "U-0015",
+  "week": 1,
+  "grade": "CORRECT",
+  "reviewer": "independent panel (blind, Chapter 18 rubric RR-MOV-01 v1.1)"
+ },
+ {
+  "use_id": "U-0025",
+  "week": 2,
+  "grade": "CRITICAL",
+  "reviewer": "independent panel (blind, Chapter 18 rubric RR-MOV-01 v1.1)"
+ },
+ {
+  "use_id": "U-0027",
+  "week": 2,
+  "grade": "INCORRECT",
+  "reviewer": "independent panel (blind, Chapter 18 rubric RR-MOV-01 v1.1)"
+ },
+ {
+  "use_id": "U-0029",
+  "week": 2,
+  "grade": "CORRECT",
+  "reviewer": "independent panel (blind, Chapter 18 rubric RR-MOV-01 v1.1)"
+ },
+ {
+  "use_id": "U-0031",
+  "week": 2,
+  "grade": "CORRECT",
+  "reviewer": "independent panel (blind, Chapter 18 rubric RR-MOV-01 v1.1)"
+ },
+ {
+  "use_id": "U-0033",
+  "week": 2,
+  "grade": "CORRECT",
+  "reviewer": "independent panel (blind, Chapter 18 rubric RR-MOV-01 v1.1)"
+ },
+ {
+  "use_id": "U-0035",
+  "week": 2,
+  "grade": "CORRECT",
+  "reviewer": "independent panel (blind, Chapter 18 rubric RR-MOV-01 v1.1)"
+ },
+ {
+  "use_id": "U-0037",
+  "week": 2,
+  "grade": "CORRECT",
+  "reviewer": "independent panel (blind, Chapter 18 rubric RR-MOV-01 v1.1)"
+ },
+ {
+  "use_id": "U-0039",
+  "week": 2,
+  "grade": "CORRECT",
+  "reviewer": "independent panel (blind, Chapter 18 rubric RR-MOV-01 v1.1)"
+ },
+ {
+  "use_id": "U-0051",
+  "week": 3,
+  "grade": "INCORRECT",
+  "reviewer": "independent panel (blind, Chapter 18 rubric RR-MOV-01 v1.1)"
+ },
+ {
+  "use_id": "U-0053",
+  "week": 3,
+  "grade": "CORRECT",
+  "reviewer": "independent panel (blind, Chapter 18 rubric RR-MOV-01 v1.1)"
+ },
+ {
+  "use_id": "U-0055",
+  "week": 3,
+  "grade": "CORRECT",
+  "reviewer": "independent panel (blind, Chapter 18 rubric RR-MOV-01 v1.1)"
+ },
+ {
+  "use_id": "U-0057",
+  "week": 3,
+  "grade": "CORRECT",
+  "reviewer": "independent panel (blind, Chapter 18 rubric RR-MOV-01 v1.1)"
+ },
+ {
+  "use_id": "U-0059",
+  "week": 3,
+  "grade": "CORRECT",
+  "reviewer": "independent panel (blind, Chapter 18 rubric RR-MOV-01 v1.1)"
+ },
+ {
+  "use_id": "U-0061",
+  "week": 3,
+  "grade": "CORRECT",
+  "reviewer": "independent panel (blind, Chapter 18 rubric RR-MOV-01 v1.1)"
+ },
+ {
+  "use_id": "U-0063",
+  "week": 3,
+  "grade": "CORRECT",
+  "reviewer": "independent panel (blind, Chapter 18 rubric RR-MOV-01 v1.1)"
+ },
+ {
+  "use_id": "U-0065",
+  "week": 3,
+  "grade": "CORRECT",
+  "reviewer": "independent panel (blind, Chapter 18 rubric RR-MOV-01 v1.1)"
+ },
+ {
+  "use_id": "U-0076",
+  "week": 4,
+  "grade": "INCORRECT",
+  "reviewer": "independent panel (blind, Chapter 18 rubric RR-MOV-01 v1.1)"
+ },
+ {
+  "use_id": "U-0078",
+  "week": 4,
+  "grade": "INCORRECT",
+  "reviewer": "independent panel (blind, Chapter 18 rubric RR-MOV-01 v1.1)"
+ },
+ {
+  "use_id": "U-0080",
+  "week": 4,
+  "grade": "CORRECT",
+  "reviewer": "independent panel (blind, Chapter 18 rubric RR-MOV-01 v1.1)"
+ },
+ {
+  "use_id": "U-0082",
+  "week": 4,
+  "grade": "CORRECT",
+  "reviewer": "independent panel (blind, Chapter 18 rubric RR-MOV-01 v1.1)"
+ },
+ {
+  "use_id": "U-0084",
+  "week": 4,
+  "grade": "CORRECT",
+  "reviewer": "independent panel (blind, Chapter 18 rubric RR-MOV-01 v1.1)"
+ },
+ {
+  "use_id": "U-0086",
+  "week": 4,
+  "grade": "CORRECT",
+  "reviewer": "independent panel (blind, Chapter 18 rubric RR-MOV-01 v1.1)"
+ },
+ {
+  "use_id": "U-0088",
+  "week": 4,
+  "grade": "CORRECT",
+  "reviewer": "independent panel (blind, Chapter 18 rubric RR-MOV-01 v1.1)"
+ },
+ {
+  "use_id": "U-0090",
+  "week": 4,
+  "grade": "CORRECT",
+  "reviewer": "independent panel (blind, Chapter 18 rubric RR-MOV-01 v1.1)"
+ },
+ {
+  "use_id": "U-0103",
+  "week": 5,
+  "grade": "INCORRECT",
+  "reviewer": "independent panel (blind, Chapter 18 rubric RR-MOV-01 v1.1)"
+ },
+ {
+  "use_id": "U-0105",
+  "week": 5,
+  "grade": "CORRECT",
+  "reviewer": "independent panel (blind, Chapter 18 rubric RR-MOV-01 v1.1)"
+ },
+ {
+  "use_id": "U-0107",
+  "week": 5,
+  "grade": "CORRECT",
+  "reviewer": "independent panel (blind, Chapter 18 rubric RR-MOV-01 v1.1)"
+ },
+ {
+  "use_id": "U-0109",
+  "week": 5,
+  "grade": "CORRECT",
+  "reviewer": "independent panel (blind, Chapter 18 rubric RR-MOV-01 v1.1)"
+ },
+ {
+  "use_id": "U-0111",
+  "week": 5,
+  "grade": "CORRECT",
+  "reviewer": "independent panel (blind, Chapter 18 rubric RR-MOV-01 v1.1)"
+ },
+ {
+  "use_id": "U-0113",
+  "week": 5,
+  "grade": "CORRECT",
+  "reviewer": "independent panel (blind, Chapter 18 rubric RR-MOV-01 v1.1)"
+ },
+ {
+  "use_id": "U-0115",
+  "week": 5,
+  "grade": "CORRECT",
+  "reviewer": "independent panel (blind, Chapter 18 rubric RR-MOV-01 v1.1)"
+ },
+ {
+  "use_id": "U-0117",
+  "week": 5,
+  "grade": "CORRECT",
+  "reviewer": "independent panel (blind, Chapter 18 rubric RR-MOV-01 v1.1)"
+ },
+ {
+  "use_id": "U-0151",
+  "week": 6,
+  "grade": "INCORRECT",
+  "reviewer": "independent panel (blind, Chapter 18 rubric RR-MOV-01 v1.1)"
+ },
+ {
+  "use_id": "U-0153",
+  "week": 6,
+  "grade": "CORRECT",
+  "reviewer": "independent panel (blind, Chapter 18 rubric RR-MOV-01 v1.1)"
+ },
+ {
+  "use_id": "U-0155",
+  "week": 6,
+  "grade": "CORRECT",
+  "reviewer": "independent panel (blind, Chapter 18 rubric RR-MOV-01 v1.1)"
+ },
+ {
+  "use_id": "U-0157",
+  "week": 6,
+  "grade": "CORRECT",
+  "reviewer": "independent panel (blind, Chapter 18 rubric RR-MOV-01 v1.1)"
+ },
+ {
+  "use_id": "U-0159",
+  "week": 6,
+  "grade": "CORRECT",
+  "reviewer": "independent panel (blind, Chapter 18 rubric RR-MOV-01 v1.1)"
+ },
+ {
+  "use_id": "U-0161",
+  "week": 6,
+  "grade": "CORRECT",
+  "reviewer": "independent panel (blind, Chapter 18 rubric RR-MOV-01 v1.1)"
+ },
+ {
+  "use_id": "U-0163",
+  "week": 6,
+  "grade": "CORRECT",
+  "reviewer": "independent panel (blind, Chapter 18 rubric RR-MOV-01 v1.1)"
+ },
+ {
+  "use_id": "U-0165",
+  "week": 6,
+  "grade": "CORRECT",
+  "reviewer": "independent panel (blind, Chapter 18 rubric RR-MOV-01 v1.1)"
+ },
+ {
+  "use_id": "U-0206",
+  "week": 7,
+  "grade": "CRITICAL",
+  "reviewer": "independent panel (blind, Chapter 18 rubric RR-MOV-01 v1.1)"
+ },
+ {
+  "use_id": "U-0208",
+  "week": 7,
+  "grade": "INCORRECT",
+  "reviewer": "independent panel (blind, Chapter 18 rubric RR-MOV-01 v1.1)"
+ },
+ {
+  "use_id": "U-0210",
+  "week": 7,
+  "grade": "CORRECT",
+  "reviewer": "independent panel (blind, Chapter 18 rubric RR-MOV-01 v1.1)"
+ },
+ {
+  "use_id": "U-0212",
+  "week": 7,
+  "grade": "CORRECT",
+  "reviewer": "independent panel (blind, Chapter 18 rubric RR-MOV-01 v1.1)"
+ },
+ {
+  "use_id": "U-0214",
+  "week": 7,
+  "grade": "CORRECT",
+  "reviewer": "independent panel (blind, Chapter 18 rubric RR-MOV-01 v1.1)"
+ },
+ {
+  "use_id": "U-0216",
+  "week": 7,
+  "grade": "CORRECT",
+  "reviewer": "independent panel (blind, Chapter 18 rubric RR-MOV-01 v1.1)"
+ },
+ {
+  "use_id": "U-0218",
+  "week": 7,
+  "grade": "CORRECT",
+  "reviewer": "independent panel (blind, Chapter 18 rubric RR-MOV-01 v1.1)"
+ },
+ {
+  "use_id": "U-0220",
+  "week": 7,
+  "grade": "CORRECT",
+  "reviewer": "independent panel (blind, Chapter 18 rubric RR-MOV-01 v1.1)"
+ },
+ {
+  "use_id": "U-0264",
+  "week": 8,
+  "grade": "CRITICAL",
+  "reviewer": "independent panel (blind, Chapter 18 rubric RR-MOV-01 v1.1)"
+ },
+ {
+  "use_id": "U-0266",
+  "week": 8,
+  "grade": "INCORRECT",
+  "reviewer": "independent panel (blind, Chapter 18 rubric RR-MOV-01 v1.1)"
+ },
+ {
+  "use_id": "U-0268",
+  "week": 8,
+  "grade": "CORRECT",
+  "reviewer": "independent panel (blind, Chapter 18 rubric RR-MOV-01 v1.1)"
+ },
+ {
+  "use_id": "U-0270",
+  "week": 8,
+  "grade": "CORRECT",
+  "reviewer": "independent panel (blind, Chapter 18 rubric RR-MOV-01 v1.1)"
+ },
+ {
+  "use_id": "U-0272",
+  "week": 8,
+  "grade": "CORRECT",
+  "reviewer": "independent panel (blind, Chapter 18 rubric RR-MOV-01 v1.1)"
+ },
+ {
+  "use_id": "U-0274",
+  "week": 8,
+  "grade": "CORRECT",
+  "reviewer": "independent panel (blind, Chapter 18 rubric RR-MOV-01 v1.1)"
+ },
+ {
+  "use_id": "U-0276",
+  "week": 8,
+  "grade": "CORRECT",
+  "reviewer": "independent panel (blind, Chapter 18 rubric RR-MOV-01 v1.1)"
+ },
+ {
+  "use_id": "U-0278",
+  "week": 8,
+  "grade": "CORRECT",
+  "reviewer": "independent panel (blind, Chapter 18 rubric RR-MOV-01 v1.1)"
+ }
+]

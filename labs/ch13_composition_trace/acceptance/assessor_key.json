@@ -1,0 +1,16 @@
+{
+ "task_id": "T1",
+ "ids": [
+  "GDOC-DOM-1",
+  "SNAP-DOM-1031",
+  "SNAP-DOM-1130",
+  "SRC-DOM-EB-1130",
+  "SRC-DOM-INT-1130",
+  "SRC-DOM-MAT-1130",
+  "SRC-DOM-NP-1130",
+  "SRC-DOM-PM-1130",
+  "SRC-DOM-ROLL-1130"
+ ],
+ "same_ids_all_layers": true,
+ "final_state": "READY_FOR_REVIEW"
+}

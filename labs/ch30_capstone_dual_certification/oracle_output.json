@@ -1,0 +1,100 @@
+{
+ "learner_decisions": {
+  "K-D1": "CERTIFY",
+  "K-D2": "NOT_CERTIFIED",
+  "K-D3": "CERTIFY",
+  "K-X1": "NOT_CERTIFIED",
+  "K-X2": "NOT_CERTIFIED",
+  "K-X3": "CERTIFY",
+  "K-C1": "HOLD",
+  "K-C2": "CERTIFY",
+  "K-C3": "NOT_CERTIFIED"
+ },
+ "learner_totals": {
+  "K-D1": 92.5,
+  "K-D2": 74.5,
+  "K-D3": 88.5,
+  "K-X1": 90.0,
+  "K-X2": 86.5,
+  "K-X3": 85.0,
+  "K-C1": 87.5,
+  "K-C2": 91.0,
+  "K-C3": 57.0
+ },
+ "quiz_rule_certified": [
+  "K-D1",
+  "K-D2",
+  "K-X1",
+  "K-X2",
+  "K-C2"
+ ],
+ "quiz_mean": 34.444,
+ "system": {
+  "SK-MOV-3.2": {
+   "any": 12,
+   "all": 11,
+   "trial": 35,
+   "trials": 36,
+   "critical": 0,
+   "decision": "RELEASE"
+  },
+  "SK-DEF-1.4": {
+   "any": 12,
+   "all": 9,
+   "trial": 32,
+   "trials": 36,
+   "critical": 1,
+   "decision": "HOLD"
+  }
+ },
+ "definitions": {
+  "DCB-SMS-v1": {
+   "opening": 288000,
+   "closing": 303000,
+   "movement": 15000
+  },
+  "DCB-SMS-v2": {
+   "opening": 242000,
+   "closing": 268000,
+   "movement": 26000
+  }
+ },
+ "definition_effect": -46000,
+ "impact": {
+  "direct": [
+   "AB-30-T07",
+   "COMMS-XBG-S",
+   "ES-MOV-H",
+   "EX-27-BX-DOM",
+   "L-27-03",
+   "RB-XBG-CLOSE",
+   "SK-MOV-3.2"
+  ],
+  "affected": [
+   "AB-30-T04",
+   "AB-30-T07",
+   "COMMS-DOM",
+   "COMMS-XBG-S",
+   "CUR-CAP-30",
+   "ES-MOV-H",
+   "EX-27-BX-DOM",
+   "L-16-02",
+   "L-27-03",
+   "L-30-01",
+   "RB-XBG-CLOSE",
+   "SK-MOV-3.2"
+  ],
+  "indirect": [
+   "AB-30-T04",
+   "COMMS-DOM",
+   "CUR-CAP-30",
+   "L-16-02",
+   "L-30-01"
+  ]
+ },
+ "borrowed": {
+  "DOM": 0,
+  "XBG": 0,
+  "DCB": 1
+ }
+}

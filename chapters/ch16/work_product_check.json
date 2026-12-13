@@ -1,0 +1,10 @@
+{
+ "G1 worked example shows D1-D7, each with the rejected alternative, the reason and the evidence": true,
+ "G2 worked example closes exactly and is released only on fresh sources": true,
+ "G3 hints fade strictly at every guided repair and end at zero": true,
+ "G4 every planted defect is visible as shown and repaired to a zero residual; the stale case holds": true,
+ "G5 the independent test changes entity, side and unit and carries no hints": true,
+ "G6 Domestic Bank retrieval is cumulative with expanding delays for every module": true,
+ "G7 the sign-error route covers SIGN-P, SIGN-O and SIGN-D, ends on a fresh variant and a delayed check": true,
+ "G8 every institution fits its time budget after recorded adjustments": true
+}

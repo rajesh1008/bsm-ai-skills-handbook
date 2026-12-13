@@ -1,0 +1,7 @@
+{
+  "id": "fig-29-1-fallback-recency",
+  "caption": "Figure 29.1: Manual fallback after SK-MOV-3.1 was retired. At every institution operators who had practised the manual method within ninety days were faster and more often correct than those who had not, and all fallback times sit well above the assisted baseline of 12.0 minutes, which is why the close capacity plan rationed manual work to recent operators.",
+  "alt": "Paired bars of mean minutes. Domestic Bank: 25.75 recent, 43.0 not recent. Cross-Border Group: 30.333 and 49.667. Digital Cooperative Bank: 36.5 and 54.0. A dashed line marks the assisted baseline at 12.0 minutes.",
+  "source": "labs/ch29_retirement_portability/retirement.py",
+  "data": "fig-29-1-fallback-recency.csv"
+}

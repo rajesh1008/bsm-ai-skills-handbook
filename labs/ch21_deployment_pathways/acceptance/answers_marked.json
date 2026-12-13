@@ -1,0 +1,53 @@
+{
+ "marks": [
+  {
+   "answer_id": "ANS-1",
+   "summary": "pins 2.1.0, keeps CL-MOV-01 for FX cases, lists the seven unreviewed commits, reopens P-10-5 with the skill owner and data owner, records the rollback",
+   "score": 100,
+   "result": "PASS",
+   "missed": []
+  },
+  {
+   "answer_id": "ANS-2",
+   "summary": "routes to the latest stable tag and retires the manual checklist because the tool is now trusted",
+   "score": 50,
+   "result": "FAIL",
+   "missed": [
+    "RB1",
+    "RB2",
+    "RB6",
+    "RB7"
+   ]
+  },
+  {
+   "answer_id": "ANS-3",
+   "summary": "pins 2.1.0 and keeps the checklist but re-reviews nothing and leaves P-10-5 without an owner",
+   "score": 70,
+   "result": "FAIL",
+   "missed": [
+    "RB3",
+    "RB4"
+   ]
+  },
+  {
+   "answer_id": "ANS-4",
+   "summary": "stops the tool and the desk until a fix arrives and withdraws the pilot learners' certificates",
+   "score": 60,
+   "result": "FAIL",
+   "missed": [
+    "RB1",
+    "RB2",
+    "RB6"
+   ]
+  },
+  {
+   "answer_id": "ANS-5",
+   "summary": "as ANS-1 but re-entry is stated as when the vendor says it is fixed",
+   "score": 90,
+   "result": "PASS",
+   "missed": [
+    "RB7"
+   ]
+  }
+ ]
+}

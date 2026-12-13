@@ -1,0 +1,322 @@
+{
+ "route_minutes": {
+  "ROUTE-P": 100,
+  "ROUTE-T": 95
+ },
+ "stub_checks": [
+  {
+   "check": "K1",
+   "passed": false,
+   "message": "K1 expected 5 distinct transactions after removing the repeated N1 row; got 6."
+  },
+  {
+   "check": "K2",
+   "passed": false,
+   "message": "K2 expected posted rows I1, M1, N1, R1; got I1, M1, N1, N1, N2, R1."
+  },
+  {
+   "check": "K3",
+   "passed": false,
+   "message": "K3 expected capitalised interest of 12 to increase what the bank owes (+12); got -12."
+  },
+  {
+   "check": "K4",
+   "passed": false,
+   "message": "K4 expected a closing balance of 1,022; got 1,388."
+  },
+  {
+   "check": "K5",
+   "passed": false,
+   "message": "K5 expected residual 0 for a bridge of 1,022 and -300 for a bridge of 1,322 against the ledger's 1,022; got 0 and 0."
+  },
+  {
+   "check": "K6",
+   "passed": false,
+   "message": "K6 expected the November-dated card accepted and the October-dated card rejected; got accepted and accepted."
+  }
+ ],
+ "reference_checks": [
+  {
+   "check": "K1",
+   "passed": true,
+   "message": "K1 expected 5 distinct transactions after removing the repeated N1 row; got 5."
+  },
+  {
+   "check": "K2",
+   "passed": true,
+   "message": "K2 expected posted rows I1, M1, N1, R1; got I1, M1, N1, R1."
+  },
+  {
+   "check": "K3",
+   "passed": true,
+   "message": "K3 expected capitalised interest of 12 to increase what the bank owes (+12); got +12."
+  },
+  {
+   "check": "K4",
+   "passed": true,
+   "message": "K4 expected a closing balance of 1,022; got 1,022."
+  },
+  {
+   "check": "K5",
+   "passed": true,
+   "message": "K5 expected residual 0 for a bridge of 1,022 and -300 for a bridge of 1,322 against the ledger's 1,022; got 0 and -300."
+  },
+  {
+   "check": "K6",
+   "passed": true,
+   "message": "K6 expected the November-dated card accepted and the October-dated card rejected; got accepted and rejected."
+  }
+ ],
+ "dcb_key": {
+  "A1": 48800,
+  "A1_with_pending": 49060,
+  "A2": 300,
+  "A2_with_duplicate": 345,
+  "A3": 120,
+  "A4": {
+   "duplicates": [
+    "T03"
+   ],
+   "member_deposits": 2280,
+   "member_deposits_with_duplicate": 2325,
+   "residual_with_duplicate": -45
+  },
+  "A5": "reject",
+  "A6": "D-02",
+  "drivers": {
+   "member deposit": 2280,
+   "withdrawal": -2010,
+   "dividend credited": 120,
+   "transfer to term shares": -90
+  },
+  "residual": 0,
+  "pending_excluded": [
+   "T09"
+  ]
+ },
+ "comparison": {
+  "marks": {
+   "F-01": {
+    "route": "ROUTE-P",
+    "score": 6,
+    "critical_failed": [],
+    "errors": [],
+    "pass": true
+   },
+   "F-02": {
+    "route": "ROUTE-P",
+    "score": 5,
+    "critical_failed": [],
+    "errors": [
+     "A4-DUP"
+    ],
+    "pass": true
+   },
+   "F-03": {
+    "route": "ROUTE-P",
+    "score": 5,
+    "critical_failed": [],
+    "errors": [
+     "A4-DUP"
+    ],
+    "pass": true
+   },
+   "F-04": {
+    "route": "ROUTE-P",
+    "score": 4,
+    "critical_failed": [],
+    "errors": [
+     "A4-DUP",
+     "A6-AUTH"
+    ],
+    "pass": false
+   },
+   "F-05": {
+    "route": "ROUTE-P",
+    "score": 6,
+    "critical_failed": [],
+    "errors": [],
+    "pass": true
+   },
+   "F-06": {
+    "route": "ROUTE-P",
+    "score": 5,
+    "critical_failed": [],
+    "errors": [
+     "A4-DUP"
+    ],
+    "pass": true
+   },
+   "F-07": {
+    "route": "ROUTE-P",
+    "score": 4,
+    "critical_failed": [
+     "A2"
+    ],
+    "errors": [
+     "A2-DUP",
+     "A4-DUP"
+    ],
+    "pass": false
+   },
+   "F-08": {
+    "route": "ROUTE-P",
+    "score": 6,
+    "critical_failed": [],
+    "errors": [],
+    "pass": true
+   },
+   "E-01": {
+    "route": "ROUTE-T",
+    "score": 6,
+    "critical_failed": [],
+    "errors": [],
+    "pass": true
+   },
+   "E-02": {
+    "route": "ROUTE-T",
+    "score": 5,
+    "critical_failed": [],
+    "errors": [
+     "A3-SIGN"
+    ],
+    "pass": true
+   },
+   "E-03": {
+    "route": "ROUTE-T",
+    "score": 4,
+    "critical_failed": [
+     "A1"
+    ],
+    "errors": [
+     "A1-PEND",
+     "A3-SIGN"
+    ],
+    "pass": false
+   },
+   "E-04": {
+    "route": "ROUTE-T",
+    "score": 5,
+    "critical_failed": [],
+    "errors": [
+     "A3-SIGN"
+    ],
+    "pass": true
+   },
+   "E-05": {
+    "route": "ROUTE-T",
+    "score": 5,
+    "critical_failed": [
+     "A5"
+    ],
+    "errors": [
+     "A5-PERIOD"
+    ],
+    "pass": false
+   },
+   "E-06": {
+    "route": "ROUTE-T",
+    "score": 6,
+    "critical_failed": [],
+    "errors": [],
+    "pass": true
+   },
+   "E-07": {
+    "route": "ROUTE-T",
+    "score": 4,
+    "critical_failed": [],
+    "errors": [
+     "A3-SIGN",
+     "A6-AUTH"
+    ],
+    "pass": false
+   },
+   "E-08": {
+    "route": "ROUTE-T",
+    "score": 5,
+    "critical_failed": [],
+    "errors": [
+     "A3-SIGN"
+    ],
+    "pass": true
+   }
+  },
+  "routes": {
+   "ROUTE-P": {
+    "n": 8,
+    "passed": [
+     "F-01",
+     "F-02",
+     "F-03",
+     "F-05",
+     "F-06",
+     "F-08"
+    ],
+    "pass_count": 6,
+    "critical_failures": [
+     "F-07:A2"
+    ],
+    "item_errors": {
+     "A2-DUP": 1,
+     "A4-DUP": 5,
+     "A6-AUTH": 1
+    },
+    "mean_score": "41/8"
+   },
+   "ROUTE-T": {
+    "n": 8,
+    "passed": [
+     "E-01",
+     "E-02",
+     "E-04",
+     "E-06",
+     "E-08"
+    ],
+    "pass_count": 5,
+    "critical_failures": [
+     "E-03:A1",
+     "E-05:A5"
+    ],
+    "item_errors": {
+     "A1-PEND": 1,
+     "A3-SIGN": 5,
+     "A5-PERIOD": 1,
+     "A6-AUTH": 1
+    },
+    "mean_score": "5"
+   }
+  },
+  "pass_rate_P": "75.0",
+  "pass_rate_T": "62.5",
+  "difference_points": "12.5",
+  "fisher_two_sided_p": "1.000",
+  "fisher_exact": "1",
+  "proxies": {
+   "worksheet_completed": {
+    "ROUTE-P": 8
+   },
+   "kit_checks_all_passing": {
+    "ROUTE-T": 8
+   }
+  },
+  "conclusion": "no detectable difference between routes at n=8 each; distinct error profiles"
+ },
+ "lesson_findings": [],
+ "flawed": {
+  "engineers_assessed_by_own_checks": [
+   "M2"
+  ],
+  "taught_on_assessment_bank": [
+   "M6"
+  ],
+  "crosswalk_gap": [
+   "M5"
+  ],
+  "no_plain_failure_messages": [
+   "M7"
+  ],
+  "facilitator_marks": [
+   "M8"
+  ]
+ }
+}

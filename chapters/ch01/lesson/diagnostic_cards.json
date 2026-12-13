@@ -1,0 +1,30 @@
+{
+  "title": "Stale-evidence diagnostic cards",
+  "instruction": "For each card, decide RELEASE (the explanation may go out) or REJECT (it may not). Every card's bridge reconciles to a zero residual.",
+  "cards": [
+    {
+      "id": "D1",
+      "case_id": "base",
+      "correct_decision": "RELEASE",
+      "reason": "All evidence is as of the closing date, extracted after close, rows inside the period, hashes match."
+    },
+    {
+      "id": "D2",
+      "case_id": "stale_prior_period",
+      "correct_decision": "REJECT",
+      "reason": "Two records are as of the opening date and were extracted before November closed; their rows are October's (F1, F2, F4)."
+    },
+    {
+      "id": "D3",
+      "case_id": "stale_relabelled",
+      "correct_decision": "REJECT",
+      "reason": "Labels say November but every new-placement row is dated October (F4)."
+    },
+    {
+      "id": "D4",
+      "case_id": "stale_early_cut",
+      "correct_decision": "REJECT",
+      "reason": "New placements were extracted on 28 November, before the period closed (F2)."
+    }
+  ]
+}

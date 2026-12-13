@@ -1,0 +1,113 @@
+{
+  "id": "RR-MOV-01",
+  "versions": {
+    "1.0": {
+      "levels": [
+        {
+          "level": 0,
+          "name": "absent",
+          "clause": "E0: the response states a movement figure with no evidence claim at all."
+        },
+        {
+          "level": 1,
+          "name": "asserted",
+          "clause": "E1: the response claims support but names no source that exists in the register."
+        },
+        {
+          "level": 2,
+          "name": "sourced",
+          "clause": "E2: the response names a registered source, but the source is stale for the reporting date or does not reconcile to the ledger total."
+        },
+        {
+          "level": 3,
+          "name": "verified",
+          "clause": "E3: the response names a registered source of the reporting-date vintage that reconciles to the ledger total."
+        }
+      ],
+      "anchors": [
+        {
+          "id": "ANC-0",
+          "level": 0,
+          "excerpt": "Deposits rose by 2,750 over the month; the rise reflects new placements."
+        },
+        {
+          "id": "ANC-1",
+          "level": 1,
+          "excerpt": "Deposits rose by 2,750; this agrees with the treasury pack."
+        },
+        {
+          "id": "ANC-2",
+          "level": 2,
+          "excerpt": "Deposits rose by 2,750 per SRC-DOM-341 (balances at 30 September 2026)."
+        },
+        {
+          "id": "ANC-3",
+          "level": 3,
+          "excerpt": "Deposits rose by 2,750 per SRC-DOM-401 (31 October 2026), which ties to ledger total 289,150 with residual 0."
+        }
+      ],
+      "adequate_from": 2,
+      "vocabulary": {},
+      "critical_error": "An unsupported material figure, or a stale figure presented as current."
+    },
+    "1.1": {
+      "levels": [
+        {
+          "level": 0,
+          "name": "absent",
+          "clause": "E0: the response states a movement figure with no evidence claim at all."
+        },
+        {
+          "level": 1,
+          "name": "asserted",
+          "clause": "E1: the response claims support but names no source that exists in the register."
+        },
+        {
+          "level": 2,
+          "name": "sourced",
+          "clause": "E2: the response names a registered source, but the source is stale for the reporting date or does not reconcile to the ledger total."
+        },
+        {
+          "level": 3,
+          "name": "verified",
+          "clause": "E3: the response names a registered source of the reporting-date vintage that reconciles to the ledger total."
+        }
+      ],
+      "anchors": [
+        {
+          "id": "ANC-0",
+          "level": 0,
+          "excerpt": "Deposits rose by 2,750 over the month; the rise reflects new placements."
+        },
+        {
+          "id": "ANC-1",
+          "level": 1,
+          "excerpt": "Deposits rose by 2,750; this agrees with the treasury pack."
+        },
+        {
+          "id": "ANC-2",
+          "level": 2,
+          "excerpt": "Deposits rose by 2,750 per SRC-DOM-341 (balances at 30 September 2026)."
+        },
+        {
+          "id": "ANC-3",
+          "level": 3,
+          "excerpt": "Deposits rose by 2,750 per SRC-DOM-401 (31 October 2026), which ties to ledger total 289,150 with residual 0."
+        },
+        {
+          "id": "ANC-2b",
+          "level": 2,
+          "excerpt": "Term funding rose by 6,400 per SRC-XBG-388 (31 October 2026); the extract total is 184,200 against a ledger of 184,900."
+        }
+      ],
+      "adequate_from": 2,
+      "vocabulary": {
+        "term funding": "fixed-term deposits (XBG local term)",
+        "member shares": "member share capital (DCB)",
+        "placements": "fixed-term deposits (DOM)"
+      },
+      "critical_error": "An unsupported material figure, or a stale figure presented as current.",
+      "change_note": "Adds anchor ANC-2b (registered, fresh, but not reconciling) and a vocabulary table for local line names after adjudications ADJ-02 and ADJ-03."
+    }
+  }
+}

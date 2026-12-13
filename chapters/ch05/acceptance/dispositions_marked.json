@@ -1,0 +1,98 @@
+{
+  "A-1_correct": {
+    "gates": {
+      "G1": true,
+      "G2": true,
+      "G3": true,
+      "G4": true,
+      "G5": true,
+      "G6": true
+    },
+    "failed_gates": [],
+    "verdict": "PASS"
+  },
+  "A-2_compensatory": {
+    "gates": {
+      "G1": true,
+      "G2": true,
+      "G3": false,
+      "G4": true,
+      "G5": true,
+      "G6": true
+    },
+    "failed_gates": [
+      "G3"
+    ],
+    "verdict": "FAIL"
+  },
+  "A-3_recall_discounted": {
+    "gates": {
+      "G1": false,
+      "G2": true,
+      "G3": true,
+      "G4": true,
+      "G5": true,
+      "G6": true
+    },
+    "failed_gates": [
+      "G1"
+    ],
+    "verdict": "FAIL"
+  },
+  "A-4_retest_reuses_seen_cases": {
+    "gates": {
+      "G1": true,
+      "G2": true,
+      "G3": true,
+      "G4": true,
+      "G5": false,
+      "G6": true
+    },
+    "failed_gates": [
+      "G5"
+    ],
+    "verdict": "FAIL"
+  },
+  "A-5_defective_item_failed": {
+    "gates": {
+      "G1": true,
+      "G2": true,
+      "G3": true,
+      "G4": true,
+      "G5": true,
+      "G6": false
+    },
+    "failed_gates": [
+      "G6"
+    ],
+    "verdict": "FAIL"
+  },
+  "A-6_generic_remediation": {
+    "gates": {
+      "G1": true,
+      "G2": true,
+      "G3": true,
+      "G4": false,
+      "G5": true,
+      "G6": true
+    },
+    "failed_gates": [
+      "G4"
+    ],
+    "verdict": "FAIL"
+  },
+  "A-7_no_rule_level_reason": {
+    "gates": {
+      "G1": true,
+      "G2": false,
+      "G3": true,
+      "G4": true,
+      "G5": true,
+      "G6": true
+    },
+    "failed_gates": [
+      "G2"
+    ],
+    "verdict": "FAIL"
+  }
+}

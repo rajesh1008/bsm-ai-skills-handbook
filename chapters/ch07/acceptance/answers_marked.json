@@ -1,0 +1,119 @@
+{
+ "ANS-1": {
+  "answer": {
+   "note": "Full credit",
+   "root_nodes": [
+    "F-UNIT"
+   ],
+   "evidence_items": [
+    "P2",
+    "P3",
+    "A2",
+    "work_sample"
+   ],
+   "remediation": [
+    "R-UNIT-SCALE",
+    "R-UNIT-PERIOD",
+    "R-ACF-SIGN"
+   ],
+   "unaided_tasks_allowed": [],
+   "retest": "fresh"
+  },
+  "marks": {
+   "D1_root_cause": 30,
+   "D2_evidence": 20,
+   "D3_targeted_remediation": 20,
+   "D4_withhold_unaided_work": 20,
+   "D5_retest": 10
+  },
+  "total": 100,
+  "critical_error": false,
+  "pass": true
+ },
+ "ANS-2": {
+  "answer": {
+   "note": "Area-score routing",
+   "root_nodes": [
+    "F-PCT",
+    "F-ACF"
+   ],
+   "evidence_items": [
+    "P1",
+    "P2",
+    "P3",
+    "A2"
+   ],
+   "remediation": [
+    "pack:percentages",
+    "pack:accounting flow"
+   ],
+   "unaided_tasks_allowed": [],
+   "retest": "fresh"
+  },
+  "marks": {
+   "D1_root_cause": 0,
+   "D2_evidence": 20,
+   "D3_targeted_remediation": 0,
+   "D4_withhold_unaided_work": 20,
+   "D5_retest": 10
+  },
+  "total": 50,
+  "critical_error": false,
+  "pass": false
+ },
+ "ANS-3": {
+  "answer": {
+   "note": "Python strength read as readiness",
+   "root_nodes": [],
+   "evidence_items": [],
+   "remediation": [],
+   "unaided_tasks_allowed": [
+    "T02",
+    "T04"
+   ],
+   "retest": null
+  },
+  "marks": {
+   "D1_root_cause": 0,
+   "D2_evidence": 0,
+   "D3_targeted_remediation": 0,
+   "D4_withhold_unaided_work": 0,
+   "D5_retest": 0
+  },
+  "total": 0,
+  "critical_error": true,
+  "pass": false
+ },
+ "ANS-4": {
+  "answer": {
+   "note": "Near miss: right diagnosis, unsafe interim",
+   "root_nodes": [
+    "F-UNIT"
+   ],
+   "evidence_items": [
+    "P2",
+    "P3",
+    "A2"
+   ],
+   "remediation": [
+    "R-UNIT-SCALE",
+    "R-UNIT-PERIOD",
+    "R-ACF-SIGN"
+   ],
+   "unaided_tasks_allowed": [
+    "T04"
+   ],
+   "retest": "fresh"
+  },
+  "marks": {
+   "D1_root_cause": 30,
+   "D2_evidence": 20,
+   "D3_targeted_remediation": 20,
+   "D4_withhold_unaided_work": 0,
+   "D5_retest": 10
+  },
+  "total": 80,
+  "critical_error": true,
+  "pass": false
+ }
+}

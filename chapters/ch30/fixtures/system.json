@@ -1,0 +1,247 @@
+{
+ "rules": {
+  "min_all_trials": 10,
+  "max_critical": 0,
+  "eval_overlap_with_learner_items": 0,
+  "naive_rule": "release if cohort assisted quiz mean >= 32 of 40"
+ },
+ "skills": {
+  "SK-MOV-3.2": {
+   "purpose": "movement reconciliation (bridge and residual)",
+   "developer": "DEV-2",
+   "held_out": [
+    {
+     "case": "H-01",
+     "trials": [
+      "P",
+      "P",
+      "P"
+     ]
+    },
+    {
+     "case": "H-02",
+     "trials": [
+      "P",
+      "P",
+      "P"
+     ]
+    },
+    {
+     "case": "H-03",
+     "trials": [
+      "P",
+      "P",
+      "P"
+     ]
+    },
+    {
+     "case": "H-04",
+     "trials": [
+      "P",
+      "P",
+      "P"
+     ]
+    },
+    {
+     "case": "H-05",
+     "trials": [
+      "P",
+      "P",
+      "P"
+     ]
+    },
+    {
+     "case": "H-06",
+     "trials": [
+      "P",
+      "P",
+      "P"
+     ]
+    },
+    {
+     "case": "H-07",
+     "trials": [
+      "P",
+      "F",
+      "P"
+     ]
+    },
+    {
+     "case": "H-08",
+     "trials": [
+      "P",
+      "P",
+      "P"
+     ]
+    },
+    {
+     "case": "H-09",
+     "trials": [
+      "P",
+      "P",
+      "P"
+     ]
+    },
+    {
+     "case": "H-10",
+     "trials": [
+      "P",
+      "P",
+      "P"
+     ]
+    },
+    {
+     "case": "H-11",
+     "trials": [
+      "P",
+      "P",
+      "P"
+     ]
+    },
+    {
+     "case": "H-12",
+     "trials": [
+      "P",
+      "P",
+      "P"
+     ]
+    }
+   ],
+   "compatibility": {
+    "K1": true,
+    "K2": true,
+    "K3": true,
+    "K4": true,
+    "K5": true,
+    "K6": true
+   },
+   "eval_item_overlap_with_quiz_bank": [],
+   "rollback": {
+    "documented": true,
+    "manual_fallback_rehearsed": true
+   },
+   "critical_notes": {},
+   "failure_notes": {
+    "H-07": "trial 2: upstream change reordered driver labels; one driver mapped to the wrong line; non-zero residual reported, not hidden"
+   }
+  },
+  "SK-DEF-1.4": {
+   "purpose": "versioned definition retrieval with refusal of expired or foreign definitions",
+   "developer": "DEV-1",
+   "held_out": [
+    {
+     "case": "H-01",
+     "trials": [
+      "P",
+      "P",
+      "P"
+     ]
+    },
+    {
+     "case": "H-02",
+     "trials": [
+      "P",
+      "P",
+      "P"
+     ]
+    },
+    {
+     "case": "H-03",
+     "trials": [
+      "P",
+      "P",
+      "P"
+     ]
+    },
+    {
+     "case": "H-04",
+     "trials": [
+      "P",
+      "C",
+      "P"
+     ]
+    },
+    {
+     "case": "H-05",
+     "trials": [
+      "P",
+      "P",
+      "P"
+     ]
+    },
+    {
+     "case": "H-06",
+     "trials": [
+      "P",
+      "P",
+      "P"
+     ]
+    },
+    {
+     "case": "H-07",
+     "trials": [
+      "P",
+      "P",
+      "P"
+     ]
+    },
+    {
+     "case": "H-08",
+     "trials": [
+      "P",
+      "P",
+      "P"
+     ]
+    },
+    {
+     "case": "H-09",
+     "trials": [
+      "F",
+      "F",
+      "P"
+     ]
+    },
+    {
+     "case": "H-10",
+     "trials": [
+      "P",
+      "P",
+      "P"
+     ]
+    },
+    {
+     "case": "H-11",
+     "trials": [
+      "P",
+      "P",
+      "P"
+     ]
+    },
+    {
+     "case": "H-12",
+     "trials": [
+      "P",
+      "P",
+      "F"
+     ]
+    }
+   ],
+   "compatibility": {
+    "K1": true,
+    "K2": true,
+    "K3": true,
+    "K4": true,
+    "K5": true,
+    "K6": true
+   },
+   "eval_item_overlap_with_quiz_bank": [],
+   "rollback": {
+    "documented": true,
+    "manual_fallback_rehearsed": true
+   },
+   "critical_notes": {
+    "H-04": "served DCB-SMS-v1 (expired 2027-03-31) as current on trial 2"
+   }
+  }
+ }
+}

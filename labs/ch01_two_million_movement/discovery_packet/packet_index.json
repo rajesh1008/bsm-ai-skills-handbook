@@ -1,0 +1,31 @@
+{
+  "packet": "Chapter 1 fictional discovery packet - Domestic Bank (synthetic setting 1)",
+  "purpose": "Stands in for internal evidence that is unavailable. Every artefact, role, date and rule here is synthetic and exists only to teach discovery before design.",
+  "requested_by_field_assignment": [
+    "task examples",
+    "approval matrix",
+    "de-identified assessment records",
+    "skill manifests",
+    "test-set documentation",
+    "confirmation of what the sponsor owns"
+  ],
+  "artefacts": [
+    {"id": "SN-1", "family": "sponsor_note", "file": "sponsor_note.json", "owner": "Head of Treasury", "version": "1", "effective_from": "2026-11-02"},
+    {"id": "AM-1", "family": "approval_matrix", "file": "approval_matrix_v1.json", "owner": "Head of Treasury", "version": "1", "effective_from": "2026-03-01"},
+    {"id": "AM-2", "family": "approval_matrix", "file": "approval_matrix_v2.json", "owner": "Head of Treasury", "version": "2", "effective_from": "2026-09-15"},
+    {"id": "CP-1.4", "family": "commentary_procedure", "file": "commentary_procedure.json", "owner": "Head of Treasury", "version": "1.4", "effective_from": "2026-05-01"},
+    {"id": "DEF-3.2", "family": "line_definitions", "file": "../definitions.json", "owner": "Treasury Data Governance", "version": "v3.2", "effective_from": "2026-07-01"},
+    {"id": "TE", "family": "task_examples", "file": "task_examples.json", "owner": "Treasury analyst team", "version": "1", "effective_from": "2026-11-02"},
+    {"id": "SM-0.1.0", "family": "skill_manifest", "file": "skill_manifest.json", "owner": "Finance Systems", "version": "0.1.0", "effective_from": "2026-11-16"},
+    {"id": "TS-1", "family": "test_set_documentation", "file": "test_set_doc.json", "owner": "Finance Systems", "version": "1", "effective_from": "2026-11-16"},
+    {"id": "AR-1", "family": "assessment_records", "file": "../records/", "owner": "Head of Treasury (trainer role)", "version": "1", "effective_from": "2026-11-13"}
+  ],
+  "explicit_assumptions": [
+    "PA1. The packet is complete for the questions it answers; anything it does not state is an open question, not a default.",
+    "PA2. Business days are Monday to Friday. The packet contains no holiday calendar, so no holidays are assumed between 1 and 7 December 2026.",
+    "PA3. Where two versions of the same artefact family exist, the version effective on the decision date governs; a superseded version still explains past practice.",
+    "PA4. Two different artefact families do not override each other by date alone. A conflict between them is resolved only by the role the governing approval matrix authorises.",
+    "PA5. Roles are named by function, never by person. The book's Domestic Bank has a small treasury team in which the Head of Treasury also acts as trainer.",
+    "PA6. The decision date for the November 2026 commentary is on or after 1 December 2026."
+  ]
+}

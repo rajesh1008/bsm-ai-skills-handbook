@@ -1,0 +1,156 @@
+{
+ "documents": [
+  {
+   "doc_id": "DOC-1",
+   "title": "Domestic Bank Credit Risk Policy",
+   "doc_type": "POLICY",
+   "entity": "DOM",
+   "version": "4.0",
+   "status": "APPROVED",
+   "approved_by": "Board Risk Committee",
+   "effective_from": "2026-07-01",
+   "effective_to": null
+  },
+  {
+   "doc_id": "DOC-2",
+   "title": "Domestic Bank Credit Risk Policy",
+   "doc_type": "POLICY",
+   "entity": "DOM",
+   "version": "3.0",
+   "status": "SUPERSEDED",
+   "approved_by": "Board Risk Committee",
+   "effective_from": "2025-01-01",
+   "effective_to": "2026-06-30"
+  },
+  {
+   "doc_id": "DOC-3",
+   "title": "Cross-Border Group North Credit Exposure Policy",
+   "doc_type": "POLICY",
+   "entity": "XBG-N",
+   "version": "2.0",
+   "status": "APPROVED",
+   "approved_by": "XBG-North Risk Committee",
+   "effective_from": "2026-01-01",
+   "effective_to": null
+  },
+  {
+   "doc_id": "DOC-4",
+   "title": "Domestic Bank Credit Exposure Report, November 2026",
+   "doc_type": "REPORT",
+   "entity": "DOM",
+   "version": "2026-11",
+   "status": "INFORMATIONAL",
+   "approved_by": null,
+   "effective_from": "2026-12-04",
+   "effective_to": null
+  },
+  {
+   "doc_id": "DOC-5",
+   "title": "Corporate desk note 17: exposure for desk limits",
+   "doc_type": "NOTE",
+   "entity": "DOM",
+   "version": "1",
+   "status": "INFORMATIONAL",
+   "approved_by": null,
+   "effective_from": "2026-09-15",
+   "effective_to": null
+  }
+ ],
+ "entries": [
+  {
+   "def_id": "DEF-DOM-EXP-v4",
+   "doc_id": "DOC-1",
+   "term": "credit exposure",
+   "aliases": [
+    "exposure",
+    "credit exposure amount"
+   ],
+   "purpose": "CREDIT_LIMIT",
+   "entity": "DOM",
+   "kind": "DEFINITION",
+   "text": "Credit exposure for limit monitoring is the drawn balance plus fifty per cent of the undrawn committed amount, measured before any collateral or guarantee.",
+   "measure": {
+    "undrawn_factor": "0.50",
+    "collateral": "gross"
+   }
+  },
+  {
+   "def_id": "DEF-DOM-LEV-v4",
+   "doc_id": "DOC-1",
+   "term": "large exposure value",
+   "aliases": [
+    "exposure",
+    "exposure value"
+   ],
+   "purpose": "LARGE_EXPOSURE",
+   "entity": "DOM",
+   "kind": "DEFINITION",
+   "text": "Exposure value for large exposure reporting is the drawn balance plus fifty per cent of the undrawn committed amount, less eligible collateral.",
+   "measure": {
+    "undrawn_factor": "0.50",
+    "collateral": "net_eligible"
+   }
+  },
+  {
+   "def_id": "DEF-DOM-EXP-v3",
+   "doc_id": "DOC-2",
+   "term": "credit exposure",
+   "aliases": [
+    "exposure"
+   ],
+   "purpose": "CREDIT_LIMIT",
+   "entity": "DOM",
+   "kind": "DEFINITION",
+   "text": "Credit exposure for limit monitoring is the drawn balance plus forty per cent of the undrawn committed amount, measured before any collateral, for desk exposure limits.",
+   "measure": {
+    "undrawn_factor": "0.40",
+    "collateral": "gross"
+   }
+  },
+  {
+   "def_id": "DEF-XBGN-EXP-v2",
+   "doc_id": "DOC-3",
+   "term": "credit exposure",
+   "aliases": [
+    "exposure"
+   ],
+   "purpose": "CREDIT_LIMIT",
+   "entity": "XBG-N",
+   "kind": "DEFINITION",
+   "text": "Credit exposure for limit monitoring is the drawn balance plus the full undrawn committed amount, measured before collateral.",
+   "measure": {
+    "undrawn_factor": "1.00",
+    "collateral": "gross"
+   }
+  },
+  {
+   "def_id": "TXT-DOM-RPT-11",
+   "doc_id": "DOC-4",
+   "term": "credit exposure",
+   "aliases": [
+    "exposure"
+   ],
+   "purpose": "CREDIT_LIMIT",
+   "entity": "DOM",
+   "kind": "REPORT_TEXT",
+   "text": "Credit exposure by sector for limit monitoring: exposure to property 41,200, exposure to retail 18,900, exposure to manufacturing 9,700; desk exposure limits utilised 82 per cent.",
+   "measure": null
+  },
+  {
+   "def_id": "NOTE-DOM-17",
+   "doc_id": "DOC-5",
+   "term": "credit exposure",
+   "aliases": [
+    "exposure"
+   ],
+   "purpose": "CREDIT_LIMIT",
+   "entity": "DOM",
+   "kind": "DEFINITION",
+   "text": "For desk exposure limits, credit exposure means the drawn balance net of collateral; undrawn commitments are ignored for desk limit monitoring.",
+   "measure": {
+    "undrawn_factor": "0.00",
+    "collateral": "net_all"
+   }
+  }
+ ]
+}

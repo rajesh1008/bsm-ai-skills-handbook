@@ -1,0 +1,37 @@
+{
+ "X-01": {
+  "result": "PASS",
+  "remedial_route": [],
+  "retest": null
+ },
+ "X-02": {
+  "result": "FAIL",
+  "remedial_route": [
+   "Chapter 15, section 15.9: compatibility translation",
+   "Examination 3, section E3.4: error analysis and the choice of method"
+  ],
+  "retest": "EX3-R"
+ },
+ "X-03": {
+  "result": "FAIL",
+  "remedial_route": [
+   "Chapter 11, sections 11.6-11.7: the negative example and the oracle"
+  ],
+  "retest": "EX3-R"
+ },
+ "X-04": {
+  "result": "FAIL",
+  "remedial_route": [
+   "Chapter 12, sections 12.5-12.6: equally applicable definitions and effective dates",
+   "Chapter 14, section 14.8: separate human roles for review and approval"
+  ],
+  "retest": "EX3-R"
+ },
+ "X-05": {
+  "result": "PASS",
+  "remedial_route": [
+   "Examination 3, section E3.4: error analysis and the choice of method"
+  ],
+  "retest": null
+ }
+}

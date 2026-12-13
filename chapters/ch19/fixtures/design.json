@@ -1,0 +1,27 @@
+{
+  "id": "RE-MOV-01",
+  "pass_mark": 70,
+  "min_delay_days": 21,
+  "delayed_day": 28,
+  "observation_window": "weeks 5-6",
+  "phases": [
+    "baseline",
+    "assisted_immediate",
+    "delayed_transfer",
+    "supervisor_observation"
+  ],
+  "behaviours": [
+    "SOP-1 names the source vintage before using a balance",
+    "SOP-2 states the unit and sign convention",
+    "SOP-3 closes the bridge to a zero residual or holds",
+    "SOP-4 escalates a stale source rather than relabelling it",
+    "SOP-5 explains the largest driver in one sentence"
+  ],
+  "reason_codes": {
+    "LEFT_INSTITUTION": "left the institution before the follow-up",
+    "ROLE_CHANGE": "moved to a role outside treasury",
+    "ABSENT_ON_DAY": "absent on the scheduled day; no re-sit within the window",
+    "DECLINED": "declined the follow-up",
+    "SUPERVISOR_UNAVAILABLE": "supervisor unavailable in the observation window"
+  }
+}

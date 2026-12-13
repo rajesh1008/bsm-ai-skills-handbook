@@ -1,0 +1,83 @@
+{
+  "id": "CH27-R",
+  "institution": "Digital Cooperative Bank",
+  "open_date": "2027-02-26",
+  "close_date": "2027-03-05",
+  "cutoff": "2027-03-08",
+  "open_balance": 21400000,
+  "close_balance": 22445000,
+  "date_convention": "month names (5 Mar 2027)",
+  "sources": [
+    {
+      "sid": "src-c23c",
+      "label": "member.savings.joined",
+      "amount": 1120000,
+      "as_of": "2027-03-05",
+      "known_at": "2027-03-05",
+      "supersedes": null
+    },
+    {
+      "sid": "src-e6e2",
+      "label": "member.savings.matured",
+      "amount": -480000,
+      "as_of": "2027-03-05",
+      "known_at": "2027-03-05",
+      "supersedes": null
+    },
+    {
+      "sid": "src-9866",
+      "label": "member.savings.dividend.credited",
+      "amount": 120000,
+      "as_of": "2027-03-05",
+      "known_at": "2027-03-10",
+      "supersedes": "src-7152"
+    },
+    {
+      "sid": "src-7152",
+      "label": "member.savings.dividend.credited",
+      "amount": 95000,
+      "as_of": "2027-03-05",
+      "known_at": "2027-03-05",
+      "supersedes": "src-7145"
+    },
+    {
+      "sid": "src-7145",
+      "label": "member.savings.dividend.credited",
+      "amount": 60000,
+      "as_of": "2027-02-26",
+      "known_at": "2027-02-26",
+      "supersedes": null
+    },
+    {
+      "sid": "src-36d3",
+      "label": "member.savings.class.changed",
+      "as_of": "2027-03-05",
+      "known_at": null,
+      "date_evidence": "src-410d",
+      "amount_by_policy": {
+        "v1": 180000,
+        "v2": 310000
+      }
+    }
+  ],
+  "policy": {
+    "id": "POL-MBR-CLS",
+    "versions": [
+      {
+        "version": "v1",
+        "effective": "2026-07-01"
+      },
+      {
+        "version": "v2",
+        "effective": "2027-03-03"
+      }
+    ]
+  },
+  "notice": {
+    "sid": "src-410d",
+    "kind": "policy notice",
+    "states_effective": "2027-03-03",
+    "covers": "src-36d3"
+  },
+  "task": "Explain the movement with a reconciling bridge. State which sources you used, which you rejected and why."
+}

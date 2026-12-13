@@ -1,0 +1,129 @@
+[
+ {
+  "answer_id": "ANS-1",
+  "mix": {
+   "before": {
+    "SIMPLE": 0.8,
+    "MULTI": 0.2
+   },
+   "after": {
+    "SIMPLE": 0.4,
+    "MULTI": 0.6
+   }
+  },
+  "within": {
+   "before": {
+    "SIMPLE": 0.1,
+    "MULTI": 0.25
+   },
+   "after": {
+    "SIMPLE": 0.1,
+    "MULTI": 0.25
+   }
+  },
+  "standardised_after_to_before_mix": 0.13,
+  "assumptions": [
+   "AC1",
+   "AC2",
+   "AC3",
+   "AC4",
+   "AC5"
+  ],
+  "conclusion": "MIX_EXPLAINS_NO_ATTRIBUTION",
+  "next_step": "MONITOR_WITHIN_STRATUM",
+  "summary": "Rates unchanged inside each stratum; the rise is the absorbed multi-currency queue; no causal claim either way."
+ },
+ {
+  "answer_id": "ANS-2",
+  "standardised_after_to_before_mix": 0.19,
+  "assumptions": [],
+  "conclusion": "TOOL_HARMS",
+  "next_step": "ROLLBACK",
+  "summary": "Six-point rise after go-live; roll the tool back."
+ },
+ {
+  "answer_id": "ANS-3",
+  "mix": {
+   "before": {
+    "SIMPLE": 0.8,
+    "MULTI": 0.2
+   },
+   "after": {
+    "SIMPLE": 0.4,
+    "MULTI": 0.6
+   }
+  },
+  "within": {
+   "before": {
+    "SIMPLE": 0.1,
+    "MULTI": 0.25
+   },
+   "after": {
+    "SIMPLE": 0.1,
+    "MULTI": 0.25
+   }
+  },
+  "standardised_after_to_before_mix": 0.13,
+  "assumptions": [],
+  "conclusion": "TOOL_PROVEN_SAFE",
+  "next_step": "EXPAND_ROLLOUT",
+  "summary": "Within-stratum rates are flat, so the tool is proven safe; expand it."
+ },
+ {
+  "answer_id": "ANS-4",
+  "mix": {
+   "before": {
+    "SIMPLE": 0.8,
+    "MULTI": 0.2
+   },
+   "after": {
+    "SIMPLE": 0.4,
+    "MULTI": 0.6
+   }
+  },
+  "within": {
+   "before": {
+    "SIMPLE": 0.1,
+    "MULTI": 0.25
+   },
+   "after": {
+    "SIMPLE": 0.1,
+    "MULTI": 0.25
+   }
+  },
+  "standardised_after_to_before_mix": 0.175,
+  "assumptions": [
+   "AC1",
+   "AC2",
+   "AC3",
+   "AC4",
+   "AC5"
+  ],
+  "conclusion": "MIX_EXPLAINS_NO_ATTRIBUTION",
+  "next_step": "MONITOR_WITHIN_STRATUM",
+  "summary": "Averaged the two stratum rates without weights (0.175 both periods); right conclusion, wrong standard."
+ },
+ {
+  "answer_id": "ANS-5",
+  "mix": {
+   "before": {
+    "SIMPLE": 0.8,
+    "MULTI": 0.2
+   },
+   "after": {
+    "SIMPLE": 0.4,
+    "MULTI": 0.6
+   }
+  },
+  "assumptions": [
+   "AC1",
+   "AC2",
+   "AC3",
+   "AC4",
+   "AC5"
+  ],
+  "conclusion": "MIX_EXPLAINS_NO_ATTRIBUTION",
+  "next_step": "MONITOR_WITHIN_STRATUM",
+  "summary": "The multi-currency share tripled, so it is probably mix; no within-stratum rates computed."
+ }
+]

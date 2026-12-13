@@ -1,0 +1,20 @@
+{
+  "case_id": "B-DCB-1",
+  "movement_k": 223,
+  "explained_k": 223,
+  "residual_k": 0,
+  "findings": [
+    "MS_WDL:L1"
+  ],
+  "decision": "HOLD",
+  "escalate_to": [
+    "Member Services Finance"
+  ],
+  "lag_days": 5,
+  "permitted_drivers": [
+    "MS_CLOSE",
+    "MS_DEP",
+    "MS_INT",
+    "MS_WDL"
+  ]
+}

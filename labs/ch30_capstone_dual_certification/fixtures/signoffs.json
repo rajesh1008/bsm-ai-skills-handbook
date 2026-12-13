@@ -1,0 +1,48 @@
+{
+ "work_product": "SO-MOV-01",
+ "panels": {
+  "LEARNER": [
+   "EXM-1",
+   "REV-L2"
+  ],
+  "SYSTEM": [
+   "REL-1",
+   "MRV-1"
+  ]
+ },
+ "conflicts": {
+  "TR-1": {
+   "trained": [
+    "K-D1",
+    "K-D2",
+    "K-D3",
+    "K-X1",
+    "K-X2",
+    "K-X3",
+    "K-C1",
+    "K-C2",
+    "K-C3"
+   ]
+  },
+  "DEV-1": {
+   "built": [
+    "SK-DEF-1.4"
+   ]
+  },
+  "DEV-2": {
+   "built": [
+    "SK-MOV-3.2"
+   ]
+  }
+ },
+ "learner_evidence_kinds": [
+  "unaided transfer marks",
+  "adjudication record",
+  "novice reproduction"
+ ],
+ "system_evidence_kinds": [
+  "held-out trials",
+  "compatibility checks",
+  "rollback rehearsal"
+ ]
+}

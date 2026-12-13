@@ -1,0 +1,7 @@
+{
+  "id": "fig-e6-1-funding-bridge",
+  "caption": "Figure E6.1: The corrected bridge for the Digital Cooperative Bank in April 2027. Business flows net to a fall of 150,000 CU; the charter amendment adds 6,480,000 CU of member shares on 15 April, a reclassification rather than new funding, and later share flows add 5,000. Restating the opening as though the amendment had always applied would report a fall of 65,000 CU and hide the reclassification.",
+  "alt": "Waterfall from an opening of 46,250,000 CU: deposits plus 850,000, wholesale minus 1,000,000, member shares reclassified plus 6,480,000, share flows after reclassification plus 5,000, closing 52,585,000 CU.",
+  "source": "labs/exam06_part_six/exam.py",
+  "data": "fig-e6-1-funding-bridge.csv"
+}

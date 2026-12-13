@@ -1,0 +1,23 @@
+{
+  "DOM": {
+    "name": "Domestic Bank",
+    "learners": 5,
+    "independent_reviewer_hours": 8.0,
+    "format": "4 x 1.5 h task-based sessions",
+    "trainer_hours": 6.0
+  },
+  "XBG": {
+    "name": "Cross-Border Group",
+    "learners": 24,
+    "independent_reviewer_hours": 21.0,
+    "format": "6 x 2 h sessions across four desks",
+    "trainer_hours": 24.0
+  },
+  "DCB": {
+    "name": "Digital Cooperative Bank",
+    "learners": 9,
+    "independent_reviewer_hours": 4.0,
+    "format": "8 x 30 min task sessions with an offline tool",
+    "trainer_hours": 4.0
+  }
+}

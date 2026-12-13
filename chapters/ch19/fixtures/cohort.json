@@ -1,0 +1,203 @@
+{
+  "cohort": "COH-2026-11",
+  "participants": [
+    {
+      "id": "P-01",
+      "institution": "DOM",
+      "baseline": 50,
+      "assisted": 90,
+      "delayed": 70,
+      "delayed_missing_reason": null,
+      "observed": 4,
+      "observed_missing_reason": null,
+      "delayed_critical_error": false
+    },
+    {
+      "id": "P-02",
+      "institution": "DOM",
+      "baseline": 60,
+      "assisted": 90,
+      "delayed": 80,
+      "delayed_missing_reason": null,
+      "observed": 4,
+      "observed_missing_reason": null,
+      "delayed_critical_error": false
+    },
+    {
+      "id": "P-03",
+      "institution": "DOM",
+      "baseline": 40,
+      "assisted": 80,
+      "delayed": 50,
+      "delayed_missing_reason": null,
+      "observed": 2,
+      "observed_missing_reason": null,
+      "delayed_critical_error": true
+    },
+    {
+      "id": "P-04",
+      "institution": "DOM",
+      "baseline": 70,
+      "assisted": 100,
+      "delayed": 90,
+      "delayed_missing_reason": null,
+      "observed": 5,
+      "observed_missing_reason": null,
+      "delayed_critical_error": false
+    },
+    {
+      "id": "P-05",
+      "institution": "DOM",
+      "baseline": 30,
+      "assisted": 70,
+      "delayed": null,
+      "delayed_missing_reason": "LEFT_INSTITUTION",
+      "observed": null,
+      "observed_missing_reason": "LEFT_INSTITUTION",
+      "delayed_critical_error": false
+    },
+    {
+      "id": "P-06",
+      "institution": "DOM",
+      "baseline": 50,
+      "assisted": 90,
+      "delayed": 70,
+      "delayed_missing_reason": null,
+      "observed": 3,
+      "observed_missing_reason": null,
+      "delayed_critical_error": false
+    },
+    {
+      "id": "P-07",
+      "institution": "XBG",
+      "baseline": 40,
+      "assisted": 80,
+      "delayed": 50,
+      "delayed_missing_reason": null,
+      "observed": 2,
+      "observed_missing_reason": null,
+      "delayed_critical_error": false
+    },
+    {
+      "id": "P-08",
+      "institution": "XBG",
+      "baseline": 50,
+      "assisted": 90,
+      "delayed": 60,
+      "delayed_missing_reason": null,
+      "observed": 3,
+      "observed_missing_reason": null,
+      "delayed_critical_error": false
+    },
+    {
+      "id": "P-09",
+      "institution": "XBG",
+      "baseline": 30,
+      "assisted": 70,
+      "delayed": null,
+      "delayed_missing_reason": "ROLE_CHANGE",
+      "observed": null,
+      "observed_missing_reason": "ROLE_CHANGE",
+      "delayed_critical_error": false
+    },
+    {
+      "id": "P-10",
+      "institution": "XBG",
+      "baseline": 60,
+      "assisted": 90,
+      "delayed": 70,
+      "delayed_missing_reason": null,
+      "observed": 4,
+      "observed_missing_reason": null,
+      "delayed_critical_error": false
+    },
+    {
+      "id": "P-11",
+      "institution": "XBG",
+      "baseline": 40,
+      "assisted": 80,
+      "delayed": null,
+      "delayed_missing_reason": "ABSENT_ON_DAY",
+      "observed": null,
+      "observed_missing_reason": "ABSENT_ON_DAY",
+      "delayed_critical_error": false
+    },
+    {
+      "id": "P-12",
+      "institution": "XBG",
+      "baseline": 20,
+      "assisted": 60,
+      "delayed": null,
+      "delayed_missing_reason": "LEFT_INSTITUTION",
+      "observed": null,
+      "observed_missing_reason": "LEFT_INSTITUTION",
+      "delayed_critical_error": false
+    },
+    {
+      "id": "P-13",
+      "institution": "DCB",
+      "baseline": 60,
+      "assisted": 90,
+      "delayed": 70,
+      "delayed_missing_reason": null,
+      "observed": 4,
+      "observed_missing_reason": null,
+      "delayed_critical_error": false
+    },
+    {
+      "id": "P-14",
+      "institution": "DCB",
+      "baseline": 50,
+      "assisted": 90,
+      "delayed": 70,
+      "delayed_missing_reason": null,
+      "observed": 3,
+      "observed_missing_reason": null,
+      "delayed_critical_error": false
+    },
+    {
+      "id": "P-15",
+      "institution": "DCB",
+      "baseline": 40,
+      "assisted": 80,
+      "delayed": 50,
+      "delayed_missing_reason": null,
+      "observed": null,
+      "observed_missing_reason": "SUPERVISOR_UNAVAILABLE",
+      "delayed_critical_error": true
+    },
+    {
+      "id": "P-16",
+      "institution": "DCB",
+      "baseline": 70,
+      "assisted": 100,
+      "delayed": 90,
+      "delayed_missing_reason": null,
+      "observed": 5,
+      "observed_missing_reason": null,
+      "delayed_critical_error": false
+    },
+    {
+      "id": "P-17",
+      "institution": "DCB",
+      "baseline": 30,
+      "assisted": 70,
+      "delayed": null,
+      "delayed_missing_reason": "DECLINED",
+      "observed": null,
+      "observed_missing_reason": "DECLINED",
+      "delayed_critical_error": false
+    },
+    {
+      "id": "P-18",
+      "institution": "DCB",
+      "baseline": 50,
+      "assisted": 90,
+      "delayed": 60,
+      "delayed_missing_reason": null,
+      "observed": 3,
+      "observed_missing_reason": null,
+      "delayed_critical_error": false
+    }
+  ]
+}

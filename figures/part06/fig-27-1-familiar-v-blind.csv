@@ -1,0 +1,11 @@
+candidate,familiar_FF_DOM,blind_BX_DOM,group
+C-01,100,100,independent reasoner
+C-02,80,80,independent reasoner
+C-03,100,80,independent reasoner
+C-04,100,0,template imitator
+C-05,100,0,template imitator
+C-06,100,60,template imitator
+C-07,80,40,template imitator
+C-08,100,60,independent reasoner
+C-09,100,55,independent reasoner
+C-10,100,0,template imitator

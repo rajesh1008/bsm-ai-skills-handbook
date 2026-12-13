@@ -1,0 +1,10 @@
+{
+  "K1_reference_from_written_rules": true,
+  "K2_exemplars_and_near_misses_supplied": true,
+  "K3_every_disposition_represented": true,
+  "K4_agreement_measured_on_fresh_items": true,
+  "K5_polished_unsupported_case_included": true,
+  "K6_explanations_checked_not_just_dispositions": true,
+  "K7_residual_drift_named_by_trainer": true,
+  "K8_escalation_path_with_sla": true
+}

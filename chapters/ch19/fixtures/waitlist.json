@@ -1,0 +1,36 @@
+{
+  "cohort": "WAIT-2026-11",
+  "note": "Untrained colleagues from the same desks; B0 at day 0 and T2 at day 28, no programme.",
+  "participants": [
+    {
+      "id": "W-01",
+      "baseline_B0": 50,
+      "delayed_T2": 40
+    },
+    {
+      "id": "W-02",
+      "baseline_B0": 40,
+      "delayed_T2": 40
+    },
+    {
+      "id": "W-03",
+      "baseline_B0": 60,
+      "delayed_T2": 50
+    },
+    {
+      "id": "W-04",
+      "baseline_B0": 30,
+      "delayed_T2": 30
+    },
+    {
+      "id": "W-05",
+      "baseline_B0": 50,
+      "delayed_T2": 40
+    },
+    {
+      "id": "W-06",
+      "baseline_B0": 40,
+      "delayed_T2": 30
+    }
+  ]
+}

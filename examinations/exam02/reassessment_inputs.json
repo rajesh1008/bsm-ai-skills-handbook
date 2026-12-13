@@ -1,0 +1,76 @@
+{
+ "entity": "XBG-South",
+ "institution": "XBG",
+ "period": "2027-02",
+ "period_end": "2027-02-28",
+ "cutoff": "2027-03-02T00:00",
+ "opening": 97085,
+ "control": {
+  "closing": 96634,
+  "produced_at": "2027-03-02T00:00",
+  "source": "XBG-South general ledger control total, term deposits"
+ },
+ "change": "V-UNIT on S04",
+ "rows": [
+  {
+   "row_id": "S01",
+   "product_label": "Term deposits",
+   "event": "placement",
+   "amount": 1100,
+   "unit": "CU thousands",
+   "value_date": "2027-02-03",
+   "observed_at": "2027-02-03T18:00",
+   "status": "posted"
+  },
+  {
+   "row_id": "S02",
+   "product_label": "Term deposits",
+   "event": "maturity",
+   "amount": 2050,
+   "unit": "CU thousands",
+   "value_date": "2027-02-09",
+   "observed_at": "2027-02-09T18:00",
+   "status": "posted"
+  },
+  {
+   "row_id": "S03",
+   "product_label": "Term deposits",
+   "event": "interest_cap",
+   "amount": 79,
+   "unit": "CU thousands",
+   "value_date": "2027-02-28",
+   "observed_at": "2027-03-01T06:00",
+   "status": "posted"
+  },
+  {
+   "row_id": "S04",
+   "product_label": "Term deposits",
+   "event": "early_break",
+   "amount": 220,
+   "unit": null,
+   "value_date": "2027-02-17",
+   "observed_at": "2027-02-17T18:00",
+   "status": "posted"
+  },
+  {
+   "row_id": "S05",
+   "product_label": "Term deposits",
+   "event": "placement",
+   "amount": 640,
+   "unit": "CU thousands",
+   "value_date": "2027-02-22",
+   "observed_at": "2027-02-22T18:00",
+   "status": "posted"
+  },
+  {
+   "row_id": "S06",
+   "product_label": "Sight deposits",
+   "event": "maturity",
+   "amount": 310,
+   "unit": "CU thousands",
+   "value_date": "2027-02-12",
+   "observed_at": "2027-02-12T18:00",
+   "status": "posted"
+  }
+ ]
+}

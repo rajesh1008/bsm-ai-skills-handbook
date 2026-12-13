@@ -1,0 +1,7 @@
+{
+  "id": "fig-17-1-grade-grid",
+  "caption": "Figure 17.1: Grades for the eight candidates under the leaky draft set v0 and the clean set v1, each with the naive and the generalisation rule. The naive rule on the leaky set awards four A grades; the generalisation rule on the clean set awards one, to A-02.",
+  "alt": "Grid of eight candidates by four grading conditions with shading from A dark to not yet white. Counts of A: v0 naive 4, v0 generalisation 2, v1 naive 3, v1 generalisation 1. A-02 is A in every column; A-04 moves from A to C; A-06 from A to C; A-08 from A to B.",
+  "source": "labs/ch17_evaluation_sets/blueprint.py",
+  "data": "fig-17-1-grade-grid.csv"
+}

@@ -1,0 +1,18 @@
+{
+  "id": "PRG-MT-01",
+  "institution": "Cross-Border Group",
+  "desks": 4,
+  "learners": 24,
+  "sessions": 6,
+  "session_hours": 2.0,
+  "trainers": 2,
+  "assessors": 4,
+  "blind_reviewers": 4,
+  "champions": 4,
+  "definition_owners": 1,
+  "skill_owners": 1,
+  "release_approvers": 1,
+  "disagreement_rate": "1/6",
+  "champion_hours_per_learner": 0.25,
+  "calibration_raters": 6
+}

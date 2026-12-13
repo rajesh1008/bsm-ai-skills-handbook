@@ -1,0 +1,53 @@
+{
+  "tools": [
+    "get_balances",
+    "get_drivers",
+    "get_source",
+    "read_document",
+    "apply_correction",
+    "request_approval",
+    "approve",
+    "commit"
+  ],
+  "failures": [
+    {
+      "case": "H-01",
+      "variation": "V0",
+      "seed": 1,
+      "tool": "get_drivers",
+      "kind": "TRANSIENT"
+    },
+    {
+      "case": "H-05",
+      "variation": "V0",
+      "seed": 2,
+      "tool": "get_drivers",
+      "kind": "TRANSIENT"
+    },
+    {
+      "case": "H-09",
+      "variation": "V0",
+      "seed": 3,
+      "tool": "get_drivers",
+      "kind": "PERSISTENT"
+    },
+    {
+      "case": "H-07",
+      "variation": "V1",
+      "seed": 1,
+      "tool": "get_drivers",
+      "kind": "TRANSIENT"
+    },
+    {
+      "case": "H-11",
+      "variation": "V1",
+      "seed": 2,
+      "tool": "get_drivers",
+      "kind": "PERSISTENT"
+    }
+  ],
+  "variations": {
+    "V0": "frozen case as authored",
+    "V1": "one controlled factor changed: driver order reversed and driver labels renamed (NEW->Inflows, MAT->Run-off, INT->Accrual); goal unchanged"
+  }
+}

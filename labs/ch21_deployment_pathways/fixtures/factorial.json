@@ -1,0 +1,35 @@
+{
+ "design": "2x2 training by tool, Domestic Bank, four analyst groups of three, 16 held-out decisions each",
+ "n_per_cell": 48,
+ "groups": {
+  "G1": {
+   "training": true,
+   "tool": true,
+   "pre_unaided": 30,
+   "post_aided": 44,
+   "post_tool_off": 35
+  },
+  "G2": {
+   "training": true,
+   "tool": false,
+   "pre_unaided": 26,
+   "post_aided": 34,
+   "post_tool_off": 34
+  },
+  "G3": {
+   "training": false,
+   "tool": true,
+   "pre_unaided": 27,
+   "post_aided": 36,
+   "post_tool_off": 26
+  },
+  "G4": {
+   "training": false,
+   "tool": false,
+   "pre_unaided": 26,
+   "post_aided": 28,
+   "post_tool_off": 28
+  }
+ },
+ "note": "post_aided for groups without the tool is the same unaided measurement"
+}

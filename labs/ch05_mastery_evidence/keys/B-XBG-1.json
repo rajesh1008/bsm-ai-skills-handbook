@@ -1,0 +1,21 @@
+{
+  "case_id": "B-XBG-1",
+  "movement_k": 416,
+  "explained_k": 416,
+  "residual_k": 0,
+  "findings": [
+    "TD_INT:F1"
+  ],
+  "decision": "HOLD",
+  "escalate_to": [
+    "Local Finance - Interest"
+  ],
+  "lag_days": 7,
+  "permitted_drivers": [
+    "TD_BRK",
+    "TD_INT",
+    "TD_MAT",
+    "TD_NEW",
+    "TD_ROLL"
+  ]
+}

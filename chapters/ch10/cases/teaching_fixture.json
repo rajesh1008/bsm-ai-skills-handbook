@@ -1,0 +1,61 @@
+{
+ "institution": "DOM",
+ "note": "Shared teaching fixture for both routes (Domestic Bank, neutral terms). CU thousands.",
+ "opening": 1000,
+ "ledger_closing": 1022,
+ "period_end": "2026-11-30",
+ "rows": [
+  {
+   "tx": "N1",
+   "type": "new placement",
+   "amount": 300,
+   "status": "posted",
+   "date": "2026-11-04"
+  },
+  {
+   "tx": "N1",
+   "type": "new placement",
+   "amount": 300,
+   "status": "posted",
+   "date": "2026-11-04"
+  },
+  {
+   "tx": "M1",
+   "type": "maturity",
+   "amount": 250,
+   "status": "posted",
+   "date": "2026-11-12"
+  },
+  {
+   "tx": "I1",
+   "type": "interest capitalised",
+   "amount": 12,
+   "status": "posted",
+   "date": "2026-11-30"
+  },
+  {
+   "tx": "R1",
+   "type": "reclassification out",
+   "amount": 40,
+   "status": "posted",
+   "date": "2026-11-18"
+  },
+  {
+   "tx": "N2",
+   "type": "new placement",
+   "amount": 90,
+   "status": "pending",
+   "date": "2026-11-30"
+  }
+ ],
+ "card_extracts": {
+  "good": {
+   "closing_as_of": "2026-11-30",
+   "opening_as_of": "2026-10-31"
+  },
+  "bad": {
+   "closing_as_of": "2026-10-31",
+   "opening_as_of": "2026-09-30"
+  }
+ }
+}

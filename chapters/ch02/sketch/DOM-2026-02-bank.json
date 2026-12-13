@@ -1,0 +1,181 @@
+{
+  "sketch_id": "DOM-2026-02-bank",
+  "institution": "Domestic Bank (DOM), synthetic",
+  "perspective": "bank",
+  "unit": "CU, whole units (not thousands)",
+  "sign_convention": "amounts shown positive on their natural side; flows signed as increases (+) or decreases (-) of that side",
+  "period": {
+    "start": "2026-02-01",
+    "end": "2026-02-28"
+  },
+  "opening": {
+    "as_of": "2026-01-31",
+    "total_assets": "1001.75",
+    "total_liabilities_and_equity": "1001.75"
+  },
+  "closing": {
+    "as_of": "2026-02-28",
+    "total_assets": "1004.50",
+    "total_liabilities_and_equity": "1004.50"
+  },
+  "accounts": [
+    {
+      "account": "CASH",
+      "side": "asset",
+      "opening": {
+        "as_of": "2026-01-31",
+        "amount": "197.75"
+      },
+      "flows": [
+        {
+          "entry": "J7",
+          "date": "2026-02-01",
+          "kind": "cash_interest_received",
+          "amount": "4.00",
+          "period": "2026-02-01..2026-02-28"
+        },
+        {
+          "entry": "J10",
+          "date": "2026-02-28",
+          "kind": "cash_interest_paid",
+          "amount": "-2.25",
+          "period": "2026-02-01..2026-02-28"
+        }
+      ],
+      "closing": {
+        "as_of": "2026-02-28",
+        "amount": "199.50"
+      }
+    },
+    {
+      "account": "LOAN_CUST",
+      "side": "asset",
+      "opening": {
+        "as_of": "2026-01-31",
+        "amount": "800"
+      },
+      "flows": [],
+      "closing": {
+        "as_of": "2026-02-28",
+        "amount": "800"
+      }
+    },
+    {
+      "account": "INT_RECEIVABLE",
+      "side": "asset",
+      "opening": {
+        "as_of": "2026-01-31",
+        "amount": "4.00"
+      },
+      "flows": [
+        {
+          "entry": "J7",
+          "date": "2026-02-01",
+          "kind": "cash_interest_received",
+          "amount": "-4.00",
+          "period": "2026-02-01..2026-02-28"
+        },
+        {
+          "entry": "J8",
+          "date": "2026-02-28",
+          "kind": "accrual_income",
+          "amount": "5.00",
+          "period": "2026-02-01..2026-02-28"
+        }
+      ],
+      "closing": {
+        "as_of": "2026-02-28",
+        "amount": "5.00"
+      }
+    },
+    {
+      "account": "DEP_FTD",
+      "side": "liability",
+      "opening": {
+        "as_of": "2026-01-31",
+        "amount": "900"
+      },
+      "flows": [],
+      "closing": {
+        "as_of": "2026-02-28",
+        "amount": "900"
+      }
+    },
+    {
+      "account": "INT_PAYABLE",
+      "side": "liability",
+      "opening": {
+        "as_of": "2026-01-31",
+        "amount": "0.00"
+      },
+      "flows": [
+        {
+          "entry": "J9",
+          "date": "2026-02-28",
+          "kind": "accrual_expense",
+          "amount": "2.25",
+          "period": "2026-02-01..2026-02-28"
+        },
+        {
+          "entry": "J10",
+          "date": "2026-02-28",
+          "kind": "cash_interest_paid",
+          "amount": "-2.25",
+          "period": "2026-02-01..2026-02-28"
+        }
+      ],
+      "closing": {
+        "as_of": "2026-02-28",
+        "amount": "0.00"
+      }
+    },
+    {
+      "account": "EQUITY",
+      "side": "equity",
+      "opening": {
+        "as_of": "2026-01-31",
+        "amount": "100"
+      },
+      "flows": [],
+      "closing": {
+        "as_of": "2026-02-28",
+        "amount": "100"
+      }
+    },
+    {
+      "account": "RETAINED_PROFIT_YTD",
+      "side": "equity",
+      "opening": {
+        "as_of": "2026-01-31",
+        "amount": "1.75"
+      },
+      "flows": [
+        {
+          "entry": "P&L",
+          "date": "2026-02-28",
+          "kind": "period_profit",
+          "amount": "2.75",
+          "period": "2026-02-01..2026-02-28"
+        }
+      ],
+      "closing": {
+        "as_of": "2026-02-28",
+        "amount": "4.50"
+      }
+    }
+  ],
+  "measures": {
+    "cash_interest_received": "4.00",
+    "cash_interest_paid": "2.25",
+    "net_cash_interest": "1.75",
+    "accrued_interest_income": "5.00",
+    "accrued_interest_expense": "2.25",
+    "net_interest_income": "2.75",
+    "period": "2026-02-01..2026-02-28"
+  },
+  "limitations": [
+    "Synthetic two-product bank; no fees, credit losses, tax or dividends in the period.",
+    "Economic value is not shown here: it needs a discounting model (section 2.4), not ledger balances.",
+    "Income and expense accounts are year to date; a period's interest is a flow over the period, not a closing balance."
+  ]
+}

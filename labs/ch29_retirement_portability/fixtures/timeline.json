@@ -1,0 +1,14 @@
+{
+ "close": "January 2027 close, Domestic Bank",
+ "WD1": "2027-02-01",
+ "retired_at": "2027-02-02T09:00",
+ "replacement_live": "2027-02-02T14:00",
+ "deadline": "2027-02-03T17:00",
+ "remaining_explanations": 120,
+ "operator_hours_per_day": 4,
+ "days_remaining": 2,
+ "operators": 8,
+ "practice_threshold_days": 90,
+ "cases_before_replacement": 40,
+ "assisted_minutes_assumption": 12
+}

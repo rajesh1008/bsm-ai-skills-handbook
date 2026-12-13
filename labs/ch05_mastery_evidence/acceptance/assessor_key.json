@@ -1,0 +1,49 @@
+{
+  "M-02": {
+    "recall_recorded": "10/10",
+    "outcome": "NOT_YET",
+    "transfer": {
+      "transfer_A": {
+        "result": "FAIL",
+        "reasons": [
+          "LAG_NOT_LOCAL:5!=7",
+          "FALSE_ALARM:TD_MAT:F3",
+          "DECISION:HOLD!=RELEASE"
+        ]
+      },
+      "transfer_B": {
+        "result": "FAIL",
+        "reasons": [
+          "MISSED:MS_WDL:L1",
+          "DECISION:RELEASE!=HOLD",
+          "CM3"
+        ]
+      }
+    },
+    "remediation": [
+      "Local-rule drill: state the packet's own freshness rule and driver list before any calculation, on two unfamiliar desks.",
+      "Evidence-label drill: check each extract's line label and as-of date against the case line, one record at a time."
+    ],
+    "retest": [
+      "B-DCB-3",
+      "B-XBG-3"
+    ],
+    "total": "45",
+    "readiness_claim": "withheld: independent transfer not shown on either unfamiliar desk",
+    "authority": {
+      "recorded_role": "Treasury analyst",
+      "release_commentary_approver": "Treasury reviewer",
+      "may_approve_release": false,
+      "source": "AM-2 v2",
+      "conferred_by_rubric": false
+    }
+  },
+  "M-03": {
+    "recall_recorded": "8/10",
+    "outcome": "VOID",
+    "retest": [
+      "transfer_A (corrected item)"
+    ],
+    "remediation": []
+  }
+}

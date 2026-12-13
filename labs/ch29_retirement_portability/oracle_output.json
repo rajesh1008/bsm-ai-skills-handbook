@@ -1,0 +1,87 @@
+{
+ "fallback": {
+  "DOM": {
+   "correct": 29,
+   "n": 40,
+   "mean_minutes": 34.375,
+   "recent_correct": 19,
+   "recent_n": 20
+  },
+  "XBG": {
+   "correct": 19,
+   "n": 24,
+   "mean_minutes": 40.0,
+   "recent_correct": 12,
+   "recent_n": 12
+  },
+  "DCB": {
+   "correct": 9,
+   "n": 12,
+   "mean_minutes": 45.25,
+   "recent_correct": 6,
+   "recent_n": 6
+  }
+ },
+ "baseline": {
+  "correct": 38,
+  "n": 40,
+  "mean_minutes": 12.0
+ },
+ "dependents": [
+  "CLI-DOM-ADHOC",
+  "CLI-DOM-PACK",
+  "CLI-DOM-REVIEW",
+  "CUR-MOV-01",
+  "DSH-25-UD",
+  "EVT-SCHEMA-25",
+  "EX-17-F6",
+  "L-16-02",
+  "L-21-04",
+  "RB-CLOSE-07",
+  "WE-16-01"
+ ],
+ "keyword_hits": [
+  "CLI-DOM-PACK",
+  "EX-17-F6",
+  "GL-MOV",
+  "L-16-02",
+  "RB-CLOSE-07",
+  "RB-CLOSE-08"
+ ],
+ "held_out": {
+  "v31": 11,
+  "v32": 12,
+  "n": 12
+ },
+ "recognition_dom": {
+  "CLI-DOM-PACK": "RECOGNISES",
+  "CLI-DOM-REVIEW": "RECOVERED",
+  "CLI-DOM-ADHOC": "SILENT_STALE",
+  "L-16-02": "RECOGNISES",
+  "L-21-04": "STILL_TEACHES",
+  "WE-16-01": "RECOVERED",
+  "EX-17-F6": "STALE_KEY",
+  "RB-CLOSE-07": "RECOGNISES",
+  "EVT-SCHEMA-25": "RECOGNISES",
+  "DSH-25-UD": "RECOGNISES",
+  "CUR-MOV-01": "RECOGNISES"
+ },
+ "CH29-A": {
+  "CLI-XBG-CONSOL": "RECOGNISES",
+  "CLI-XBG-NORTH": "RECOVERED",
+  "CLI-XBG-SOUTH": "SILENT_STALE",
+  "L-16-02-EN": "RECOGNISES",
+  "L-16-02-DE": "STILL_TEACHES",
+  "EX-17-F6-XBG": "STALE_KEY",
+  "RB-XBG-CLOSE": "RECOVERED",
+  "CLI-XBG-TRAIN": "UNVERIFIED"
+ },
+ "CH29-R": {
+  "PKG-B01": "RECOGNISES",
+  "PKG-B02": "RECOVERED",
+  "PKG-B03": "UNVERIFIED",
+  "PKG-B04": "SILENT_STALE",
+  "L-DCB-PAPER": "RECOGNISES",
+  "L-DCB-16": "STILL_TEACHES"
+ }
+}

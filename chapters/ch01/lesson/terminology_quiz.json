@@ -1,0 +1,105 @@
+{
+  "title": "Chapter 1 terminology check",
+  "items": [
+    {
+      "id": "T01",
+      "prompt": "A balance sheet line is...",
+      "options": {
+        "a": "a single total on the statement of what the bank owns or owes, at one date",
+        "b": "a list of all transactions in the month",
+        "c": "the profit for the month"
+      },
+      "answer": "a"
+    },
+    {
+      "id": "T02",
+      "prompt": "A snapshot is...",
+      "options": {
+        "a": "a forecast",
+        "b": "the set of line balances as they stood at a stated date, under a stated definition",
+        "c": "a screenshot of a dashboard"
+      },
+      "answer": "b"
+    },
+    {
+      "id": "T03",
+      "prompt": "The movement on a line between two snapshots is...",
+      "options": {
+        "a": "closing balance minus opening balance",
+        "b": "the largest single transaction",
+        "c": "the sum of all inflows"
+      },
+      "answer": "a"
+    },
+    {
+      "id": "T04",
+      "prompt": "A bridge (or walk) is...",
+      "options": {
+        "a": "a funding line between two banks",
+        "b": "an ordered list of driver amounts that takes the opening balance to the closing balance",
+        "c": "a chart of interest rates"
+      },
+      "answer": "b"
+    },
+    {
+      "id": "T05",
+      "prompt": "A driver is...",
+      "options": {
+        "a": "a named, evidenced cause of part of the movement",
+        "b": "the person who runs the report",
+        "c": "a software device"
+      },
+      "answer": "a"
+    },
+    {
+      "id": "T06",
+      "prompt": "The residual is...",
+      "options": {
+        "a": "the interest margin",
+        "b": "the part of the movement the drivers do not explain",
+        "c": "the closing balance"
+      },
+      "answer": "b"
+    },
+    {
+      "id": "T07",
+      "prompt": "A definition version matters because...",
+      "options": {
+        "a": "it sets the font of the report",
+        "b": "two balances are only comparable if they were measured under the same definition",
+        "c": "it changes the currency"
+      },
+      "answer": "b"
+    },
+    {
+      "id": "T08",
+      "prompt": "An evidence record's as-of date is...",
+      "options": {
+        "a": "the date the data describes",
+        "b": "the date the file was emailed",
+        "c": "the date the analyst was hired"
+      },
+      "answer": "a"
+    },
+    {
+      "id": "T09",
+      "prompt": "Provenance means...",
+      "options": {
+        "a": "where a number came from, who owns it and whether it is the same file that was checked",
+        "b": "the region a customer lives in",
+        "c": "a type of deposit"
+      },
+      "answer": "a"
+    },
+    {
+      "id": "T10",
+      "prompt": "Capitalised interest is...",
+      "options": {
+        "a": "interest added to the deposit balance itself",
+        "b": "interest the bank pays to shareholders",
+        "c": "interest on capital markets debt"
+      },
+      "answer": "a"
+    }
+  ]
+}

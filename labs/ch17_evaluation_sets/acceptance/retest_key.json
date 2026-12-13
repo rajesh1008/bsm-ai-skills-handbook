@@ -1,0 +1,48 @@
+{
+ "excluded": {
+  "T-12": [
+   "L2"
+  ],
+  "T-13": [
+   "L1"
+  ],
+  "T-14": [
+   "L4"
+  ]
+ },
+ "kept": [
+  "T-08",
+  "T-09",
+  "T-10"
+ ],
+ "kept_coverage": [
+  "fx_translation",
+  "interacting_drivers",
+  "sign_flip",
+  "stale_source",
+  "unit_switch"
+ ],
+ "replacement_pool": [
+  "T-01",
+  "T-02",
+  "T-11"
+ ],
+ "replacements": [
+  "T-11"
+ ],
+ "final": [
+  "T-08",
+  "T-09",
+  "T-10",
+  "T-11"
+ ],
+ "final_coverage": [
+  "fx_translation",
+  "interacting_drivers",
+  "missing_driver",
+  "sign_flip",
+  "stale_source",
+  "unit_switch"
+ ],
+ "complete": true
+}

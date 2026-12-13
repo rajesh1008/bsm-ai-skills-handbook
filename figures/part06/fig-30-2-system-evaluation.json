@@ -1,0 +1,7 @@
+{
+  "id": "fig-30-2-system-evaluation",
+  "caption": "Figure 30.2: The system panel's evidence. Both skills solve all twelve held-out cases at least once, so the at-least-once bar cannot separate them. SK-MOV-3.2 solves eleven on every trial and is released; SK-DEF-1.4 solves nine on every trial and served an expired definition once, and is held. The independence projection is shown beside the measured all-trials rate, not in place of it.",
+  "alt": "Grouped bars for two skills. SK-MOV-3.2: at least once 1.0, per trial 0.972, all trials 0.917, projection 0.919; released. SK-DEF-1.4: at least once 1.0, per trial 0.889, all trials 0.75, projection 0.702; held with one critical case.",
+  "source": "labs/ch30_capstone_dual_certification/capstone.py",
+  "data": "fig-30-2-system-evaluation.csv"
+}

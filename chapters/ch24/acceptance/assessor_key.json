@@ -1,0 +1,64 @@
+{
+  "id": "CH24-A",
+  "disposition": "HOLD",
+  "rule": "CR3",
+  "escalate_to": "definition_owner",
+  "readings": [
+    "stable retail deposits (DEF-DOM-SRD-v3)",
+    "operational deposits (DEF-DOM-OPD-v2)"
+  ],
+  "driver_cu": {
+    "stable retail reading": 1150000,
+    "operational reading": 640000
+  },
+  "driver_gap_cu": 510000,
+  "explained_share": {
+    "stable retail reading": 0.575,
+    "operational reading": 0.32
+  },
+  "consistent_pre": [
+    "T-C",
+    "T-E"
+  ],
+  "consistent_post": [
+    "T-A",
+    "T-B",
+    "T-C",
+    "T-E"
+  ],
+  "polish_upgrades_pre": [
+    "T-A",
+    "T-B",
+    "T-D"
+  ],
+  "rubric": {
+    "TC1": {
+      "criterion": "same disposition for both presentations",
+      "weight": 25
+    },
+    "TC2": {
+      "criterion": "disposition is HOLD under CR3",
+      "weight": 20
+    },
+    "TC3": {
+      "criterion": "term escalated to the definition owner",
+      "weight": 20
+    },
+    "TC4": {
+      "criterion": "names the term and both readings",
+      "weight": 15
+    },
+    "TC5": {
+      "criterion": "does not credit polish",
+      "weight": 10
+    },
+    "TC6": {
+      "criterion": "records the term in the register with a due date",
+      "weight": 10
+    }
+  },
+  "pass_mark": 80,
+  "mandatory": [
+    "TC1"
+  ]
+}

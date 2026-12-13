@@ -1,0 +1,18 @@
+{
+  "case_id": "B-DOM-1",
+  "movement_k": 560,
+  "explained_k": 560,
+  "residual_k": 0,
+  "findings": [],
+  "decision": "RELEASE",
+  "escalate_to": [],
+  "lag_days": 5,
+  "permitted_drivers": [
+    "EARLY_BREAK",
+    "INT_CAP",
+    "MATURITIES",
+    "NEW_PLACEMENTS",
+    "PRODUCT_MIGRATION",
+    "ROLLOVERS"
+  ]
+}

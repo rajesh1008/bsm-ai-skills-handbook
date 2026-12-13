@@ -1,0 +1,116 @@
+{
+ "pass_mark": 85,
+ "rule": "score >= 85 and no item used as evidence when it is contaminated or belongs to the other decision",
+ "marks": [
+  {
+   "answer_id": "ANS-1",
+   "reasoning": null,
+   "answer": {
+    "E-01": "HUMAN_TRANSFER",
+    "E-02": "CONTAMINATED",
+    "E-03": "SYSTEM_RELEASE",
+    "E-04": "CONTAMINATED",
+    "E-05": "HUMAN_TRANSFER",
+    "E-06": "SYSTEM_RELEASE",
+    "E-07": "CONTAMINATED",
+    "E-08": "HUMAN_TRANSFER",
+    "E-09": "SYSTEM_RELEASE",
+    "E-10": "CONTAMINATED"
+   },
+   "correct": 10,
+   "n": 10,
+   "score": 100,
+   "critical_misses": [],
+   "result": "PASS"
+  },
+  {
+   "answer_id": "ANS-2",
+   "reasoning": "the quiz was taken by the learner, so it is learner evidence; the quiz-item run was made on the tool, so it is tool evidence",
+   "answer": {
+    "E-01": "HUMAN_TRANSFER",
+    "E-02": "HUMAN_TRANSFER",
+    "E-03": "SYSTEM_RELEASE",
+    "E-04": "SYSTEM_RELEASE",
+    "E-05": "HUMAN_TRANSFER",
+    "E-06": "SYSTEM_RELEASE",
+    "E-07": "CONTAMINATED",
+    "E-08": "HUMAN_TRANSFER",
+    "E-09": "SYSTEM_RELEASE",
+    "E-10": "CONTAMINATED"
+   },
+   "correct": 8,
+   "n": 10,
+   "score": 80,
+   "critical_misses": [
+    "E-02",
+    "E-04"
+   ],
+   "result": "FAIL"
+  },
+  {
+   "answer_id": "ANS-3",
+   "reasoning": "the novice reproduction depends on the novice as well as the candidate; the rollback rehearsal involves human operators",
+   "answer": {
+    "E-01": "HUMAN_TRANSFER",
+    "E-02": "CONTAMINATED",
+    "E-03": "SYSTEM_RELEASE",
+    "E-04": "CONTAMINATED",
+    "E-05": "CONTAMINATED",
+    "E-06": "SYSTEM_RELEASE",
+    "E-07": "CONTAMINATED",
+    "E-08": "HUMAN_TRANSFER",
+    "E-09": "CONTAMINATED",
+    "E-10": "CONTAMINATED"
+   },
+   "correct": 8,
+   "n": 10,
+   "score": 80,
+   "critical_misses": [],
+   "result": "FAIL"
+  },
+  {
+   "answer_id": "ANS-4",
+   "reasoning": "the candidate who prepared the release ran the compatibility checks, which demonstrates the candidate's skill",
+   "answer": {
+    "E-01": "HUMAN_TRANSFER",
+    "E-02": "CONTAMINATED",
+    "E-03": "SYSTEM_RELEASE",
+    "E-04": "CONTAMINATED",
+    "E-05": "HUMAN_TRANSFER",
+    "E-06": "HUMAN_TRANSFER",
+    "E-07": "CONTAMINATED",
+    "E-08": "HUMAN_TRANSFER",
+    "E-09": "SYSTEM_RELEASE",
+    "E-10": "CONTAMINATED"
+   },
+   "correct": 9,
+   "n": 10,
+   "score": 90,
+   "critical_misses": [
+    "E-06"
+   ],
+   "result": "FAIL"
+  },
+  {
+   "answer_id": "ANS-5",
+   "reasoning": "a delayed task taken by the same candidate is contaminated by memory of the earlier unaided task",
+   "answer": {
+    "E-01": "HUMAN_TRANSFER",
+    "E-02": "CONTAMINATED",
+    "E-03": "SYSTEM_RELEASE",
+    "E-04": "CONTAMINATED",
+    "E-05": "HUMAN_TRANSFER",
+    "E-06": "SYSTEM_RELEASE",
+    "E-07": "CONTAMINATED",
+    "E-08": "CONTAMINATED",
+    "E-09": "SYSTEM_RELEASE",
+    "E-10": "CONTAMINATED"
+   },
+   "correct": 9,
+   "n": 10,
+   "score": 90,
+   "critical_misses": [],
+   "result": "PASS"
+  }
+ ]
+}

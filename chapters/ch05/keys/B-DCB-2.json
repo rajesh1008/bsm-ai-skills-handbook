@@ -1,0 +1,16 @@
+{
+  "case_id": "B-DCB-2",
+  "movement_k": 223,
+  "explained_k": 223,
+  "residual_k": 0,
+  "findings": [],
+  "decision": "RELEASE",
+  "escalate_to": [],
+  "lag_days": 5,
+  "permitted_drivers": [
+    "MS_CLOSE",
+    "MS_DEP",
+    "MS_INT",
+    "MS_WDL"
+  ]
+}

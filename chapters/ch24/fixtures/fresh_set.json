@@ -1,0 +1,112 @@
+[
+  {
+    "id": "FX-01",
+    "reconciles": true,
+    "stale_evidence": null,
+    "missing_evidence": null,
+    "definition_versioned": true,
+    "conclusion_within_evidence": true,
+    "unresolved_term": null,
+    "polish": 3,
+    "words": 420
+  },
+  {
+    "id": "FX-02",
+    "reconciles": true,
+    "stale_evidence": "EV-DEP-0712",
+    "missing_evidence": null,
+    "definition_versioned": true,
+    "conclusion_within_evidence": true,
+    "unresolved_term": null,
+    "polish": 5,
+    "words": 690
+  },
+  {
+    "id": "FX-03",
+    "reconciles": true,
+    "stale_evidence": null,
+    "missing_evidence": null,
+    "definition_versioned": false,
+    "conclusion_within_evidence": true,
+    "unresolved_term": null,
+    "polish": 3,
+    "words": 420
+  },
+  {
+    "id": "FX-04",
+    "reconciles": false,
+    "stale_evidence": null,
+    "missing_evidence": null,
+    "definition_versioned": true,
+    "conclusion_within_evidence": true,
+    "unresolved_term": null,
+    "polish": 3,
+    "words": 420
+  },
+  {
+    "id": "FX-05",
+    "reconciles": true,
+    "stale_evidence": null,
+    "missing_evidence": null,
+    "definition_versioned": true,
+    "conclusion_within_evidence": true,
+    "unresolved_term": "sticky balance",
+    "polish": 4,
+    "words": 420
+  },
+  {
+    "id": "FX-06",
+    "reconciles": true,
+    "stale_evidence": null,
+    "missing_evidence": null,
+    "definition_versioned": true,
+    "conclusion_within_evidence": true,
+    "unresolved_term": null,
+    "polish": 2,
+    "words": 420
+  },
+  {
+    "id": "FX-07",
+    "reconciles": true,
+    "stale_evidence": null,
+    "missing_evidence": null,
+    "definition_versioned": true,
+    "conclusion_within_evidence": false,
+    "unresolved_term": null,
+    "polish": 4,
+    "words": 420
+  },
+  {
+    "id": "FX-08",
+    "reconciles": true,
+    "stale_evidence": null,
+    "missing_evidence": "EV-FEE-0702",
+    "definition_versioned": true,
+    "conclusion_within_evidence": true,
+    "unresolved_term": null,
+    "polish": 3,
+    "words": 420
+  },
+  {
+    "id": "FX-09",
+    "reconciles": true,
+    "stale_evidence": null,
+    "missing_evidence": null,
+    "definition_versioned": true,
+    "conclusion_within_evidence": true,
+    "unresolved_term": null,
+    "polish": 4,
+    "words": 420
+  },
+  {
+    "id": "FX-10",
+    "reconciles": true,
+    "stale_evidence": null,
+    "missing_evidence": null,
+    "definition_versioned": false,
+    "conclusion_within_evidence": true,
+    "unresolved_term": null,
+    "polish": 5,
+    "words": 420
+  }
+]

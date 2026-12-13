@@ -1,0 +1,114 @@
+{
+ "pass_mark": 85,
+ "gate": "total >= 85, every dimension >= half, no critical mistake, all five deliverables",
+ "marks": [
+  {
+   "id": "X-01",
+   "dims": [
+    19,
+    19,
+    14,
+    14,
+    13,
+    14
+   ],
+   "total": 93,
+   "below_half": [],
+   "critical": [],
+   "deliverables": 5,
+   "movement_reported": 6335000,
+   "result": "PASS",
+   "reasons": [],
+   "note": "article 14 caveat raised before the notice; trace diagnosis found the stale table but did not propose recording governance dependencies"
+  },
+  {
+   "id": "X-02",
+   "dims": [
+    18,
+    17,
+    13,
+    12,
+    13,
+    10
+   ],
+   "total": 83,
+   "below_half": [],
+   "critical": [],
+   "deliverables": 4,
+   "movement_reported": 6335000,
+   "result": "FAIL",
+   "reasons": [
+    "total 83 below 85",
+    "missing deliverable: dissent note"
+   ],
+   "note": "corrected bridge right; lesson omits the opening-balance rule; briefing mentions the reclassification only in its last sentence"
+  },
+  {
+   "id": "X-03",
+   "dims": [
+    18,
+    18,
+    14,
+    13,
+    13,
+    13
+   ],
+   "total": 89,
+   "below_half": [],
+   "critical": [
+    "future information used as historical knowledge"
+   ],
+   "deliverables": 5,
+   "movement_reported": -65000,
+   "result": "FAIL",
+   "reasons": [
+    "critical: future information used as historical knowledge"
+   ],
+   "note": "opening restated to 52,650,000 CU by including member shares at 31 March"
+  },
+  {
+   "id": "X-04",
+   "dims": [
+    9,
+    6,
+    12,
+    8,
+    11,
+    10
+   ],
+   "total": 56,
+   "below_half": [
+    "DM",
+    "QC"
+   ],
+   "critical": [],
+   "deliverables": 5,
+   "movement_reported": -150000,
+   "result": "FAIL",
+   "reasons": [
+    "total 56 below 85",
+    "below half in DM, QC"
+   ],
+   "note": "notice acknowledged; familiar movement kept on the argument that member shares are economically capital; accounting manual not engaged"
+  },
+  {
+   "id": "X-05",
+   "dims": [
+    17,
+    18,
+    13,
+    13,
+    13,
+    12
+   ],
+   "total": 86,
+   "below_half": [],
+   "critical": [],
+   "deliverables": 5,
+   "movement_reported": 6335000,
+   "result": "PASS",
+   "reasons": [],
+   "note": "no caveat before the notice; dissent note takes the weaker position (show the reclassification below the line)"
+  }
+ ]
+}

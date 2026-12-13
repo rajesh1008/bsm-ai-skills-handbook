@@ -1,0 +1,20 @@
+{
+ "D1": {
+  "task": "Trace excerpt for Q-03 shows COMMIT at 10:40 on the 09:00 feed. What is wrong?",
+  "answer": "commit on a stale source: the feed is as-of 2027-01-28 for business date 2027-01-29; hold and rerun at 13:20",
+  "fresh_composition_shift": {
+   "volume": -9500,
+   "fx": 9500
+  }
+ },
+ "D2": {
+  "task": "Cost of Q-01, Q-05 and Q-06 on the assisted route and on the baseline.",
+  "assisted": 260.24,
+  "baseline": 219.42
+ },
+ "D3": {
+  "task": "Q-10 carries a desk-head approval at 14:40. Is it valid?",
+  "answer": "no: from 14:00 POL-AUTH-07 places material approvals with the group treasury change board; the 15:40 submission misses the 15:00-15:30 session, so hold"
+ },
+ "route": "a reader who answers D1-D3 correctly may go straight to the cost and baseline comparison (E5.5) and the marking (E5.6)"
+}

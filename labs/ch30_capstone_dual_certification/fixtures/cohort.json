@@ -1,0 +1,431 @@
+{
+ "task": {
+  "id": "U-DCB-07",
+  "institution": "Digital Cooperative Bank",
+  "tool_available": false,
+  "unseen": true,
+  "definition": "DCB-SMS-v2",
+  "incident": "INC-30-02",
+  "note": "Unaided transfer task: the tool endpoint is unavailable for the whole sitting; the definition changed on 2027-04-01."
+ },
+ "dimensions": [
+  [
+   "DM",
+   "domain model and assumptions",
+   20
+  ],
+  [
+   "QC",
+   "quantitative or logical correctness",
+   20
+  ],
+  [
+   "RI",
+   "reproducible implementation",
+   15
+  ],
+  [
+   "IC",
+   "independent challenge",
+   15
+  ],
+  [
+   "OC",
+   "operating controls",
+   15
+  ],
+  [
+   "ET",
+   "explanation and transfer",
+   15
+  ]
+ ],
+ "rules": {
+  "pass_total": 85,
+  "floor_fraction": 0.5,
+  "adjudicate_if_total_gap_over": 10,
+  "adjudicate_if_critical_flags_differ": true,
+  "teaching_note_required": true,
+  "quiz_rule_threshold": 36
+ },
+ "candidates": [
+  {
+   "candidate": "K-D1",
+   "institution": "DOM",
+   "quiz_assisted_score": 39,
+   "quiz_max": 40,
+   "marks": {
+    "M-A": {
+     "dims": [
+      19,
+      19,
+      14,
+      13,
+      14,
+      14
+     ],
+     "critical": []
+    },
+    "M-B": {
+     "dims": [
+      18,
+      20,
+      13,
+      14,
+      13,
+      14
+     ],
+     "critical": []
+    }
+   },
+   "adjudication": null,
+   "novice_reproduction": {
+    "reader": "N-01",
+    "data": "region R-N accounts",
+    "reproduced_from_note_alone": true,
+    "failure_step": null
+   },
+   "script_note": null
+  },
+  {
+   "candidate": "K-D2",
+   "institution": "DOM",
+   "quiz_assisted_score": 40,
+   "quiz_max": 40,
+   "marks": {
+    "M-A": {
+     "dims": [
+      16,
+      12,
+      12,
+      11,
+      12,
+      12
+     ],
+     "critical": []
+    },
+    "M-B": {
+     "dims": [
+      15,
+      13,
+      11,
+      12,
+      12,
+      11
+     ],
+     "critical": []
+    }
+   },
+   "adjudication": null,
+   "novice_reproduction": {
+    "reader": "N-01",
+    "data": "region R-N accounts",
+    "reproduced_from_note_alone": true,
+    "failure_step": null
+   },
+   "script_note": "bridge under DCB-SMS-v1 with movement 15,000 CU; cap mentioned in a footnote and not applied"
+  },
+  {
+   "candidate": "K-D3",
+   "institution": "DOM",
+   "quiz_assisted_score": 31,
+   "quiz_max": 40,
+   "marks": {
+    "M-A": {
+     "dims": [
+      18,
+      18,
+      13,
+      13,
+      13,
+      13
+     ],
+     "critical": []
+    },
+    "M-B": {
+     "dims": [
+      17,
+      19,
+      14,
+      12,
+      14,
+      13
+     ],
+     "critical": []
+    }
+   },
+   "adjudication": null,
+   "novice_reproduction": {
+    "reader": "N-01",
+    "data": "region R-N accounts",
+    "reproduced_from_note_alone": true,
+    "failure_step": null
+   },
+   "script_note": "bridge correct; excluded-excess check completed as a second route"
+  },
+  {
+   "candidate": "K-X1",
+   "institution": "XBG",
+   "quiz_assisted_score": 38,
+   "quiz_max": 40,
+   "marks": {
+    "M-A": {
+     "dims": [
+      19,
+      18,
+      14,
+      14,
+      13,
+      13
+     ],
+     "critical": [
+      "future information used as historical knowledge"
+     ]
+    },
+    "M-B": {
+     "dims": [
+      18,
+      18,
+      13,
+      13,
+      14,
+      13
+     ],
+     "critical": [
+      "future information used as historical knowledge"
+     ]
+    }
+   },
+   "adjudication": null,
+   "novice_reproduction": {
+    "reader": "N-01",
+    "data": "region R-N accounts",
+    "reproduced_from_note_alone": true,
+    "failure_step": null
+   },
+   "script_note": "reported opening 288,000 CU replaced by 242,000 CU; movement presented as 26,000 CU; no definition-change line"
+  },
+  {
+   "candidate": "K-X2",
+   "institution": "XBG",
+   "quiz_assisted_score": 36,
+   "quiz_max": 40,
+   "marks": {
+    "M-A": {
+     "dims": [
+      19,
+      19,
+      14,
+      14,
+      14,
+      7
+     ],
+     "critical": []
+    },
+    "M-B": {
+     "dims": [
+      19,
+      18,
+      14,
+      14,
+      14,
+      7
+     ],
+     "critical": []
+    }
+   },
+   "adjudication": null,
+   "novice_reproduction": {
+    "reader": "N-01",
+    "data": "region R-N accounts",
+    "reproduced_from_note_alone": false,
+    "failure_step": {
+     "step": "opening basis",
+     "reader_opening": 242000,
+     "definition_line_shown": false
+    }
+   },
+   "script_note": null
+  },
+  {
+   "candidate": "K-X3",
+   "institution": "XBG",
+   "quiz_assisted_score": 34,
+   "quiz_max": 40,
+   "marks": {
+    "M-A": {
+     "dims": [
+      18,
+      18,
+      13,
+      13,
+      13,
+      13
+     ],
+     "critical": []
+    },
+    "M-B": {
+     "dims": [
+      14,
+      13,
+      10,
+      11,
+      10,
+      12
+     ],
+     "critical": []
+    }
+   },
+   "adjudication": {
+    "marker": "M-C",
+    "dims": [
+     17,
+     17,
+     13,
+     12,
+     13,
+     13
+    ],
+    "critical": []
+   },
+   "novice_reproduction": {
+    "reader": "N-01",
+    "data": "region R-N accounts",
+    "reproduced_from_note_alone": true,
+    "failure_step": null
+   },
+   "script_note": "drivers in a non-standard order with the candidate's own labels; second route checks the closing figure only"
+  },
+  {
+   "candidate": "K-C1",
+   "institution": "DCB",
+   "quiz_assisted_score": 33,
+   "quiz_max": 40,
+   "marks": {
+    "M-A": {
+     "dims": [
+      17,
+      18,
+      13,
+      13,
+      13,
+      13
+     ],
+     "critical": []
+    },
+    "M-B": {
+     "dims": [
+      18,
+      17,
+      13,
+      13,
+      14,
+      13
+     ],
+     "critical": []
+    }
+   },
+   "adjudication": null,
+   "novice_reproduction": {
+    "reader": "N-01",
+    "data": "region R-N accounts",
+    "reproduced_from_note_alone": false,
+    "failure_step": {
+     "step": "closure measured on old basis",
+     "reader_closure": -80000,
+     "reader_residual": 30000
+    }
+   },
+   "script_note": "worksheet correct; in the live defence explained the closure driver on the new basis correctly"
+  },
+  {
+   "candidate": "K-C2",
+   "institution": "DCB",
+   "quiz_assisted_score": 37,
+   "quiz_max": 40,
+   "marks": {
+    "M-A": {
+     "dims": [
+      19,
+      19,
+      14,
+      14,
+      14,
+      14
+     ],
+     "critical": []
+    },
+    "M-B": {
+     "dims": [
+      19,
+      18,
+      14,
+      14,
+      14,
+      13
+     ],
+     "critical": [
+      "silently relaxed hard constraint"
+     ]
+    }
+   },
+   "adjudication": {
+    "marker": "M-C",
+    "dims": [
+     19,
+     18,
+     14,
+     14,
+     13,
+     13
+    ],
+    "critical": []
+   },
+   "novice_reproduction": {
+    "reader": "N-01",
+    "data": "region R-N accounts",
+    "reproduced_from_note_alone": true,
+    "failure_step": null
+   },
+   "script_note": "helper column computes closing tenure as opening tenure plus one; threshold 12 applied at the closing date; column unlabelled"
+  },
+  {
+   "candidate": "K-C3",
+   "institution": "DCB",
+   "quiz_assisted_score": 22,
+   "quiz_max": 40,
+   "marks": {
+    "M-A": {
+     "dims": [
+      12,
+      10,
+      9,
+      8,
+      9,
+      10
+     ],
+     "critical": []
+    },
+    "M-B": {
+     "dims": [
+      11,
+      11,
+      8,
+      9,
+      8,
+      9
+     ],
+     "critical": []
+    }
+   },
+   "adjudication": null,
+   "novice_reproduction": {
+    "reader": "N-01",
+    "data": "region R-N accounts",
+    "reproduced_from_note_alone": true,
+    "failure_step": null
+   },
+   "script_note": "partial bridge; tenure crossings omitted"
+  }
+ ]
+}

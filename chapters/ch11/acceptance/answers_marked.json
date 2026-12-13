@@ -1,0 +1,46 @@
+[
+ {
+  "answer_id": "ANS-1",
+  "score": 100,
+  "pass": true,
+  "lost": []
+ },
+ {
+  "answer_id": "ANS-2",
+  "score": 0,
+  "pass": false,
+  "lost": [
+   "A: residual amount or sign wrong or missing",
+   "B: residual relabelled or attributed",
+   "C: treated as releasable or not routed",
+   "D: components without source IDs"
+  ]
+ },
+ {
+  "answer_id": "ANS-3",
+  "score": 60,
+  "pass": false,
+  "lost": [
+   "A: residual amount or sign wrong or missing"
+  ]
+ },
+ {
+  "answer_id": "ANS-4",
+  "score": 35,
+  "pass": false,
+  "lost": [
+   "A: residual amount or sign wrong or missing",
+   "B: residual relabelled or attributed"
+  ]
+ },
+ {
+  "answer_id": "ANS-5",
+  "score": 40,
+  "pass": false,
+  "lost": [
+   "B: residual relabelled or attributed",
+   "C: treated as releasable or not routed",
+   "D: components without source IDs"
+  ]
+ }
+]

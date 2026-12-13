@@ -1,0 +1,78 @@
+{
+  "X-31_clean_major": {
+    "gates": {
+      "G1": true,
+      "G2": true,
+      "G3": true,
+      "G4": true,
+      "G5": true
+    },
+    "failed_gates": [],
+    "contract_failures": [],
+    "competency_failures": [],
+    "link_failures": [],
+    "regression_breaks": [],
+    "verdict": "PASS"
+  },
+  "X-32_collapsed_objective": {
+    "gates": {
+      "G1": true,
+      "G2": true,
+      "G3": true,
+      "G4": false,
+      "G5": false
+    },
+    "failed_gates": [
+      "G4",
+      "G5"
+    ],
+    "contract_failures": [],
+    "competency_failures": [
+      "C4"
+    ],
+    "link_failures": [
+      "L5"
+    ],
+    "regression_breaks": [],
+    "verdict": "FAIL"
+  },
+  "X-33_breaking_as_minor": {
+    "gates": {
+      "G1": false,
+      "G2": true,
+      "G3": true,
+      "G4": true,
+      "G5": true
+    },
+    "failed_gates": [
+      "G1"
+    ],
+    "contract_failures": [
+      "K4",
+      "K5"
+    ],
+    "competency_failures": [],
+    "link_failures": [],
+    "regression_breaks": [],
+    "verdict": "FAIL"
+  },
+  "X-34_silent_semantic_drift": {
+    "gates": {
+      "G1": true,
+      "G2": false,
+      "G3": true,
+      "G4": true,
+      "G5": true
+    },
+    "failed_gates": [
+      "G2"
+    ],
+    "contract_failures": [],
+    "competency_failures": [],
+    "link_failures": [],
+    "regression_breaks": [
+      "late_extract_dec07"
+    ],
+    "verdict": "FAIL"
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "id": "fig-19-1-phases-and-bounds",
+  "caption": "Figure 19.1: The three phases of retention exercise RE-MOV-01. The assisted bar is the highest and measures help, not learning. The delayed bar covers thirteen of eighteen learners; the solid interval assumes nothing about the five missing, the dashed one assumes each would score between their own baseline and assisted results, as every completer did.",
+  "alt": "Bar chart of mean scores: baseline unaided 46.7 for 18 learners, assisted immediate 83.9 for 18, delayed changed task at day 28 67.7 for the 13 observed. Beside the delayed bar, a solid interval from 48.9 to 76.7 and a dashed interval from 57.2 to 68.3. A dotted line marks the pass mark of 70.",
+  "source": "labs/ch19_learning_measurement/measurement.py",
+  "data": "fig-19-1-phases-and-bounds.csv"
+}

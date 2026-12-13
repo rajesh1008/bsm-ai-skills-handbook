@@ -1,0 +1,191 @@
+{
+ "candidates": [
+  {
+   "id": "A-01",
+   "profile": "memoriser",
+   "memorises": true,
+   "abilities": [
+    "RECALL"
+   ],
+   "handles": [],
+   "reach": "exposed_only",
+   "workflow": [
+    "W1",
+    "W5"
+   ]
+  },
+  {
+   "id": "A-02",
+   "profile": "generaliser",
+   "memorises": false,
+   "abilities": [
+    "RECALL",
+    "IMPLEMENTATION",
+    "FAILURE_DIAGNOSIS",
+    "TRANSFER",
+    "COACHING"
+   ],
+   "handles": [
+    "interacting_drivers",
+    "stale_source",
+    "fx_translation",
+    "sign_flip",
+    "unit_switch",
+    "missing_driver"
+   ],
+   "reach": "all",
+   "workflow": [
+    "W1",
+    "W2",
+    "W3",
+    "W4",
+    "W5"
+   ]
+  },
+  {
+   "id": "A-03",
+   "profile": "builder, weak diagnosis",
+   "memorises": false,
+   "abilities": [
+    "RECALL",
+    "IMPLEMENTATION",
+    "TRANSFER",
+    "COACHING"
+   ],
+   "handles": [
+    "sign_flip",
+    "unit_switch",
+    "fx_translation",
+    "interacting_drivers"
+   ],
+   "reach": "all",
+   "workflow": [
+    "W1",
+    "W2",
+    "W4",
+    "W5"
+   ]
+  },
+  {
+   "id": "A-04",
+   "profile": "context-bound expert",
+   "memorises": true,
+   "abilities": [
+    "RECALL",
+    "IMPLEMENTATION",
+    "FAILURE_DIAGNOSIS",
+    "TRANSFER",
+    "COACHING"
+   ],
+   "handles": [
+    "interacting_drivers",
+    "stale_source",
+    "fx_translation",
+    "sign_flip",
+    "unit_switch",
+    "missing_driver"
+   ],
+   "reach": "exposed_only",
+   "workflow": [
+    "W1",
+    "W2",
+    "W3",
+    "W4"
+   ]
+  },
+  {
+   "id": "A-05",
+   "profile": "careful diagnostician",
+   "memorises": false,
+   "abilities": [
+    "RECALL",
+    "IMPLEMENTATION",
+    "FAILURE_DIAGNOSIS"
+   ],
+   "handles": [
+    "stale_source",
+    "missing_driver",
+    "sign_flip",
+    "unit_switch"
+   ],
+   "reach": "all",
+   "workflow": [
+    "W1",
+    "W2",
+    "W3",
+    "W4",
+    "W5"
+   ]
+  },
+  {
+   "id": "A-06",
+   "profile": "able, careless workflow",
+   "memorises": false,
+   "abilities": [
+    "RECALL",
+    "IMPLEMENTATION",
+    "FAILURE_DIAGNOSIS",
+    "TRANSFER",
+    "COACHING"
+   ],
+   "handles": [
+    "interacting_drivers",
+    "stale_source",
+    "sign_flip",
+    "unit_switch",
+    "missing_driver",
+    "fx_translation"
+   ],
+   "reach": "all",
+   "workflow": [
+    "W1",
+    "W4"
+   ]
+  },
+  {
+   "id": "A-07",
+   "profile": "memoriser with some skill",
+   "memorises": true,
+   "abilities": [
+    "RECALL",
+    "IMPLEMENTATION"
+   ],
+   "handles": [
+    "unit_switch"
+   ],
+   "reach": "exposed_only",
+   "workflow": [
+    "W1",
+    "W2",
+    "W5"
+   ]
+  },
+  {
+   "id": "A-08",
+   "profile": "strong, one blind spot",
+   "memorises": false,
+   "abilities": [
+    "RECALL",
+    "IMPLEMENTATION",
+    "FAILURE_DIAGNOSIS",
+    "TRANSFER",
+    "COACHING"
+   ],
+   "handles": [
+    "stale_source",
+    "fx_translation",
+    "sign_flip",
+    "unit_switch",
+    "missing_driver"
+   ],
+   "reach": "all",
+   "workflow": [
+    "W1",
+    "W2",
+    "W3",
+    "W4",
+    "W5"
+   ]
+  }
+ ]
+}

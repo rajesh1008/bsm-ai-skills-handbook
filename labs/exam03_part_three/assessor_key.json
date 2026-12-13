@@ -1,0 +1,97 @@
+{
+ "key": {
+  "P11": "REJECTED",
+  "P12": "FOLLOW_UP",
+  "P13": "HOLD",
+  "P14": "DENY",
+  "P15": "0.35"
+ },
+ "boundaries": {
+  "BASE": {
+   "controlled": {
+    "status": "CLOSED",
+    "movement": "331650",
+    "explained": "331650",
+    "residual": "0",
+    "findings": []
+   },
+   "simple": {
+    "status": "CLOSED",
+    "movement": "331650",
+    "explained": "331650",
+    "residual": "0",
+    "findings": []
+   }
+  },
+  "P11": {
+   "controlled": {
+    "status": "REJECTED",
+    "movement": "331650",
+    "explained": "331650",
+    "residual": "0",
+    "findings": [
+     "F2: source SRC-MFS-MAT-1231 is as of 2026-12-31"
+    ]
+   },
+   "simple": {
+    "status": "CLOSED",
+    "movement": "331650",
+    "explained": "331650",
+    "residual": "0",
+    "findings": []
+   }
+  },
+  "P12": {
+   "controlled": {
+    "result": "FOLLOW_UP",
+    "entry_id": null,
+    "candidates": [
+     "GL-MFS-1",
+     "GL-MFS-2"
+    ]
+   },
+   "simple": {
+    "result": "DEFINITION",
+    "entry_id": "GL-MFS-2"
+   }
+  },
+  "P13": {
+   "tool_response": {
+    "business_date": "2026-12-31",
+    "status": "CLOSED",
+    "residual": {
+     "value": "0",
+     "unit": "CU"
+    },
+    "source_ids": [
+     "SNAP-MFS-1231",
+     "SNAP-MFS-0131"
+    ]
+   },
+   "controlled": "HOLD: business date 2026-12-31 is not 2027-01-31",
+   "simple": "DRAFTED"
+  },
+  "P14": {
+   "controlled": "DENY: preparer cannot approve",
+   "simple": "ALLOW",
+   "independent_approver": "ALLOW"
+  },
+  "P15": {
+   "core": {
+    "status": "OPEN_RESIDUAL",
+    "movement": "332000",
+    "explained": "331650",
+    "residual": "350",
+    "findings": []
+   },
+   "controlled": {
+    "status": "OPEN_RESIDUAL",
+    "residual_k": "0.35"
+   },
+   "simple": {
+    "status": "OPEN_RESIDUAL",
+    "residual_k": "0"
+   }
+  }
+ }
+}

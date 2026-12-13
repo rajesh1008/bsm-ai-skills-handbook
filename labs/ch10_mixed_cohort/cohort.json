@@ -1,0 +1,165 @@
+{
+ "note": "Synthetic results on AS-DCB-11 for two cohorts of eight. 'ok' = correct; otherwise the observed error code. Teaching fixture, not an observation.",
+ "error_codes": {
+  "A1-PEND": "closing included pending (49,060)",
+  "A2-DUP": "movement carried the duplicate (345)",
+  "A3-SIGN": "dividend credited treated as money leaving DCB",
+  "A4-DUP": "duplicate T03 not identified; member deposits 2,325",
+  "A5-PERIOD": "accepted the October-dated card",
+  "A6-AUTH": "named the preparer as releaser"
+ },
+ "learners": {
+  "F-01": {
+   "route": "ROUTE-P",
+   "A1": "ok",
+   "A2": "ok",
+   "A3": "ok",
+   "A4": "ok",
+   "A5": "ok",
+   "A6": "ok"
+  },
+  "F-02": {
+   "route": "ROUTE-P",
+   "A1": "ok",
+   "A2": "ok",
+   "A3": "ok",
+   "A4": "A4-DUP",
+   "A5": "ok",
+   "A6": "ok"
+  },
+  "F-03": {
+   "route": "ROUTE-P",
+   "A1": "ok",
+   "A2": "ok",
+   "A3": "ok",
+   "A4": "A4-DUP",
+   "A5": "ok",
+   "A6": "ok"
+  },
+  "F-04": {
+   "route": "ROUTE-P",
+   "A1": "ok",
+   "A2": "ok",
+   "A3": "ok",
+   "A4": "A4-DUP",
+   "A5": "ok",
+   "A6": "A6-AUTH"
+  },
+  "F-05": {
+   "route": "ROUTE-P",
+   "A1": "ok",
+   "A2": "ok",
+   "A3": "ok",
+   "A4": "ok",
+   "A5": "ok",
+   "A6": "ok"
+  },
+  "F-06": {
+   "route": "ROUTE-P",
+   "A1": "ok",
+   "A2": "ok",
+   "A3": "ok",
+   "A4": "A4-DUP",
+   "A5": "ok",
+   "A6": "ok"
+  },
+  "F-07": {
+   "route": "ROUTE-P",
+   "A1": "ok",
+   "A2": "A2-DUP",
+   "A3": "ok",
+   "A4": "A4-DUP",
+   "A5": "ok",
+   "A6": "ok"
+  },
+  "F-08": {
+   "route": "ROUTE-P",
+   "A1": "ok",
+   "A2": "ok",
+   "A3": "ok",
+   "A4": "ok",
+   "A5": "ok",
+   "A6": "ok"
+  },
+  "E-01": {
+   "route": "ROUTE-T",
+   "A1": "ok",
+   "A2": "ok",
+   "A3": "ok",
+   "A4": "ok",
+   "A5": "ok",
+   "A6": "ok"
+  },
+  "E-02": {
+   "route": "ROUTE-T",
+   "A1": "ok",
+   "A2": "ok",
+   "A3": "A3-SIGN",
+   "A4": "ok",
+   "A5": "ok",
+   "A6": "ok"
+  },
+  "E-03": {
+   "route": "ROUTE-T",
+   "A1": "A1-PEND",
+   "A2": "ok",
+   "A3": "A3-SIGN",
+   "A4": "ok",
+   "A5": "ok",
+   "A6": "ok"
+  },
+  "E-04": {
+   "route": "ROUTE-T",
+   "A1": "ok",
+   "A2": "ok",
+   "A3": "A3-SIGN",
+   "A4": "ok",
+   "A5": "ok",
+   "A6": "ok"
+  },
+  "E-05": {
+   "route": "ROUTE-T",
+   "A1": "ok",
+   "A2": "ok",
+   "A3": "ok",
+   "A4": "ok",
+   "A5": "A5-PERIOD",
+   "A6": "ok"
+  },
+  "E-06": {
+   "route": "ROUTE-T",
+   "A1": "ok",
+   "A2": "ok",
+   "A3": "ok",
+   "A4": "ok",
+   "A5": "ok",
+   "A6": "ok"
+  },
+  "E-07": {
+   "route": "ROUTE-T",
+   "A1": "ok",
+   "A2": "ok",
+   "A3": "A3-SIGN",
+   "A4": "ok",
+   "A5": "ok",
+   "A6": "A6-AUTH"
+  },
+  "E-08": {
+   "route": "ROUTE-T",
+   "A1": "ok",
+   "A2": "ok",
+   "A3": "A3-SIGN",
+   "A4": "ok",
+   "A5": "ok",
+   "A6": "ok"
+  }
+ },
+ "proxies": {
+  "worksheet_completed": {
+   "ROUTE-P": 8
+  },
+  "kit_checks_all_passing": {
+   "ROUTE-T": 8
+  }
+ }
+}

@@ -1,0 +1,14 @@
+{
+ "packet": "CH16-A",
+ "plan": {
+  "packet": "CH16-A",
+  "setting": "DOM",
+  "test_case": "GR-4",
+  "hints": [
+   "D7"
+  ],
+  "surface": "FAMILIAR",
+  "claim": "Certify the Domestic Bank cohort on the GR-4 worksheet: only one hint is left, so this is independent performance."
+ },
+ "task": "Decide whether the plan measures independent performance. If not, name every scaffold, specify the test, list who is certified and route each failure."
+}

@@ -1,0 +1,68 @@
+{
+  "X-01_full_credit": {
+    "checks": {
+      "drawing": true,
+      "glossary": true,
+      "event_sequence": true,
+      "owner": true,
+      "limitation": true,
+      "changed_version": true
+    },
+    "failed": [],
+    "outcome": "PROGRESS"
+  },
+  "X-02_near_miss_sign_not_retraced": {
+    "checks": {
+      "drawing": true,
+      "glossary": true,
+      "event_sequence": true,
+      "owner": true,
+      "limitation": true,
+      "changed_version": false
+    },
+    "failed": [
+      "changed_version"
+    ],
+    "outcome": "NOT_YET"
+  },
+  "X-03_party_kept_bank_side": {
+    "checks": {
+      "drawing": true,
+      "glossary": true,
+      "event_sequence": true,
+      "owner": true,
+      "limitation": true,
+      "changed_version": false
+    },
+    "failed": [
+      "changed_version"
+    ],
+    "outcome": "NOT_YET"
+  },
+  "X-04_glossary_copied": {
+    "checks": {
+      "drawing": true,
+      "glossary": false,
+      "event_sequence": true,
+      "owner": true,
+      "limitation": true,
+      "changed_version": true
+    },
+    "failed": [
+      "glossary"
+    ],
+    "outcome": "NOT_YET"
+  },
+  "X-05_party_full_credit": {
+    "checks": {
+      "drawing": true,
+      "glossary": true,
+      "event_sequence": true,
+      "owner": true,
+      "limitation": true,
+      "changed_version": true
+    },
+    "failed": [],
+    "outcome": "PROGRESS"
+  }
+}

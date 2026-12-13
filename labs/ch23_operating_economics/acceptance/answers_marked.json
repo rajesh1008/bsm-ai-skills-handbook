@@ -1,0 +1,74 @@
+{
+  "marks": [
+    {
+      "answer_id": "ANS-1",
+      "stated_net_hours": 99.75,
+      "criteria": {
+        "EC1": true,
+        "EC2": true,
+        "EC3": true,
+        "EC4": true,
+        "EC5": true,
+        "EC6": true
+      },
+      "score": 100,
+      "result": "PASS"
+    },
+    {
+      "answer_id": "ANS-2",
+      "stated_net_hours": 400.0,
+      "criteria": {
+        "EC1": false,
+        "EC2": false,
+        "EC3": false,
+        "EC4": false,
+        "EC5": false,
+        "EC6": false
+      },
+      "score": 0,
+      "result": "FAIL"
+    },
+    {
+      "answer_id": "ANS-3",
+      "stated_net_hours": 169.75,
+      "criteria": {
+        "EC1": true,
+        "EC2": false,
+        "EC3": false,
+        "EC4": true,
+        "EC5": true,
+        "EC6": false
+      },
+      "score": 45,
+      "result": "FAIL"
+    },
+    {
+      "answer_id": "ANS-4",
+      "stated_net_hours": 99.75,
+      "criteria": {
+        "EC1": true,
+        "EC2": true,
+        "EC3": true,
+        "EC4": true,
+        "EC5": false,
+        "EC6": true
+      },
+      "score": 90,
+      "result": "PASS"
+    },
+    {
+      "answer_id": "ANS-5",
+      "stated_net_hours": 99.75,
+      "criteria": {
+        "EC1": true,
+        "EC2": true,
+        "EC3": true,
+        "EC4": true,
+        "EC5": true,
+        "EC6": false
+      },
+      "score": 80,
+      "result": "FAIL"
+    }
+  ]
+}

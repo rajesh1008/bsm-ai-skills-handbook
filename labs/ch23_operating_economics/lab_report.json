@@ -1,0 +1,434 @@
+{
+  "desk": {
+    "desk": "DOM-T2",
+    "institution": "Domestic Bank",
+    "volume": 200,
+    "amortise_quarters": 4,
+    "reviewer_capacity_h": "180"
+  },
+  "routes": {
+    "MANUAL": {
+      "hours": {
+        "analyst_work": 600.0,
+        "review_work": 100.0,
+        "rework_analyst": 54.0,
+        "rework_review": 13.5,
+        "training_instructor": 70.0,
+        "training_learner": 102.0,
+        "build": 0.0,
+        "maintenance": 0.0,
+        "governance": 4.0,
+        "coaching": 0.0,
+        "support": 0.0
+      },
+      "hours_by_role": {
+        "analyst": 756.0,
+        "reviewer": 117.5,
+        "instructor": 70.0,
+        "engineer": 0.0
+      },
+      "total_hours": 943.5,
+      "cost": {
+        "analyst_work": 36000.0,
+        "review_work": 9000.0,
+        "rework_analyst": 3240.0,
+        "rework_review": 1215.0,
+        "training_instructor": 5600.0,
+        "training_learner": 6120.0,
+        "build": 0.0,
+        "maintenance": 0.0,
+        "governance": 360.0,
+        "coaching": 0.0,
+        "support": 0.0,
+        "execution": 0.0,
+        "platform": 0.0
+      },
+      "groups": {
+        "training": 11720.0,
+        "tool_support": 0.0,
+        "case_work": 45000.0,
+        "rework": 4455.0,
+        "governance": 360.0
+      },
+      "total_cost": 61535.0,
+      "first_correct": 170.0,
+      "detected": 27.0,
+      "escaped": 3.0,
+      "independently_correct": 197.0,
+      "cost_per_attempted": 307.68,
+      "cost_per_correct": 312.36,
+      "fixed_cost": 12080.0,
+      "variable_per_case": 247.28,
+      "reviewer_hours": 117.5,
+      "reviewer_threshold_cases": 310,
+      "within_capacity": true
+    },
+    "RULES": {
+      "hours": {
+        "analyst_work": 330.0,
+        "review_work": 100.0,
+        "rework_analyst": 31.05,
+        "rework_review": 9.9,
+        "training_instructor": 40.0,
+        "training_learner": 52.0,
+        "build": 80.0,
+        "maintenance": 24.0,
+        "governance": 8.0,
+        "coaching": 10.0,
+        "support": 6.0
+      },
+      "hours_by_role": {
+        "analyst": 413.05,
+        "reviewer": 117.9,
+        "instructor": 50.0,
+        "engineer": 110.0
+      },
+      "total_hours": 690.95,
+      "cost": {
+        "analyst_work": 19800.0,
+        "review_work": 9000.0,
+        "rework_analyst": 1863.0,
+        "rework_review": 891.0,
+        "training_instructor": 3200.0,
+        "training_learner": 3120.0,
+        "build": 6000.0,
+        "maintenance": 1800.0,
+        "governance": 720.0,
+        "coaching": 800.0,
+        "support": 450.0,
+        "execution": 90.0,
+        "platform": 0.0
+      },
+      "groups": {
+        "training": 6320.0,
+        "tool_support": 9140.0,
+        "case_work": 28800.0,
+        "rework": 2754.0,
+        "governance": 720.0
+      },
+      "total_cost": 47734.0,
+      "first_correct": 179.0,
+      "detected": 19.8,
+      "escaped": 1.2,
+      "independently_correct": 198.8,
+      "cost_per_attempted": 238.67,
+      "cost_per_correct": 240.11,
+      "fixed_cost": 16090.0,
+      "variable_per_case": 158.22,
+      "reviewer_hours": 117.9,
+      "reviewer_threshold_cases": 313,
+      "within_capacity": true,
+      "break_even_cases": 45.0
+    },
+    "STAT": {
+      "hours": {
+        "analyst_work": 267.5,
+        "review_work": 147.5,
+        "rework_analyst": 51.15,
+        "rework_review": 12.79,
+        "training_instructor": 46.0,
+        "training_learner": 60.0,
+        "build": 60.0,
+        "maintenance": 30.0,
+        "governance": 14.0,
+        "coaching": 16.0,
+        "support": 12.0
+      },
+      "hours_by_role": {
+        "analyst": 378.65,
+        "reviewer": 174.29,
+        "instructor": 62.0,
+        "engineer": 102.0
+      },
+      "total_hours": 716.94,
+      "cost": {
+        "analyst_work": 16050.0,
+        "review_work": 13275.0,
+        "rework_analyst": 3069.0,
+        "rework_review": 1150.88,
+        "training_instructor": 3680.0,
+        "training_learner": 3600.0,
+        "build": 4500.0,
+        "maintenance": 2250.0,
+        "governance": 1260.0,
+        "coaching": 1280.0,
+        "support": 900.0,
+        "execution": 380.0,
+        "platform": 300.0
+      },
+      "groups": {
+        "training": 7280.0,
+        "tool_support": 9610.0,
+        "case_work": 29325.0,
+        "rework": 4219.88,
+        "governance": 1260.0
+      },
+      "total_cost": 51694.88,
+      "first_correct": 170.0,
+      "detected": 25.58,
+      "escaped": 4.42,
+      "independently_correct": 195.58,
+      "cost_per_attempted": 258.47,
+      "cost_per_correct": 264.32,
+      "fixed_cost": 17770.0,
+      "variable_per_case": 169.62,
+      "reviewer_hours": 174.29,
+      "reviewer_threshold_cases": 207,
+      "within_capacity": true,
+      "break_even_cases": 73.3
+    },
+    "LM": {
+      "hours": {
+        "analyst_work": 200.0,
+        "review_work": 250.0,
+        "rework_analyst": 87.5,
+        "rework_review": 26.25,
+        "training_instructor": 54.0,
+        "training_learner": 70.0,
+        "build": 30.0,
+        "maintenance": 36.0,
+        "governance": 20.0,
+        "coaching": 40.0,
+        "support": 30.0
+      },
+      "hours_by_role": {
+        "analyst": 357.5,
+        "reviewer": 296.25,
+        "instructor": 94.0,
+        "engineer": 96.0
+      },
+      "total_hours": 843.75,
+      "cost": {
+        "analyst_work": 12000.0,
+        "review_work": 22500.0,
+        "rework_analyst": 5250.0,
+        "rework_review": 2362.5,
+        "training_instructor": 4320.0,
+        "training_learner": 4200.0,
+        "build": 2250.0,
+        "maintenance": 2700.0,
+        "governance": 1800.0,
+        "coaching": 3200.0,
+        "support": 2250.0,
+        "execution": 1200.0,
+        "platform": 1200.0
+      },
+      "groups": {
+        "training": 8520.0,
+        "tool_support": 12800.0,
+        "case_work": 34500.0,
+        "rework": 7612.5,
+        "governance": 1800.0
+      },
+      "total_cost": 65232.5,
+      "first_correct": 150.0,
+      "detected": 35.0,
+      "escaped": 15.0,
+      "independently_correct": 185.0,
+      "cost_per_attempted": 326.16,
+      "cost_per_correct": 352.61,
+      "fixed_cost": 21920.0,
+      "variable_per_case": 216.56,
+      "reviewer_hours": 296.25,
+      "reviewer_threshold_cases": 115,
+      "within_capacity": false,
+      "break_even_cases": 320.4
+    }
+  },
+  "apparent_saving": {
+    "gross_analyst_hours_saved": 400.0,
+    "net_hours_saved_all_roles": 99.75,
+    "net_without_coaching_support": 169.75,
+    "delta_by_line": {
+      "analyst_work": 400.0,
+      "review_work": -150.0,
+      "rework_analyst": -33.5,
+      "rework_review": -12.75,
+      "training_instructor": 16.0,
+      "training_learner": 32.0,
+      "build": -30.0,
+      "maintenance": -36.0,
+      "governance": -16.0,
+      "coaching": -40.0,
+      "support": -30.0
+    },
+    "total_cost_change": 3697.5,
+    "cost_per_correct_change": 40.25
+  },
+  "sensitivity": [
+    {
+      "id": "S1",
+      "field": "detect",
+      "value": "0.90",
+      "cost_per_correct": 345.68,
+      "beats_manual": false,
+      "independently_correct": 195.0,
+      "total_cost": 67407.5,
+      "escaped": 5.0,
+      "reviewer_hours": 303.75
+    },
+    {
+      "id": "S2",
+      "field": "review_h",
+      "value": "0.75",
+      "cost_per_correct": 303.96,
+      "beats_manual": true,
+      "independently_correct": 185.0,
+      "total_cost": 56232.5,
+      "escaped": 15.0,
+      "reviewer_hours": 196.25
+    },
+    {
+      "id": "S3",
+      "field": "correct",
+      "value": "0.85",
+      "cost_per_correct": 325.59,
+      "beats_manual": false,
+      "independently_correct": 191.0,
+      "total_cost": 62187.5,
+      "escaped": 9.0,
+      "reviewer_hours": 285.75
+    },
+    {
+      "id": "S4",
+      "field": "coaching_h",
+      "value": "10",
+      "cost_per_correct": 339.64,
+      "beats_manual": false,
+      "independently_correct": 185.0,
+      "total_cost": 62832.5,
+      "escaped": 15.0,
+      "reviewer_hours": 296.25
+    },
+    {
+      "id": "S5",
+      "field": "exec_cu",
+      "value": "1",
+      "cost_per_correct": 347.2,
+      "beats_manual": false,
+      "independently_correct": 185.0,
+      "total_cost": 64232.5,
+      "escaped": 15.0,
+      "reviewer_hours": 296.25
+    }
+  ],
+  "institutions": {
+    "DOM": {
+      "name": "Domestic Bank",
+      "volume": 60,
+      "decision_owner": "head of treasury (single sign-off with second-person review)",
+      "routes": {
+        "MANUAL": {
+          "cost_per_correct": 394.16,
+          "total_cost": 23295.0,
+          "independently_correct": 59.1,
+          "escaped": 0.9,
+          "reviewer_hours": 38.05,
+          "within_capacity": true,
+          "reviewer_threshold_cases": 81,
+          "break_even_cases": null
+        },
+        "RULES": {
+          "cost_per_correct": 387.69,
+          "total_cost": 23121.92,
+          "independently_correct": 59.64,
+          "escaped": 0.36,
+          "reviewer_hours": 40.97,
+          "within_capacity": true,
+          "reviewer_threshold_cases": 76,
+          "break_even_cases": 57.9
+        },
+        "LM": {
+          "cost_per_correct": 554.12,
+          "total_cost": 30753.75,
+          "independently_correct": 55.5,
+          "escaped": 4.5,
+          "reviewer_hours": 102.88,
+          "within_capacity": false,
+          "reviewer_threshold_cases": 21,
+          "break_even_cases": 311.2
+        }
+      },
+      "best_feasible": "RULES",
+      "cheapest_ignoring_capacity": "RULES"
+    },
+    "XBG": {
+      "name": "Cross-Border Group",
+      "volume": 400,
+      "decision_owner": "group treasury change board with local desk heads",
+      "routes": {
+        "MANUAL": {
+          "cost_per_correct": 303.41,
+          "total_cost": 119545.0,
+          "independently_correct": 394.0,
+          "escaped": 6.0,
+          "reviewer_hours": 231.0,
+          "within_capacity": true,
+          "reviewer_threshold_cases": 556,
+          "break_even_cases": null
+        },
+        "RULES": {
+          "cost_per_correct": 219.39,
+          "total_cost": 87227.5,
+          "independently_correct": 397.6,
+          "escaped": 2.4,
+          "reviewer_hours": 235.8,
+          "within_capacity": true,
+          "reviewer_threshold_cases": 553,
+          "break_even_cases": 65.0
+        },
+        "STAT": {
+          "cost_per_correct": 240.7,
+          "total_cost": 94149.12,
+          "independently_correct": 391.15,
+          "escaped": 8.85,
+          "reviewer_hours": 344.58,
+          "within_capacity": false,
+          "reviewer_threshold_cases": 369,
+          "break_even_cases": 100.7
+        },
+        "LM": {
+          "cost_per_correct": 321.68,
+          "total_cost": 119022.5,
+          "independently_correct": 370.0,
+          "escaped": 30.0,
+          "reviewer_hours": 588.5,
+          "within_capacity": false,
+          "reviewer_threshold_cases": 205,
+          "break_even_cases": 385.4
+        }
+      },
+      "best_feasible": "RULES",
+      "cheapest_ignoring_capacity": "RULES"
+    },
+    "DCB": {
+      "name": "Digital Cooperative Bank",
+      "volume": 90,
+      "decision_owner": "member finance lead with board risk committee notification",
+      "routes": {
+        "MANUAL": {
+          "cost_per_correct": 224.8,
+          "total_cost": 19928.75,
+          "independently_correct": 88.65,
+          "escaped": 1.35,
+          "reviewer_hours": 55.08,
+          "within_capacity": false,
+          "reviewer_threshold_cases": 63,
+          "break_even_cases": null
+        },
+        "RULES": {
+          "cost_per_correct": 227.21,
+          "total_cost": 20326.11,
+          "independently_correct": 89.46,
+          "escaped": 0.54,
+          "reviewer_hours": 37.2,
+          "within_capacity": true,
+          "reviewer_threshold_cases": 98,
+          "break_even_cases": 94.8
+        }
+      },
+      "best_feasible": "RULES",
+      "cheapest_ignoring_capacity": "MANUAL"
+    }
+  }
+}

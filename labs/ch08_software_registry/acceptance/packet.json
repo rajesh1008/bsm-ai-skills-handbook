@@ -1,0 +1,45 @@
+{
+ "scenarios": {
+  "O1": {
+   "consumer": "AN-DESK",
+   "skill": "SK-COM-01",
+   "version": "1.2.0",
+   "date": "2026-12-07"
+  },
+  "O2": {
+   "consumer": "SK-COM-01",
+   "skill": "SK-REC-01",
+   "version": "1.1.0",
+   "date": "2026-12-02"
+  },
+  "O3": {
+   "consumer": "AN-DESK",
+   "skill": "SK-REC-01",
+   "version": "1.1.0",
+   "date": "2026-12-01"
+  },
+  "O4": {
+   "consumer": "AN-DESK",
+   "skill": "SK-COM-01",
+   "version": "1.2.0",
+   "date": "2026-11-20"
+  },
+  "O5": {
+   "consumer": "AN-DESK",
+   "skill": "SK-DEF-01",
+   "version": "1.1.0",
+   "date": "2026-12-07"
+  },
+  "O6": {
+   "consumer": "AN-DESK",
+   "skill": "SK-COM-01",
+   "version": "1.3.0",
+   "date": "2026-12-02"
+  }
+ },
+ "supplied": [
+  "registry.json",
+  "people.json"
+ ],
+ "question": "For each call, decide whether it may run. Where a previously approved skill has expired, name the person accountable for it on that date, the record and rule that make them so, and what must happen before the call may run again."
+}

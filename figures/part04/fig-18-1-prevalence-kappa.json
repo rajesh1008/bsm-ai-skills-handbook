@@ -1,0 +1,7 @@
+{
+  "id": "fig-18-1-prevalence-kappa",
+  "caption": "Figure 18.1: Forty responses, two reviewers, the same two disagreements in every scenario. As serious failures become rarer, observed agreement stays at 0.9 while kappa falls from 0.8 to below zero, and with no failures at all kappa is undefined. Read kappa beside the prevalence.",
+  "alt": "Line chart over five scenarios with failure prevalence 0.5, 0.2, 0.1, 0.05 and 0. Observed agreement is 0.9, 0.9, 0.9, 0.9 and 1.0. Kappa is 0.8, 0.688, 0.444 and -0.053, and undefined in the last scenario. PABAK is 0.8 in the first four and 1.0 in the last.",
+  "source": "labs/ch18_rubric_reliability/reliability.py",
+  "data": "fig-18-1-prevalence-kappa.csv"
+}

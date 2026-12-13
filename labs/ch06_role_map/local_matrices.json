@@ -1,0 +1,37 @@
+{
+  "note": "Synthetic local approval rules for the three settings. DOM uses AM-2 from the Chapter 1 discovery packet plus the delegation register below; XBG and DCB rules are stated here before they are applied.",
+  "DOM": {
+    "source": "AM-2 v2",
+    "release_approver": "Treasury reviewer",
+    "tool_may_release": false,
+    "delegations": [
+      {
+        "id": "DEL-2026-07",
+        "from": "Treasury reviewer",
+        "to_person": "AN-01",
+        "action": "release_commentary",
+        "valid_from": "2026-12-21",
+        "valid_to": "2027-01-03",
+        "granted_by": "Head of Treasury"
+      }
+    ],
+    "assessment_policy_owner": "Head of Treasury (SN-1)"
+  },
+  "XBG": {
+    "source": "XBG-AM-1",
+    "release_approver": "Subsidiary finance reviewer",
+    "tool_may_release": false,
+    "note": "Group treasury owns the neutral metric and the common scoring rubric; release of a subsidiary commentary is a local decision.",
+    "delegations": [],
+    "assessment_policy_owner": "Group treasurer (owner of the common scoring rubric)"
+  },
+  "DCB": {
+    "source": "DCB-AM-1",
+    "release_approver": "Treasury reviewer (part-time)",
+    "alternate_approver": "Chief risk officer",
+    "alternate_condition": "Treasury reviewer recorded as unavailable for the month-end",
+    "tool_may_release": false,
+    "delegations": [],
+    "assessment_policy_owner": "Chief executive (DCB-AM-1)"
+  }
+}

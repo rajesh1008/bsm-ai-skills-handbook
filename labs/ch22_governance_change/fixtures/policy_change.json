@@ -1,0 +1,19 @@
+{
+ "policy": "POL-LIQ-04",
+ "title": "Operational deposit classification",
+ "from_version": 3,
+ "to_version": 4,
+ "business_unit": "XBG-N",
+ "group": "Cross-Border Group",
+ "approved_by_committee": "2027-02-10",
+ "effective": "2027-03-01",
+ "rule_before": {
+  "min_relationship_months": 12
+ },
+ "rule_after": {
+  "min_relationship_months": 24
+ },
+ "definition_before": "DEF-XBGN-OPD-v2",
+ "definition_after": "DEF-XBGN-OPD-v3",
+ "author": "U-PO-1"
+}

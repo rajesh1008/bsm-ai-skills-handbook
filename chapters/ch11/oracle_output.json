@@ -1,0 +1,120 @@
+{
+ "cases": {
+  "K1": {
+   "codes": [],
+   "explained": 2000,
+   "missing": [],
+   "movement": 2000,
+   "residual": 0,
+   "status": "CLOSED"
+  },
+  "K10": {
+   "codes": [],
+   "explained": 1680,
+   "missing": [],
+   "movement": 1680,
+   "residual": 0,
+   "status": "CLOSED"
+  },
+  "K11": {
+   "codes": [],
+   "explained": 300,
+   "missing": [],
+   "movement": 300,
+   "residual": 0,
+   "status": "CLOSED"
+  },
+  "K2": {
+   "codes": [],
+   "explained": 1140,
+   "missing": [],
+   "movement": 2000,
+   "residual": 860,
+   "status": "OPEN_RESIDUAL"
+  },
+  "K3": {
+   "codes": [
+    "S3",
+    "S9"
+   ],
+   "explained": 2000,
+   "missing": [],
+   "movement": 2000,
+   "residual": 0,
+   "status": "REJECTED"
+  },
+  "K4": {
+   "codes": [
+    "S9",
+    "U1"
+   ],
+   "explained": 1180820,
+   "missing": [],
+   "movement": 2000,
+   "residual": -1178820,
+   "status": "REJECTED"
+  },
+  "K5": {
+   "codes": [
+    "T1"
+   ],
+   "explained": 820,
+   "missing": [],
+   "movement": 2000,
+   "residual": 1180,
+   "status": "REJECTED"
+  },
+  "K6": {
+   "codes": [],
+   "explained": 23900,
+   "missing": [
+    "MATURITIES"
+   ],
+   "movement": 2000,
+   "residual": -21900,
+   "status": "INCOMPLETE"
+  },
+  "K7": {
+   "codes": [
+    "D1"
+   ],
+   "explained": 2000,
+   "missing": [],
+   "movement": 2000,
+   "residual": 0,
+   "status": "REJECTED"
+  },
+  "K8": {
+   "codes": [
+    "D2",
+    "S7",
+    "S9"
+   ],
+   "explained": 2000,
+   "missing": [],
+   "movement": 2000,
+   "residual": 0,
+   "status": "REJECTED"
+  },
+  "K9": {
+   "codes": [
+    "C1"
+   ],
+   "explained": 2000,
+   "missing": [],
+   "movement": 2000,
+   "residual": 0,
+   "status": "REJECTED"
+  }
+ },
+ "retest": {
+  "R1": {
+   "codes": [],
+   "explained": 180,
+   "missing": [],
+   "movement": 300,
+   "residual": 120,
+   "status": "OPEN_RESIDUAL"
+  }
+ }
+}

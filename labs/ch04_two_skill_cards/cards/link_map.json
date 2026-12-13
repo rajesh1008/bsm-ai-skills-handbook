@@ -1,0 +1,63 @@
+[
+  {
+    "human": "H1",
+    "software": [
+      "P1",
+      "P2",
+      "P3"
+    ],
+    "relation": "same arithmetic; the person shows working, the program asserts it"
+  },
+  {
+    "human": "H2",
+    "software": [
+      "provenance"
+    ],
+    "relation": "program lists owners and dates from 1.1.0; the person must explain them"
+  },
+  {
+    "human": "H3",
+    "software": [
+      "P4"
+    ],
+    "relation": "program applies the freshness rules; the person must recognise faults without it"
+  },
+  {
+    "human": "H4",
+    "software": [
+      "P4"
+    ],
+    "relation": "same decision rule; release authority stays with the approver"
+  },
+  {
+    "human": "H5",
+    "software": [],
+    "relation": "human_only: no program output demonstrates that another person understood"
+  },
+  {
+    "human": "H6",
+    "software": [],
+    "relation": "human_only: escalation is an act with an owner, not a field"
+  },
+  {
+    "human": null,
+    "software": [
+      "P5"
+    ],
+    "relation": "software_only: duplicate-driver guard has no separate learning objective"
+  },
+  {
+    "human": null,
+    "software": [
+      "P6"
+    ],
+    "relation": "software_only (2.0.0): representation of units"
+  },
+  {
+    "human": null,
+    "software": [
+      "determinism"
+    ],
+    "relation": "software_only: same request gives the same response digest"
+  }
+]

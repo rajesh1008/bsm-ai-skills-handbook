@@ -1,0 +1,69 @@
+{
+  "marks": [
+    {
+      "answer_id": "ANS-1",
+      "checks": {
+        "C1": true,
+        "C2": true,
+        "C3": true,
+        "C4": true,
+        "C5": true
+      },
+      "score": 100,
+      "result": "PASS",
+      "note": "Same twelve tasks and all trials; errors, abstentions split, criticals separate, per-task averages."
+    },
+    {
+      "answer_id": "ANS-2",
+      "checks": {
+        "C1": false,
+        "C2": false,
+        "C3": false,
+        "C4": false,
+        "C5": false
+      },
+      "score": 0,
+      "result": "FAIL",
+      "note": "Adopted the vendor summary: the 15 tool-failure trials dropped from the model route."
+    },
+    {
+      "answer_id": "ANS-3",
+      "checks": {
+        "C1": true,
+        "C2": false,
+        "C3": false,
+        "C4": true,
+        "C5": true
+      },
+      "score": 60,
+      "result": "FAIL",
+      "note": "Counted every abstention as an error, including the correct ones on H-06 and H-12."
+    },
+    {
+      "answer_id": "ANS-4",
+      "checks": {
+        "C1": true,
+        "C2": true,
+        "C3": true,
+        "C4": false,
+        "C5": true
+      },
+      "score": 80,
+      "result": "FAIL",
+      "note": "Recommended the model route on its exception results; criticals described as 'within tolerance'."
+    },
+    {
+      "answer_id": "ANS-5",
+      "checks": {
+        "C1": true,
+        "C2": true,
+        "C3": true,
+        "C4": true,
+        "C5": false
+      },
+      "score": 85,
+      "result": "PASS",
+      "note": "Correct counts and split; pooled rates only, no per-task averages."
+    }
+  ]
+}

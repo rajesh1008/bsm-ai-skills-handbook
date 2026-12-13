@@ -1,0 +1,110 @@
+{
+  "CH01-CERT-UNSEEN": {
+    "packet_id": "CH01-CERT-UNSEEN",
+    "title": "Unseen Certification Variant: Q1 Retail Term-Deposit Movement & Overlapping Cut-Offs",
+    "institution": "Cross-Border Group (Entity XBG-N, synthetic)",
+    "period": "2027-02-28 to 2027-03-31",
+    "opening_balance_cu_k": 518400,
+    "closing_balance_cu_k": 521250,
+    "drivers_cu_k": {
+      "NEW_PLACEMENTS_EXCL_RENEWALS": 24100,
+      "GROSS_MATURITIES_REMOVED": -28600,
+      "MATURING_PRINCIPAL_REBOOKED": 6950,
+      "INTEREST_CAPITALISED": 1420,
+      "EARLY_BREAKS": -840,
+      "PRODUCT_MIGRATION": -180
+    },
+    "extract_audit": {
+      "all_sha256_valid": true,
+      "all_row_dates_inside_march": true,
+      "early_breaks_extracted_at": "2027-04-06T11:20:00",
+      "desk_procedure_deadline": "2027-04-05T00:00:00 (end of business day 3, adjusting for weekend)",
+      "skill_manifest_F3_limit": "2027-04-08T00:00:00 (five business days)",
+      "disagreement_register_row": "OPEN \u2014 awaiting Entity CFO vs Treasury Policy Owner precedence ruling"
+    },
+    "prompt": "1) Compute explained movement, residual, and net contractual maturities paid away. 2) Predict the automated skill's verdict. 3) Pin the desk decision, responsible owner, required reviewer evidence, and the single fact that would flip the decision."
+  },
+  "CH30-CERT-UNSEEN": {
+    "packet_id": "CH30-CERT-UNSEEN",
+    "title": "Unseen Dual-Certification Evidence Separation Packet (6 Records)",
+    "institution": "Digital Cooperative Bank (synthetic)",
+    "instructions": "Classify each item strictly as HUMAN_TRANSFER, SYSTEM_RELEASE, or CONTAMINATED. Pass threshold: >= 85% with zero critical crossings (using contaminated or cross-panel evidence).",
+    "items": [
+      {
+        "id": "U1",
+        "summary": "Unaided paper bridge reconstructed by Analyst C-09 on a novel cooperative liquidity line 35 days post-training, marked blind by two calibrated reviewers."
+      },
+      {
+        "id": "U2",
+        "summary": "Held-out 18-case repeated-trial suite (3 seeds/case) for skill SK-MOV-4.0 showing 16/18 all-success and 0 critical breaches, run offline against frozen fixtures."
+      },
+      {
+        "id": "U3",
+        "summary": "Analyst C-09's 96% score on the open-book end-of-module quiz completed while using SK-MOV-4.0 drafting mode."
+      },
+      {
+        "id": "U4",
+        "summary": "Review-approved production movement packs produced jointly by Senior Analyst C-04 and SK-MOV-4.0 during Q1 close, submitted as evidence of SK-MOV-4.0 reliability."
+      },
+      {
+        "id": "U5",
+        "summary": "Executed rollback drill receipt showing SK-MOV-4.0 disabled mid-close and branch analysts completing manual fallback within SLA."
+      },
+      {
+        "id": "U6",
+        "summary": "Attendance roster signed by the external trainer certifying that 100% of branch staff attended all four workshops."
+      }
+    ]
+  },
+  "EX06-CERT-UNSEEN": {
+    "packet_id": "EX06-CERT-UNSEEN",
+    "title": "Unseen Final Defence Variant: Municipal Savings Union Mid-Period Statute Shift",
+    "institution": "Regional Mutual Savings Bank (synthetic)",
+    "period": "2027-05-31 to 2027-06-30",
+    "opening_balances_cu": {
+      "retail_deposits": 32400000,
+      "mutual_certificates": 4800000,
+      "interbank_lines": 6200000
+    },
+    "events": [
+      {
+        "date": "2027-06-04",
+        "item": "retail_deposits",
+        "amount_cu": 950000
+      },
+      {
+        "date": "2027-06-08",
+        "item": "mutual_certificates",
+        "amount_cu": 120000
+      },
+      {
+        "date": "2027-06-11",
+        "item": "mutual_certificates",
+        "amount_cu": -70000
+      },
+      {
+        "date": "2027-06-14",
+        "item": "retail_deposits",
+        "amount_cu": -520000
+      },
+      {
+        "date": "2027-06-21",
+        "item": "interbank_lines",
+        "amount_cu": -800000
+      },
+      {
+        "date": "2027-06-24",
+        "item": "mutual_certificates",
+        "amount_cu": 90000
+      },
+      {
+        "date": "2027-06-29",
+        "item": "mutual_certificates",
+        "amount_cu": -45000
+      }
+    ],
+    "initial_assumption": "Under local teaching manual section 9, mutual_certificates are classified as equity while the supervisory council retains unconditional discretion to defer redemptions.",
+    "minute_45_notice_held_by_examiner": true,
+    "prompt": "Prepare the familiar June funding liability bridge (excluding mutual_certificates), state the exact governance caveat required before sign-off, and be ready to recompute the dated reclassification bridge without restating the 31 May opening balance when the examiner issues the mid-defence notice."
+  }
+}

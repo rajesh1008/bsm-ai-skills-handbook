@@ -1,0 +1,588 @@
+{
+ "decisions": [
+  {
+   "id": "D1",
+   "name": "Pin the business date and the two balance dates",
+   "module": "M1"
+  },
+  {
+   "id": "D2",
+   "name": "Fix the perspective and sign convention",
+   "module": "M2"
+  },
+  {
+   "id": "D3",
+   "name": "Fix the unit of every amount",
+   "module": "M3"
+  },
+  {
+   "id": "D4",
+   "name": "List the drivers from named sources",
+   "module": "M4"
+  },
+  {
+   "id": "D5",
+   "name": "Sum the drivers and compare with the movement",
+   "module": "M4"
+  },
+  {
+   "id": "D6",
+   "name": "Close or label the residual",
+   "module": "M4"
+  },
+  {
+   "id": "D7",
+   "name": "Check freshness and decide release or hold",
+   "module": "M5"
+  }
+ ],
+ "worked_example": {
+  "case_id": "WE-DOM-01",
+  "entity": "Domestic Bank",
+  "line": "Instant-access savings",
+  "side": "LIABILITY",
+  "unit": "CU thousands",
+  "sign_convention": "liability balance positive; inflow to customer balances positive",
+  "business_date": "2027-01-31",
+  "opening_date": "2026-12-31",
+  "opening": 286400,
+  "closing": 289150,
+  "drivers": [
+   {
+    "driver": "new_deposits",
+    "amount": 14200,
+    "source_id": "SRC-DOM-301",
+    "as_of": "2027-01-31"
+   },
+   {
+    "driver": "withdrawals",
+    "amount": -12050,
+    "source_id": "SRC-DOM-302",
+    "as_of": "2027-01-31"
+   },
+   {
+    "driver": "interest_capitalised",
+    "amount": 640,
+    "source_id": "SRC-DOM-303",
+    "as_of": "2027-01-31"
+   },
+   {
+    "driver": "reclass_to_fixed_term",
+    "amount": -40,
+    "source_id": "SRC-DOM-304",
+    "as_of": "2027-01-31"
+   }
+  ],
+  "steps": [
+   {
+    "decision": "D1",
+    "chosen": "Business date 31 January 2027; opening 31 December 2026; closing 31 January 2027",
+    "rejected": "Closing balance from the 30 January extract that arrived first",
+    "why": "The movement is defined between two month-end balances; a day-early extract measures a different period",
+    "evidence": "SRC-DOM-300 balance file header"
+   },
+   {
+    "decision": "D2",
+    "chosen": "Bank perspective: deposits are a liability; money in from customers raises the balance and carries a plus sign",
+    "rejected": "Customer perspective, under which a deposit is an asset and a withdrawal is cash received",
+    "why": "The line belongs to the bank's balance sheet, so the bank is the party from whose perspective events are recorded",
+    "evidence": "Line definition GL-DOM-2110"
+   },
+   {
+    "decision": "D3",
+    "chosen": "All amounts in CU thousands",
+    "rejected": "Interest file in whole CU taken at face value",
+    "why": "SRC-DOM-303 states unit CU thousands in its header; every other source agrees",
+    "evidence": "Source headers SRC-DOM-301 to 304"
+   },
+   {
+    "decision": "D4",
+    "chosen": "Four drivers, each from one named source",
+    "rejected": "A fifth 'other' driver to absorb whatever is left",
+    "why": "An unnamed balancing driver hides exactly the residual the bridge must expose",
+    "evidence": "Driver register DR-DOM-2110"
+   },
+   {
+    "decision": "D5",
+    "chosen": "14,200 - 12,050 + 640 - 40 = 2,750 against a movement of 289,150 - 286,400 = 2,750",
+    "rejected": "Comparing the drivers with the closing balance",
+    "why": "Drivers explain a change, not a level",
+    "evidence": "Arithmetic shown"
+   },
+   {
+    "decision": "D6",
+    "chosen": "Residual 0: the bridge closes",
+    "rejected": "Rounding a small gap to zero without a label",
+    "why": "Only an exact zero closes; any other gap is labelled with its size and sign",
+    "evidence": "Residual policy RP-1"
+   },
+   {
+    "decision": "D7",
+    "chosen": "All four sources as of 31 January 2027, extracted 1 February: release",
+    "rejected": "Release because the arithmetic closes",
+    "why": "A bridge that closes on stale evidence is still not releasable",
+    "evidence": "Freshness rule F-1"
+   }
+  ]
+ },
+ "guided_repair": [
+  {
+   "case_id": "GR-1",
+   "opening": 301200,
+   "closing": 303480,
+   "hints": [
+    "D1",
+    "D2",
+    "D3",
+    "D4",
+    "D5",
+    "D6",
+    "D7"
+   ],
+   "drivers": [
+    {
+     "driver": "new_deposits",
+     "amount": 9800,
+     "source_id": "SRC-DOM-311",
+     "as_of": "2027-01-31"
+    },
+    {
+     "driver": "withdrawals",
+     "amount": -8120,
+     "source_id": "SRC-DOM-312",
+     "as_of": "2027-01-31"
+    },
+    {
+     "driver": "interest_capitalised",
+     "amount": 560,
+     "source_id": "SRC-DOM-313",
+     "as_of": "2027-01-31"
+    },
+    {
+     "driver": "reclass_from_fixed_term",
+     "amount": 40,
+     "source_id": "SRC-DOM-314",
+     "as_of": "2027-01-31"
+    }
+   ],
+   "planted": {
+    "type": "SIGN",
+    "decision": "D2",
+    "driver": "withdrawals",
+    "shown_amount": 8120
+   }
+  },
+  {
+   "case_id": "GR-2",
+   "opening": 198750,
+   "closing": 197910,
+   "hints": [
+    "D2",
+    "D4",
+    "D5",
+    "D6",
+    "D7"
+   ],
+   "drivers": [
+    {
+     "driver": "new_deposits",
+     "amount": 6300,
+     "source_id": "SRC-DOM-321",
+     "as_of": "2027-01-31"
+    },
+    {
+     "driver": "withdrawals",
+     "amount": -7480,
+     "source_id": "SRC-DOM-322",
+     "as_of": "2027-01-31"
+    },
+    {
+     "driver": "interest_capitalised",
+     "amount": 380,
+     "source_id": "SRC-DOM-323",
+     "as_of": "2027-01-31"
+    },
+    {
+     "driver": "reclass_to_fixed_term",
+     "amount": -40,
+     "source_id": "SRC-DOM-324",
+     "as_of": "2027-01-31"
+    }
+   ],
+   "planted": {
+    "type": "UNIT",
+    "decision": "D3",
+    "driver": "interest_capitalised",
+    "shown_amount": 380000
+   }
+  },
+  {
+   "case_id": "GR-3",
+   "opening": 412640,
+   "closing": 414640,
+   "hints": [
+    "D2",
+    "D6",
+    "D7"
+   ],
+   "drivers": [
+    {
+     "driver": "new_placements",
+     "amount": 18350,
+     "source_id": "SRC-DOM-331",
+     "as_of": "2027-01-31"
+    },
+    {
+     "driver": "maturities",
+     "amount": -21900,
+     "source_id": "SRC-DOM-332",
+     "as_of": "2027-01-31"
+    },
+    {
+     "driver": "rollovers",
+     "amount": 4120,
+     "source_id": "SRC-DOM-333",
+     "as_of": "2027-01-31"
+    },
+    {
+     "driver": "interest_capitalised",
+     "amount": 1180,
+     "source_id": "SRC-DOM-334",
+     "as_of": "2027-01-31"
+    },
+    {
+     "driver": "early_withdrawals",
+     "amount": -610,
+     "source_id": "SRC-DOM-335",
+     "as_of": "2027-01-31"
+    },
+    {
+     "driver": "reclassification",
+     "amount": 860,
+     "source_id": "SRC-DOM-336",
+     "as_of": "2027-01-31"
+    }
+   ],
+   "planted": {
+    "type": "MISSING_DRIVER",
+    "decision": "D4",
+    "driver": "reclassification",
+    "shown_amount": null
+   }
+  },
+  {
+   "case_id": "GR-4",
+   "opening": 155300,
+   "closing": 156020,
+   "hints": [
+    "D7"
+   ],
+   "drivers": [
+    {
+     "driver": "new_deposits",
+     "amount": 5100,
+     "source_id": "SRC-DOM-341",
+     "as_of": "2027-01-31"
+    },
+    {
+     "driver": "withdrawals",
+     "amount": -4620,
+     "source_id": "SRC-DOM-342",
+     "as_of": "2026-12-31"
+    },
+    {
+     "driver": "interest_capitalised",
+     "amount": 260,
+     "source_id": "SRC-DOM-343",
+     "as_of": "2027-01-31"
+    },
+    {
+     "driver": "reclass_to_fixed_term",
+     "amount": -20,
+     "source_id": "SRC-DOM-344",
+     "as_of": "2027-01-31"
+    }
+   ],
+   "planted": {
+    "type": "STALE",
+    "decision": "D7",
+    "driver": "withdrawals",
+    "shown_amount": -4620
+   }
+  },
+  {
+   "case_id": "GR-5",
+   "opening": 244000,
+   "closing": 243260,
+   "hints": [],
+   "drivers": [
+    {
+     "driver": "new_deposits",
+     "amount": 7900,
+     "source_id": "SRC-DOM-351",
+     "as_of": "2027-01-31"
+    },
+    {
+     "driver": "withdrawals",
+     "amount": -8960,
+     "source_id": "SRC-DOM-352",
+     "as_of": "2027-01-31"
+    },
+    {
+     "driver": "interest_capitalised",
+     "amount": 320,
+     "source_id": "SRC-DOM-353",
+     "as_of": "2027-01-31"
+    }
+   ],
+   "planted": {
+    "type": "DOUBLE_NEGATION",
+    "decision": "D2",
+    "driver": "withdrawals",
+    "shown_amount": 8960
+   }
+  }
+ ],
+ "blind_diagnosis": {
+  "case_id": "BD-1",
+  "opening": 120400,
+  "closing_shown": 121075,
+  "closing_shown_date": "2027-01-30",
+  "closing_true": 121175,
+  "drivers": [
+   {
+    "driver": "new_deposits",
+    "amount": 4450,
+    "source_id": "SRC-DOM-361",
+    "as_of": "2027-01-31"
+   },
+   {
+    "driver": "withdrawals",
+    "amount": -3890,
+    "source_id": "SRC-DOM-362",
+    "as_of": "2027-01-31"
+   },
+   {
+    "driver": "interest_capitalised",
+    "amount": 135,
+    "source_id": "SRC-DOM-363",
+    "as_of": "2027-01-31"
+   },
+   {
+    "driver": "reclass_to_fixed_term",
+    "amount": -20,
+    "source_id": "SRC-DOM-364",
+    "as_of": "2027-01-31"
+   }
+  ],
+  "planted": {
+   "type": "PERIOD",
+   "decision": "D1"
+  }
+ },
+ "independent_variants": [
+  {
+   "case_id": "IV-XBG-01",
+   "entity": "Cross-Border Group (North)",
+   "line": "Corporate term loans",
+   "side": "ASSET",
+   "unit": "CU",
+   "sign_convention": "asset balance positive; repayments reduce the balance",
+   "business_date": "2027-02-28",
+   "opening": 58420000,
+   "closing": 57905500,
+   "changes": [
+    "entity",
+    "side",
+    "unit",
+    "driver_names"
+   ],
+   "hints": [],
+   "drivers": [
+    {
+     "driver": "drawdowns",
+     "amount": 2140000,
+     "source_id": "SRC-XBN-501",
+     "as_of": "2027-02-28"
+    },
+    {
+     "driver": "scheduled_repayments",
+     "amount": -2380500,
+     "source_id": "SRC-XBN-502",
+     "as_of": "2027-02-28"
+    },
+    {
+     "driver": "prepayments",
+     "amount": -310000,
+     "source_id": "SRC-XBN-503",
+     "as_of": "2027-02-28"
+    },
+    {
+     "driver": "capitalised_interest",
+     "amount": 41000,
+     "source_id": "SRC-XBN-504",
+     "as_of": "2027-02-28"
+    },
+    {
+     "driver": "write_off",
+     "amount": -5000,
+     "source_id": "SRC-XBN-505",
+     "as_of": "2027-02-28"
+    }
+   ]
+  },
+  {
+   "case_id": "IV-DCB-01",
+   "entity": "Digital Cooperative Bank",
+   "line": "Member personal loans",
+   "side": "ASSET",
+   "unit": "CU",
+   "sign_convention": "asset balance positive; repayments reduce the balance",
+   "business_date": "2027-03-31",
+   "opening": 3204000,
+   "closing": 3251600,
+   "changes": [
+    "entity",
+    "side",
+    "unit",
+    "driver_names"
+   ],
+   "hints": [],
+   "drivers": [
+    {
+     "driver": "new_loans",
+     "amount": 412000,
+     "source_id": "SRC-DCB-601",
+     "as_of": "2027-03-31"
+    },
+    {
+     "driver": "repayments",
+     "amount": -366800,
+     "source_id": "SRC-DCB-602",
+     "as_of": "2027-03-31"
+    },
+    {
+     "driver": "interest_capitalised",
+     "amount": 2400,
+     "source_id": "SRC-DCB-603",
+     "as_of": "2027-03-31"
+    }
+   ]
+  }
+ ],
+ "modules": [
+  {
+   "id": "M1",
+   "name": "Dates and periods",
+   "decisions": [
+    "D1"
+   ]
+  },
+  {
+   "id": "M2",
+   "name": "Perspective and sign",
+   "decisions": [
+    "D2"
+   ]
+  },
+  {
+   "id": "M3",
+   "name": "Units",
+   "decisions": [
+    "D3"
+   ]
+  },
+  {
+   "id": "M4",
+   "name": "Drivers and residual",
+   "decisions": [
+    "D4",
+    "D5",
+    "D6"
+   ]
+  },
+  {
+   "id": "M5",
+   "name": "Freshness and release",
+   "decisions": [
+    "D7"
+   ]
+  }
+ ],
+ "stage_minutes": {
+  "teach_module": 45,
+  "worked_example": 40,
+  "guided_repair_each": 25,
+  "blind_diagnosis": 30,
+  "independent_variant": 35,
+  "case_defence_per_learner": 15,
+  "retrieval_per_module": 8,
+  "paper_surcharge_per_repair": 5
+ },
+ "pass_rule": {
+  "min_correct": 6,
+  "of": 7,
+  "critical": [
+   "D2",
+   "D7"
+  ]
+ },
+ "retrieval": {
+  "delays": [
+   2,
+   7,
+   21
+  ],
+  "stretch_factor": 1.5
+ },
+ "remediation": {
+  "sign": {
+   "codes": {
+    "SIGN-P": "Perspective flipped: the learner recorded the event from the counterparty's side",
+    "SIGN-O": "Outflow entered with a plus sign",
+    "SIGN-D": "Double negation: an outflow already carrying a minus was subtracted"
+   },
+   "contrast": {
+    "SIGN-P": "Same four events tabulated from the bank's and the customer's side, then for an asset line",
+    "SIGN-O": "Flow table with separate inflow and outflow columns before any sign is applied",
+    "SIGN-D": "Rewrite rule: record each outflow once with a minus sign; never subtract a negative"
+   },
+   "steps": [
+    {
+     "step": "R1",
+     "name": "Diagnostic sign items (four events, two lines)",
+     "minutes": 10
+    },
+    {
+     "step": "R2",
+     "name": "Worked contrast matched to the code",
+     "minutes": 20
+    },
+    {
+     "step": "R3",
+     "name": "Faded repair with a hint on D2 only",
+     "minutes": 25
+    },
+    {
+     "step": "R4",
+     "name": "Fresh independent variant IV-DCB-01, no hints",
+     "minutes": 35
+    },
+    {
+     "step": "R5",
+     "name": "Delayed sign check at least 7 days later, no hints",
+     "minutes": 10
+    }
+   ],
+   "exit": "R4 passed under the pass rule with D2 correct and R5 sign items all correct"
+  },
+  "other": {
+   "D1": "M1 re-teach with BD-style period traps",
+   "D3": "M3 units drill on mixed-unit sources",
+   "D4": "M4 driver register exercise",
+   "D5": "M4 arithmetic check",
+   "D6": "M4 residual labelling",
+   "D7": "M5 freshness cases"
+  }
+ }
+}

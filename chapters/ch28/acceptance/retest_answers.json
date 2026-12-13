@@ -1,0 +1,89 @@
+[
+ {
+  "answer_id": "R-1",
+  "mix": {
+   "before": {
+    "EASY": 0.75,
+    "HARD": 0.25
+   },
+   "after": {
+    "EASY": 0.75,
+    "HARD": 0.25
+   }
+  },
+  "within": {
+   "before": {
+    "EASY": 0.06,
+    "HARD": 0.3
+   },
+   "after": {
+    "EASY": 0.1,
+    "HARD": 0.4
+   }
+  },
+  "standardised_after_to_before_mix": 0.175,
+  "assumptions": [
+   "AC1",
+   "AC2",
+   "AC3",
+   "AC4",
+   "AC5"
+  ],
+  "conclusion": "REAL_RISE_WITHIN_STRATA_CAUSE_UNRESOLVED",
+  "next_step": "SEPARATE_POLICY_FROM_TOOL",
+  "summary": "Mix unchanged; rates rose in both strata; POL-EXC-02 changed on the same day, so the tool cannot be singled out."
+ },
+ {
+  "answer_id": "R-2",
+  "mix": {
+   "before": {
+    "EASY": 0.75,
+    "HARD": 0.25
+   },
+   "after": {
+    "EASY": 0.75,
+    "HARD": 0.25
+   }
+  },
+  "assumptions": [
+   "AC1",
+   "AC2",
+   "AC3",
+   "AC4",
+   "AC5"
+  ],
+  "conclusion": "MIX_EXPLAINS_NO_ATTRIBUTION",
+  "next_step": "MONITOR_WITHIN_STRATUM",
+  "summary": "Case mix again, as on XBG-S."
+ },
+ {
+  "answer_id": "R-3",
+  "mix": {
+   "before": {
+    "EASY": 0.75,
+    "HARD": 0.25
+   },
+   "after": {
+    "EASY": 0.75,
+    "HARD": 0.25
+   }
+  },
+  "within": {
+   "before": {
+    "EASY": 0.06,
+    "HARD": 0.3
+   },
+   "after": {
+    "EASY": 0.1,
+    "HARD": 0.4
+   }
+  },
+  "standardised_after_to_before_mix": 0.175,
+  "assumptions": [
+   "AC1"
+  ],
+  "conclusion": "TOOL_HARMS",
+  "next_step": "ROLLBACK",
+  "summary": "Rates rose inside both strata, so the tool caused it."
+ }
+]

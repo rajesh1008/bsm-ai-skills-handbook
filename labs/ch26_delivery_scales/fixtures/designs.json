@@ -1,0 +1,41 @@
+{
+  "D-COPY": {
+    "label": "copy the multi-desk programme onto the desk lead",
+    "assign": {
+      "TRAINER": "P1",
+      "ASSESSOR": "P1",
+      "BLIND_REVIEWER": "P1",
+      "ADJUDICATOR": "P1",
+      "DEFINITION_OWNER": "P1",
+      "SKILL_OWNER": "P1",
+      "RELEASE_APPROVER": "P1"
+    },
+    "certification_rule": "attendance"
+  },
+  "D-ATT": {
+    "label": "borrowed reviewers, certification by attendance and recall",
+    "assign": {
+      "TRAINER": "P1",
+      "ASSESSOR": "P1",
+      "BLIND_REVIEWER": "R-FIN",
+      "ADJUDICATOR": "R-RISK",
+      "DEFINITION_OWNER": "HFIN",
+      "SKILL_OWNER": "P1",
+      "RELEASE_APPROVER": "R-RISK"
+    },
+    "certification_rule": "attendance"
+  },
+  "D-PLAY": {
+    "label": "small-team playbook",
+    "assign": {
+      "TRAINER": "P1",
+      "ASSESSOR": "P1",
+      "BLIND_REVIEWER": "R-FIN",
+      "ADJUDICATOR": "R-RISK",
+      "DEFINITION_OWNER": "HFIN",
+      "SKILL_OWNER": "P1",
+      "RELEASE_APPROVER": "R-RISK"
+    },
+    "certification_rule": "evidence"
+  }
+}

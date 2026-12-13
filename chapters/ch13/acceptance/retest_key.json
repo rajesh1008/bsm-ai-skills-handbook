@@ -1,0 +1,13 @@
+{
+ "task_id": "T8",
+ "ids": [
+  "GDOC-DCB-1",
+  "SNAP-DCB-1031",
+  "SNAP-DCB-1130",
+  "SRC-DCB-DEP-1130",
+  "SRC-DCB-DIV-1130",
+  "SRC-DCB-WDR-1130"
+ ],
+ "same_ids_all_layers": true,
+ "final_state": "READY_FOR_REVIEW"
+}

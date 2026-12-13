@@ -1,0 +1,44 @@
+{
+ "packet": "CH28-A",
+ "crude": {
+  "before": 0.13,
+  "after": 0.19
+ },
+ "mix": {
+  "before": {
+   "SIMPLE": 0.8,
+   "MULTI": 0.2
+  },
+  "after": {
+   "SIMPLE": 0.4,
+   "MULTI": 0.6
+  }
+ },
+ "within": {
+  "before": {
+   "SIMPLE": 0.1,
+   "MULTI": 0.25
+  },
+  "after": {
+   "SIMPLE": 0.1,
+   "MULTI": 0.25
+  }
+ },
+ "standardised_after_to_before_mix": 0.13,
+ "unweighted_average": {
+  "before": 0.175,
+  "after": 0.175
+ },
+ "mix_shift": true,
+ "rates_moved": false,
+ "conclusion": "MIX_EXPLAINS_NO_ATTRIBUTION",
+ "acceptable_next_steps": [
+  "MONITOR_WITHIN_STRATUM",
+  "EXTEND_WITH_COMPARISON_GROUP"
+ ],
+ "required_assumptions": [
+  "AC2",
+  "AC3",
+  "AC4"
+ ]
+}

@@ -1,0 +1,439 @@
+{
+ "trace": {
+  "affected": [
+   "DEF-XBGN-OPD-v2",
+   "ES-16-03",
+   "ES-19-01",
+   "LS-12-04",
+   "LS-16-07",
+   "LS-19-03",
+   "PERM-XBGN-ANL-03",
+   "SM-DR-1.3.0",
+   "SM-RT-XBGN-2.1.0"
+  ],
+  "via": {
+   "DEF-XBGN-OPD-v2": "POL-LIQ-04",
+   "ES-16-03": "DEF-XBGN-OPD-v2",
+   "ES-19-01": "DEF-XBGN-OPD-v2",
+   "LS-12-04": "DEF-XBGN-OPD-v2",
+   "PERM-XBGN-ANL-03": "DEF-XBGN-OPD-v2",
+   "SM-RT-XBGN-2.1.0": "DEF-XBGN-OPD-v2",
+   "SM-DR-1.3.0": "DEF-XBGN-OPD-v2",
+   "LS-16-07": "ES-16-03",
+   "LS-19-03": "ES-19-01"
+  },
+  "depth": {
+   "DEF-XBGN-OPD-v2": 1,
+   "ES-16-03": 2,
+   "ES-19-01": 2,
+   "LS-12-04": 2,
+   "PERM-XBGN-ANL-03": 2,
+   "SM-RT-XBGN-2.1.0": 2,
+   "SM-DR-1.3.0": 2,
+   "LS-16-07": 3,
+   "LS-19-03": 3
+  },
+  "by_type": {
+   "definition": [
+    "DEF-XBGN-OPD-v2"
+   ],
+   "example_solution": [
+    "ES-16-03",
+    "ES-19-01"
+   ],
+   "lesson": [
+    "LS-12-04",
+    "LS-16-07",
+    "LS-19-03"
+   ],
+   "permission": [
+    "PERM-XBGN-ANL-03"
+   ],
+   "skill_manifest": [
+    "SM-DR-1.3.0",
+    "SM-RT-XBGN-2.1.0"
+   ]
+  },
+  "keyword": [
+   "DEF-DOM-OPD-v1",
+   "DEF-XBGN-OPD-v2",
+   "DEF-XBGS-OPD-v1",
+   "ES-12-02",
+   "LS-12-04",
+   "LS-17-02",
+   "SM-DR-1.3.0"
+  ],
+  "keyword_true": [
+   "DEF-XBGN-OPD-v2",
+   "LS-12-04",
+   "SM-DR-1.3.0"
+  ],
+  "keyword_false": [
+   "DEF-DOM-OPD-v1",
+   "DEF-XBGS-OPD-v1",
+   "ES-12-02",
+   "LS-17-02"
+  ],
+  "keyword_missed": [
+   "ES-16-03",
+   "ES-19-01",
+   "LS-16-07",
+   "LS-19-03",
+   "PERM-XBGN-ANL-03",
+   "SM-RT-XBGN-2.1.0"
+  ],
+  "indirect": [
+   "LS-16-07",
+   "LS-19-03"
+  ]
+ },
+ "examples": {
+  "ES-16-03": {
+   "before": 2650000,
+   "after": 2000000,
+   "change": -650000,
+   "flipped": [
+    "DP-07"
+   ]
+  },
+  "ES-19-01": {
+   "before": 1350000,
+   "after": 1350000,
+   "change": 0,
+   "flipped": []
+  }
+ },
+ "certifications": {
+  "certs": [
+   {
+    "id": "CERT-01",
+    "entity": "XBG-N",
+    "touches_affected": true,
+    "flips": [
+     18
+    ],
+    "level": "R-D",
+    "hours": 4
+   },
+   {
+    "id": "CERT-02",
+    "entity": "XBG-N",
+    "touches_affected": true,
+    "flips": [],
+    "level": "R-B",
+    "hours": 0.5
+   },
+   {
+    "id": "CERT-03",
+    "entity": "XBG-N",
+    "touches_affected": true,
+    "flips": [
+     14
+    ],
+    "level": "R-C",
+    "hours": 2
+   },
+   {
+    "id": "CERT-04",
+    "entity": "XBG-S",
+    "touches_affected": false,
+    "flips": [],
+    "level": "R-A",
+    "hours": 0
+   },
+   {
+    "id": "CERT-05",
+    "entity": "XBG-S",
+    "touches_affected": true,
+    "flips": [],
+    "level": "R-B",
+    "hours": 0.5
+   },
+   {
+    "id": "CERT-06",
+    "entity": "DOM",
+    "touches_affected": false,
+    "flips": [],
+    "level": "R-A",
+    "hours": 0
+   },
+   {
+    "id": "CERT-07",
+    "entity": "XBG-N",
+    "touches_affected": true,
+    "flips": [],
+    "level": "R-D",
+    "hours": 4
+   },
+   {
+    "id": "CERT-08",
+    "entity": "XBG-N",
+    "touches_affected": true,
+    "flips": [
+     22
+    ],
+    "level": "R-C",
+    "hours": 2
+   },
+   {
+    "id": "CERT-09",
+    "entity": "DCB",
+    "touches_affected": false,
+    "flips": [],
+    "level": "R-A",
+    "hours": 0
+   },
+   {
+    "id": "CERT-10",
+    "entity": "XBG-N",
+    "touches_affected": true,
+    "flips": [],
+    "level": "R-B",
+    "hours": 0.5
+   },
+   {
+    "id": "CERT-11",
+    "entity": "XBG-S",
+    "touches_affected": false,
+    "flips": [],
+    "level": "R-A",
+    "hours": 0
+   },
+   {
+    "id": "CERT-12",
+    "entity": "DOM",
+    "touches_affected": false,
+    "flips": [],
+    "level": "R-A",
+    "hours": 0
+   }
+  ],
+  "counts": {
+   "R-A": 5,
+   "R-B": 3,
+   "R-C": 2,
+   "R-D": 2
+  },
+  "hours": 13.5,
+  "all_full_hours": 48,
+  "share_of_all_full": 0.281,
+  "share_of_xbg_full": 0.375,
+  "xbg_full_hours": 36,
+  "xbg_count": 9,
+  "naive_xbg_wrong_ra": [
+   "CERT-04",
+   "CERT-11"
+  ]
+ },
+ "approval": {
+  "draft": [
+   {
+    "code": "SEPARATION",
+    "role": "policy owner",
+    "user": "U-PO-1"
+   },
+   {
+    "code": "MISSING",
+    "role": "training lead"
+   },
+   {
+    "code": "LATE",
+    "role": "second line risk",
+    "date": "2027-03-03"
+   }
+  ],
+  "corrected": []
+ },
+ "register": {
+  "by_session": {
+   "S1": {
+    "date": "2027-02-16",
+    "status": {
+     "C-01": "VALID",
+     "C-02": "VALID",
+     "C-08": "VALID"
+    },
+    "clean": true
+   },
+   "S2": {
+    "date": "2027-02-23",
+    "status": {
+     "C-01": "VALID",
+     "C-05": "VALID",
+     "C-08": "VALID"
+    },
+    "clean": true
+   },
+   "S3": {
+    "date": "2027-03-02",
+    "status": {
+     "C-01": "EXPIRED",
+     "C-05": "INVALIDATED_BY_CHANGE",
+     "C-07": "INVALIDATED_BY_CHANGE",
+     "C-08": "EXPIRED"
+    },
+    "clean": false
+   },
+   "S4": {
+    "date": "2027-03-09",
+    "status": {
+     "C-01": "EXPIRED",
+     "C-02": "EXPIRED",
+     "C-05": "INVALIDATED_BY_CHANGE",
+     "C-08": "EXPIRED"
+    },
+    "clean": false
+   },
+   "S5": {
+    "date": "2027-03-16",
+    "status": {
+     "C-01": "EXPIRED",
+     "C-04": "EXPIRED",
+     "C-08": "EXPIRED"
+    },
+    "clean": false
+   }
+  },
+  "controls_touching_change": [
+   "C-01",
+   "C-02",
+   "C-03",
+   "C-05",
+   "C-07",
+   "C-08"
+  ],
+  "first_unclean_session": "S3"
+ },
+ "snapshot_assessment_day": {
+  "C-01": "EXPIRED",
+  "C-02": "EXPIRED",
+  "C-03": "INVALIDATED_BY_CHANGE",
+  "C-04": "EXPIRED",
+  "C-05": "INVALIDATED_BY_CHANGE",
+  "C-06": "NOT_EVIDENCED",
+  "C-07": "INVALIDATED_BY_CHANGE",
+  "C-08": "EXPIRED"
+ },
+ "remediation": {
+  "items": [
+   {
+    "id": "RM-01",
+    "control": "C-01",
+    "owner": "definitions owner (finance policy)",
+    "action": "renew attestation for DEF-XBGN-OPD-v3",
+    "due": "2027-03-01"
+   },
+   {
+    "id": "RM-02",
+    "control": "C-08",
+    "owner": "training lead",
+    "action": "re-sign course content for S3-S5 against v4",
+    "due": "2027-03-01"
+   },
+   {
+    "id": "RM-03",
+    "control": "C-05",
+    "owner": "lead trainer",
+    "action": "revise ES-16-03 (operational balance 2650000 -> 2000000) and LS-16-07",
+    "due": "2027-03-01"
+   },
+   {
+    "id": "RM-04",
+    "control": "C-07",
+    "owner": "skill owner (treasury tooling lead)",
+    "action": "suspend XBG-N operational deposit classification in SM-RT-XBGN-2.1.0 (abstain to manual checklist CL-XBGN-01) until a v3 manifest is approved",
+    "due": "2027-03-01"
+   },
+   {
+    "id": "RM-05",
+    "control": "C-02",
+    "owner": "skill owner (treasury tooling lead)",
+    "action": "refresh retriever corpus SM-DR-1.3.0 with DEF-XBGN-OPD-v3",
+    "due": "2027-03-08"
+   },
+   {
+    "id": "RM-06",
+    "control": "C-03",
+    "owner": "platform entitlements owner",
+    "action": "grant relationship_start_date to PERM-XBGN-ANL-03",
+    "due": "2027-03-01"
+   },
+   {
+    "id": "RM-07",
+    "control": "C-04",
+    "owner": "training lead",
+    "action": "recalibrate RV-3 before S5 or second-mark 4 scripts",
+    "due": "2027-03-15"
+   },
+   {
+    "id": "RM-08",
+    "control": "C-06",
+    "owner": "training lead",
+    "action": "replay prior certifications and apply R-A..R-D",
+    "due": "2027-03-31"
+   }
+  ],
+  "delta_learners": [
+   "XC3-01",
+   "XC3-02",
+   "XC3-03",
+   "XC3-04",
+   "XC3-05"
+  ],
+  "no_content_action": [
+   "XC3-06",
+   "XC3-07",
+   "XC3-08"
+  ],
+  "rv3_scripts": [
+   "XC3-01",
+   "XC3-02",
+   "XC3-03",
+   "XC3-06"
+  ],
+  "sessions_standing": [
+   "S1",
+   "S2"
+  ],
+  "sessions_needing_controls": [
+   "S3",
+   "S4",
+   "S5"
+  ]
+ },
+ "retest": {
+  "stand": [
+   "M1"
+  ],
+  "delta_sessions": [
+   "M2"
+  ],
+  "hold_until_renewed": [
+   "M3",
+   "M4"
+  ],
+  "evidence_owner": "member services lead",
+  "learners": [
+   "M-01",
+   "M-02",
+   "M-03",
+   "M-06"
+  ],
+  "package_action": "tool abstains on withdrawal notice cases from 2027-05-01; replace OFF-1.3.2 before 2027-05-07",
+  "days_package_rule_wrong_before_expiry": 6
+ },
+ "institutions": {
+  "DOM": {
+   "approvers": 3,
+   "controls": 4
+  },
+  "XBG": {
+   "approvers": 5,
+   "controls": 8
+  },
+  "DCB": {
+   "approvers": 4,
+   "controls": 5
+  }
+ }
+}

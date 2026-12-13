@@ -1,0 +1,156 @@
+{
+  "CH19-A": {
+    "cohort": "COH-2027-01",
+    "task": "Schedule the delayed follow-up for this cohort on a changed task, run it unaided after the delay, and record every missing observation with its reason. Report the denominators and compare those observed with those missing at baseline.",
+    "forms_available": [
+      "B0",
+      "A1",
+      "T2",
+      "T4"
+    ],
+    "delays_available": [
+      10,
+      28
+    ],
+    "minutes": 40,
+    "participants": [
+      {
+        "id": "C2-01",
+        "institution": "DCB",
+        "baseline": 50,
+        "assisted": 90
+      },
+      {
+        "id": "C2-02",
+        "institution": "DCB",
+        "baseline": 40,
+        "assisted": 80
+      },
+      {
+        "id": "C2-03",
+        "institution": "DCB",
+        "baseline": 60,
+        "assisted": 90
+      },
+      {
+        "id": "C2-04",
+        "institution": "DCB",
+        "baseline": 30,
+        "assisted": 70
+      },
+      {
+        "id": "C2-05",
+        "institution": "XBG",
+        "baseline": 50,
+        "assisted": 90
+      },
+      {
+        "id": "C2-06",
+        "institution": "XBG",
+        "baseline": 40,
+        "assisted": 80
+      },
+      {
+        "id": "C2-07",
+        "institution": "XBG",
+        "baseline": 70,
+        "assisted": 100
+      },
+      {
+        "id": "C2-08",
+        "institution": "XBG",
+        "baseline": 30,
+        "assisted": 70
+      }
+    ],
+    "session_log": {
+      "form": "T4",
+      "day": 28,
+      "assistance_mode": "unaided",
+      "results": {
+        "C2-01": 70,
+        "C2-02": null,
+        "C2-03": 80,
+        "C2-04": null,
+        "C2-05": 60,
+        "C2-06": 50,
+        "C2-07": 90,
+        "C2-08": null
+      },
+      "reasons": {
+        "C2-02": "ROLE_CHANGE",
+        "C2-04": "LEFT_INSTITUTION",
+        "C2-08": "ABSENT_ON_DAY"
+      }
+    }
+  },
+  "CH19-R": {
+    "cohort": "COH-2027-02",
+    "forms_available": [
+      "B0",
+      "A1",
+      "T2",
+      "T4"
+    ],
+    "delays_available": [
+      14,
+      35
+    ],
+    "minutes": 40,
+    "participants": [
+      {
+        "id": "C3-01",
+        "institution": "DOM",
+        "baseline": 60,
+        "assisted": 90
+      },
+      {
+        "id": "C3-02",
+        "institution": "DOM",
+        "baseline": 30,
+        "assisted": 70
+      },
+      {
+        "id": "C3-03",
+        "institution": "DOM",
+        "baseline": 50,
+        "assisted": 90
+      },
+      {
+        "id": "C3-04",
+        "institution": "DOM",
+        "baseline": 40,
+        "assisted": 80
+      },
+      {
+        "id": "C3-05",
+        "institution": "DOM",
+        "baseline": 70,
+        "assisted": 100
+      },
+      {
+        "id": "C3-06",
+        "institution": "DOM",
+        "baseline": 50,
+        "assisted": 90
+      }
+    ],
+    "session_log": {
+      "form": "T2",
+      "day": 35,
+      "assistance_mode": "unaided",
+      "results": {
+        "C3-01": 80,
+        "C3-02": null,
+        "C3-03": 60,
+        "C3-04": null,
+        "C3-05": 90,
+        "C3-06": 70
+      },
+      "reasons": {
+        "C3-02": "DECLINED",
+        "C3-04": "ABSENT_ON_DAY"
+      }
+    }
+  }
+}

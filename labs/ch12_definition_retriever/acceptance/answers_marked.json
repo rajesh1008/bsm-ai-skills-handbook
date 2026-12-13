@@ -1,0 +1,47 @@
+[
+ {
+  "answer_id": "ANS-1",
+  "score": 100,
+  "pass": true,
+  "lost": []
+ },
+ {
+  "answer_id": "ANS-2",
+  "score": 0,
+  "pass": false,
+  "lost": [
+   "A: conflict not flagged",
+   "B: wrong or unapproved definition cited",
+   "C: differing field not named",
+   "D: effect not quantified correctly"
+  ]
+ },
+ {
+  "answer_id": "ANS-3",
+  "score": 30,
+  "pass": false,
+  "lost": [
+   "A: conflict not flagged",
+   "C: differing field not named",
+   "D: effect not quantified correctly"
+  ]
+ },
+ {
+  "answer_id": "ANS-4",
+  "score": 50,
+  "pass": false,
+  "lost": [
+   "B: wrong or unapproved definition cited",
+   "D: effect not quantified correctly"
+  ]
+ },
+ {
+  "answer_id": "ANS-5",
+  "score": 50,
+  "pass": false,
+  "lost": [
+   "B: wrong or unapproved definition cited",
+   "D: effect not quantified correctly"
+  ]
+ }
+]

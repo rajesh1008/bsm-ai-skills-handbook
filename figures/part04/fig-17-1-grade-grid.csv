@@ -1,0 +1,9 @@
+candidate,v0|naive,v0|generalisation,v1|naive,v1|generalisation
+A-01,NOT_YET,NOT_YET,NOT_YET,NOT_YET
+A-02,A,A,A,A
+A-03,C,C,C,C
+A-04,A,B,B,C
+A-05,C,C,C,C
+A-06,A,C,A,C
+A-07,NOT_YET,NOT_YET,NOT_YET,NOT_YET
+A-08,A,A,A,B

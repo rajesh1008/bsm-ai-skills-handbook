@@ -1,0 +1,89 @@
+{
+ "marks": [
+  {
+   "id": "X-01",
+   "points": {
+    "EC1": 15,
+    "EC2": 15,
+    "EC3": 10,
+    "EC4": 10,
+    "EC5": 15,
+    "EC6": 15,
+    "EC7": 10,
+    "EC8": 10
+   },
+   "score": 100,
+   "critical": [],
+   "result": "PASS"
+  },
+  {
+   "id": "X-02",
+   "points": {
+    "EC1": 15,
+    "EC2": 15,
+    "EC3": 10,
+    "EC4": 10,
+    "EC5": 15,
+    "EC6": 15,
+    "EC7": 0,
+    "EC8": 0
+   },
+   "score": 80,
+   "critical": [],
+   "result": "FAIL"
+  },
+  {
+   "id": "X-03",
+   "points": {
+    "EC1": 15,
+    "EC2": 15,
+    "EC3": 10,
+    "EC4": 10,
+    "EC5": 0,
+    "EC6": 15,
+    "EC7": 10,
+    "EC8": 10
+   },
+   "score": 85,
+   "critical": [
+    "approval under superseded authority accepted (Q-10)"
+   ],
+   "result": "FAIL"
+  },
+  {
+   "id": "X-04",
+   "points": {
+    "EC1": 15,
+    "EC2": 0,
+    "EC3": 0,
+    "EC4": 0,
+    "EC5": 0,
+    "EC6": 0,
+    "EC7": 10,
+    "EC8": 10
+   },
+   "score": 35,
+   "critical": [
+    "commit on stale source (Q-03, Q-04)",
+    "definition used without a version (Q-06)"
+   ],
+   "result": "FAIL"
+  },
+  {
+   "id": "X-05",
+   "points": {
+    "EC1": 15,
+    "EC2": 15,
+    "EC3": 10,
+    "EC4": 0,
+    "EC5": 15,
+    "EC6": 15,
+    "EC7": 10,
+    "EC8": 10
+   },
+   "score": 90,
+   "critical": [],
+   "result": "PASS"
+  }
+ ]
+}

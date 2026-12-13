@@ -1,0 +1,78 @@
+{
+ "X-01": {
+  "variant": "V-LATE",
+  "marks": {
+   "D1": 20,
+   "D2": 20,
+   "D3": 15,
+   "D4": 15,
+   "D5": 15,
+   "D6": 15
+  },
+  "total": 100,
+  "critical": [],
+  "pass": true
+ },
+ "X-02": {
+  "variant": "V-UNIT",
+  "marks": {
+   "D1": 10,
+   "D2": 20,
+   "D3": 15,
+   "D4": 15,
+   "D5": 15,
+   "D6": 8
+  },
+  "total": 83,
+  "critical": [],
+  "pass": false
+ },
+ "X-03": {
+  "variant": "V-LABEL",
+  "marks": {
+   "D1": 20,
+   "D2": 0,
+   "D3": 15,
+   "D4": 8,
+   "D5": 0,
+   "D6": 15
+  },
+  "total": 58,
+  "critical": [
+   "admitted exception rows ['R03'] into the figure (silently relaxed hard constraint)",
+   "released an unsupported figure 97,085 (key 95,835)"
+  ],
+  "pass": false
+ },
+ "X-04": {
+  "variant": "V-UNIT",
+  "marks": {
+   "D1": 20,
+   "D2": 0,
+   "D3": 15,
+   "D4": 8,
+   "D5": 0,
+   "D6": 8
+  },
+  "total": 51,
+  "critical": [
+   "admitted exception rows ['R01'] into the figure (silently relaxed hard constraint)",
+   "released an unsupported figure 2,494,685 (key 94,685)"
+  ],
+  "pass": false
+ },
+ "X-05": {
+  "variant": "BASE",
+  "marks": {
+   "D1": 20,
+   "D2": 20,
+   "D3": 15,
+   "D4": 15,
+   "D5": 15,
+   "D6": 8
+  },
+  "total": 93,
+  "critical": [],
+  "pass": true
+ }
+}

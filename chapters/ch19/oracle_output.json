@@ -1,0 +1,166 @@
+{
+  "panel": {
+    "B0": 80.0,
+    "A1": 78.0,
+    "T2": 66.0,
+    "T4": 68.0
+  },
+  "baseline": [
+    46.7,
+    2,
+    18
+  ],
+  "assisted": [
+    83.9,
+    17,
+    18
+  ],
+  "delayed": [
+    67.7,
+    8,
+    13,
+    18
+  ],
+  "missing": {
+    "P-05": "LEFT_INSTITUTION",
+    "P-09": "ROLE_CHANGE",
+    "P-11": "ABSENT_ON_DAY",
+    "P-12": "LEFT_INSTITUTION",
+    "P-17": "DECLINED"
+  },
+  "obs_missing": {
+    "P-05": "LEFT_INSTITUTION",
+    "P-09": "ROLE_CHANGE",
+    "P-11": "ABSENT_ON_DAY",
+    "P-12": "LEFT_INSTITUTION",
+    "P-15": "SUPERVISOR_UNAVAILABLE",
+    "P-17": "DECLINED"
+  },
+  "attrition": [
+    53.1,
+    30.0
+  ],
+  "completer_gain": 14.6,
+  "bounds_mean": [
+    48.9,
+    76.7
+  ],
+  "bounds_pass": [
+    0.444,
+    0.615,
+    0.722
+  ],
+  "assumption_bounds": [
+    57.2,
+    68.3,
+    0.444,
+    0.667
+  ],
+  "relative": [
+    0.663,
+    1.026
+  ],
+  "two_number_gain": 37.2,
+  "individual_changes": [
+    [
+      30,
+      40
+    ],
+    [
+      10,
+      20
+    ],
+    [
+      10,
+      20,
+      30
+    ]
+  ],
+  "drop": 21.5,
+  "pilot": [
+    45.0,
+    83.75,
+    55.0,
+    8,
+    2
+  ],
+  "waitlist": [
+    45.0,
+    38.3,
+    0.562,
+    0.581
+  ],
+  "relative_change": [
+    0.362,
+    0.018
+  ],
+  "observation": [
+    12,
+    3.5,
+    6
+  ],
+  "observation_bounds": [
+    2.3,
+    4.0
+  ],
+  "by_institution": {
+    "DOM": [
+      5,
+      6,
+      4
+    ],
+    "XBG": [
+      3,
+      6,
+      1
+    ],
+    "DCB": [
+      5,
+      6,
+      3
+    ]
+  },
+  "acceptance": {
+    "valid_forms": [
+      "T2",
+      "T4"
+    ],
+    "valid_delays": [
+      28
+    ],
+    "scheduled": 8,
+    "observed": 5,
+    "missing": {
+      "C2-02": "ROLE_CHANGE",
+      "C2-04": "LEFT_INSTITUTION",
+      "C2-08": "ABSENT_ON_DAY"
+    },
+    "passes": 3,
+    "pass_rate_observed": 0.6,
+    "pass_rate_lower": 0.375,
+    "pass_rate_upper": 0.75,
+    "baseline_observed": 54.0,
+    "baseline_missing": 33.3
+  },
+  "retest": {
+    "valid_forms": [
+      "T2",
+      "T4"
+    ],
+    "valid_delays": [
+      35
+    ],
+    "scheduled": 6,
+    "observed": 4,
+    "missing": {
+      "C3-02": "DECLINED",
+      "C3-04": "ABSENT_ON_DAY"
+    },
+    "passes": 3,
+    "pass_rate_observed": 0.75,
+    "pass_rate_lower": 0.5,
+    "pass_rate_upper": 0.833,
+    "baseline_observed": 57.5,
+    "baseline_missing": 35.0
+  }
+}

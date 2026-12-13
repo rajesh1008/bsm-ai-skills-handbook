@@ -1,0 +1,20 @@
+{
+ "id": "CH21-R",
+ "situation": "Digital Cooperative Bank offline package 1.4.0 flips the sign of member share capital movements",
+ "troublesome_version": "1.4.0",
+ "previous_version": "1.3.2",
+ "manual_process": "CL-DCB-02",
+ "decision_day": 4,
+ "sync": {
+  "B-01": 1,
+  "B-02": 1,
+  "B-03": 2,
+  "B-04": 3,
+  "B-05": null,
+  "B-06": null,
+  "B-07": null,
+  "B-08": null,
+  "B-09": null
+ },
+ "cases_per_branch_day": 4
+}

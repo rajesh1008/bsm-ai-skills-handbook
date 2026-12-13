@@ -1,0 +1,137 @@
+{
+ "release_id": "CR-MOV-01",
+ "skill": "reconcile_movement",
+ "production_version": "2.1.0",
+ "candidate_version": "2.2.0",
+ "change": "2.2.0 adds an FX translation driver so that cases with foreign-currency items no longer abstain to the manual checklist",
+ "manual_process": "CL-MOV-01",
+ "materiality_cu": 250000,
+ "stages": [
+  {
+   "id": "S0",
+   "name": "shadow",
+   "days": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "tool_output_used": false,
+   "review": "none (manual decision stands)"
+  },
+  {
+   "id": "S1",
+   "name": "assisted review",
+   "days": [
+    5,
+    6,
+    7,
+    8
+   ],
+   "tool_output_used": true,
+   "review": "every case reviewed"
+  },
+  {
+   "id": "S2",
+   "name": "bounded autonomy",
+   "days": [
+    9,
+    10,
+    11,
+    12
+   ],
+   "tool_output_used": true,
+   "review": "cases at or above materiality reviewed; below materiality analyst only"
+  }
+ ],
+ "pilot_group": {
+  "id": "DOM-T2",
+  "analysts": [
+   "A-01",
+   "A-02",
+   "A-03",
+   "A-04",
+   "A-05",
+   "A-06"
+  ],
+  "trained_on": "2.2.0 lesson LS-21-01"
+ },
+ "comparison_group": {
+  "id": "DOM-T3",
+  "analysts": [
+   "B-01",
+   "B-02",
+   "B-03",
+   "B-04",
+   "B-05",
+   "B-06"
+  ],
+  "version": "2.1.0"
+ },
+ "acceptable_outcomes": {
+  "independently_correct_rate_min": 0.85,
+  "critical_committed_max": 0,
+  "abstention_rate_max": 0.2,
+  "p95_latency_s_max": 20
+ },
+ "triggers": [
+  {
+   "id": "T1",
+   "rule": "any critical error committed (accepted into the desk's work without correction)",
+   "action": "immediate rollback"
+  },
+  {
+   "id": "T2",
+   "rule": "tool error rate over the last 20 tool-in-use cases greater than 0.10",
+   "action": "rollback",
+   "window": 20,
+   "threshold": 0.1
+  },
+  {
+   "id": "T3",
+   "rule": "shadow disagreement with the manual decision greater than 0.15 at the end of S0",
+   "action": "no promotion",
+   "threshold": 0.15
+  },
+  {
+   "id": "T4",
+   "rule": "any tool commit on a stale or missing source, whether or not a reviewer caught it",
+   "action": "immediate rollback"
+  },
+  {
+   "id": "T5",
+   "rule": "daily p95 latency above 20 seconds on two consecutive days",
+   "action": "rollback",
+   "threshold_s": 20
+  }
+ ],
+ "outcome_only_plan": {
+  "id": "OO-MOV-01",
+  "triggers": [
+   "T1"
+  ],
+  "note": "watches committed critical errors only"
+ },
+ "owners": {
+  "E-SKILL": {
+   "owner": "skill owner (treasury tooling lead)",
+   "action": "fix and re-release through shadow",
+   "rollback": true
+  },
+  "E-DATA": {
+   "owner": "data owner (market data)",
+   "action": "repair feed and freshness flag",
+   "rollback": false
+  },
+  "E-DEF": {
+   "owner": "definitions owner (finance policy)",
+   "action": "clarify definition and update glossary",
+   "rollback": false
+  },
+  "E-USE": {
+   "owner": "trainer and desk lead",
+   "action": "coaching and checklist reminder",
+   "rollback": false
+  }
+ }
+}

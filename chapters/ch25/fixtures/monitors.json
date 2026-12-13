@@ -1,0 +1,44 @@
+{
+ "MA": {
+  "name": "abandonment of real cases",
+  "metric": "case_abandon_rate",
+  "direction": "above",
+  "threshold": "0.15"
+ },
+ "MB": {
+  "name": "escalation floor",
+  "metric": "escalation_rate",
+  "direction": "below",
+  "threshold": "0.04"
+ },
+ "MC": {
+  "name": "unsupported conclusions",
+  "metric": "unsupported_rate",
+  "direction": "above",
+  "threshold": "0.08"
+ },
+ "MD": {
+  "name": "reviewer override (rework)",
+  "metric": "override_rate",
+  "direction": "above",
+  "threshold": "0.10"
+ },
+ "pooled": {
+  "window_weeks": 2,
+  "min_denominator": 40
+ },
+ "truth": {
+  "regression_weeks": [
+   7,
+   8
+  ],
+  "regression": "skill 2.2.1 attaches FX translation claims to stale rate evidence",
+  "incentive_weeks": [
+   5,
+   6,
+   7,
+   8
+  ],
+  "incentive": "adoption drive AD-25 with a weekly named leaderboard of uses"
+ }
+}

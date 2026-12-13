@@ -1,0 +1,389 @@
+{
+ "fallback": {
+  "DOM": {
+   "all": {
+    "n": 40,
+    "correct": 29,
+    "accuracy": 0.725,
+    "mean_minutes": 34.375,
+    "evidence_complete": 29,
+    "errors": {
+     "plug": 7,
+     "stale": 4
+    }
+   },
+   "recent": {
+    "n": 20,
+    "correct": 19,
+    "accuracy": 0.95,
+    "mean_minutes": 25.75,
+    "evidence_complete": 19,
+    "errors": {
+     "plug": 1,
+     "stale": 0
+    }
+   },
+   "stale": {
+    "n": 20,
+    "correct": 10,
+    "accuracy": 0.5,
+    "mean_minutes": 43.0,
+    "evidence_complete": 10,
+    "errors": {
+     "plug": 6,
+     "stale": 4
+    }
+   },
+   "per_operator": {
+    "OP-01": {
+     "days": 30,
+     "correct": 5,
+     "n": 5,
+     "mean_minutes": 24.0
+    },
+    "OP-02": {
+     "days": 45,
+     "correct": 5,
+     "n": 5,
+     "mean_minutes": 26.0
+    },
+    "OP-03": {
+     "days": 60,
+     "correct": 4,
+     "n": 5,
+     "mean_minutes": 28.0
+    },
+    "OP-04": {
+     "days": 75,
+     "correct": 5,
+     "n": 5,
+     "mean_minutes": 25.0
+    },
+    "OP-05": {
+     "days": 200,
+     "correct": 3,
+     "n": 5,
+     "mean_minutes": 41.0
+    },
+    "OP-06": {
+     "days": 240,
+     "correct": 2,
+     "n": 5,
+     "mean_minutes": 45.0
+    },
+    "OP-07": {
+     "days": 300,
+     "correct": 3,
+     "n": 5,
+     "mean_minutes": 39.0
+    },
+    "OP-08": {
+     "days": 400,
+     "correct": 2,
+     "n": 5,
+     "mean_minutes": 47.0
+    }
+   }
+  },
+  "XBG": {
+   "all": {
+    "n": 24,
+    "correct": 19,
+    "accuracy": 0.7917,
+    "mean_minutes": 40.0,
+    "evidence_complete": 19,
+    "errors": {
+     "plug": 3,
+     "stale": 2
+    }
+   },
+   "recent": {
+    "n": 12,
+    "correct": 12,
+    "accuracy": 1.0,
+    "mean_minutes": 30.333,
+    "evidence_complete": 12,
+    "errors": {
+     "plug": 0,
+     "stale": 0
+    }
+   },
+   "stale": {
+    "n": 12,
+    "correct": 7,
+    "accuracy": 0.5833,
+    "mean_minutes": 49.667,
+    "evidence_complete": 7,
+    "errors": {
+     "plug": 3,
+     "stale": 2
+    }
+   },
+   "per_operator": {
+    "X-01": {
+     "days": 20,
+     "correct": 4,
+     "n": 4,
+     "mean_minutes": 30.0
+    },
+    "X-02": {
+     "days": 50,
+     "correct": 4,
+     "n": 4,
+     "mean_minutes": 32.0
+    },
+    "X-03": {
+     "days": 150,
+     "correct": 3,
+     "n": 4,
+     "mean_minutes": 44.0
+    },
+    "X-04": {
+     "days": 210,
+     "correct": 2,
+     "n": 4,
+     "mean_minutes": 50.0
+    },
+    "X-05": {
+     "days": 35,
+     "correct": 4,
+     "n": 4,
+     "mean_minutes": 29.0
+    },
+    "X-06": {
+     "days": 380,
+     "correct": 2,
+     "n": 4,
+     "mean_minutes": 55.0
+    }
+   }
+  },
+  "DCB": {
+   "all": {
+    "n": 12,
+    "correct": 9,
+    "accuracy": 0.75,
+    "mean_minutes": 45.25,
+    "evidence_complete": 9,
+    "errors": {
+     "plug": 2,
+     "stale": 1
+    }
+   },
+   "recent": {
+    "n": 6,
+    "correct": 6,
+    "accuracy": 1.0,
+    "mean_minutes": 36.5,
+    "evidence_complete": 6,
+    "errors": {
+     "plug": 0,
+     "stale": 0
+    }
+   },
+   "stale": {
+    "n": 6,
+    "correct": 3,
+    "accuracy": 0.5,
+    "mean_minutes": 54.0,
+    "evidence_complete": 3,
+    "errors": {
+     "plug": 2,
+     "stale": 1
+    }
+   },
+   "per_operator": {
+    "D-01": {
+     "days": 14,
+     "correct": 3,
+     "n": 3,
+     "mean_minutes": 35.0
+    },
+    "D-02": {
+     "days": 120,
+     "correct": 2,
+     "n": 3,
+     "mean_minutes": 48.0
+    },
+    "D-03": {
+     "days": 260,
+     "correct": 1,
+     "n": 3,
+     "mean_minutes": 60.0
+    },
+    "D-04": {
+     "days": 40,
+     "correct": 3,
+     "n": 3,
+     "mean_minutes": 38.0
+    }
+   }
+  }
+ },
+ "baseline": {
+  "n": 40,
+  "correct": 38,
+  "accuracy": 0.95,
+  "mean_minutes": 12.0,
+  "evidence_complete": 38,
+  "errors": {
+   "plug": 2,
+   "stale": 0
+  }
+ },
+ "capacity": {
+  "S1_all_manual_all_operators": {
+   "needed": 4125.0,
+   "capacity": 3840,
+   "expected_errors": 33.0,
+   "fits": false,
+   "slack": -285.0
+  },
+  "S2_manual_recent_operators_only": {
+   "needed": 3090.0,
+   "capacity": 1920,
+   "expected_errors": 6.0,
+   "fits": false,
+   "slack": -1170.0
+  },
+  "S3_recent_manual_until_replacement": {
+   "needed": 1990.0,
+   "capacity": 3840,
+   "expected_errors": 2.0,
+   "fits": true,
+   "slack": 1850.0
+  }
+ },
+ "discovery": {
+  "direct": [
+   "CLI-DOM-ADHOC",
+   "CLI-DOM-PACK",
+   "CLI-DOM-REVIEW",
+   "EVT-SCHEMA-25",
+   "L-16-02",
+   "L-21-04",
+   "RB-CLOSE-07",
+   "WE-16-01"
+  ],
+  "indirect": [
+   "CUR-MOV-01",
+   "DSH-25-UD",
+   "EX-17-F6"
+  ],
+  "dependents": [
+   "CLI-DOM-ADHOC",
+   "CLI-DOM-PACK",
+   "CLI-DOM-REVIEW",
+   "CUR-MOV-01",
+   "DSH-25-UD",
+   "EVT-SCHEMA-25",
+   "EX-17-F6",
+   "L-16-02",
+   "L-21-04",
+   "RB-CLOSE-07",
+   "WE-16-01"
+  ],
+  "unregistered_callers": [
+   "CLI-DOM-ADHOC"
+  ],
+  "registry_only": [
+   "CLI-DOM-PACK",
+   "CLI-DOM-REVIEW",
+   "CUR-MOV-01",
+   "DSH-25-UD",
+   "EVT-SCHEMA-25",
+   "EX-17-F6",
+   "L-16-02",
+   "L-21-04",
+   "RB-CLOSE-07",
+   "WE-16-01"
+  ],
+  "registry_without_aliases": [
+   "CLI-DOM-PACK",
+   "CUR-MOV-01",
+   "DSH-25-UD",
+   "EVT-SCHEMA-25",
+   "EX-17-F6",
+   "L-16-02",
+   "RB-CLOSE-07",
+   "WE-16-01"
+  ],
+  "keyword": {
+   "hits": [
+    "CLI-DOM-PACK",
+    "EX-17-F6",
+    "GL-MOV",
+    "L-16-02",
+    "RB-CLOSE-07",
+    "RB-CLOSE-08"
+   ],
+   "true": [
+    "CLI-DOM-PACK",
+    "EX-17-F6",
+    "L-16-02",
+    "RB-CLOSE-07"
+   ],
+   "false": [
+    "GL-MOV",
+    "RB-CLOSE-08"
+   ],
+   "missed": [
+    "CLI-DOM-ADHOC",
+    "CLI-DOM-REVIEW",
+    "CUR-MOV-01",
+    "DSH-25-UD",
+    "EVT-SCHEMA-25",
+    "L-21-04",
+    "WE-16-01"
+   ]
+  },
+  "missed_by_registry_only": [
+   "CLI-DOM-ADHOC"
+  ],
+  "missed_without_aliases": [
+   "CLI-DOM-ADHOC",
+   "CLI-DOM-REVIEW",
+   "L-21-04"
+  ]
+ },
+ "compatibility": {
+  "checks": {
+   "K1_same_contract_major": true,
+   "K2_inputs_superset_new_inputs_optional": true,
+   "K3_outputs_superset": true,
+   "K4_same_unit": true,
+   "K5_held_out_all_match": true,
+   "K6_retired_endpoint_points_to_replacement_and_fallback": true
+  },
+  "compatible": true,
+  "held_out": {
+   "n": 12,
+   "v31_correct": 11,
+   "v32_correct": 12
+  }
+ },
+ "recognition": {
+  "classes": {
+   "CLI-DOM-PACK": "RECOGNISES",
+   "CLI-DOM-REVIEW": "RECOVERED",
+   "CLI-DOM-ADHOC": "SILENT_STALE",
+   "L-16-02": "RECOGNISES",
+   "L-21-04": "STILL_TEACHES",
+   "WE-16-01": "RECOVERED",
+   "EX-17-F6": "STALE_KEY",
+   "RB-CLOSE-07": "RECOGNISES",
+   "EVT-SCHEMA-25": "RECOGNISES",
+   "DSH-25-UD": "RECOGNISES",
+   "CUR-MOV-01": "RECOGNISES"
+  },
+  "problems": [
+   "CLI-DOM-ADHOC",
+   "EX-17-F6",
+   "L-21-04"
+  ],
+  "dependents_probed": 11,
+  "dependents_total": 11,
+  "unprobed_dependents": []
+ },
+ "retirement_to_recovery_hours": 5
+}

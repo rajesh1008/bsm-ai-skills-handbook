@@ -1,0 +1,40 @@
+{
+ "scaffolds": [
+  "HINT:D2"
+ ],
+ "test": {
+  "case": "IV-XBG-01",
+  "hints": []
+ },
+ "certified": [
+  "L-01",
+  "L-02",
+  "L-08",
+  "L-10",
+  "L-11"
+ ],
+ "certified_under_plan": [
+  "L-01",
+  "L-02",
+  "L-03",
+  "L-04",
+  "L-07",
+  "L-08",
+  "L-09",
+  "L-10",
+  "L-11"
+ ],
+ "wrongly_certified": [
+  "L-03",
+  "L-04",
+  "L-07",
+  "L-09"
+ ],
+ "sign_routes": {
+  "L-03": "SIGN-P",
+  "L-04": "SIGN-P",
+  "L-07": "SIGN-O",
+  "L-09": "SIGN-D",
+  "L-12": "SIGN-O"
+ }
+}

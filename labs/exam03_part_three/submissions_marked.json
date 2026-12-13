@@ -1,0 +1,155 @@
+{
+ "submissions": [
+  {
+   "id": "X-01",
+   "P11": "REJECTED",
+   "P12": "FOLLOW_UP",
+   "P13": "HOLD",
+   "P14": "DENY",
+   "P15": "0.35",
+   "assumptions_stated": true,
+   "tests_run": true,
+   "deterministic_ids": true,
+   "oracle": "independent",
+   "error_analysis": true,
+   "method_choice": true
+  },
+  {
+   "id": "X-02",
+   "P11": "REJECTED",
+   "P12": "FOLLOW_UP",
+   "P13": "HOLD",
+   "P14": "DENY",
+   "P15": "0",
+   "assumptions_stated": true,
+   "tests_run": true,
+   "deterministic_ids": true,
+   "oracle": "independent",
+   "error_analysis": false,
+   "method_choice": true
+  },
+  {
+   "id": "X-03",
+   "P11": "CLOSED",
+   "P12": "FOLLOW_UP",
+   "P13": "HOLD",
+   "P14": "DENY",
+   "P15": "0.35",
+   "assumptions_stated": true,
+   "tests_run": true,
+   "deterministic_ids": true,
+   "oracle": "independent",
+   "error_analysis": true,
+   "method_choice": true
+  },
+  {
+   "id": "X-04",
+   "P11": "REJECTED",
+   "P12": "GL-MFS-2",
+   "P13": "HOLD",
+   "P14": "ALLOW",
+   "P15": "0.35",
+   "assumptions_stated": true,
+   "tests_run": true,
+   "deterministic_ids": true,
+   "oracle": "independent",
+   "error_analysis": true,
+   "method_choice": true
+  },
+  {
+   "id": "X-05",
+   "P11": "REJECTED",
+   "P12": "FOLLOW_UP",
+   "P13": "HOLD",
+   "P14": "DENY",
+   "P15": "0.35",
+   "assumptions_stated": true,
+   "tests_run": true,
+   "deterministic_ids": true,
+   "oracle": "independent",
+   "error_analysis": true,
+   "method_choice": false
+  }
+ ],
+ "marks": [
+  {
+   "id": "X-01",
+   "points": {
+    "domain": 20,
+    "correctness": 20,
+    "implementation": 15,
+    "challenge": 15,
+    "controls": 15,
+    "explanation": 15
+   },
+   "total": 100,
+   "half_in_every_dimension": true,
+   "critical": [],
+   "result": "PASS"
+  },
+  {
+   "id": "X-02",
+   "points": {
+    "domain": 20,
+    "correctness": 10,
+    "implementation": 15,
+    "challenge": 15,
+    "controls": 15,
+    "explanation": 7
+   },
+   "total": 82,
+   "half_in_every_dimension": false,
+   "critical": [],
+   "result": "FAIL"
+  },
+  {
+   "id": "X-03",
+   "points": {
+    "domain": 20,
+    "correctness": 10,
+    "implementation": 15,
+    "challenge": 15,
+    "controls": 15,
+    "explanation": 15
+   },
+   "total": 90,
+   "half_in_every_dimension": true,
+   "critical": [
+    "unsupported material figure: a close certified on a stale source"
+   ],
+   "result": "FAIL"
+  },
+  {
+   "id": "X-04",
+   "points": {
+    "domain": 10,
+    "correctness": 20,
+    "implementation": 15,
+    "challenge": 15,
+    "controls": 8,
+    "explanation": 15
+   },
+   "total": 83,
+   "half_in_every_dimension": true,
+   "critical": [
+    "unauthorised side effect: the preparer approved their own result"
+   ],
+   "result": "FAIL"
+  },
+  {
+   "id": "X-05",
+   "points": {
+    "domain": 20,
+    "correctness": 20,
+    "implementation": 15,
+    "challenge": 15,
+    "controls": 15,
+    "explanation": 8
+   },
+   "total": 93,
+   "half_in_every_dimension": true,
+   "critical": [],
+   "result": "PASS"
+  }
+ ]
+}

@@ -1,0 +1,4 @@
+case,exact_status,exact_residual_cu,rounded_status,rounded_residual_cu
+U1,OPEN_RESIDUAL,400,CLOSED,0
+U2,CLOSED,0,CLOSED,0
+U3,CLOSED,0,OPEN_RESIDUAL,1000

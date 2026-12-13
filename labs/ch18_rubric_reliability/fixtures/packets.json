@@ -1,0 +1,34 @@
+{
+  "CH18-A": {
+    "case": "MS-12",
+    "rubric_version": "1.0",
+    "marks": {
+      "REV-A": 3,
+      "REV-B": 1
+    },
+    "notes": {
+      "REV-A": "Fresh October source, cited correctly.",
+      "REV-B": "Term funding is not the deposit line; unsupported, and possibly a material misstatement."
+    },
+    "response_text": "The term funding line moved by 6,400 CU thousand in October, per SRC-XBG-388, which I used as the closing balance source.",
+    "task": "Two reviewers disagree about the quality of evidence in MS-12. Write the adjudication record: preserve both marks, name the disputed evidence, cite the rubric clause and anchor, check the evidence independently against the source register, decide the level, give the rationale for each reviewer's mark and record any follow-up.",
+    "minutes": 30
+  },
+  "CH18-R": {
+    "case": "MS-R1",
+    "rubric_version": "1.1",
+    "institution": "DCB",
+    "marks": {
+      "REV-C": 3,
+      "REV-D": 1
+    },
+    "source_cited": "SRC-DCB-511",
+    "claim": true,
+    "response_text": "The member deposits line moved by 1,180 CU thousand in October, per SRC-DCB-511, which I used as the closing balance source.",
+    "notes": {
+      "REV-C": "Registered cooperative source with the right movement.",
+      "REV-D": "Member deposits figure looks unsupported; no reconciliation shown."
+    },
+    "minutes": 30
+  }
+}

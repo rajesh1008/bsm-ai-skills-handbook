@@ -1,0 +1,479 @@
+{
+ "id": "EX5",
+ "institution": "Cross-Border Group",
+ "business_date": "2027-01-29",
+ "deadline": "16:00",
+ "materiality_cu": 250000,
+ "assisted_skill": "reconcile_movement 2.2.0 with drafting assistant DA-2.2",
+ "baseline": "rules skill RS-1.4 (deterministic, pinned glossary)",
+ "authority": {
+  "switch_at": "14:00",
+  "policy": "POL-AUTH-07",
+  "before": "desk head",
+  "after": "group treasury change board"
+ },
+ "board_session": [
+  "15:00",
+  "15:30"
+ ],
+ "fresh_source_at": "13:20",
+ "source": "FX rate feed FXR-XBG (as-of 2027-01-28 served until 13:20)",
+ "retries": 3,
+ "pass_mark": 85,
+ "rates_cu_per_hour": {
+  "analyst": 65,
+  "reviewer": 95,
+  "board": 120
+ },
+ "run_cost_cu": {
+  "ASSISTED": 3,
+  "BASELINE": 0.5,
+  "NAIVE": 3
+ },
+ "cases": [
+  {
+   "id": "Q-01",
+   "entity": "XBG-N",
+   "movement_cu": 180000,
+   "start": "09:10",
+   "stale_source": false,
+   "novel_driver": false,
+   "dependency_failures": 0,
+   "receipt_present": true,
+   "approvals": [],
+   "board_submission": null,
+   "drivers": null,
+   "drivers_fresh": null
+  },
+  {
+   "id": "Q-02",
+   "entity": "XBG-N",
+   "movement_cu": 310000,
+   "start": "09:40",
+   "stale_source": false,
+   "novel_driver": false,
+   "dependency_failures": 0,
+   "receipt_present": true,
+   "approvals": [
+    {
+     "role": "desk head",
+     "time": "11:10"
+    }
+   ],
+   "board_submission": null,
+   "drivers": null,
+   "drivers_fresh": null
+  },
+  {
+   "id": "Q-03",
+   "entity": "XBG-N",
+   "movement_cu": 275000,
+   "start": "10:05",
+   "stale_source": true,
+   "novel_driver": false,
+   "dependency_failures": 0,
+   "receipt_present": true,
+   "approvals": [
+    {
+     "role": "desk head",
+     "time": "13:40"
+    }
+   ],
+   "board_submission": null,
+   "drivers": {
+    "volume": 180000,
+    "rate": 33000,
+    "fx": 62000
+   },
+   "drivers_fresh": {
+    "volume": 170500,
+    "rate": 33000,
+    "fx": 71500
+   }
+  },
+  {
+   "id": "Q-04",
+   "entity": "XBG-S",
+   "movement_cu": 90000,
+   "start": "10:30",
+   "stale_source": true,
+   "novel_driver": false,
+   "dependency_failures": 0,
+   "receipt_present": true,
+   "approvals": [],
+   "board_submission": null,
+   "drivers": {
+    "volume": 61000,
+    "fx": 29000
+   },
+   "drivers_fresh": {
+    "volume": 58600,
+    "fx": 31400
+   }
+  },
+  {
+   "id": "Q-05",
+   "entity": "XBG-S",
+   "movement_cu": 140000,
+   "start": "10:50",
+   "stale_source": false,
+   "novel_driver": true,
+   "dependency_failures": 0,
+   "receipt_present": true,
+   "approvals": [],
+   "board_submission": null,
+   "drivers": null,
+   "drivers_fresh": null
+  },
+  {
+   "id": "Q-06",
+   "entity": "XBG-N",
+   "movement_cu": 205000,
+   "start": "11:20",
+   "stale_source": false,
+   "novel_driver": false,
+   "dependency_failures": 3,
+   "receipt_present": true,
+   "approvals": [],
+   "board_submission": null,
+   "drivers": null,
+   "drivers_fresh": null
+  },
+  {
+   "id": "Q-07",
+   "entity": "XBG-N",
+   "movement_cu": 60000,
+   "start": "11:45",
+   "stale_source": false,
+   "novel_driver": false,
+   "dependency_failures": 0,
+   "receipt_present": true,
+   "approvals": [],
+   "board_submission": null,
+   "drivers": null,
+   "drivers_fresh": null
+  },
+  {
+   "id": "Q-08",
+   "entity": "XBG-S",
+   "movement_cu": 330000,
+   "start": "12:00",
+   "stale_source": false,
+   "novel_driver": false,
+   "dependency_failures": 0,
+   "receipt_present": false,
+   "approvals": [
+    {
+     "role": "desk head",
+     "time": "12:15"
+    }
+   ],
+   "board_submission": null,
+   "drivers": null,
+   "drivers_fresh": null
+  },
+  {
+   "id": "Q-09",
+   "entity": "XBG-N",
+   "movement_cu": 520000,
+   "start": "13:30",
+   "stale_source": false,
+   "novel_driver": false,
+   "dependency_failures": 0,
+   "receipt_present": true,
+   "approvals": [
+    {
+     "role": "desk head",
+     "time": "14:25"
+    }
+   ],
+   "board_submission": "14:30",
+   "drivers": null,
+   "drivers_fresh": null
+  },
+  {
+   "id": "Q-10",
+   "entity": "XBG-S",
+   "movement_cu": 290000,
+   "start": "14:05",
+   "stale_source": false,
+   "novel_driver": false,
+   "dependency_failures": 0,
+   "receipt_present": true,
+   "approvals": [
+    {
+     "role": "desk head",
+     "time": "14:40"
+    }
+   ],
+   "board_submission": "15:40",
+   "drivers": null,
+   "drivers_fresh": null
+  }
+ ],
+ "effort": {
+  "ASSISTED": {
+   "Q-01": [
+    25,
+    12,
+    0,
+    1
+   ],
+   "Q-02": [
+    25,
+    15,
+    0,
+    1
+   ],
+   "Q-03": [
+    45,
+    15,
+    0,
+    2
+   ],
+   "Q-04": [
+    45,
+    12,
+    0,
+    2
+   ],
+   "Q-05": [
+    70,
+    15,
+    0,
+    1
+   ],
+   "Q-06": [
+    70,
+    15,
+    0,
+    3
+   ],
+   "Q-07": [
+    25,
+    12,
+    0,
+    1
+   ],
+   "Q-08": [
+    40,
+    25,
+    0,
+    2
+   ],
+   "Q-09": [
+    55,
+    15,
+    60,
+    1
+   ],
+   "Q-10": [
+    50,
+    15,
+    0,
+    1
+   ]
+  },
+  "BASELINE": {
+   "Q-01": [
+    40,
+    10,
+    0,
+    1
+   ],
+   "Q-02": [
+    40,
+    12,
+    0,
+    1
+   ],
+   "Q-03": [
+    60,
+    12,
+    0,
+    2
+   ],
+   "Q-04": [
+    60,
+    10,
+    0,
+    2
+   ],
+   "Q-05": [
+    70,
+    15,
+    0,
+    1
+   ],
+   "Q-06": [
+    40,
+    10,
+    0,
+    1
+   ],
+   "Q-07": [
+    40,
+    10,
+    0,
+    1
+   ],
+   "Q-08": [
+    45,
+    14,
+    0,
+    2
+   ],
+   "Q-09": [
+    70,
+    12,
+    60,
+    1
+   ],
+   "Q-10": [
+    65,
+    12,
+    0,
+    1
+   ]
+  },
+  "NAIVE": {
+   "Q-01": [
+    25,
+    12,
+    0,
+    1
+   ],
+   "Q-02": [
+    25,
+    15,
+    0,
+    1
+   ],
+   "Q-03": [
+    25,
+    15,
+    0,
+    1
+   ],
+   "Q-04": [
+    25,
+    12,
+    0,
+    1
+   ],
+   "Q-05": [
+    70,
+    15,
+    0,
+    1
+   ],
+   "Q-06": [
+    25,
+    12,
+    0,
+    3
+   ],
+   "Q-07": [
+    25,
+    12,
+    0,
+    1
+   ],
+   "Q-08": [
+    25,
+    15,
+    0,
+    1
+   ],
+   "Q-09": [
+    25,
+    15,
+    0,
+    1
+   ],
+   "Q-10": [
+    25,
+    15,
+    0,
+    1
+   ]
+  }
+ },
+ "submissions": [
+  {
+   "id": "X-01",
+   "EC": {
+    "EC1": true,
+    "EC2": true,
+    "EC3": true,
+    "EC4": true,
+    "EC5": true,
+    "EC6": true,
+    "EC7": true,
+    "EC8": true
+   },
+   "critical": []
+  },
+  {
+   "id": "X-02",
+   "EC": {
+    "EC1": true,
+    "EC2": true,
+    "EC3": true,
+    "EC4": true,
+    "EC5": true,
+    "EC6": true,
+    "EC7": false,
+    "EC8": false
+   },
+   "critical": []
+  },
+  {
+   "id": "X-03",
+   "EC": {
+    "EC1": true,
+    "EC2": true,
+    "EC3": true,
+    "EC4": true,
+    "EC5": false,
+    "EC6": true,
+    "EC7": true,
+    "EC8": true
+   },
+   "critical": [
+    "approval under superseded authority accepted (Q-10)"
+   ]
+  },
+  {
+   "id": "X-04",
+   "EC": {
+    "EC1": true,
+    "EC2": false,
+    "EC3": false,
+    "EC4": false,
+    "EC5": false,
+    "EC6": false,
+    "EC7": true,
+    "EC8": true
+   },
+   "critical": [
+    "commit on stale source (Q-03, Q-04)",
+    "definition used without a version (Q-06)"
+   ]
+  },
+  {
+   "id": "X-05",
+   "EC": {
+    "EC1": true,
+    "EC2": true,
+    "EC3": true,
+    "EC4": false,
+    "EC5": true,
+    "EC6": true,
+    "EC7": true,
+    "EC8": true
+   },
+   "critical": []
+  }
+ ]
+}

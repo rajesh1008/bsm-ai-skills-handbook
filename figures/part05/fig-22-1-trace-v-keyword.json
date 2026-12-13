@@ -1,0 +1,7 @@
+{
+  "id": "fig-22-1-trace-v-keyword",
+  "caption": "Figure 22.1: Two ways of finding what a policy change touches. The dependency trace finds all nine affected artefacts and nothing else; the keyword search finds three of them, misses six, including both indirect lessons, and returns four artefacts that the change does not touch.",
+  "alt": "Two stacked horizontal bars. Dependency trace: 9 affected and found. Keyword search: 3 affected and found, 6 affected but missed, 4 found but not affected.",
+  "source": "labs/ch22_governance_change/governance.py",
+  "data": "fig-22-1-trace-v-keyword.csv"
+}

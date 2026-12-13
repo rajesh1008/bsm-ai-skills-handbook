@@ -1,0 +1,41 @@
+{
+  "id": "CH23-A",
+  "gross": 400.0,
+  "net": 99.75,
+  "net_if_coaching_support_omitted": 169.75,
+  "coaching_h": 40.0,
+  "support_h": 30.0,
+  "cost_per_correct": {
+    "MANUAL": 312.36,
+    "LM": 352.61
+  },
+  "total_cost_change": 3697.5,
+  "recommendation": "do not adopt on hours",
+  "rubric": {
+    "EC1": {
+      "criterion": "net hours across all roles, not gross analyst hours",
+      "weight": 20
+    },
+    "EC2": {
+      "criterion": "coaching hours included",
+      "weight": 20
+    },
+    "EC3": {
+      "criterion": "support hours included",
+      "weight": 15
+    },
+    "EC4": {
+      "criterion": "review and rework hours included",
+      "weight": 15
+    },
+    "EC5": {
+      "criterion": "denominator is independently correct cases",
+      "weight": 10
+    },
+    "EC6": {
+      "criterion": "recommendation consistent with cost per independently correct case",
+      "weight": 20
+    }
+  },
+  "pass_mark": 85
+}

@@ -1,0 +1,7 @@
+{
+  "id": "fig-27-1-familiar-v-blind",
+  "caption": "Figure 27.1: Each line joins one candidate's familiar-form score to the same candidate's blind-form score. On the familiar form every candidate scores 80 or more and the two groups are indistinguishable; on the blind form the five template imitators fall to 60 or below and only C-01, C-02 and C-03 pass.",
+  "alt": "Slope chart of ten candidates from familiar form to blind form. All start between 80 and 100. Independent reasoners C-01, C-02, C-03 stay at 80 or above; C-08 and C-09 fall to 60 and 55; template imitators fall to between 0 and 60.",
+  "source": "labs/ch27_hidden_case/hidden_case.py",
+  "data": "fig-27-1-familiar-v-blind.csv"
+}

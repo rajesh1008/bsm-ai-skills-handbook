@@ -1,0 +1,143 @@
+{
+  "sla_days": {
+    "trainer": 2,
+    "champion": 3,
+    "definition_owner": 5,
+    "path_total": 10
+  },
+  "questions": [
+    {
+      "id": "OH-01",
+      "week": 1,
+      "kind": "term",
+      "term": "operational deposit",
+      "in_glossary": true,
+      "resolved_by": "trainer",
+      "days": 0
+    },
+    {
+      "id": "OH-02",
+      "week": 1,
+      "kind": "tool",
+      "resolved_by": "trainer",
+      "days": 0
+    },
+    {
+      "id": "OH-03",
+      "week": 1,
+      "kind": "rubric",
+      "resolved_by": "trainer",
+      "days": 1
+    },
+    {
+      "id": "OH-04",
+      "week": 2,
+      "kind": "term",
+      "term": "core deposits",
+      "in_glossary": false,
+      "resolved_by": "definition_owner",
+      "days": 9
+    },
+    {
+      "id": "OH-05",
+      "week": 2,
+      "kind": "tool",
+      "resolved_by": "trainer",
+      "days": 1
+    },
+    {
+      "id": "OH-06",
+      "week": 2,
+      "kind": "term",
+      "term": "stable funding",
+      "in_glossary": true,
+      "resolved_by": "trainer",
+      "days": 0
+    },
+    {
+      "id": "OH-07",
+      "week": 3,
+      "kind": "term",
+      "term": "sticky balance",
+      "in_glossary": false,
+      "resolved_by": "champion",
+      "days": 3
+    },
+    {
+      "id": "OH-08",
+      "week": 3,
+      "kind": "rubric",
+      "resolved_by": "trainer",
+      "days": 0
+    },
+    {
+      "id": "OH-09",
+      "week": 3,
+      "kind": "term",
+      "term": "core deposits",
+      "in_glossary": true,
+      "resolved_by": "term_register",
+      "days": 0
+    },
+    {
+      "id": "OH-10",
+      "week": 4,
+      "kind": "term",
+      "term": "member savings balance",
+      "in_glossary": false,
+      "resolved_by": "definition_owner",
+      "days": 12
+    },
+    {
+      "id": "OH-11",
+      "week": 4,
+      "kind": "process",
+      "resolved_by": "trainer",
+      "days": 1
+    },
+    {
+      "id": "OH-12",
+      "week": 4,
+      "kind": "tool",
+      "resolved_by": "champion",
+      "days": 2
+    },
+    {
+      "id": "OH-13",
+      "week": 5,
+      "kind": "term",
+      "term": "behavioural maturity",
+      "in_glossary": false,
+      "resolved_by": "definition_owner",
+      "days": 7,
+      "improvised_first": true
+    },
+    {
+      "id": "OH-14",
+      "week": 5,
+      "kind": "rubric",
+      "resolved_by": "trainer",
+      "days": 0
+    },
+    {
+      "id": "OH-15",
+      "week": 6,
+      "kind": "term",
+      "term": "managed rate",
+      "in_glossary": false,
+      "resolved_by": null,
+      "days": null,
+      "escalated_to": "definition_owner"
+    },
+    {
+      "id": "OH-16",
+      "week": 6,
+      "kind": "process",
+      "resolved_by": "trainer",
+      "days": 0
+    }
+  ],
+  "learners": 8,
+  "weeks": 6,
+  "minutes_per_question": 20
+}

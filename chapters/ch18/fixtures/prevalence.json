@@ -1,0 +1,40 @@
+{
+  "n": 40,
+  "tables": [
+    {
+      "id": "P50",
+      "both_fail": 18,
+      "a_only": 2,
+      "b_only": 2,
+      "both_pass": 18
+    },
+    {
+      "id": "P20",
+      "both_fail": 6,
+      "a_only": 2,
+      "b_only": 2,
+      "both_pass": 30
+    },
+    {
+      "id": "P10",
+      "both_fail": 2,
+      "a_only": 2,
+      "b_only": 2,
+      "both_pass": 34
+    },
+    {
+      "id": "P05",
+      "both_fail": 0,
+      "a_only": 2,
+      "b_only": 2,
+      "both_pass": 36
+    },
+    {
+      "id": "P00",
+      "both_fail": 0,
+      "a_only": 0,
+      "b_only": 0,
+      "both_pass": 40
+    }
+  ]
+}

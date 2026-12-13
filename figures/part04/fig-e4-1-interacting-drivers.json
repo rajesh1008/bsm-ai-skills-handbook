@@ -1,0 +1,7 @@
+{
+  "id": "fig-e4-1-interacting-drivers",
+  "caption": "Figure E4.1: The two drivers the examiner changed. Reverting the rubric alone moves no learner; removing the exposed items alone moves three; doing both moves seven. The lines are not parallel, so the effects interact, and the fresh rerun lands close to the corner where both are removed.",
+  "alt": "Two lines over rubric v1.1 and v1.0. With exposed items included, passes are 11 and 11. With exposed items excluded, passes are 8 and 4. A dotted horizontal line marks the fresh rerun at 5 passes.",
+  "source": "labs/exam04_part_four/exam.py",
+  "data": "fig-e4-1-interacting-drivers.csv"
+}

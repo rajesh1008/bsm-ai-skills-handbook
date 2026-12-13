@@ -1,0 +1,48 @@
+{
+ "O7": {
+  "consumer": "AN-DESK",
+  "skill": "SK-COM-01",
+  "version": "1.2.0",
+  "date": "2026-12-15",
+  "allowed": false,
+  "codes": [
+   "REG-EXPIRED",
+   "REG-DEP-EXPIRED"
+  ],
+  "detail": [
+   "approval APR-0301 expired 2026-11-30",
+   "dependency SK-REC-01 ^1.1: approval APR-0202 expired 2026-11-30"
+  ],
+  "previously_approved_and_expired": true,
+  "acting_owner": "P-05",
+  "acting_owner_name": "T. Lindqvist",
+  "named_owner": "P-06",
+  "basis": "RP-2 fallback role",
+  "chain": [
+   {
+    "person": "P-06",
+    "name": "K. Osei",
+    "basis": "named owner",
+    "status": "left on 2026-12-01"
+   },
+   {
+    "person": "P-07",
+    "name": "R. Haddad",
+    "basis": "RP-2 deputy",
+    "status": "absent 2026-12-14 to 2026-12-24"
+   },
+   {
+    "person": "P-05",
+    "name": "T. Lindqvist",
+    "basis": "RP-2 fallback role",
+    "status": "available"
+   }
+  ],
+  "naive": {
+   "approver": "P-05",
+   "owner_at_approval": "P-03",
+   "owner_field_today": "P-06",
+   "first_owner": "P-03"
+  }
+ }
+}

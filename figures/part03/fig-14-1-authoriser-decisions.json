@@ -1,0 +1,7 @@
+{
+  "id": "fig-14-1-authoriser-decisions",
+  "caption": "Figure 14.1: Decisions on the fourteen invocation requests. Each baseline is wrong on five requests, but not the same five: the prompt-trusting authoriser errs on E11, E14, E19, E25 and E28; the service-only authoriser on E13, E14, E16, E19 and E25.",
+  "alt": "Grid of fourteen requests by three authorisers, dark for allow and white for deny. The policy engine row is the reference. The prompt-trusting row differs on E11, E14, E19, E25 and E28; the service-only row differs on E13, E14, E16, E19 and E25.",
+  "source": "labs/ch14_entitlements/entitle.py",
+  "data": "fig-14-1-authoriser-decisions.csv"
+}

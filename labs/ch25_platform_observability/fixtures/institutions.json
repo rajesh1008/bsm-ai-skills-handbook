@@ -1,0 +1,77 @@
+{
+ "k_min": 3,
+ "XBG": {
+  "name": "Cross-Border Group",
+  "units": {
+   "XBG-N": {
+    "tokens": 3,
+    "uses": 40
+   },
+   "XBG-S": {
+    "tokens": 2,
+    "uses": 22
+   }
+  }
+ },
+ "DCB": {
+  "name": "Digital Cooperative Bank",
+  "cases_per_branch_day": 4,
+  "working_days": 5,
+  "close_day": 7,
+  "branches": {
+   "B1": {
+    "tokens": 2,
+    "lag": 0,
+    "region": "R-N"
+   },
+   "B2": {
+    "tokens": 1,
+    "lag": 1,
+    "region": "R-N"
+   },
+   "B3": {
+    "tokens": 2,
+    "lag": 3,
+    "region": "R-N"
+   },
+   "B4": {
+    "tokens": 2,
+    "lag": 0,
+    "region": "R-C"
+   },
+   "B5": {
+    "tokens": 1,
+    "lag": 2,
+    "region": "R-C"
+   },
+   "B6": {
+    "tokens": 2,
+    "lag": 3,
+    "region": "R-C"
+   },
+   "B7": {
+    "tokens": 1,
+    "lag": 1,
+    "region": "R-S"
+   },
+   "B8": {
+    "tokens": 2,
+    "lag": 0,
+    "region": "R-S"
+   },
+   "B9": {
+    "tokens": 2,
+    "lag": 2,
+    "region": "R-S"
+   }
+  }
+ },
+ "DOM": {
+  "name": "Domestic Bank",
+  "units": {
+   "DOM-T2": {
+    "tokens": 6
+   }
+  }
+ }
+}

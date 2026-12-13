@@ -1,0 +1,386 @@
+{
+ "governed_2026_11_30": {
+  "MC-FTD-BAL": {
+   "value": "414640",
+   "extracts": [
+    "EX-DOM-1130-F"
+   ]
+  },
+  "MC-FTD-MOV": {
+   "value": "2000",
+   "extracts": [
+    "EX-DOM-1130-F",
+    "EX-DOM-1031-F"
+   ]
+  },
+  "MC-CUST-DEP": {
+   "value": "638140",
+   "extracts": [
+    "EX-DOM-1130-F"
+   ]
+  },
+  "MC-LOAN-BAL": {
+   "value": "519960",
+   "extracts": [
+    "EX-DOM-1130-F"
+   ]
+  },
+  "MC-LDR": {
+   "value": "81.48",
+   "extracts": [
+    "EX-DOM-1130-F"
+   ]
+  },
+  "MC-FTD-GROWTH": {
+   "value": "0.48",
+   "extracts": [
+    "EX-DOM-1130-F",
+    "EX-DOM-1031-F"
+   ]
+  },
+  "MC-MSAV-BAL": {
+   "value": "48800",
+   "extracts": [
+    "EX-DCB-1130-F"
+   ]
+  },
+  "MC-MSAV-MOV": {
+   "value": "300",
+   "extracts": [
+    "EX-DCB-1130-F",
+    "EX-DCB-1031-F"
+   ]
+  },
+  "MC-FTD-MOV@2026-10-31": {
+   "value": "1850",
+   "extracts": [
+    "EX-DOM-1031-F",
+    "EX-DOM-0930-F"
+   ]
+  },
+  "MC-FTD-MOV-G@2026-10-31": {
+   "value": "1440",
+   "extracts": [
+    "EX-XBG-1031-G",
+    "EX-XBG-0930-L"
+   ]
+  }
+ },
+ "growth_4dp": {
+  "opening_denominator": "0.4847",
+  "average_denominator": "0.4835"
+ },
+ "cust_dep_movement": "1400",
+ "provisional_movement": "1460",
+ "queries": [
+  {
+   "id": "Q1",
+   "params": {
+    "metric_id": "MC-FTD-BAL",
+    "version": 1,
+    "perimeter": "DOM-RETAIL",
+    "period_end": "2026-11-30",
+    "known_at": "2026-12-03T00:00"
+   },
+   "correct": {
+    "extract_id": "EX-DOM-1130-F",
+    "balance_cu_k": 414640
+   },
+   "naive": {
+    "extract_id": "EX-DOM-1130-F",
+    "balance_cu_k": 414640
+   }
+  },
+  {
+   "id": "Q2",
+   "params": {
+    "metric_id": "MC-FTD-BAL",
+    "version": 1,
+    "perimeter": "DOM-RETAIL",
+    "period_end": "2026-11-30",
+    "known_at": "2026-12-01T12:00"
+   },
+   "correct": null,
+   "naive": {
+    "extract_id": "EX-DOM-1130-P",
+    "balance_cu_k": 414100
+   }
+  },
+  {
+   "id": "Q3",
+   "params": {
+    "metric_id": "MC-FTD-BAL",
+    "version": 1,
+    "perimeter": "DOM-RETAIL",
+    "period_end": "2026-11-30",
+    "known_at": "2026-11-15T00:00"
+   },
+   "correct": null,
+   "naive": {
+    "extract_id": "EX-DOM-1031-F",
+    "balance_cu_k": 412640
+   }
+  },
+  {
+   "id": "Q4",
+   "params": {
+    "metric_id": "MC-FTD-BAL",
+    "version": 1,
+    "perimeter": "DOM-RETAIL",
+    "period_end": "2026-10-31",
+    "known_at": "2026-12-03T00:00"
+   },
+   "correct": {
+    "extract_id": "EX-DOM-1031-F",
+    "balance_cu_k": 412640
+   },
+   "naive": {
+    "extract_id": "EX-DOM-1031-F",
+    "balance_cu_k": 412640
+   }
+  },
+  {
+   "id": "Q5",
+   "params": {
+    "metric_id": "MC-FTD-BAL-G",
+    "version": 2,
+    "perimeter": "XBG-NORTH",
+    "period_end": "2026-10-31",
+    "known_at": "2026-11-03T00:00"
+   },
+   "correct": {
+    "extract_id": "EX-XBG-1031-G",
+    "balance_cu_k": 185340
+   },
+   "naive": {
+    "extract_id": "EX-XBG-1031-G",
+    "balance_cu_k": 185340
+   }
+  },
+  {
+   "id": "Q6",
+   "params": {
+    "metric_id": "MC-MSAV-BAL",
+    "version": 1,
+    "perimeter": "DCB-MEMBERS",
+    "period_end": "2026-11-30",
+    "known_at": "2026-12-02T00:00"
+   },
+   "correct": {
+    "extract_id": "EX-DCB-1130-F",
+    "balance_cu_k": 48800
+   },
+   "naive": {
+    "extract_id": "EX-DCB-1130-F",
+    "balance_cu_k": 48800
+   }
+  }
+ ],
+ "names": {
+  "rows": [
+   {
+    "id": "RL1",
+    "source_system": "GL-PACK",
+    "label": "Fixed-term deposits",
+    "value": "414640",
+    "period_end": "2026-11-30",
+    "perimeter": "DOM-RETAIL",
+    "metric_id": "MC-FTD-BAL",
+    "governed": "414640",
+    "match": true
+   },
+   {
+    "id": "RL2",
+    "source_system": "TMI",
+    "label": "Term deposits",
+    "value": "414640",
+    "period_end": "2026-11-30",
+    "perimeter": "DOM-RETAIL",
+    "metric_id": "MC-FTD-BAL",
+    "governed": "414640",
+    "match": true
+   },
+   {
+    "id": "RL3",
+    "source_system": "DWH",
+    "label": "TD_BAL",
+    "value": "414640",
+    "period_end": "2026-11-30",
+    "perimeter": "DOM-RETAIL",
+    "metric_id": "MC-FTD-BAL",
+    "governed": "414640",
+    "match": true
+   },
+   {
+    "id": "RL4",
+    "source_system": "GL-PACK",
+    "label": "Deposits",
+    "value": "414640",
+    "period_end": "2026-11-30",
+    "perimeter": "DOM-RETAIL",
+    "metric_id": "MC-FTD-BAL",
+    "governed": "414640",
+    "match": true
+   },
+   {
+    "id": "RL5",
+    "source_system": "TMI",
+    "label": "Deposits",
+    "value": "638140",
+    "period_end": "2026-11-30",
+    "perimeter": "DOM-RETAIL",
+    "metric_id": "MC-CUST-DEP",
+    "governed": "638140",
+    "match": true
+   },
+   {
+    "id": "RL6",
+    "source_system": "TMI",
+    "label": "Loan-to-deposit ratio",
+    "value": "81.48",
+    "period_end": "2026-11-30",
+    "perimeter": "DOM-RETAIL",
+    "metric_id": "MC-LDR",
+    "governed": "81.48",
+    "match": true
+   },
+   {
+    "id": "RL7",
+    "source_system": "GL-PACK",
+    "label": "Loan-to-deposit ratio",
+    "value": "125.40",
+    "period_end": "2026-11-30",
+    "perimeter": "DOM-RETAIL",
+    "metric_id": "MC-LDR",
+    "governed": "81.48",
+    "match": false
+   }
+  ],
+  "names_per_metric": {
+   "MC-FTD-BAL": [
+    "GL-PACK:Fixed-term deposits",
+    "TMI:Term deposits",
+    "DWH:TD_BAL",
+    "GL-PACK:Deposits"
+   ],
+   "MC-CUST-DEP": [
+    "TMI:Deposits"
+   ],
+   "MC-LDR": [
+    "TMI:Loan-to-deposit ratio",
+    "GL-PACK:Loan-to-deposit ratio"
+   ]
+  },
+  "labels_with_several_measures": {
+   "Deposits": [
+    "MC-CUST-DEP",
+    "MC-FTD-BAL"
+   ]
+  },
+  "resolve_deposits_no_system": {
+   "status": "AMBIGUOUS",
+   "metrics": [
+    "MC-CUST-DEP",
+    "MC-FTD-BAL"
+   ]
+  },
+  "mismatches": [
+   "RL7"
+  ],
+  "diagnosis": {
+   "RL7": {
+    "recomputed_with_ftd_only_denominator": "125.40",
+    "explains": true
+   }
+  }
+ },
+ "reference_card": {
+  "card_id": "EC-DOM-2026-11-01",
+  "claim": "Retail fixed-term deposits rose by 2,000 CU thousands in November 2026.",
+  "metric_id": "MC-FTD-MOV",
+  "metric_version": 1,
+  "value": "2000",
+  "unit": "CU thousands",
+  "period_end": "2026-11-30",
+  "perimeter": "DOM-RETAIL",
+  "extracts": {
+   "closing": "EX-DOM-1130-F",
+   "opening": "EX-DOM-1031-F"
+  },
+  "lineage": [
+   {
+    "step": "L1",
+    "inputs": [
+     "EX-DOM-1130-F"
+    ],
+    "operation": "sum",
+    "detail": "FTD lines in EX-DOM-1130-F",
+    "output": "414640"
+   },
+   {
+    "step": "L2",
+    "inputs": [
+     "EX-DOM-1031-F"
+    ],
+    "operation": "sum",
+    "detail": "FTD lines in EX-DOM-1031-F",
+    "output": "412640"
+   },
+   {
+    "step": "L3",
+    "inputs": [
+     "L1",
+     "L2"
+    ],
+    "operation": "subtract",
+    "detail": "closing minus opening",
+    "output": "2000"
+   }
+  ],
+  "owner": "Finance - Product Control",
+  "prepared_by": "analyst A-03",
+  "checked_by": "reviewer R-01"
+ },
+ "reference_findings": [],
+ "flawed": {
+  "self_checked": [
+   "E8"
+  ],
+  "unit_in_cu": [
+   "E2"
+  ],
+  "wholesale_extract": [
+   "E4"
+  ],
+  "xbg_no_sign_flip": [
+   "E7"
+  ],
+  "provisional": [
+   "E5"
+  ]
+ },
+ "settings": {
+  "DOM": {
+   "card": "2000",
+   "findings": [],
+   "decision": "release by the Treasury reviewer; trainer-analyst prepares, second person checks"
+  },
+  "XBG": {
+   "local_clock_value": "1400",
+   "local_findings": [
+    "E3"
+   ],
+   "group_clock_value": "1440",
+   "group_findings": [],
+   "local_raw_movement": "1400",
+   "decision": "Group Finance - Consolidation owns the clock; the local controller signs the local figure only"
+  },
+  "DCB": {
+   "posted_value": "300",
+   "with_pending": "470",
+   "findings": [],
+   "october_posted": "300",
+   "decision": "duty officer reviews under thin coverage; posted-only rule is local"
+  }
+ }
+}

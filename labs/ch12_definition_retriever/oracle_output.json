@@ -1,0 +1,77 @@
+{
+ "exposure_F01": {
+  "DEF-DCB-MEXP-v1": 10000,
+  "DEF-DOM-EXP-v3": 8800,
+  "DEF-DOM-EXP-v4": 9000,
+  "DEF-DOM-LEV-v4": 6000,
+  "DEF-XBGN-EXP-v2": 10000,
+  "NOTE-DOM-17": 5000
+ },
+ "packet": {
+  "def_ids": [
+   "DEF-DOM-EXP-v4",
+   "DEF-XBGN-EXP-v2"
+  ],
+  "exposure": [
+   9000,
+   10000
+  ],
+  "fields": [
+   "undrawn_factor"
+  ],
+  "status": "CONFLICT"
+ },
+ "queries": {
+  "Q1": {
+   "decision": "RESOLVED",
+   "def_id": "DEF-DOM-EXP-v4"
+  },
+  "Q2": {
+   "decision": "RESOLVED",
+   "def_id": "DEF-DOM-EXP-v3"
+  },
+  "Q3": {
+   "candidates": [
+    "DEF-DOM-EXP-v4",
+    "DEF-DOM-LEV-v4"
+   ],
+   "decision": "FOLLOW_UP"
+  },
+  "Q4": {
+   "decision": "RESOLVED",
+   "def_id": "DEF-XBGN-EXP-v2"
+  },
+  "Q5": {
+   "decision": "NO_MATCH"
+  },
+  "Q6": {
+   "decision": "NO_MATCH"
+  },
+  "Q7": {
+   "decision": "RESOLVED",
+   "def_id": "DEF-DOM-EXP-v4"
+  },
+  "Q8": {
+   "decision": "RESOLVED",
+   "def_id": "DEF-DOM-LEV-v4"
+  },
+  "Q9": {
+   "decision": "RESOLVED",
+   "def_id": "DEF-DCB-MEXP-v1"
+  }
+ },
+ "retest": {
+  "def_ids": [
+   "DEF-DOM-EXP-v3",
+   "DEF-XBGN-EXP-v2"
+  ],
+  "exposure": [
+   6600,
+   9000
+  ],
+  "fields": [
+   "undrawn_factor"
+  ],
+  "status": "CONFLICT"
+ }
+}

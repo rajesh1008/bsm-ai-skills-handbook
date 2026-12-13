@@ -1,0 +1,12 @@
+{
+ "E-01": "unaided transfer task U-DOM-11 marked by two blind markers; tool disabled; unseen form",
+ "E-02": "assisted quiz score 38 of 40 with SK-MOV-3.2 available",
+ "E-03": "held-out evaluation, 12 cases x 3 trials, families separated from all teaching material",
+ "E-04": "tool evaluation run on the learner quiz items (8 of 12 cases shared with the quiz bank)",
+ "E-05": "novice reproduced the corrected method from the candidate's teaching note alone",
+ "E-06": "compatibility checks K1-K6 for the release candidate with old-client replay",
+ "E-07": "attendance record for the capstone course, signed by the candidate's own trainer",
+ "E-08": "delayed transfer task on day 28, unaided, different institution's data",
+ "E-09": "rollback rehearsal with the manual fallback timed on the close calendar",
+ "E-10": "cohort satisfaction survey and doubled weekly usage of the assistant"
+}

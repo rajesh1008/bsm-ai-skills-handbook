@@ -1,0 +1,193 @@
+{
+ "lines": [
+  {
+   "extract_id": "EX-DOM-0930-F",
+   "line_id": "FTD-R12",
+   "product": "FTD",
+   "row_status": "posted",
+   "amount_cu_k": 250400
+  },
+  {
+   "extract_id": "EX-DOM-0930-F",
+   "line_id": "FTD-R24",
+   "product": "FTD",
+   "row_status": "posted",
+   "amount_cu_k": 160390
+  },
+  {
+   "extract_id": "EX-DOM-0930-F",
+   "line_id": "IAS-R",
+   "product": "IAS",
+   "row_status": "posted",
+   "amount_cu_k": 221300
+  },
+  {
+   "extract_id": "EX-DOM-0930-F",
+   "line_id": "LOAN-R",
+   "product": "LOAN",
+   "row_status": "posted",
+   "amount_cu_k": 512000
+  },
+  {
+   "extract_id": "EX-DOM-1031-F",
+   "line_id": "FTD-R12",
+   "product": "FTD",
+   "row_status": "posted",
+   "amount_cu_k": 251900
+  },
+  {
+   "extract_id": "EX-DOM-1031-F",
+   "line_id": "FTD-R24",
+   "product": "FTD",
+   "row_status": "posted",
+   "amount_cu_k": 160740
+  },
+  {
+   "extract_id": "EX-DOM-1031-F",
+   "line_id": "IAS-R",
+   "product": "IAS",
+   "row_status": "posted",
+   "amount_cu_k": 224100
+  },
+  {
+   "extract_id": "EX-DOM-1031-F",
+   "line_id": "LOAN-R",
+   "product": "LOAN",
+   "row_status": "posted",
+   "amount_cu_k": 515400
+  },
+  {
+   "extract_id": "EX-DOM-1130-P",
+   "line_id": "FTD-R12",
+   "product": "FTD",
+   "row_status": "posted",
+   "amount_cu_k": 253050
+  },
+  {
+   "extract_id": "EX-DOM-1130-P",
+   "line_id": "FTD-R24",
+   "product": "FTD",
+   "row_status": "posted",
+   "amount_cu_k": 161050
+  },
+  {
+   "extract_id": "EX-DOM-1130-P",
+   "line_id": "IAS-R",
+   "product": "IAS",
+   "row_status": "posted",
+   "amount_cu_k": 223500
+  },
+  {
+   "extract_id": "EX-DOM-1130-P",
+   "line_id": "LOAN-R",
+   "product": "LOAN",
+   "row_status": "posted",
+   "amount_cu_k": 519960
+  },
+  {
+   "extract_id": "EX-DOM-1130-F",
+   "line_id": "FTD-R12",
+   "product": "FTD",
+   "row_status": "posted",
+   "amount_cu_k": 253590
+  },
+  {
+   "extract_id": "EX-DOM-1130-F",
+   "line_id": "FTD-R24",
+   "product": "FTD",
+   "row_status": "posted",
+   "amount_cu_k": 161050
+  },
+  {
+   "extract_id": "EX-DOM-1130-F",
+   "line_id": "IAS-R",
+   "product": "IAS",
+   "row_status": "posted",
+   "amount_cu_k": 223500
+  },
+  {
+   "extract_id": "EX-DOM-1130-F",
+   "line_id": "LOAN-R",
+   "product": "LOAN",
+   "row_status": "posted",
+   "amount_cu_k": 519960
+  },
+  {
+   "extract_id": "EX-DOM-1130-W",
+   "line_id": "FTD-W",
+   "product": "FTD",
+   "row_status": "posted",
+   "amount_cu_k": 96300
+  },
+  {
+   "extract_id": "EX-XBG-0831-L",
+   "line_id": "TD-N",
+   "product": "TD",
+   "row_status": "posted",
+   "amount_cu_k": -182300
+  },
+  {
+   "extract_id": "EX-XBG-0930-L",
+   "line_id": "TD-N",
+   "product": "TD",
+   "row_status": "posted",
+   "amount_cu_k": -183900
+  },
+  {
+   "extract_id": "EX-XBG-1030-L",
+   "line_id": "TD-N",
+   "product": "TD",
+   "row_status": "posted",
+   "amount_cu_k": -185300
+  },
+  {
+   "extract_id": "EX-XBG-1031-G",
+   "line_id": "TD-N",
+   "product": "TD",
+   "row_status": "posted",
+   "amount_cu_k": -185340
+  },
+  {
+   "extract_id": "EX-DCB-0930-F",
+   "line_id": "MSAV-P",
+   "product": "MSAV",
+   "row_status": "posted",
+   "amount_cu_k": 48200
+  },
+  {
+   "extract_id": "EX-DCB-0930-F",
+   "line_id": "MSAV-Q",
+   "product": "MSAV",
+   "row_status": "pending",
+   "amount_cu_k": 150
+  },
+  {
+   "extract_id": "EX-DCB-1031-F",
+   "line_id": "MSAV-P",
+   "product": "MSAV",
+   "row_status": "posted",
+   "amount_cu_k": 48500
+  },
+  {
+   "extract_id": "EX-DCB-1031-F",
+   "line_id": "MSAV-Q",
+   "product": "MSAV",
+   "row_status": "pending",
+   "amount_cu_k": 90
+  },
+  {
+   "extract_id": "EX-DCB-1130-F",
+   "line_id": "MSAV-P",
+   "product": "MSAV",
+   "row_status": "posted",
+   "amount_cu_k": 48800
+  },
+  {
+   "extract_id": "EX-DCB-1130-F",
+   "line_id": "MSAV-Q",
+   "product": "MSAV",
+   "row_status": "pending",
+   "amount_cu_k": 260
+  }
+ ]
+}

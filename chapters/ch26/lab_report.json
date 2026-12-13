@@ -1,0 +1,260 @@
+{
+  "calibration_pair": {
+    "items": 10,
+    "accuracy": {
+      "P1": "7/10",
+      "R-FIN": "9/10"
+    },
+    "observed_agreement": 0.6,
+    "chance_agreement": 0.28,
+    "cohen_kappa": 0.444,
+    "errors": {
+      "P1": [
+        "KX-02",
+        "KX-06",
+        "KX-10"
+      ],
+      "R-FIN": [
+        "KX-05"
+      ]
+    },
+    "gate_errors": {
+      "P1": [
+        "KX-02",
+        "KX-06"
+      ],
+      "R-FIN": []
+    },
+    "both_wrong": []
+  },
+  "multi_desk_hours": {
+    "TRAINER": 24.0,
+    "ASSESSOR": 18.0,
+    "BLIND_REVIEWER": 18.0,
+    "ADJUDICATOR": 2.0,
+    "DEFINITION_OWNER": 1.0,
+    "SKILL_OWNER": 3.0,
+    "RELEASE_APPROVER": 1.0,
+    "CHAMPION": 36.0
+  },
+  "multi_desk_total_hours": 103.0,
+  "small_team_hours": {
+    "TRAINER": 6.0,
+    "ASSESSOR": 3.75,
+    "BLIND_REVIEWER": 3.75,
+    "ADJUDICATOR": 1.0,
+    "DEFINITION_OWNER": 1.0,
+    "SKILL_OWNER": 3.0,
+    "RELEASE_APPROVER": 1.0
+  },
+  "small_team_total_hours": 19.5,
+  "designs": {
+    "D-COPY": {
+      "label": "copy the multi-desk programme onto the desk lead",
+      "violations": [
+        "C1",
+        "C2",
+        "C3",
+        "C5",
+        "C6",
+        "C7"
+      ],
+      "load": {
+        "P1": 19.5
+      },
+      "over_hours": {
+        "P1": 19.5
+      }
+    },
+    "D-ATT": {
+      "label": "borrowed reviewers, certification by attendance and recall",
+      "violations": [
+        "C7"
+      ],
+      "load": {
+        "HFIN": 1.0,
+        "P1": 12.75,
+        "R-FIN": 3.75,
+        "R-RISK": 2.0
+      },
+      "over_hours": {}
+    },
+    "D-PLAY": {
+      "label": "small-team playbook",
+      "violations": [],
+      "load": {
+        "HFIN": 1.0,
+        "P1": 12.75,
+        "R-FIN": 3.75,
+        "R-RISK": 2.0
+      },
+      "over_hours": {}
+    }
+  },
+  "certification": {
+    "attendance_rule": {
+      "L-S1": "CERTIFY",
+      "L-S2": "CERTIFY",
+      "L-S3": "NOT_CERTIFIED",
+      "L-S4": "CERTIFY",
+      "L-S5": "CERTIFY"
+    },
+    "evidence_rule": {
+      "L-S1": "CERTIFY",
+      "L-S2": "NOT_CERTIFIED",
+      "L-S3": "CERTIFY",
+      "L-S4": "NOT_CERTIFIED",
+      "L-S5": "HOLD"
+    },
+    "evidence_reason": {
+      "L-S1": "both markers (or adjudication) pass the unaided transfer task",
+      "L-S2": "critical error on the transfer task",
+      "L-S3": "both markers (or adjudication) pass the unaided transfer task",
+      "L-S4": "transfer task failed after adjudication",
+      "L-S5": "no independently marked transfer evidence"
+    },
+    "certified_by_attendance": [
+      "L-S1",
+      "L-S2",
+      "L-S4",
+      "L-S5"
+    ],
+    "certified_by_evidence": [
+      "L-S1",
+      "L-S3"
+    ],
+    "wrongly_certified_by_attendance": [
+      "L-S2",
+      "L-S4",
+      "L-S5"
+    ],
+    "wrongly_refused_by_attendance": [
+      "L-S3"
+    ],
+    "disagreements": 2
+  },
+  "multilingual": {
+    "skill": "SK-MOV-2.3",
+    "desks": {
+      "HUB": {
+        "language": "English",
+        "learners": 10,
+        "eval": "12/12",
+        "eval_rate": 1.0,
+        "release": "RELEASE",
+        "reasons": [],
+        "support_demand_minutes": 66.667,
+        "champion_minutes": 60,
+        "support_coverage": 0.9,
+        "kappa_computable": true
+      },
+      "DESK-DE": {
+        "language": "German",
+        "learners": 6,
+        "eval": "11/12",
+        "eval_rate": 0.917,
+        "release": "RELEASE",
+        "reasons": [],
+        "support_demand_minutes": 50.0,
+        "champion_minutes": 60,
+        "support_coverage": 1.2,
+        "kappa_computable": true
+      },
+      "DESK-FR": {
+        "language": "French",
+        "learners": 5,
+        "eval": "8/12",
+        "eval_rate": 0.667,
+        "release": "HOLD",
+        "reasons": [
+          "evaluation below 10 of 12",
+          "critical failure",
+          "3 glossary terms unmapped",
+          "fewer than two fluent blind reviewers"
+        ],
+        "support_demand_minutes": 50.0,
+        "champion_minutes": 30,
+        "support_coverage": 0.6,
+        "kappa_computable": false
+      },
+      "DESK-ES": {
+        "language": "Spanish",
+        "learners": 3,
+        "eval": "10/12",
+        "eval_rate": 0.833,
+        "release": "HOLD",
+        "reasons": [
+          "2 glossary terms unmapped",
+          "fewer than two fluent blind reviewers"
+        ],
+        "support_demand_minutes": 30.0,
+        "champion_minutes": 0,
+        "support_coverage": 0.0,
+        "kappa_computable": false
+      }
+    },
+    "pooled_eval": "41/48",
+    "pooled_rate": 0.854,
+    "released": [
+      "DESK-DE",
+      "HUB"
+    ],
+    "held": [
+      "DESK-ES",
+      "DESK-FR"
+    ],
+    "total_support_demand_minutes": 196.667
+  },
+  "coverage": {
+    "DOM": {
+      "name": "Domestic Bank",
+      "learners": 5,
+      "blind_hours_needed": 3.75,
+      "independent_hours": 8.0,
+      "coverage": 2.133,
+      "cycles_to_certify_all": 1,
+      "learners_per_cycle": 5,
+      "format": "4 x 1.5 h task-based sessions",
+      "trainer_hours": 6.0
+    },
+    "XBG": {
+      "name": "Cross-Border Group",
+      "learners": 24,
+      "blind_hours_needed": 18.0,
+      "independent_hours": 21.0,
+      "coverage": 1.167,
+      "cycles_to_certify_all": 1,
+      "learners_per_cycle": 24,
+      "format": "6 x 2 h sessions across four desks",
+      "trainer_hours": 24.0
+    },
+    "DCB": {
+      "name": "Digital Cooperative Bank",
+      "learners": 9,
+      "blind_hours_needed": 6.75,
+      "independent_hours": 4.0,
+      "coverage": 0.593,
+      "cycles_to_certify_all": 2,
+      "learners_per_cycle": 5,
+      "format": "8 x 30 min task sessions with an offline tool",
+      "trainer_hours": 4.0
+    }
+  },
+  "ledger_tally": {
+    "small": {
+      "REUSE": 7,
+      "CONFIGURE": 1,
+      "REDESIGN": 5
+    },
+    "large": {
+      "REUSE": 4,
+      "CONFIGURE": 7,
+      "REDESIGN": 2
+    }
+  },
+  "unchanged_everywhere": [
+    "deterministic bridge computation",
+    "schema validator and semantic checker",
+    "certification evidence rule (C7)"
+  ]
+}

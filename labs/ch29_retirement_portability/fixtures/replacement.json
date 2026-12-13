@@ -1,0 +1,148 @@
+{
+ "retired": {
+  "id": "SK-MOV-3.1",
+  "contract": "movement-explanation 2.2",
+  "backing": "hosted language model endpoint ME-7 (withdrawn by its provider on 2027-02-02)",
+  "inputs": [
+   "line",
+   "opening",
+   "closing",
+   "sources"
+  ],
+  "outputs": [
+   "movement",
+   "bridge",
+   "residual",
+   "sources",
+   "draft_text"
+  ],
+  "unit": "CU integer"
+ },
+ "replacement": {
+  "id": "SK-MOV-3.2",
+  "contract": "movement-explanation 2.3",
+  "backing": "deterministic bridge plus templated drafting",
+  "inputs": [
+   "line",
+   "opening",
+   "closing",
+   "sources",
+   "as_of"
+  ],
+  "optional_inputs": [
+   "as_of"
+  ],
+  "outputs": [
+   "movement",
+   "bridge",
+   "residual",
+   "sources",
+   "draft_text",
+   "source_vintages"
+  ],
+  "unit": "CU integer"
+ },
+ "retired_endpoint_response": {
+  "code": "CAPABILITY_RETIRED",
+  "replacement": "SK-MOV-3.2",
+  "fallback": "RB-CLOSE-08"
+ },
+ "held_out": [
+  {
+   "case": "HO-01",
+   "key_residual": 0,
+   "key_movement": 415000,
+   "v31_residual": 0,
+   "v32_residual": 0,
+   "v32_movement": 415000
+  },
+  {
+   "case": "HO-02",
+   "key_residual": 0,
+   "key_movement": -230000,
+   "v31_residual": 0,
+   "v32_residual": 0,
+   "v32_movement": -230000
+  },
+  {
+   "case": "HO-03",
+   "key_residual": 0,
+   "key_movement": 1180000,
+   "v31_residual": 0,
+   "v32_residual": 0,
+   "v32_movement": 1180000
+  },
+  {
+   "case": "HO-04",
+   "key_residual": 0,
+   "key_movement": 96000,
+   "v31_residual": 0,
+   "v32_residual": 0,
+   "v32_movement": 96000
+  },
+  {
+   "case": "HO-05",
+   "key_residual": 0,
+   "key_movement": -640000,
+   "v31_residual": 0,
+   "v32_residual": 0,
+   "v32_movement": -640000
+  },
+  {
+   "case": "HO-06",
+   "key_residual": 0,
+   "key_movement": 2250000,
+   "v31_residual": 0,
+   "v32_residual": 0,
+   "v32_movement": 2250000
+  },
+  {
+   "case": "HO-07",
+   "key_residual": 0,
+   "key_movement": 305000,
+   "v31_residual": 50000,
+   "v32_residual": 0,
+   "v32_movement": 305000
+  },
+  {
+   "case": "HO-08",
+   "key_residual": 0,
+   "key_movement": -75000,
+   "v31_residual": 0,
+   "v32_residual": 0,
+   "v32_movement": -75000
+  },
+  {
+   "case": "HO-09",
+   "key_residual": 0,
+   "key_movement": 860000,
+   "v31_residual": 0,
+   "v32_residual": 0,
+   "v32_movement": 860000
+  },
+  {
+   "case": "HO-10",
+   "key_residual": 0,
+   "key_movement": 1420000,
+   "v31_residual": 0,
+   "v32_residual": 0,
+   "v32_movement": 1420000
+  },
+  {
+   "case": "HO-11",
+   "key_residual": 0,
+   "key_movement": 52000,
+   "v31_residual": 0,
+   "v32_residual": 0,
+   "v32_movement": 52000
+  },
+  {
+   "case": "HO-12",
+   "key_residual": 0,
+   "key_movement": -310000,
+   "v31_residual": 0,
+   "v32_residual": 0,
+   "v32_movement": -310000
+  }
+ ]
+}

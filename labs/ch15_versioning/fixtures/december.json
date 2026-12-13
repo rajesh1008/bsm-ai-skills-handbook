@@ -1,0 +1,531 @@
+{
+ "unit": "CU",
+ "sources": [
+  {
+   "source_id": "SNAP-DOM-1130-CU",
+   "entity": "DOM",
+   "line_id": "DEP_RET_FTD",
+   "driver_code": null,
+   "as_of_date": "2026-11-30",
+   "extracted_at": "2026-12-02T07:00",
+   "status": "FINAL",
+   "kind": "SNAPSHOT",
+   "unit": "CU",
+   "sign_convention": "liability_positive",
+   "rows": [
+    "414640000"
+   ]
+  },
+  {
+   "source_id": "SNAP-DOM-1231-CU",
+   "entity": "DOM",
+   "line_id": "DEP_RET_FTD",
+   "driver_code": null,
+   "as_of_date": "2026-12-31",
+   "extracted_at": "2027-01-04T07:00",
+   "status": "FINAL",
+   "kind": "SNAPSHOT",
+   "unit": "CU",
+   "sign_convention": "liability_positive",
+   "rows": [
+    "417590800"
+   ]
+  },
+  {
+   "source_id": "SRC-DOM-NP-1231",
+   "entity": "DOM",
+   "line_id": "DEP_RET_FTD",
+   "driver_code": "NEW_PLACEMENTS",
+   "as_of_date": "2026-12-31",
+   "extracted_at": "2027-01-04T07:30",
+   "status": "FINAL",
+   "kind": "EXTRACT",
+   "unit": "CU",
+   "sign_convention": "liability_positive",
+   "rows": [
+    "9812430",
+    "7406215"
+   ]
+  },
+  {
+   "source_id": "SRC-DOM-MAT-1231",
+   "entity": "DOM",
+   "line_id": "DEP_RET_FTD",
+   "driver_code": "MATURITIES",
+   "as_of_date": "2026-12-31",
+   "extracted_at": "2027-01-04T07:30",
+   "status": "FINAL",
+   "kind": "EXTRACT",
+   "unit": "CU",
+   "sign_convention": "liability_positive",
+   "rows": [
+    "-12604880",
+    "-6115390"
+   ]
+  },
+  {
+   "source_id": "SRC-DOM-ROLL-1231",
+   "entity": "DOM",
+   "line_id": "DEP_RET_FTD",
+   "driver_code": "ROLLOVERS",
+   "as_of_date": "2026-12-31",
+   "extracted_at": "2027-01-04T07:30",
+   "status": "FINAL",
+   "kind": "EXTRACT",
+   "unit": "CU",
+   "sign_convention": "liability_positive",
+   "rows": [
+    "3950120"
+   ]
+  },
+  {
+   "source_id": "SRC-DOM-INT-1231",
+   "entity": "DOM",
+   "line_id": "DEP_RET_FTD",
+   "driver_code": "INT_CAP",
+   "as_of_date": "2026-12-31",
+   "extracted_at": "2027-01-04T07:30",
+   "status": "FINAL",
+   "kind": "EXTRACT",
+   "unit": "CU",
+   "sign_convention": "liability_positive",
+   "rows": [
+    "1204355"
+   ]
+  },
+  {
+   "source_id": "SRC-DOM-EB-1231",
+   "entity": "DOM",
+   "line_id": "DEP_RET_FTD",
+   "driver_code": "EARLY_BREAK",
+   "as_of_date": "2026-12-31",
+   "extracted_at": "2027-01-04T07:30",
+   "status": "FINAL",
+   "kind": "EXTRACT",
+   "unit": "CU",
+   "sign_convention": "liability_positive",
+   "rows": [
+    "-702450"
+   ]
+  },
+  {
+   "source_id": "SNAP-XBG-1130-G-CU",
+   "entity": "XBG",
+   "line_id": "TD-N",
+   "driver_code": null,
+   "as_of_date": "2026-11-30",
+   "extracted_at": "2026-12-01T06:00",
+   "status": "FINAL",
+   "kind": "SNAPSHOT",
+   "unit": "CU",
+   "sign_convention": "liability_negative",
+   "rows": [
+    "-187020000"
+   ]
+  },
+  {
+   "source_id": "SNAP-XBG-1231-G-CU",
+   "entity": "XBG",
+   "line_id": "TD-N",
+   "driver_code": null,
+   "as_of_date": "2026-12-31",
+   "extracted_at": "2027-01-03T06:00",
+   "status": "FINAL",
+   "kind": "SNAPSHOT",
+   "unit": "CU",
+   "sign_convention": "liability_negative",
+   "rows": [
+    "-187608500"
+   ]
+  },
+  {
+   "source_id": "SRC-XBG-INF-1231",
+   "entity": "XBG",
+   "line_id": "TD-N",
+   "driver_code": "NEW_PLACEMENTS",
+   "as_of_date": "2026-12-31",
+   "extracted_at": "2027-01-03T06:30",
+   "status": "FINAL",
+   "kind": "EXTRACT",
+   "unit": "CU",
+   "sign_convention": "liability_negative",
+   "rows": [
+    "-6240500",
+    "-3118250"
+   ]
+  },
+  {
+   "source_id": "SRC-XBG-OUT-1231",
+   "entity": "XBG",
+   "line_id": "TD-N",
+   "driver_code": "MATURITIES",
+   "as_of_date": "2026-12-31",
+   "extracted_at": "2027-01-03T06:30",
+   "status": "FINAL",
+   "kind": "EXTRACT",
+   "unit": "CU",
+   "sign_convention": "liability_negative",
+   "rows": [
+    "5402000",
+    "4011500"
+   ]
+  },
+  {
+   "source_id": "SRC-XBG-ROLL-1231",
+   "entity": "XBG",
+   "line_id": "TD-N",
+   "driver_code": "ROLLOVERS",
+   "as_of_date": "2026-12-31",
+   "extracted_at": "2027-01-03T06:30",
+   "status": "FINAL",
+   "kind": "EXTRACT",
+   "unit": "CU",
+   "sign_convention": "liability_negative",
+   "rows": [
+    "-512250"
+   ]
+  },
+  {
+   "source_id": "SRC-XBG-INT-1231",
+   "entity": "XBG",
+   "line_id": "TD-N",
+   "driver_code": "INT_CAP",
+   "as_of_date": "2026-12-31",
+   "extracted_at": "2027-01-03T06:30",
+   "status": "FINAL",
+   "kind": "EXTRACT",
+   "unit": "CU",
+   "sign_convention": "liability_negative",
+   "rows": [
+    "-251000"
+   ]
+  },
+  {
+   "source_id": "SRC-XBG-EB-1231",
+   "entity": "XBG",
+   "line_id": "TD-N",
+   "driver_code": "EARLY_BREAK",
+   "as_of_date": "2026-12-31",
+   "extracted_at": "2027-01-03T06:30",
+   "status": "FINAL",
+   "kind": "EXTRACT",
+   "unit": "CU",
+   "sign_convention": "liability_negative",
+   "rows": [
+    "120000"
+   ]
+  },
+  {
+   "source_id": "SNAP-DCB-1130-CU",
+   "entity": "DCB",
+   "line_id": "MSAV-P",
+   "driver_code": null,
+   "as_of_date": "2026-11-30",
+   "extracted_at": "2026-12-01T05:00",
+   "status": "FINAL",
+   "kind": "SNAPSHOT",
+   "unit": "CU",
+   "sign_convention": "liability_positive",
+   "rows": [
+    "48800000"
+   ]
+  },
+  {
+   "source_id": "SNAP-DCB-1231-CU",
+   "entity": "DCB",
+   "line_id": "MSAV-P",
+   "driver_code": null,
+   "as_of_date": "2026-12-31",
+   "extracted_at": "2027-01-02T05:00",
+   "status": "FINAL",
+   "kind": "SNAPSHOT",
+   "unit": "CU",
+   "sign_convention": "liability_positive",
+   "rows": [
+    "49100725"
+   ]
+  },
+  {
+   "source_id": "SRC-DCB-DEP-1231",
+   "entity": "DCB",
+   "line_id": "MSAV-P",
+   "driver_code": "MEMBER_DEPOSITS",
+   "as_of_date": "2026-12-31",
+   "extracted_at": "2027-01-02T05:20",
+   "status": "FINAL",
+   "kind": "EXTRACT",
+   "unit": "CU",
+   "sign_convention": "liability_positive",
+   "rows": [
+    "1402150",
+    "918640"
+   ]
+  },
+  {
+   "source_id": "SRC-DCB-WDR-1231",
+   "entity": "DCB",
+   "line_id": "MSAV-P",
+   "driver_code": "MEMBER_WITHDRAWALS",
+   "as_of_date": "2026-12-31",
+   "extracted_at": "2027-01-02T05:20",
+   "status": "FINAL",
+   "kind": "EXTRACT",
+   "unit": "CU",
+   "sign_convention": "liability_positive",
+   "rows": [
+    "-1250330",
+    "-901215"
+   ]
+  },
+  {
+   "source_id": "SRC-DCB-DIV-1231",
+   "entity": "DCB",
+   "line_id": "MSAV-P",
+   "driver_code": "DIVIDEND_CREDIT",
+   "as_of_date": "2026-12-31",
+   "extracted_at": "2027-01-02T05:20",
+   "status": "FINAL",
+   "kind": "EXTRACT",
+   "unit": "CU",
+   "sign_convention": "liability_positive",
+   "rows": [
+    "131480"
+   ]
+  }
+ ],
+ "policies": {
+  "DOM": {
+   "entity_name": "Domestic Bank",
+   "line_id": "DEP_RET_FTD",
+   "unit": "CU",
+   "definition_version": "v3.2",
+   "scope": "solo",
+   "sign_convention": "liability_positive",
+   "tolerance": "0",
+   "known_at_cutoff": "2027-01-05T12:00",
+   "permitted_drivers": [
+    "NEW_PLACEMENTS",
+    "MATURITIES",
+    "ROLLOVERS",
+    "INT_CAP",
+    "EARLY_BREAK",
+    "PRODUCT_MIGRATION"
+   ],
+   "required_drivers": [
+    "NEW_PLACEMENTS",
+    "MATURITIES",
+    "ROLLOVERS",
+    "INT_CAP",
+    "EARLY_BREAK"
+   ],
+   "missing_input_policy": "ABSTAIN",
+   "decision_right": "Treasury reviewer releases; trainer-analyst prepares and a second person checks"
+  },
+  "XBG": {
+   "entity_name": "Cross-Border Group",
+   "line_id": "TD-N",
+   "unit": "CU",
+   "definition_version": "G-2.1",
+   "scope": "group-clock",
+   "sign_convention": "liability_negative",
+   "tolerance": "0",
+   "known_at_cutoff": "2027-01-04T18:00",
+   "permitted_drivers": [
+    "NEW_PLACEMENTS",
+    "MATURITIES",
+    "ROLLOVERS",
+    "INT_CAP",
+    "EARLY_BREAK"
+   ],
+   "required_drivers": [
+    "NEW_PLACEMENTS",
+    "MATURITIES",
+    "ROLLOVERS",
+    "INT_CAP",
+    "EARLY_BREAK"
+   ],
+   "missing_input_policy": "ABSTAIN_UNLESS_NIL_ATTESTED",
+   "decision_right": "Group Finance consolidation reviewer releases; local treasury owns the driver sources"
+  },
+  "DCB": {
+   "entity_name": "Digital Cooperative Bank",
+   "line_id": "MSAV-P",
+   "unit": "CU",
+   "definition_version": "M-1.4",
+   "scope": "solo",
+   "sign_convention": "liability_positive",
+   "tolerance": "0",
+   "known_at_cutoff": "2027-01-04T12:00",
+   "permitted_drivers": [
+    "MEMBER_DEPOSITS",
+    "MEMBER_WITHDRAWALS",
+    "DIVIDEND_CREDIT"
+   ],
+   "required_drivers": [
+    "MEMBER_DEPOSITS",
+    "MEMBER_WITHDRAWALS"
+   ],
+   "missing_input_policy": "ABSTAIN",
+   "decision_right": "Duty officer releases offline; finance lead reviews the next working day"
+  }
+ },
+ "cases": [
+  {
+   "case_id": "U1",
+   "title": "Domestic Bank fixed-term deposits, December, whole CU",
+   "entity": "DOM",
+   "line_id": "DEP_RET_FTD",
+   "opening": {
+    "source_id": "SNAP-DOM-1130-CU",
+    "as_of_date": "2026-11-30",
+    "balance": "414640000",
+    "unit": "CU",
+    "definition_version": "v3.2"
+   },
+   "closing": {
+    "source_id": "SNAP-DOM-1231-CU",
+    "as_of_date": "2026-12-31",
+    "balance": "417590800",
+    "unit": "CU",
+    "definition_version": "v3.2"
+   },
+   "drivers": [
+    {
+     "driver_id": "D1",
+     "driver_code": "NEW_PLACEMENTS",
+     "amount": "17218645",
+     "unit": "CU",
+     "source_id": "SRC-DOM-NP-1231"
+    },
+    {
+     "driver_id": "D2",
+     "driver_code": "MATURITIES",
+     "amount": "-18720270",
+     "unit": "CU",
+     "source_id": "SRC-DOM-MAT-1231"
+    },
+    {
+     "driver_id": "D3",
+     "driver_code": "ROLLOVERS",
+     "amount": "3950120",
+     "unit": "CU",
+     "source_id": "SRC-DOM-ROLL-1231"
+    },
+    {
+     "driver_id": "D4",
+     "driver_code": "INT_CAP",
+     "amount": "1204355",
+     "unit": "CU",
+     "source_id": "SRC-DOM-INT-1231"
+    },
+    {
+     "driver_id": "D5",
+     "driver_code": "EARLY_BREAK",
+     "amount": "-702450",
+     "unit": "CU",
+     "source_id": "SRC-DOM-EB-1231"
+    }
+   ]
+  },
+  {
+   "case_id": "U2",
+   "title": "Cross-Border Group TD-N, December, group clock, whole CU",
+   "entity": "XBG",
+   "line_id": "TD-N",
+   "opening": {
+    "source_id": "SNAP-XBG-1130-G-CU",
+    "as_of_date": "2026-11-30",
+    "balance": "-187020000",
+    "unit": "CU",
+    "definition_version": "G-2.1"
+   },
+   "closing": {
+    "source_id": "SNAP-XBG-1231-G-CU",
+    "as_of_date": "2026-12-31",
+    "balance": "-187608500",
+    "unit": "CU",
+    "definition_version": "G-2.1"
+   },
+   "drivers": [
+    {
+     "driver_id": "X1",
+     "driver_code": "NEW_PLACEMENTS",
+     "amount": "-9358750",
+     "unit": "CU",
+     "source_id": "SRC-XBG-INF-1231"
+    },
+    {
+     "driver_id": "X2",
+     "driver_code": "MATURITIES",
+     "amount": "9413500",
+     "unit": "CU",
+     "source_id": "SRC-XBG-OUT-1231"
+    },
+    {
+     "driver_id": "X3",
+     "driver_code": "ROLLOVERS",
+     "amount": "-512250",
+     "unit": "CU",
+     "source_id": "SRC-XBG-ROLL-1231"
+    },
+    {
+     "driver_id": "X4",
+     "driver_code": "INT_CAP",
+     "amount": "-251000",
+     "unit": "CU",
+     "source_id": "SRC-XBG-INT-1231"
+    },
+    {
+     "driver_id": "X5",
+     "driver_code": "EARLY_BREAK",
+     "amount": "120000",
+     "unit": "CU",
+     "source_id": "SRC-XBG-EB-1231"
+    }
+   ]
+  },
+  {
+   "case_id": "U3",
+   "title": "Digital Cooperative Bank member savings, December, whole CU",
+   "entity": "DCB",
+   "line_id": "MSAV-P",
+   "opening": {
+    "source_id": "SNAP-DCB-1130-CU",
+    "as_of_date": "2026-11-30",
+    "balance": "48800000",
+    "unit": "CU",
+    "definition_version": "M-1.4"
+   },
+   "closing": {
+    "source_id": "SNAP-DCB-1231-CU",
+    "as_of_date": "2026-12-31",
+    "balance": "49100725",
+    "unit": "CU",
+    "definition_version": "M-1.4"
+   },
+   "drivers": [
+    {
+     "driver_id": "M1",
+     "driver_code": "MEMBER_DEPOSITS",
+     "amount": "2320790",
+     "unit": "CU",
+     "source_id": "SRC-DCB-DEP-1231"
+    },
+    {
+     "driver_id": "M2",
+     "driver_code": "MEMBER_WITHDRAWALS",
+     "amount": "-2151545",
+     "unit": "CU",
+     "source_id": "SRC-DCB-WDR-1231"
+    },
+    {
+     "driver_id": "M3",
+     "driver_code": "DIVIDEND_CREDIT",
+     "amount": "131480",
+     "unit": "CU",
+     "source_id": "SRC-DCB-DIV-1231"
+    }
+   ]
+  }
+ ]
+}

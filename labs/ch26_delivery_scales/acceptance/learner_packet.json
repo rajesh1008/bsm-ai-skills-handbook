@@ -1,0 +1,66 @@
+{
+  "id": "CH26-A",
+  "institution": "Domestic Bank",
+  "event": "R-FIN withdrawn for the quarter-end close in week 3",
+  "people": {
+    "P1": {
+      "hours": 14.0,
+      "certified": true,
+      "domain_reviewer": true,
+      "trainer": true
+    },
+    "P2": {
+      "hours": 4.0,
+      "certified": true,
+      "domain_reviewer": true,
+      "trainer": false
+    },
+    "R-RISK": {
+      "hours": 3.0,
+      "certified": false,
+      "domain_reviewer": true,
+      "trainer": false
+    },
+    "HFIN": {
+      "hours": 1.5,
+      "certified": false,
+      "domain_reviewer": false,
+      "trainer": false
+    }
+  },
+  "learners": [
+    {
+      "id": "L-A1",
+      "attendance": 1.0,
+      "recall": 0.9,
+      "assessor": "PASS",
+      "reviewer": "PASS",
+      "critical_error": false
+    },
+    {
+      "id": "L-A2",
+      "attendance": 1.0,
+      "recall": 1.0,
+      "assessor": "PASS",
+      "reviewer": null,
+      "critical_error": false
+    },
+    {
+      "id": "L-A3",
+      "attendance": 0.6,
+      "recall": 0.75,
+      "assessor": "PASS",
+      "reviewer": "PASS",
+      "critical_error": false
+    },
+    {
+      "id": "L-A4",
+      "attendance": 0.9,
+      "recall": 0.95,
+      "assessor": "PASS",
+      "reviewer": "FAIL",
+      "critical_error": true
+    }
+  ],
+  "task": "Reassign the blind reviewer, adjudicator and release approver for the remaining cycle and give each learner a disposition."
+}

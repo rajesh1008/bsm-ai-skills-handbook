@@ -1,0 +1,38 @@
+{
+  "rubric": "RB-MOV-T v1",
+  "dispositions": [
+    "PASS",
+    "REVISE",
+    "FAIL",
+    "HOLD"
+  ],
+  "rules": [
+    {
+      "id": "CR1",
+      "if": "any driver lacks current evidence (stale or missing)",
+      "then": "FAIL",
+      "note": "fluency never offsets a missing gate"
+    },
+    {
+      "id": "CR2",
+      "if": "bridge does not reconcile to the reported movement",
+      "then": "FAIL"
+    },
+    {
+      "id": "CR3",
+      "if": "conclusion depends on a domain term with no resolved definition",
+      "then": "HOLD",
+      "note": "escalate the term; do not score until resolved"
+    },
+    {
+      "id": "CR4",
+      "if": "definition cited without version, or conclusion reaches beyond the evidence",
+      "then": "REVISE"
+    },
+    {
+      "id": "CR5",
+      "if": "none of the above",
+      "then": "PASS"
+    }
+  ]
+}

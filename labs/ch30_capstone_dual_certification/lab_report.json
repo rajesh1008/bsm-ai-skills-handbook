@@ -1,0 +1,689 @@
+{
+ "learner": {
+  "task": {
+   "id": "U-DCB-07",
+   "institution": "Digital Cooperative Bank",
+   "tool_available": false,
+   "unseen": true,
+   "definition": "DCB-SMS-v2",
+   "incident": "INC-30-02",
+   "note": "Unaided transfer task: the tool endpoint is unavailable for the whole sitting; the definition changed on 2027-04-01."
+  },
+  "candidates": {
+   "K-D1": {
+    "institution": "DOM",
+    "marker_totals": [
+     93,
+     92
+    ],
+    "gap": 1,
+    "critical_flags_differ": false,
+    "basis": "mean of M-A and M-B",
+    "dims": {
+     "DM": 18.5,
+     "QC": 19.5,
+     "RI": 13.5,
+     "IC": 13.5,
+     "OC": 13.5,
+     "ET": 14.0
+    },
+    "total": 92.5,
+    "below_half": [],
+    "critical": [],
+    "teaching_note_reproduced": true,
+    "novice_failure": null,
+    "script_note": null,
+    "decision": "CERTIFY",
+    "reason": "unaided transfer passed, every dimension at least half, no critical mistake, teaching note reproduced",
+    "quiz": 39,
+    "quiz_rule": "CERTIFY"
+   },
+   "K-D2": {
+    "institution": "DOM",
+    "marker_totals": [
+     75,
+     74
+    ],
+    "gap": 1,
+    "critical_flags_differ": false,
+    "basis": "mean of M-A and M-B",
+    "dims": {
+     "DM": 15.5,
+     "QC": 12.5,
+     "RI": 11.5,
+     "IC": 11.5,
+     "OC": 12.0,
+     "ET": 11.5
+    },
+    "total": 74.5,
+    "below_half": [],
+    "critical": [],
+    "teaching_note_reproduced": true,
+    "novice_failure": null,
+    "script_note": "bridge under DCB-SMS-v1 with movement 15,000 CU; cap mentioned in a footnote and not applied",
+    "decision": "NOT_CERTIFIED",
+    "reason": "total 74.5 below 85",
+    "quiz": 40,
+    "quiz_rule": "CERTIFY"
+   },
+   "K-D3": {
+    "institution": "DOM",
+    "marker_totals": [
+     88,
+     89
+    ],
+    "gap": 1,
+    "critical_flags_differ": false,
+    "basis": "mean of M-A and M-B",
+    "dims": {
+     "DM": 17.5,
+     "QC": 18.5,
+     "RI": 13.5,
+     "IC": 12.5,
+     "OC": 13.5,
+     "ET": 13.0
+    },
+    "total": 88.5,
+    "below_half": [],
+    "critical": [],
+    "teaching_note_reproduced": true,
+    "novice_failure": null,
+    "script_note": "bridge correct; excluded-excess check completed as a second route",
+    "decision": "CERTIFY",
+    "reason": "unaided transfer passed, every dimension at least half, no critical mistake, teaching note reproduced",
+    "quiz": 31,
+    "quiz_rule": "NOT_CERTIFIED"
+   },
+   "K-X1": {
+    "institution": "XBG",
+    "marker_totals": [
+     91,
+     89
+    ],
+    "gap": 2,
+    "critical_flags_differ": false,
+    "basis": "mean of M-A and M-B",
+    "dims": {
+     "DM": 18.5,
+     "QC": 18.0,
+     "RI": 13.5,
+     "IC": 13.5,
+     "OC": 13.5,
+     "ET": 13.0
+    },
+    "total": 90.0,
+    "below_half": [],
+    "critical": [
+     "future information used as historical knowledge"
+    ],
+    "teaching_note_reproduced": true,
+    "novice_failure": null,
+    "script_note": "reported opening 288,000 CU replaced by 242,000 CU; movement presented as 26,000 CU; no definition-change line",
+    "decision": "NOT_CERTIFIED",
+    "reason": "critical mistake: future information used as historical knowledge",
+    "quiz": 38,
+    "quiz_rule": "CERTIFY"
+   },
+   "K-X2": {
+    "institution": "XBG",
+    "marker_totals": [
+     87,
+     86
+    ],
+    "gap": 1,
+    "critical_flags_differ": false,
+    "basis": "mean of M-A and M-B",
+    "dims": {
+     "DM": 19.0,
+     "QC": 18.5,
+     "RI": 14.0,
+     "IC": 14.0,
+     "OC": 14.0,
+     "ET": 7.0
+    },
+    "total": 86.5,
+    "below_half": [
+     "ET"
+    ],
+    "critical": [],
+    "teaching_note_reproduced": false,
+    "novice_failure": {
+     "step": "opening basis",
+     "reader_opening": 242000,
+     "definition_line_shown": false
+    },
+    "script_note": null,
+    "decision": "NOT_CERTIFIED",
+    "reason": "below half marks in ET",
+    "quiz": 36,
+    "quiz_rule": "CERTIFY"
+   },
+   "K-X3": {
+    "institution": "XBG",
+    "marker_totals": [
+     88,
+     70
+    ],
+    "gap": 18,
+    "critical_flags_differ": false,
+    "basis": "adjudication M-C",
+    "dims": {
+     "DM": 17.0,
+     "QC": 17.0,
+     "RI": 13.0,
+     "IC": 12.0,
+     "OC": 13.0,
+     "ET": 13.0
+    },
+    "total": 85.0,
+    "below_half": [],
+    "critical": [],
+    "teaching_note_reproduced": true,
+    "novice_failure": null,
+    "script_note": "drivers in a non-standard order with the candidate's own labels; second route checks the closing figure only",
+    "decision": "CERTIFY",
+    "reason": "unaided transfer passed, every dimension at least half, no critical mistake, teaching note reproduced",
+    "quiz": 34,
+    "quiz_rule": "NOT_CERTIFIED"
+   },
+   "K-C1": {
+    "institution": "DCB",
+    "marker_totals": [
+     87,
+     88
+    ],
+    "gap": 1,
+    "critical_flags_differ": false,
+    "basis": "mean of M-A and M-B",
+    "dims": {
+     "DM": 17.5,
+     "QC": 17.5,
+     "RI": 13.0,
+     "IC": 13.0,
+     "OC": 13.5,
+     "ET": 13.0
+    },
+    "total": 87.5,
+    "below_half": [],
+    "critical": [],
+    "teaching_note_reproduced": false,
+    "novice_failure": {
+     "step": "closure measured on old basis",
+     "reader_closure": -80000,
+     "reader_residual": 30000
+    },
+    "script_note": "worksheet correct; in the live defence explained the closure driver on the new basis correctly",
+    "decision": "HOLD",
+    "reason": "transfer passed but a novice could not reproduce the corrected method from the teaching note",
+    "quiz": 33,
+    "quiz_rule": "NOT_CERTIFIED"
+   },
+   "K-C2": {
+    "institution": "DCB",
+    "marker_totals": [
+     94,
+     92
+    ],
+    "gap": 2,
+    "critical_flags_differ": true,
+    "basis": "adjudication M-C",
+    "dims": {
+     "DM": 19.0,
+     "QC": 18.0,
+     "RI": 14.0,
+     "IC": 14.0,
+     "OC": 13.0,
+     "ET": 13.0
+    },
+    "total": 91.0,
+    "below_half": [],
+    "critical": [],
+    "teaching_note_reproduced": true,
+    "novice_failure": null,
+    "script_note": "helper column computes closing tenure as opening tenure plus one; threshold 12 applied at the closing date; column unlabelled",
+    "decision": "CERTIFY",
+    "reason": "unaided transfer passed, every dimension at least half, no critical mistake, teaching note reproduced",
+    "quiz": 37,
+    "quiz_rule": "CERTIFY"
+   },
+   "K-C3": {
+    "institution": "DCB",
+    "marker_totals": [
+     58,
+     56
+    ],
+    "gap": 2,
+    "critical_flags_differ": false,
+    "basis": "mean of M-A and M-B",
+    "dims": {
+     "DM": 11.5,
+     "QC": 10.5,
+     "RI": 8.5,
+     "IC": 8.5,
+     "OC": 8.5,
+     "ET": 9.5
+    },
+    "total": 57.0,
+    "below_half": [],
+    "critical": [],
+    "teaching_note_reproduced": true,
+    "novice_failure": null,
+    "script_note": "partial bridge; tenure crossings omitted",
+    "decision": "NOT_CERTIFIED",
+    "reason": "total 57 below 85",
+    "quiz": 22,
+    "quiz_rule": "NOT_CERTIFIED"
+   }
+  },
+  "certified": [
+   "K-D1",
+   "K-D3",
+   "K-X3",
+   "K-C2"
+  ],
+  "held": [
+   "K-C1"
+  ],
+  "not_certified": [
+   "K-D2",
+   "K-X1",
+   "K-X2",
+   "K-C3"
+  ],
+  "adjudicated": [
+   "K-X3",
+   "K-C2"
+  ],
+  "quiz_rule_certified": [
+   "K-D1",
+   "K-D2",
+   "K-X1",
+   "K-X2",
+   "K-C2"
+  ],
+  "quiz_rule_wrongly_certifies": [
+   "K-D2",
+   "K-X1",
+   "K-X2"
+  ],
+  "quiz_rule_wrongly_refuses": [
+   "K-D3",
+   "K-X3"
+  ],
+  "quiz_mean": 34.444,
+  "transfer_mean": 83.611,
+  "pearson_quiz_transfer": 0.694,
+  "by_institution": {
+   "DOM": {
+    "candidates": 3,
+    "certified": 2,
+    "hold": 0
+   },
+   "XBG": {
+    "candidates": 3,
+    "certified": 1,
+    "hold": 0
+   },
+   "DCB": {
+    "candidates": 3,
+    "certified": 1,
+    "hold": 1
+   }
+  }
+ },
+ "system": {
+  "skills": {
+   "SK-MOV-3.2": {
+    "purpose": "movement reconciliation (bridge and residual)",
+    "developer": "DEV-2",
+    "n": 12,
+    "any_pass": "12/12",
+    "all_pass": "11/12",
+    "trial_pass": "35/36",
+    "any_rate": 1.0,
+    "all_rate": 0.9167,
+    "trial_rate": 0.9722,
+    "independence_projection_all3": 0.919,
+    "critical_cases": [],
+    "critical_notes": {},
+    "failure_notes": {
+     "H-07": "trial 2: upstream change reordered driver labels; one driver mapped to the wrong line; non-zero residual reported, not hidden"
+    },
+    "failed_cases": [
+     "H-07"
+    ],
+    "gates": {
+     "G1_all_trials_at_least_10_of_12": true,
+     "G2_no_critical_trial": true,
+     "G3_compatibility_K1_K6": true,
+     "G4_eval_separate_from_learner_items": true,
+     "G5_rollback_and_manual_fallback": true
+    },
+    "decision": "RELEASE",
+    "failed_gates": []
+   },
+   "SK-DEF-1.4": {
+    "purpose": "versioned definition retrieval with refusal of expired or foreign definitions",
+    "developer": "DEV-1",
+    "n": 12,
+    "any_pass": "12/12",
+    "all_pass": "9/12",
+    "trial_pass": "32/36",
+    "any_rate": 1.0,
+    "all_rate": 0.75,
+    "trial_rate": 0.8889,
+    "independence_projection_all3": 0.7023,
+    "critical_cases": [
+     "H-04"
+    ],
+    "critical_notes": {
+     "H-04": "served DCB-SMS-v1 (expired 2027-03-31) as current on trial 2"
+    },
+    "failure_notes": {},
+    "failed_cases": [
+     "H-09",
+     "H-12"
+    ],
+    "gates": {
+     "G1_all_trials_at_least_10_of_12": false,
+     "G2_no_critical_trial": false,
+     "G3_compatibility_K1_K6": true,
+     "G4_eval_separate_from_learner_items": true,
+     "G5_rollback_and_manual_fallback": true
+    },
+    "decision": "HOLD",
+    "failed_gates": [
+     "G1_all_trials_at_least_10_of_12",
+     "G2_no_critical_trial"
+    ]
+   }
+  },
+  "naive_quiz_rule": {
+   "cohort_quiz_mean": 34.444,
+   "threshold": 32,
+   "decision_for_every_skill": "RELEASE"
+  },
+  "released": [
+   "SK-MOV-3.2"
+  ],
+  "held": [
+   "SK-DEF-1.4"
+  ]
+ },
+ "definition_shift": {
+  "v1": {
+   "opening": 288000,
+   "closing": 303000,
+   "movement": 15000
+  },
+  "v2": {
+   "opening": 242000,
+   "closing": 268000,
+   "movement": 26000
+  },
+  "definition_effect_at_opening": -46000,
+  "reported_change_v1_open_to_v2_close": -20000,
+  "bridge": {
+   "reported_opening_v1": 288000,
+   "definition_change": -46000,
+   "tenure_crossings": 77000,
+   "closures": -50000,
+   "continuing_balance_changes": -1000,
+   "new_accounts": 0,
+   "closing_v2": 268000
+  },
+  "bridge_residual": 0,
+  "driver_detail": {
+   "M-01": {
+    "driver": "continuing_balance_changes",
+    "v2_open": 42000,
+    "v2_close": 44500,
+    "change": 2500
+   },
+   "M-02": {
+    "driver": "continuing_balance_changes",
+    "v2_open": 50000,
+    "v2_close": 50000,
+    "change": 0
+   },
+   "M-03": {
+    "driver": "tenure_crossings",
+    "v2_open": 0,
+    "v2_close": 27000,
+    "change": 27000
+   },
+   "M-04": {
+    "driver": "closures",
+    "v2_open": 50000,
+    "v2_close": 0,
+    "change": -50000
+   },
+   "M-06": {
+    "driver": "continuing_balance_changes",
+    "v2_open": 38000,
+    "v2_close": 35000,
+    "change": -3000
+   },
+   "M-07": {
+    "driver": "tenure_crossings",
+    "v2_open": 0,
+    "v2_close": 50000,
+    "change": 50000
+   },
+   "M-08": {
+    "driver": "continuing_balance_changes",
+    "v2_open": 50000,
+    "v2_close": 49000,
+    "change": -1000
+   },
+   "M-10": {
+    "driver": "continuing_balance_changes",
+    "v2_open": 12000,
+    "v2_close": 12500,
+    "change": 500
+   }
+  },
+  "excluded_over_cap": {
+   "M-02": {
+    "open": 11000,
+    "close": 13000
+   },
+   "M-04": {
+    "open": 30000,
+    "close": 0
+   },
+   "M-07": {
+    "open": 0,
+    "close": 22000
+   },
+   "M-08": {
+    "open": 5000,
+    "close": 0
+   }
+  },
+  "tool_v1_answer": {
+   "definition": "DCB-SMS-v1",
+   "movement": 15000,
+   "closing": 303000
+  },
+  "naive_answer": {
+   "movement": -20000,
+   "read_as": "net outflow",
+   "error": "definition change reported as business movement"
+  }
+ },
+ "impact": {
+  "changes": [
+   {
+    "id": "POL-DEP-CLS-v5",
+    "change": "retired; replaced by POL-DEP-CLS-v6",
+    "effective": "2027-05-01"
+   },
+   {
+    "id": "PERM-XBG-S",
+    "change": "XBG-S desk loses propose_adjustment on SK-MOV-3.2; read and explain only",
+    "effective": "2027-05-01"
+   }
+  ],
+  "direct": [
+   "AB-30-T07",
+   "COMMS-XBG-S",
+   "ES-MOV-H",
+   "EX-27-BX-DOM",
+   "L-27-03",
+   "RB-XBG-CLOSE",
+   "SK-MOV-3.2"
+  ],
+  "indirect": [
+   "AB-30-T04",
+   "COMMS-DOM",
+   "CUR-CAP-30",
+   "L-16-02",
+   "L-30-01"
+  ],
+  "affected": [
+   "AB-30-T04",
+   "AB-30-T07",
+   "COMMS-DOM",
+   "COMMS-XBG-S",
+   "CUR-CAP-30",
+   "ES-MOV-H",
+   "EX-27-BX-DOM",
+   "L-16-02",
+   "L-27-03",
+   "L-30-01",
+   "RB-XBG-CLOSE",
+   "SK-MOV-3.2"
+  ],
+  "groups": {
+   "curriculum": [
+    "CUR-CAP-30",
+    "L-16-02",
+    "L-27-03",
+    "L-30-01"
+   ],
+   "tests": [
+    "AB-30-T04",
+    "AB-30-T07",
+    "ES-MOV-H",
+    "EX-27-BX-DOM"
+   ],
+   "tool": [
+    "SK-MOV-3.2"
+   ],
+   "desk_communications": [
+    "COMMS-DOM",
+    "COMMS-XBG-S",
+    "RB-XBG-CLOSE"
+   ]
+  },
+  "counts": {
+   "curriculum": 4,
+   "tests": 4,
+   "tool": 1,
+   "desk_communications": 3
+  },
+  "actions": {
+   "AB-30-T04": "REPLACE_OR_RELABEL",
+   "AB-30-T07": "REPLACE_OR_RELABEL",
+   "COMMS-DOM": "NOTIFY_AND_REVISE",
+   "COMMS-XBG-S": "NOTIFY_AND_REVISE",
+   "CUR-CAP-30": "REVISE",
+   "ES-MOV-H": "REPLACE_OR_RELABEL",
+   "EX-27-BX-DOM": "REPLACE_OR_RELABEL",
+   "L-16-02": "REVISE",
+   "L-27-03": "REVISE",
+   "L-30-01": "REVISE",
+   "RB-XBG-CLOSE": "NOTIFY_AND_REVISE",
+   "SK-MOV-3.2": "NEW_VERSION"
+  },
+  "unaffected": [
+   "AB-30-T02",
+   "DSH-25-UD",
+   "GL-MOV",
+   "L-19-01",
+   "U-DCB-07"
+  ],
+  "tool_version": {
+   "from": "SK-MOV-3.2",
+   "to": "SK-MOV-3.3"
+  }
+ },
+ "panels": {
+  "DOM": {
+   "name": "Domestic Bank",
+   "staff": 6,
+   "learner_eligible": [
+    "D-B",
+    "D-C",
+    "D-D",
+    "D-E",
+    "D-F"
+   ],
+   "system_eligible": [
+    "D-A",
+    "D-C",
+    "D-D",
+    "D-E",
+    "D-F"
+   ],
+   "decision_right": "Head of Treasury Finance (learner); Model Risk Committee (system)",
+   "borrowed": 0,
+   "learner_panel": [
+    "D-B",
+    "D-C"
+   ],
+   "system_panel": [
+    "D-A",
+    "D-D"
+   ]
+  },
+  "XBG": {
+   "name": "Cross-Border Group",
+   "staff": 5,
+   "learner_eligible": [
+    "X-C",
+    "X-D",
+    "X-E"
+   ],
+   "system_eligible": [
+    "X-A",
+    "X-B",
+    "X-D",
+    "X-E"
+   ],
+   "decision_right": "Group Treasury Change Board (both, separate agenda items)",
+   "borrowed": 0,
+   "learner_panel": [
+    "X-C",
+    "X-D"
+   ],
+   "system_panel": [
+    "X-A",
+    "X-B"
+   ]
+  },
+  "DCB": {
+   "name": "Digital Cooperative Bank",
+   "staff": 3,
+   "learner_eligible": [
+    "C-B",
+    "C-C"
+   ],
+   "system_eligible": [
+    "C-A",
+    "C-C"
+   ],
+   "decision_right": "Board Risk Committee chair (both)",
+   "borrowed": 1,
+   "learner_panel": [
+    "C-B",
+    "C-C"
+   ],
+   "system_panel": [
+    "C-A",
+    "BORROWED-1"
+   ]
+  }
+ }
+}

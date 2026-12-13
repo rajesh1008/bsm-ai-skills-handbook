@@ -1,0 +1,17 @@
+{
+  "id": "AM-2",
+  "title": "Treasury approval matrix - month-end commentary",
+  "version": "2",
+  "effective_from": "2026-09-15",
+  "superseded_on": null,
+  "change_note": "Second-person review introduced for every released commentary line.",
+  "actions": [
+    {"action": "prepare_commentary", "performer": "Treasury analyst", "approver": null, "tool_may_perform": false},
+    {"action": "draft_commentary", "performer": "Treasury analyst", "approver": "Treasury reviewer", "tool_may_perform": true, "note": "A tool may draft; the draft is visibly marked and a person approves it."},
+    {"action": "compute_bridge_and_checks", "performer": "Treasury analyst", "approver": null, "tool_may_perform": true},
+    {"action": "release_commentary", "performer": "Treasury analyst", "approver": "Treasury reviewer", "tool_may_perform": false},
+    {"action": "waive_freshness_finding", "performer": "Head of Treasury", "approver": null, "tool_may_perform": false},
+    {"action": "correct_evidence", "performer": "Evidence owner", "approver": null, "tool_may_perform": false},
+    {"action": "resolve_policy_conflict", "performer": "Head of Treasury", "approver": null, "tool_may_perform": false}
+  ]
+}

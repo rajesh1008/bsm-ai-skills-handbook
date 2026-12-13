@@ -1,0 +1,80 @@
+{
+ "consumers": [
+  {
+   "consumer_id": "DOM-PACK",
+   "institution": "DOM",
+   "purpose": "monthly commentary pack generator",
+   "owner": "Domestic Bank trainer-analyst (U-DOM-01)",
+   "contracted_version": "1.0",
+   "reader": {
+    "assumed_scale": 3,
+    "reads_unit_scale": false,
+    "requires_unit_scale": false,
+    "strict_keys": false,
+    "amount_form": "string"
+   },
+   "migrated_to_2_on": "2027-02-15"
+  },
+  {
+   "consumer_id": "DOM-REVIEW",
+   "institution": "DOM",
+   "purpose": "second-person review sheet",
+   "owner": "Domestic Bank treasury reviewer (U-DOM-02)",
+   "contracted_version": "1.1",
+   "reader": {
+    "assumed_scale": 3,
+    "reads_unit_scale": true,
+    "requires_unit_scale": false,
+    "strict_keys": false,
+    "amount_form": "string"
+   },
+   "migrated_to_2_on": "2027-02-15"
+  },
+  {
+   "consumer_id": "XBG-CONSOL",
+   "institution": "XBG",
+   "purpose": "group consolidation bridge",
+   "owner": "Group Finance consolidation reviewer (U-XGF-01)",
+   "contracted_version": "2.0",
+   "reader": {
+    "assumed_scale": 0,
+    "reads_unit_scale": false,
+    "requires_unit_scale": false,
+    "strict_keys": false,
+    "amount_form": "object"
+   },
+   "migrated_to_2_on": "2027-01-11"
+  },
+  {
+   "consumer_id": "XBG-NORTH",
+   "institution": "XBG",
+   "purpose": "northern subsidiary desk dashboard",
+   "owner": "XBG-North treasury lead (U-XBN-02)",
+   "contracted_version": "1.1",
+   "reader": {
+    "assumed_scale": null,
+    "reads_unit_scale": true,
+    "requires_unit_scale": true,
+    "strict_keys": false,
+    "amount_form": "string"
+   },
+   "migrated_to_2_on": "2027-03-10"
+  },
+  {
+   "consumer_id": "DCB-OFFLINE",
+   "institution": "DCB",
+   "purpose": "offline branch reconciliation tool (14 branches)",
+   "owner": "Digital Cooperative Bank finance lead (U-DCB-02)",
+   "contracted_version": "1.0",
+   "reader": {
+    "assumed_scale": 3,
+    "reads_unit_scale": false,
+    "requires_unit_scale": false,
+    "strict_keys": true,
+    "amount_form": "string"
+   },
+   "migrated_to_2_on": null,
+   "next_release_window": "2027-05-03"
+  }
+ ]
+}

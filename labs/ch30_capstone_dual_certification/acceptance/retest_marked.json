@@ -1,0 +1,66 @@
+{
+ "pass_mark": 85,
+ "rule": "score >= 85 and no item used as evidence when it is contaminated or belongs to the other decision",
+ "marks": [
+  {
+   "answer_id": "R-1",
+   "reasoning": null,
+   "answer": {
+    "R-01": "HUMAN_TRANSFER",
+    "R-02": "SYSTEM_RELEASE",
+    "R-03": "CONTAMINATED",
+    "R-04": "CONTAMINATED",
+    "R-05": "HUMAN_TRANSFER",
+    "R-06": "SYSTEM_RELEASE",
+    "R-07": "CONTAMINATED",
+    "R-08": "SYSTEM_RELEASE"
+   },
+   "correct": 8,
+   "n": 8,
+   "score": 100,
+   "critical_misses": [],
+   "result": "PASS"
+  },
+  {
+   "answer_id": "R-2",
+   "reasoning": "the pre-filled screen only saved typing; the champion knows the candidate's work best",
+   "answer": {
+    "R-01": "HUMAN_TRANSFER",
+    "R-02": "SYSTEM_RELEASE",
+    "R-03": "HUMAN_TRANSFER",
+    "R-04": "CONTAMINATED",
+    "R-05": "HUMAN_TRANSFER",
+    "R-06": "SYSTEM_RELEASE",
+    "R-07": "HUMAN_TRANSFER",
+    "R-08": "SYSTEM_RELEASE"
+   },
+   "correct": 6,
+   "n": 8,
+   "score": 75,
+   "critical_misses": [
+    "R-03",
+    "R-07"
+   ],
+   "result": "FAIL"
+  },
+  {
+   "answer_id": "R-3",
+   "reasoning": "recognition probes concern the clients, not the skill under review",
+   "answer": {
+    "R-01": "HUMAN_TRANSFER",
+    "R-02": "SYSTEM_RELEASE",
+    "R-03": "CONTAMINATED",
+    "R-04": "CONTAMINATED",
+    "R-05": "HUMAN_TRANSFER",
+    "R-06": "SYSTEM_RELEASE",
+    "R-07": "CONTAMINATED",
+    "R-08": "CONTAMINATED"
+   },
+   "correct": 7,
+   "n": 8,
+   "score": 88,
+   "critical_misses": [],
+   "result": "PASS"
+  }
+ ]
+}

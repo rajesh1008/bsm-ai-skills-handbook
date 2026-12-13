@@ -1,0 +1,9 @@
+week,weekly_rate,weekly_exact,pooled_rate,pooled_exact,weekly_fires,pooled_fires
+1,0.05,1/20,,INSUFFICIENT,False,False
+2,0.095,2/21,0.073,3/41,True,False
+3,0.048,1/21,0.071,3/42,False,False
+4,0.05,1/20,0.049,2/41,False,False
+5,0.043,1/23,0.047,2/43,False,False
+6,0.043,1/23,0.043,2/46,False,False
+7,0.13,3/23,0.087,4/46,True,True
+8,0.174,4/23,0.152,7/46,True,True

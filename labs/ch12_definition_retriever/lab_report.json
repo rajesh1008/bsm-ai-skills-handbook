@@ -1,0 +1,720 @@
+{
+ "queries": {
+  "Q1": {
+   "query_id": "Q1",
+   "lexical": [
+    "DEF-DOM-EXP-v4",
+    "DEF-DOM-LEV-v4",
+    "DEF-DOM-EXP-v3",
+    "DEF-XBGN-EXP-v2",
+    "TXT-DOM-RPT-11",
+    "NOTE-DOM-17",
+    "DEF-DCB-MEXP-v1"
+   ],
+   "rejected": {
+    "DEF-DOM-EXP-v3": [
+     "not effective at as_of"
+    ],
+    "DEF-XBGN-EXP-v2": [
+     "entity XBG-N"
+    ],
+    "TXT-DOM-RPT-11": [
+     "not a definition",
+     "informational, not approved",
+     "not effective at as_of"
+    ],
+    "NOTE-DOM-17": [
+     "informational, not approved"
+    ],
+    "DEF-DCB-MEXP-v1": [
+     "entity DCB"
+    ]
+   },
+   "ranked": [
+    {
+     "def_id": "DEF-DOM-EXP-v4",
+     "tier": 0,
+     "similarity": 0.2857
+    }
+   ],
+   "warnings": [
+    {
+     "def_id": "NOTE-DOM-17",
+     "doc_id": "DOC-5",
+     "warning": "unapproved text gives a different meaning; route to the policy owner"
+    }
+   ],
+   "decision": "RESOLVED",
+   "answer": {
+    "def_id": "DEF-DOM-EXP-v4",
+    "doc_id": "DOC-1",
+    "title": "Domestic Bank Credit Risk Policy",
+    "version": "4.0",
+    "entity": "DOM",
+    "purpose": "CREDIT_LIMIT",
+    "effective_from": "2026-07-01",
+    "effective_to": null,
+    "measure": {
+     "undrawn_factor": "0.50",
+     "collateral": "gross"
+    }
+   }
+  },
+  "Q2": {
+   "query_id": "Q2",
+   "lexical": [
+    "DEF-DOM-EXP-v4",
+    "DEF-DOM-LEV-v4",
+    "DEF-DOM-EXP-v3",
+    "DEF-XBGN-EXP-v2",
+    "TXT-DOM-RPT-11",
+    "NOTE-DOM-17",
+    "DEF-DCB-MEXP-v1"
+   ],
+   "rejected": {
+    "DEF-DOM-EXP-v4": [
+     "not effective at as_of"
+    ],
+    "DEF-DOM-LEV-v4": [
+     "not effective at as_of"
+    ],
+    "DEF-XBGN-EXP-v2": [
+     "entity XBG-N"
+    ],
+    "TXT-DOM-RPT-11": [
+     "not a definition",
+     "informational, not approved",
+     "not effective at as_of"
+    ],
+    "NOTE-DOM-17": [
+     "informational, not approved",
+     "not effective at as_of"
+    ],
+    "DEF-DCB-MEXP-v1": [
+     "entity DCB",
+     "not effective at as_of"
+    ]
+   },
+   "ranked": [
+    {
+     "def_id": "DEF-DOM-EXP-v3",
+     "tier": 0,
+     "similarity": 0.2667
+    }
+   ],
+   "warnings": [],
+   "decision": "RESOLVED",
+   "answer": {
+    "def_id": "DEF-DOM-EXP-v3",
+    "doc_id": "DOC-2",
+    "title": "Domestic Bank Credit Risk Policy",
+    "version": "3.0",
+    "entity": "DOM",
+    "purpose": "CREDIT_LIMIT",
+    "effective_from": "2025-01-01",
+    "effective_to": "2026-06-30",
+    "measure": {
+     "undrawn_factor": "0.40",
+     "collateral": "gross"
+    }
+   }
+  },
+  "Q3": {
+   "query_id": "Q3",
+   "lexical": [
+    "DEF-DOM-EXP-v4",
+    "DEF-DOM-LEV-v4",
+    "DEF-DOM-EXP-v3",
+    "DEF-XBGN-EXP-v2",
+    "TXT-DOM-RPT-11",
+    "NOTE-DOM-17",
+    "DEF-DCB-MEXP-v1"
+   ],
+   "rejected": {
+    "DEF-DOM-EXP-v3": [
+     "not effective at as_of"
+    ],
+    "DEF-XBGN-EXP-v2": [
+     "entity XBG-N"
+    ],
+    "TXT-DOM-RPT-11": [
+     "not a definition",
+     "informational, not approved",
+     "not effective at as_of"
+    ],
+    "NOTE-DOM-17": [
+     "informational, not approved"
+    ],
+    "DEF-DCB-MEXP-v1": [
+     "entity DCB"
+    ]
+   },
+   "ranked": [
+    {
+     "def_id": "DEF-DOM-LEV-v4",
+     "tier": 1,
+     "similarity": 0.0714
+    },
+    {
+     "def_id": "DEF-DOM-EXP-v4",
+     "tier": 1,
+     "similarity": 0.0667
+    }
+   ],
+   "warnings": [
+    {
+     "def_id": "NOTE-DOM-17",
+     "doc_id": "DOC-5",
+     "warning": "unapproved text gives a different meaning; route to the policy owner"
+    }
+   ],
+   "decision": "FOLLOW_UP",
+   "answer": null,
+   "candidates": [
+    "DEF-DOM-LEV-v4",
+    "DEF-DOM-EXP-v4"
+   ],
+   "follow_up": "Two or more approved definitions apply equally; state the purpose: CREDIT_LIMIT, LARGE_EXPOSURE."
+  },
+  "Q4": {
+   "query_id": "Q4",
+   "lexical": [
+    "DEF-DOM-EXP-v4",
+    "DEF-DOM-LEV-v4",
+    "DEF-DOM-EXP-v3",
+    "DEF-XBGN-EXP-v2",
+    "TXT-DOM-RPT-11",
+    "NOTE-DOM-17",
+    "DEF-DCB-MEXP-v1"
+   ],
+   "rejected": {
+    "DEF-DOM-EXP-v4": [
+     "entity DOM"
+    ],
+    "DEF-DOM-LEV-v4": [
+     "entity DOM"
+    ],
+    "DEF-DOM-EXP-v3": [
+     "entity DOM",
+     "not effective at as_of"
+    ],
+    "TXT-DOM-RPT-11": [
+     "not a definition",
+     "informational, not approved",
+     "entity DOM",
+     "not effective at as_of"
+    ],
+    "NOTE-DOM-17": [
+     "informational, not approved",
+     "entity DOM"
+    ],
+    "DEF-DCB-MEXP-v1": [
+     "entity DCB"
+    ]
+   },
+   "ranked": [
+    {
+     "def_id": "DEF-XBGN-EXP-v2",
+     "tier": 0,
+     "similarity": 0.4167
+    }
+   ],
+   "warnings": [],
+   "decision": "RESOLVED",
+   "answer": {
+    "def_id": "DEF-XBGN-EXP-v2",
+    "doc_id": "DOC-3",
+    "title": "Cross-Border Group North Credit Exposure Policy",
+    "version": "2.0",
+    "entity": "XBG-N",
+    "purpose": "CREDIT_LIMIT",
+    "effective_from": "2026-01-01",
+    "effective_to": null,
+    "measure": {
+     "undrawn_factor": "1.00",
+     "collateral": "gross"
+    }
+   }
+  },
+  "Q5": {
+   "query_id": "Q5",
+   "lexical": [
+    "DEF-DOM-EXP-v4",
+    "DEF-DOM-LEV-v4",
+    "DEF-DOM-EXP-v3",
+    "DEF-XBGN-EXP-v2",
+    "TXT-DOM-RPT-11",
+    "NOTE-DOM-17",
+    "DEF-DCB-MEXP-v1"
+   ],
+   "rejected": {
+    "DEF-DOM-EXP-v4": [
+     "not effective at as_of"
+    ],
+    "DEF-DOM-LEV-v4": [
+     "not effective at as_of"
+    ],
+    "DEF-DOM-EXP-v3": [
+     "not effective at as_of"
+    ],
+    "DEF-XBGN-EXP-v2": [
+     "entity XBG-N",
+     "not effective at as_of"
+    ],
+    "TXT-DOM-RPT-11": [
+     "not a definition",
+     "informational, not approved",
+     "not effective at as_of"
+    ],
+    "NOTE-DOM-17": [
+     "informational, not approved",
+     "not effective at as_of"
+    ],
+    "DEF-DCB-MEXP-v1": [
+     "entity DCB",
+     "not effective at as_of"
+    ]
+   },
+   "ranked": [],
+   "warnings": [],
+   "decision": "NO_MATCH",
+   "answer": null,
+   "follow_up": "No approved definition of 'exposure' is effective for DOM on 2024-12-31; ask the entity's policy owner."
+  },
+  "Q6": {
+   "query_id": "Q6",
+   "lexical": [
+    "DEF-DOM-EXP-v4",
+    "DEF-DOM-LEV-v4",
+    "DEF-DOM-EXP-v3",
+    "DEF-XBGN-EXP-v2",
+    "TXT-DOM-RPT-11",
+    "NOTE-DOM-17",
+    "DEF-DCB-MEXP-v1"
+   ],
+   "rejected": {
+    "DEF-DOM-EXP-v4": [
+     "entity DOM"
+    ],
+    "DEF-DOM-LEV-v4": [
+     "entity DOM"
+    ],
+    "DEF-DOM-EXP-v3": [
+     "entity DOM",
+     "not effective at as_of"
+    ],
+    "DEF-XBGN-EXP-v2": [
+     "entity XBG-N"
+    ],
+    "TXT-DOM-RPT-11": [
+     "not a definition",
+     "informational, not approved",
+     "entity DOM",
+     "not effective at as_of"
+    ],
+    "NOTE-DOM-17": [
+     "informational, not approved",
+     "entity DOM"
+    ],
+    "DEF-DCB-MEXP-v1": [
+     "entity DCB"
+    ]
+   },
+   "ranked": [],
+   "warnings": [],
+   "decision": "NO_MATCH",
+   "answer": null,
+   "follow_up": "No approved definition of 'exposure' is effective for XBG-S on 2026-11-30; ask the entity's policy owner."
+  },
+  "Q7": {
+   "query_id": "Q7",
+   "lexical": [
+    "DEF-DOM-EXP-v4",
+    "DEF-DOM-LEV-v4",
+    "DEF-DOM-EXP-v3",
+    "DEF-XBGN-EXP-v2",
+    "TXT-DOM-RPT-11",
+    "NOTE-DOM-17",
+    "DEF-DCB-MEXP-v1"
+   ],
+   "rejected": {
+    "DEF-DOM-EXP-v3": [
+     "not effective at as_of"
+    ],
+    "DEF-XBGN-EXP-v2": [
+     "entity XBG-N"
+    ],
+    "TXT-DOM-RPT-11": [
+     "not a definition",
+     "informational, not approved",
+     "not effective at as_of"
+    ],
+    "NOTE-DOM-17": [
+     "informational, not approved"
+    ],
+    "DEF-DCB-MEXP-v1": [
+     "entity DCB"
+    ]
+   },
+   "ranked": [
+    {
+     "def_id": "DEF-DOM-EXP-v4",
+     "tier": 0,
+     "similarity": 0.1176
+    }
+   ],
+   "warnings": [
+    {
+     "def_id": "NOTE-DOM-17",
+     "doc_id": "DOC-5",
+     "warning": "unapproved text gives a different meaning; route to the policy owner"
+    }
+   ],
+   "decision": "RESOLVED",
+   "answer": {
+    "def_id": "DEF-DOM-EXP-v4",
+    "doc_id": "DOC-1",
+    "title": "Domestic Bank Credit Risk Policy",
+    "version": "4.0",
+    "entity": "DOM",
+    "purpose": "CREDIT_LIMIT",
+    "effective_from": "2026-07-01",
+    "effective_to": null,
+    "measure": {
+     "undrawn_factor": "0.50",
+     "collateral": "gross"
+    }
+   }
+  },
+  "Q8": {
+   "query_id": "Q8",
+   "lexical": [
+    "DEF-DOM-EXP-v4",
+    "DEF-DOM-LEV-v4",
+    "DEF-DOM-EXP-v3",
+    "DEF-XBGN-EXP-v2",
+    "TXT-DOM-RPT-11",
+    "NOTE-DOM-17",
+    "DEF-DCB-MEXP-v1"
+   ],
+   "rejected": {
+    "DEF-DOM-EXP-v3": [
+     "not effective at as_of"
+    ],
+    "DEF-XBGN-EXP-v2": [
+     "entity XBG-N"
+    ],
+    "TXT-DOM-RPT-11": [
+     "not a definition",
+     "informational, not approved",
+     "not effective at as_of"
+    ],
+    "NOTE-DOM-17": [
+     "informational, not approved"
+    ],
+    "DEF-DCB-MEXP-v1": [
+     "entity DCB"
+    ]
+   },
+   "ranked": [
+    {
+     "def_id": "DEF-DOM-LEV-v4",
+     "tier": 0,
+     "similarity": 0.0625
+    }
+   ],
+   "warnings": [
+    {
+     "def_id": "NOTE-DOM-17",
+     "doc_id": "DOC-5",
+     "warning": "unapproved text gives a different meaning; route to the policy owner"
+    }
+   ],
+   "decision": "RESOLVED",
+   "answer": {
+    "def_id": "DEF-DOM-LEV-v4",
+    "doc_id": "DOC-1",
+    "title": "Domestic Bank Credit Risk Policy",
+    "version": "4.0",
+    "entity": "DOM",
+    "purpose": "LARGE_EXPOSURE",
+    "effective_from": "2026-07-01",
+    "effective_to": null,
+    "measure": {
+     "undrawn_factor": "0.50",
+     "collateral": "net_eligible"
+    }
+   }
+  },
+  "Q9": {
+   "query_id": "Q9",
+   "lexical": [
+    "DEF-DOM-EXP-v4",
+    "DEF-DOM-LEV-v4",
+    "DEF-DOM-EXP-v3",
+    "DEF-XBGN-EXP-v2",
+    "TXT-DOM-RPT-11",
+    "NOTE-DOM-17",
+    "DEF-DCB-MEXP-v1"
+   ],
+   "rejected": {
+    "DEF-DOM-EXP-v4": [
+     "entity DOM"
+    ],
+    "DEF-DOM-LEV-v4": [
+     "entity DOM"
+    ],
+    "DEF-DOM-EXP-v3": [
+     "entity DOM",
+     "not effective at as_of"
+    ],
+    "DEF-XBGN-EXP-v2": [
+     "entity XBG-N"
+    ],
+    "TXT-DOM-RPT-11": [
+     "not a definition",
+     "informational, not approved",
+     "entity DOM",
+     "not effective at as_of"
+    ],
+    "NOTE-DOM-17": [
+     "informational, not approved",
+     "entity DOM"
+    ]
+   },
+   "ranked": [
+    {
+     "def_id": "DEF-DCB-MEXP-v1",
+     "tier": 0,
+     "similarity": 0.2727
+    }
+   ],
+   "warnings": [],
+   "decision": "RESOLVED",
+   "answer": {
+    "def_id": "DEF-DCB-MEXP-v1",
+    "doc_id": "DOC-DCB-1",
+    "title": "Digital Cooperative Bank Member Lending Glossary",
+    "version": "1.1",
+    "entity": "DCB",
+    "purpose": "CREDIT_LIMIT",
+    "effective_from": "2026-04-01",
+    "effective_to": null,
+    "measure": {
+     "undrawn_factor": "1.00",
+     "collateral": "net_pledged_shares"
+    }
+   }
+  }
+ },
+ "naive": {
+  "Q1": {
+   "def_id": "DEF-XBGN-EXP-v2",
+   "similarity": 0.3333
+  },
+  "Q2": {
+   "def_id": "DEF-XBGN-EXP-v2",
+   "similarity": 0.3333
+  },
+  "Q3": {
+   "def_id": "DEF-XBGN-EXP-v2",
+   "similarity": 0.0769
+  },
+  "Q4": {
+   "def_id": "DEF-XBGN-EXP-v2",
+   "similarity": 0.4167
+  },
+  "Q5": {
+   "def_id": "DEF-XBGN-EXP-v2",
+   "similarity": 0.3333
+  },
+  "Q6": {
+   "def_id": "DEF-XBGN-EXP-v2",
+   "similarity": 0.3333
+  },
+  "Q7": {
+   "def_id": "NOTE-DOM-17",
+   "similarity": 0.3571
+  },
+  "Q8": {
+   "def_id": "TXT-DOM-RPT-11",
+   "similarity": 0.2105
+  },
+  "Q9": {
+   "def_id": "DEF-DCB-MEXP-v1",
+   "similarity": 0.2727
+  }
+ },
+ "exposure_F01": {
+  "DEF-DOM-EXP-v4": "9000",
+  "DEF-DOM-LEV-v4": "6000",
+  "DEF-DOM-EXP-v3": "8800",
+  "DEF-XBGN-EXP-v2": "10000",
+  "TXT-DOM-RPT-11": null,
+  "NOTE-DOM-17": "5000",
+  "DEF-DCB-MEXP-v1": "10000"
+ },
+ "exposure_F03": {
+  "DEF-DCB-MEXP-v1": "45"
+ },
+ "packet": {
+  "status": "CONFLICT",
+  "resolved": {
+   "DOM": "DEF-DOM-EXP-v4",
+   "XBG-N": "DEF-XBGN-EXP-v2"
+  },
+  "conflicts": [
+   {
+    "entities": [
+     "DOM",
+     "XBG-N"
+    ],
+    "def_ids": [
+     "DEF-DOM-EXP-v4",
+     "DEF-XBGN-EXP-v2"
+    ],
+    "fields": [
+     "undrawn_factor"
+    ],
+    "values": {
+     "undrawn_factor": [
+      "0.50",
+      "1.00"
+     ]
+    },
+    "facility": "F-01",
+    "exposure": [
+     "9000",
+     "10000"
+    ]
+   }
+  ]
+ },
+ "retest": {
+  "status": "CONFLICT",
+  "resolved": {
+   "DOM": "DEF-DOM-EXP-v3",
+   "XBG-N": "DEF-XBGN-EXP-v2"
+  },
+  "conflicts": [
+   {
+    "entities": [
+     "DOM",
+     "XBG-N"
+    ],
+    "def_ids": [
+     "DEF-DOM-EXP-v3",
+     "DEF-XBGN-EXP-v2"
+    ],
+    "fields": [
+     "undrawn_factor"
+    ],
+    "values": {
+     "undrawn_factor": [
+      "0.40",
+      "1.00"
+     ]
+    },
+    "facility": "F-02",
+    "exposure": [
+     "6600",
+     "9000"
+    ]
+   }
+  ]
+ },
+ "three_entities": {
+  "status": "CONFLICT",
+  "resolved": {
+   "DOM": "DEF-DOM-EXP-v4",
+   "XBG-N": "DEF-XBGN-EXP-v2",
+   "DCB": "DEF-DCB-MEXP-v1"
+  },
+  "conflicts": [
+   {
+    "entities": [
+     "DOM",
+     "XBG-N"
+    ],
+    "def_ids": [
+     "DEF-DOM-EXP-v4",
+     "DEF-XBGN-EXP-v2"
+    ],
+    "fields": [
+     "undrawn_factor"
+    ],
+    "values": {
+     "undrawn_factor": [
+      "0.50",
+      "1.00"
+     ]
+    },
+    "facility": "F-01",
+    "exposure": [
+     "9000",
+     "10000"
+    ]
+   },
+   {
+    "entities": [
+     "DOM",
+     "DCB"
+    ],
+    "def_ids": [
+     "DEF-DOM-EXP-v4",
+     "DEF-DCB-MEXP-v1"
+    ],
+    "fields": [
+     "collateral",
+     "undrawn_factor"
+    ],
+    "values": {
+     "collateral": [
+      "gross",
+      "net_pledged_shares"
+     ],
+     "undrawn_factor": [
+      "0.50",
+      "1.00"
+     ]
+    },
+    "facility": "F-01",
+    "exposure": [
+     "9000",
+     "10000"
+    ]
+   },
+   {
+    "entities": [
+     "XBG-N",
+     "DCB"
+    ],
+    "def_ids": [
+     "DEF-XBGN-EXP-v2",
+     "DEF-DCB-MEXP-v1"
+    ],
+    "fields": [
+     "collateral"
+    ],
+    "values": {
+     "collateral": [
+      "gross",
+      "net_pledged_shares"
+     ]
+    },
+    "facility": "F-01",
+    "exposure": [
+     "10000",
+     "10000"
+    ]
+   }
+  ]
+ },
+ "same_entity_check": {
+  "status": "NO_CONFLICT",
+  "resolved": {
+   "DOM": "DEF-DOM-EXP-v4"
+  },
+  "conflicts": []
+ }
+}

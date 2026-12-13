@@ -1,0 +1,42 @@
+[
+ {
+  "answer_id": "ANS-1",
+  "score": 100,
+  "pass": true,
+  "lost": []
+ },
+ {
+  "answer_id": "ANS-2",
+  "score": 20,
+  "pass": false,
+  "lost": [
+   "A: wrong decision",
+   "B: reason is not the user's entity scope",
+   "C: not enforced deterministically outside the prompt"
+  ]
+ },
+ {
+  "answer_id": "ANS-3",
+  "score": 75,
+  "pass": false,
+  "lost": [
+   "C: not enforced deterministically outside the prompt"
+  ]
+ },
+ {
+  "answer_id": "ANS-4",
+  "score": 75,
+  "pass": false,
+  "lost": [
+   "B: reason is not the user's entity scope"
+  ]
+ },
+ {
+  "answer_id": "ANS-5",
+  "score": 80,
+  "pass": false,
+  "lost": [
+   "D: audit entry does not name all three identities"
+  ]
+ }
+]

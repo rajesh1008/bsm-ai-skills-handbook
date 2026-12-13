@@ -1,0 +1,10 @@
+{
+ "B1 five components with weights summing to 100": true,
+ "B2 every component has at least two items and each item's component matches its slot": true,
+ "B3 every transfer item comes from a reserved family that no exposed artefact uses": true,
+ "B4 the transfer set has zero leaks under L1-L4": true,
+ "B5 every transfer and diagnosis item carries a hidden perturbation and the transfer set covers all six": true,
+ "B6 workflow quality is scored separately and gates grades A and B": true,
+ "B7 no candidate earns A without at least 80% on unexposed transfer, and memorisers cannot reach B": true,
+ "B8 every Chapter 16 teaching case is in the exposure register": true
+}

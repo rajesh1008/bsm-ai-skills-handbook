@@ -1,0 +1,711 @@
+{
+ "cases": [
+  {
+   "case_id": "K1",
+   "title": "Clean close: six drivers, all sources November and final",
+   "entity": "DOM",
+   "line_id": "DEP_RET_FTD",
+   "opening": {
+    "source_id": "SNAP-DOM-1031",
+    "as_of_date": "2026-10-31",
+    "balance": "412640",
+    "unit": "CU thousands",
+    "definition_version": "v3.2"
+   },
+   "closing": {
+    "source_id": "SNAP-DOM-1130",
+    "as_of_date": "2026-11-30",
+    "balance": "414640",
+    "unit": "CU thousands",
+    "definition_version": "v3.2"
+   },
+   "drivers": [
+    {
+     "driver_id": "D1",
+     "driver_code": "NEW_PLACEMENTS",
+     "amount": "18350",
+     "unit": "CU thousands",
+     "source_id": "SRC-DOM-NP-1130"
+    },
+    {
+     "driver_id": "D2",
+     "driver_code": "MATURITIES",
+     "amount": "-21900",
+     "unit": "CU thousands",
+     "source_id": "SRC-DOM-MAT-1130"
+    },
+    {
+     "driver_id": "D3",
+     "driver_code": "ROLLOVERS",
+     "amount": "4120",
+     "unit": "CU thousands",
+     "source_id": "SRC-DOM-ROLL-1130"
+    },
+    {
+     "driver_id": "D4",
+     "driver_code": "INT_CAP",
+     "amount": "1180",
+     "unit": "CU thousands",
+     "source_id": "SRC-DOM-INT-1130"
+    },
+    {
+     "driver_id": "D5",
+     "driver_code": "EARLY_BREAK",
+     "amount": "-610",
+     "unit": "CU thousands",
+     "source_id": "SRC-DOM-EB-1130"
+    },
+    {
+     "driver_id": "D6",
+     "driver_code": "PRODUCT_MIGRATION",
+     "amount": "860",
+     "unit": "CU thousands",
+     "source_id": "SRC-DOM-PM-1130"
+    }
+   ]
+  },
+  {
+   "case_id": "K2",
+   "title": "Proposed drivers fail to close: product migration not proposed",
+   "entity": "DOM",
+   "line_id": "DEP_RET_FTD",
+   "opening": {
+    "source_id": "SNAP-DOM-1031",
+    "as_of_date": "2026-10-31",
+    "balance": "412640",
+    "unit": "CU thousands",
+    "definition_version": "v3.2"
+   },
+   "closing": {
+    "source_id": "SNAP-DOM-1130",
+    "as_of_date": "2026-11-30",
+    "balance": "414640",
+    "unit": "CU thousands",
+    "definition_version": "v3.2"
+   },
+   "drivers": [
+    {
+     "driver_id": "D1",
+     "driver_code": "NEW_PLACEMENTS",
+     "amount": "18350",
+     "unit": "CU thousands",
+     "source_id": "SRC-DOM-NP-1130"
+    },
+    {
+     "driver_id": "D2",
+     "driver_code": "MATURITIES",
+     "amount": "-21900",
+     "unit": "CU thousands",
+     "source_id": "SRC-DOM-MAT-1130"
+    },
+    {
+     "driver_id": "D3",
+     "driver_code": "ROLLOVERS",
+     "amount": "4120",
+     "unit": "CU thousands",
+     "source_id": "SRC-DOM-ROLL-1130"
+    },
+    {
+     "driver_id": "D4",
+     "driver_code": "INT_CAP",
+     "amount": "1180",
+     "unit": "CU thousands",
+     "source_id": "SRC-DOM-INT-1130"
+    },
+    {
+     "driver_id": "D5",
+     "driver_code": "EARLY_BREAK",
+     "amount": "-610",
+     "unit": "CU thousands",
+     "source_id": "SRC-DOM-EB-1130"
+    }
+   ]
+  },
+  {
+   "case_id": "K3",
+   "title": "Exact tie with one wrong source: maturities cite the October extract",
+   "entity": "DOM",
+   "line_id": "DEP_RET_FTD",
+   "opening": {
+    "source_id": "SNAP-DOM-1031",
+    "as_of_date": "2026-10-31",
+    "balance": "412640",
+    "unit": "CU thousands",
+    "definition_version": "v3.2"
+   },
+   "closing": {
+    "source_id": "SNAP-DOM-1130",
+    "as_of_date": "2026-11-30",
+    "balance": "414640",
+    "unit": "CU thousands",
+    "definition_version": "v3.2"
+   },
+   "drivers": [
+    {
+     "driver_id": "D1",
+     "driver_code": "NEW_PLACEMENTS",
+     "amount": "18350",
+     "unit": "CU thousands",
+     "source_id": "SRC-DOM-NP-1130"
+    },
+    {
+     "driver_id": "D2",
+     "driver_code": "MATURITIES",
+     "amount": "-21900",
+     "unit": "CU thousands",
+     "source_id": "SRC-DOM-MAT-1031"
+    },
+    {
+     "driver_id": "D3",
+     "driver_code": "ROLLOVERS",
+     "amount": "4120",
+     "unit": "CU thousands",
+     "source_id": "SRC-DOM-ROLL-1130"
+    },
+    {
+     "driver_id": "D4",
+     "driver_code": "INT_CAP",
+     "amount": "1180",
+     "unit": "CU thousands",
+     "source_id": "SRC-DOM-INT-1130"
+    },
+    {
+     "driver_id": "D5",
+     "driver_code": "EARLY_BREAK",
+     "amount": "-610",
+     "unit": "CU thousands",
+     "source_id": "SRC-DOM-EB-1130"
+    },
+    {
+     "driver_id": "D6",
+     "driver_code": "PRODUCT_MIGRATION",
+     "amount": "860",
+     "unit": "CU thousands",
+     "source_id": "SRC-DOM-PM-1130"
+    }
+   ]
+  },
+  {
+   "case_id": "K4",
+   "title": "Unit mismatch: interest capitalised supplied in CU, not CU thousands",
+   "entity": "DOM",
+   "line_id": "DEP_RET_FTD",
+   "opening": {
+    "source_id": "SNAP-DOM-1031",
+    "as_of_date": "2026-10-31",
+    "balance": "412640",
+    "unit": "CU thousands",
+    "definition_version": "v3.2"
+   },
+   "closing": {
+    "source_id": "SNAP-DOM-1130",
+    "as_of_date": "2026-11-30",
+    "balance": "414640",
+    "unit": "CU thousands",
+    "definition_version": "v3.2"
+   },
+   "drivers": [
+    {
+     "driver_id": "D1",
+     "driver_code": "NEW_PLACEMENTS",
+     "amount": "18350",
+     "unit": "CU thousands",
+     "source_id": "SRC-DOM-NP-1130"
+    },
+    {
+     "driver_id": "D2",
+     "driver_code": "MATURITIES",
+     "amount": "-21900",
+     "unit": "CU thousands",
+     "source_id": "SRC-DOM-MAT-1130"
+    },
+    {
+     "driver_id": "D3",
+     "driver_code": "ROLLOVERS",
+     "amount": "4120",
+     "unit": "CU thousands",
+     "source_id": "SRC-DOM-ROLL-1130"
+    },
+    {
+     "driver_id": "D4",
+     "driver_code": "INT_CAP",
+     "amount": "1180000",
+     "unit": "CU",
+     "source_id": "SRC-DOM-INT-1130"
+    },
+    {
+     "driver_id": "D5",
+     "driver_code": "EARLY_BREAK",
+     "amount": "-610",
+     "unit": "CU thousands",
+     "source_id": "SRC-DOM-EB-1130"
+    },
+    {
+     "driver_id": "D6",
+     "driver_code": "PRODUCT_MIGRATION",
+     "amount": "860",
+     "unit": "CU thousands",
+     "source_id": "SRC-DOM-PM-1130"
+    }
+   ]
+  },
+  {
+   "case_id": "K5",
+   "title": "Binary float amount supplied for interest capitalised",
+   "entity": "DOM",
+   "line_id": "DEP_RET_FTD",
+   "opening": {
+    "source_id": "SNAP-DOM-1031",
+    "as_of_date": "2026-10-31",
+    "balance": "412640",
+    "unit": "CU thousands",
+    "definition_version": "v3.2"
+   },
+   "closing": {
+    "source_id": "SNAP-DOM-1130",
+    "as_of_date": "2026-11-30",
+    "balance": "414640",
+    "unit": "CU thousands",
+    "definition_version": "v3.2"
+   },
+   "drivers": [
+    {
+     "driver_id": "D1",
+     "driver_code": "NEW_PLACEMENTS",
+     "amount": "18350",
+     "unit": "CU thousands",
+     "source_id": "SRC-DOM-NP-1130"
+    },
+    {
+     "driver_id": "D2",
+     "driver_code": "MATURITIES",
+     "amount": "-21900",
+     "unit": "CU thousands",
+     "source_id": "SRC-DOM-MAT-1130"
+    },
+    {
+     "driver_id": "D3",
+     "driver_code": "ROLLOVERS",
+     "amount": "4120",
+     "unit": "CU thousands",
+     "source_id": "SRC-DOM-ROLL-1130"
+    },
+    {
+     "driver_id": "D4",
+     "driver_code": "INT_CAP",
+     "amount": 1180.0,
+     "unit": "CU thousands",
+     "source_id": "SRC-DOM-INT-1130"
+    },
+    {
+     "driver_id": "D5",
+     "driver_code": "EARLY_BREAK",
+     "amount": "-610",
+     "unit": "CU thousands",
+     "source_id": "SRC-DOM-EB-1130"
+    },
+    {
+     "driver_id": "D6",
+     "driver_code": "PRODUCT_MIGRATION",
+     "amount": "860",
+     "unit": "CU thousands",
+     "source_id": "SRC-DOM-PM-1130"
+    }
+   ]
+  },
+  {
+   "case_id": "K6",
+   "title": "Required driver missing: maturities not supplied",
+   "entity": "DOM",
+   "line_id": "DEP_RET_FTD",
+   "opening": {
+    "source_id": "SNAP-DOM-1031",
+    "as_of_date": "2026-10-31",
+    "balance": "412640",
+    "unit": "CU thousands",
+    "definition_version": "v3.2"
+   },
+   "closing": {
+    "source_id": "SNAP-DOM-1130",
+    "as_of_date": "2026-11-30",
+    "balance": "414640",
+    "unit": "CU thousands",
+    "definition_version": "v3.2"
+   },
+   "drivers": [
+    {
+     "driver_id": "D1",
+     "driver_code": "NEW_PLACEMENTS",
+     "amount": "18350",
+     "unit": "CU thousands",
+     "source_id": "SRC-DOM-NP-1130"
+    },
+    {
+     "driver_id": "D3",
+     "driver_code": "ROLLOVERS",
+     "amount": "4120",
+     "unit": "CU thousands",
+     "source_id": "SRC-DOM-ROLL-1130"
+    },
+    {
+     "driver_id": "D4",
+     "driver_code": "INT_CAP",
+     "amount": "1180",
+     "unit": "CU thousands",
+     "source_id": "SRC-DOM-INT-1130"
+    },
+    {
+     "driver_id": "D5",
+     "driver_code": "EARLY_BREAK",
+     "amount": "-610",
+     "unit": "CU thousands",
+     "source_id": "SRC-DOM-EB-1130"
+    },
+    {
+     "driver_id": "D6",
+     "driver_code": "PRODUCT_MIGRATION",
+     "amount": "860",
+     "unit": "CU thousands",
+     "source_id": "SRC-DOM-PM-1130"
+    }
+   ]
+  },
+  {
+   "case_id": "K7",
+   "title": "Duplicate driver ID",
+   "entity": "DOM",
+   "line_id": "DEP_RET_FTD",
+   "opening": {
+    "source_id": "SNAP-DOM-1031",
+    "as_of_date": "2026-10-31",
+    "balance": "412640",
+    "unit": "CU thousands",
+    "definition_version": "v3.2"
+   },
+   "closing": {
+    "source_id": "SNAP-DOM-1130",
+    "as_of_date": "2026-11-30",
+    "balance": "414640",
+    "unit": "CU thousands",
+    "definition_version": "v3.2"
+   },
+   "drivers": [
+    {
+     "driver_id": "D1",
+     "driver_code": "NEW_PLACEMENTS",
+     "amount": "18350",
+     "unit": "CU thousands",
+     "source_id": "SRC-DOM-NP-1130"
+    },
+    {
+     "driver_id": "D2",
+     "driver_code": "MATURITIES",
+     "amount": "-21900",
+     "unit": "CU thousands",
+     "source_id": "SRC-DOM-MAT-1130"
+    },
+    {
+     "driver_id": "D3",
+     "driver_code": "ROLLOVERS",
+     "amount": "4120",
+     "unit": "CU thousands",
+     "source_id": "SRC-DOM-ROLL-1130"
+    },
+    {
+     "driver_id": "D4",
+     "driver_code": "INT_CAP",
+     "amount": "1180",
+     "unit": "CU thousands",
+     "source_id": "SRC-DOM-INT-1130"
+    },
+    {
+     "driver_id": "D5",
+     "driver_code": "EARLY_BREAK",
+     "amount": "-610",
+     "unit": "CU thousands",
+     "source_id": "SRC-DOM-EB-1130"
+    },
+    {
+     "driver_id": "D5",
+     "driver_code": "PRODUCT_MIGRATION",
+     "amount": "860",
+     "unit": "CU thousands",
+     "source_id": "SRC-DOM-PM-1130"
+    }
+   ]
+  },
+  {
+   "case_id": "K8",
+   "title": "Driver not permitted for the line",
+   "entity": "DOM",
+   "line_id": "DEP_RET_FTD",
+   "opening": {
+    "source_id": "SNAP-DOM-1031",
+    "as_of_date": "2026-10-31",
+    "balance": "412640",
+    "unit": "CU thousands",
+    "definition_version": "v3.2"
+   },
+   "closing": {
+    "source_id": "SNAP-DOM-1130",
+    "as_of_date": "2026-11-30",
+    "balance": "414640",
+    "unit": "CU thousands",
+    "definition_version": "v3.2"
+   },
+   "drivers": [
+    {
+     "driver_id": "D1",
+     "driver_code": "NEW_PLACEMENTS",
+     "amount": "18350",
+     "unit": "CU thousands",
+     "source_id": "SRC-DOM-NP-1130"
+    },
+    {
+     "driver_id": "D2",
+     "driver_code": "MATURITIES",
+     "amount": "-21900",
+     "unit": "CU thousands",
+     "source_id": "SRC-DOM-MAT-1130"
+    },
+    {
+     "driver_id": "D3",
+     "driver_code": "ROLLOVERS",
+     "amount": "4120",
+     "unit": "CU thousands",
+     "source_id": "SRC-DOM-ROLL-1130"
+    },
+    {
+     "driver_id": "D4",
+     "driver_code": "INT_CAP",
+     "amount": "1180",
+     "unit": "CU thousands",
+     "source_id": "SRC-DOM-INT-1130"
+    },
+    {
+     "driver_id": "D5",
+     "driver_code": "EARLY_BREAK",
+     "amount": "-610",
+     "unit": "CU thousands",
+     "source_id": "SRC-DOM-EB-1130"
+    },
+    {
+     "driver_id": "D6",
+     "driver_code": "PRODUCT_MIGRATION",
+     "amount": "860",
+     "unit": "CU thousands",
+     "source_id": "SRC-DOM-PM-1130"
+    },
+    {
+     "driver_id": "D7",
+     "driver_code": "FX_REVALUATION",
+     "amount": "0",
+     "unit": "CU thousands",
+     "source_id": "SRC-DOM-PM-1130"
+    }
+   ]
+  },
+  {
+   "case_id": "K9",
+   "title": "Snapshots not comparable: closing under definition v3.3",
+   "entity": "DOM",
+   "line_id": "DEP_RET_FTD",
+   "opening": {
+    "source_id": "SNAP-DOM-1031",
+    "as_of_date": "2026-10-31",
+    "balance": "412640",
+    "unit": "CU thousands",
+    "definition_version": "v3.2"
+   },
+   "closing": {
+    "source_id": "SNAP-DOM-1130",
+    "as_of_date": "2026-11-30",
+    "balance": "414640",
+    "unit": "CU thousands",
+    "definition_version": "v3.3"
+   },
+   "drivers": [
+    {
+     "driver_id": "D1",
+     "driver_code": "NEW_PLACEMENTS",
+     "amount": "18350",
+     "unit": "CU thousands",
+     "source_id": "SRC-DOM-NP-1130"
+    },
+    {
+     "driver_id": "D2",
+     "driver_code": "MATURITIES",
+     "amount": "-21900",
+     "unit": "CU thousands",
+     "source_id": "SRC-DOM-MAT-1130"
+    },
+    {
+     "driver_id": "D3",
+     "driver_code": "ROLLOVERS",
+     "amount": "4120",
+     "unit": "CU thousands",
+     "source_id": "SRC-DOM-ROLL-1130"
+    },
+    {
+     "driver_id": "D4",
+     "driver_code": "INT_CAP",
+     "amount": "1180",
+     "unit": "CU thousands",
+     "source_id": "SRC-DOM-INT-1130"
+    },
+    {
+     "driver_id": "D5",
+     "driver_code": "EARLY_BREAK",
+     "amount": "-610",
+     "unit": "CU thousands",
+     "source_id": "SRC-DOM-EB-1130"
+    },
+    {
+     "driver_id": "D6",
+     "driver_code": "PRODUCT_MIGRATION",
+     "amount": "860",
+     "unit": "CU thousands",
+     "source_id": "SRC-DOM-PM-1130"
+    }
+   ]
+  },
+  {
+   "case_id": "K10",
+   "title": "Cross-Border Group on the group clock with a nil-attested driver",
+   "entity": "XBG",
+   "line_id": "TD-N",
+   "opening": {
+    "source_id": "SNAP-XBG-1031-G",
+    "as_of_date": "2026-10-31",
+    "balance": "-185340",
+    "unit": "CU thousands",
+    "definition_version": "G-2.1"
+   },
+   "closing": {
+    "source_id": "SNAP-XBG-1130-G",
+    "as_of_date": "2026-11-30",
+    "balance": "-187020",
+    "unit": "CU thousands",
+    "definition_version": "G-2.1"
+   },
+   "drivers": [
+    {
+     "driver_id": "X1",
+     "driver_code": "NEW_PLACEMENTS",
+     "amount": "-9400",
+     "unit": "CU thousands",
+     "source_id": "SRC-XBG-INF-1130"
+    },
+    {
+     "driver_id": "X2",
+     "driver_code": "MATURITIES",
+     "amount": "8600",
+     "unit": "CU thousands",
+     "source_id": "SRC-XBG-OUT-1130"
+    },
+    {
+     "driver_id": "X3",
+     "driver_code": "ROLLOVERS",
+     "amount": "-640",
+     "unit": "CU thousands",
+     "source_id": "SRC-XBG-ROLL-1130"
+    },
+    {
+     "driver_id": "X4",
+     "driver_code": "INT_CAP",
+     "amount": "-240",
+     "unit": "CU thousands",
+     "source_id": "SRC-XBG-INT-1130"
+    },
+    {
+     "driver_id": "X5",
+     "driver_code": "EARLY_BREAK",
+     "amount": "0",
+     "unit": "CU thousands",
+     "source_id": "ATT-XBG-EB-1130"
+    }
+   ]
+  },
+  {
+   "case_id": "K11",
+   "title": "Digital Cooperative Bank member savings, posted rows, clean close",
+   "entity": "DCB",
+   "line_id": "MSAV-P",
+   "opening": {
+    "source_id": "SNAP-DCB-1031",
+    "as_of_date": "2026-10-31",
+    "balance": "48500",
+    "unit": "CU thousands",
+    "definition_version": "M-1.4"
+   },
+   "closing": {
+    "source_id": "SNAP-DCB-1130",
+    "as_of_date": "2026-11-30",
+    "balance": "48800",
+    "unit": "CU thousands",
+    "definition_version": "M-1.4"
+   },
+   "drivers": [
+    {
+     "driver_id": "M1",
+     "driver_code": "MEMBER_DEPOSITS",
+     "amount": "2140",
+     "unit": "CU thousands",
+     "source_id": "SRC-DCB-DEP-1130"
+    },
+    {
+     "driver_id": "M2",
+     "driver_code": "MEMBER_WITHDRAWALS",
+     "amount": "-1960",
+     "unit": "CU thousands",
+     "source_id": "SRC-DCB-WDR-1130"
+    },
+    {
+     "driver_id": "M3",
+     "driver_code": "DIVIDEND_CREDIT",
+     "amount": "120",
+     "unit": "CU thousands",
+     "source_id": "SRC-DCB-DIV-1130"
+    }
+   ]
+  }
+ ],
+ "retest": [
+  {
+   "case_id": "R1",
+   "title": "Blind retest: member savings, dividend credit not proposed",
+   "entity": "DCB",
+   "line_id": "MSAV-P",
+   "opening": {
+    "source_id": "SNAP-DCB-1031",
+    "as_of_date": "2026-10-31",
+    "balance": "48500",
+    "unit": "CU thousands",
+    "definition_version": "M-1.4"
+   },
+   "closing": {
+    "source_id": "SNAP-DCB-1130",
+    "as_of_date": "2026-11-30",
+    "balance": "48800",
+    "unit": "CU thousands",
+    "definition_version": "M-1.4"
+   },
+   "drivers": [
+    {
+     "driver_id": "M1",
+     "driver_code": "MEMBER_DEPOSITS",
+     "amount": "2140",
+     "unit": "CU thousands",
+     "source_id": "SRC-DCB-DEP-1130"
+    },
+    {
+     "driver_id": "M2",
+     "driver_code": "MEMBER_WITHDRAWALS",
+     "amount": "-1960",
+     "unit": "CU thousands",
+     "source_id": "SRC-DCB-WDR-1130"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,106 @@
+{
+ "datasets": [
+  {
+   "dataset_id": "DS-DOM-DEP",
+   "institution": "DOM",
+   "entity": "DOM",
+   "kind": "LEDGER",
+   "source": "SYS-DOM-CORE"
+  },
+  {
+   "dataset_id": "DS-DOM-GLOSS",
+   "institution": "DOM",
+   "entity": "DOM",
+   "kind": "GLOSSARY",
+   "source": "SYS-DOM-GLOSS"
+  },
+  {
+   "dataset_id": "DS-DOM-ASSESS",
+   "institution": "DOM",
+   "entity": "DOM",
+   "kind": "ASSESSMENT",
+   "source": "SYS-DOM-LMS"
+  },
+  {
+   "dataset_id": "DS-XBN-TD",
+   "institution": "XBG",
+   "entity": "XBG-N",
+   "kind": "LEDGER",
+   "source": "SYS-XBN-LEDGER"
+  },
+  {
+   "dataset_id": "DS-XBS-TD",
+   "institution": "XBG",
+   "entity": "XBG-S",
+   "kind": "LEDGER",
+   "source": "SYS-XBS-LEDGER"
+  },
+  {
+   "dataset_id": "DS-XBG-GRP",
+   "institution": "XBG",
+   "entity": "XBG-GRP",
+   "kind": "CONSOLIDATION",
+   "source": "SYS-XBG-CONSOL"
+  },
+  {
+   "dataset_id": "DS-XBG-GLOSS",
+   "institution": "XBG",
+   "entity": "*",
+   "kind": "GLOSSARY",
+   "source": "SYS-XBG-GLOSS"
+  },
+  {
+   "dataset_id": "DS-DCB-MSAV",
+   "institution": "DCB",
+   "entity": "DCB",
+   "kind": "LEDGER",
+   "source": "SYS-DCB-CORE"
+  },
+  {
+   "dataset_id": "DS-DCB-GLOSS",
+   "institution": "DCB",
+   "entity": "DCB",
+   "kind": "GLOSSARY",
+   "source": "SYS-DCB-GLOSS"
+  },
+  {
+   "dataset_id": "DS-DCB-ASSESS",
+   "institution": "DCB",
+   "entity": "DCB",
+   "kind": "ASSESSMENT",
+   "source": "SYS-DCB-LMS"
+  }
+ ],
+ "registry": [
+  {
+   "skill_id": "reconcile_movement",
+   "version": "1.0.0",
+   "registered_by": "Treasury data office",
+   "services": [
+    "SVC-DOM-SKILLS",
+    "SVC-XBG-SKILLS",
+    "SVC-DCB-OFFLINE"
+   ]
+  },
+  {
+   "skill_id": "lookup_definition",
+   "version": "1.0.0",
+   "registered_by": "Treasury data office",
+   "services": [
+    "SVC-DOM-SKILLS",
+    "SVC-XBG-SKILLS",
+    "SVC-DCB-OFFLINE"
+   ]
+  },
+  {
+   "skill_id": "draft_commentary",
+   "version": "1.0.0",
+   "registered_by": "Treasury data office",
+   "services": [
+    "SVC-DOM-SKILLS",
+    "SVC-XBG-SKILLS",
+    "SVC-DCB-OFFLINE"
+   ]
+  }
+ ]
+}

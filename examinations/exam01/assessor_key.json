@@ -1,0 +1,246 @@
+{
+  "BASE": {
+    "side": "liability",
+    "opening": 1200,
+    "closing": 856,
+    "movement": -344,
+    "drivers": {
+      "NEW_PLACEMENTS": 250,
+      "MATURITIES": -400,
+      "ROLLOVERS": 150,
+      "EARLY_BREAK": -300,
+      "PRODUCT_MIGRATION": -50,
+      "INT_CAP": 6
+    },
+    "residual": 0,
+    "steps": [
+      {
+        "event": "E1",
+        "included": true,
+        "amount": 250,
+        "balance": 1450
+      },
+      {
+        "event": "E2",
+        "included": true,
+        "amount": -400,
+        "balance": 1050
+      },
+      {
+        "event": "E3",
+        "included": true,
+        "amount": 150,
+        "balance": 1200
+      },
+      {
+        "event": "E4",
+        "included": true,
+        "amount": -300,
+        "balance": 900
+      },
+      {
+        "event": "E5",
+        "included": true,
+        "amount": -50,
+        "balance": 850
+      },
+      {
+        "event": "E6",
+        "included": true,
+        "amount": 6,
+        "balance": 856
+      },
+      {
+        "event": "E7",
+        "included": false,
+        "balance": 856
+      }
+    ],
+    "decision": "RELEASE",
+    "approver": "Treasury reviewer",
+    "evidence_owners": [
+      "Finance - Interest Accounting",
+      "Finance - Product Hierarchy",
+      "Retail Deposits Product Control"
+    ]
+  },
+  "V-DATE": {
+    "side": "liability",
+    "opening": 1200,
+    "closing": 936,
+    "movement": -264,
+    "drivers": {
+      "NEW_PLACEMENTS": 330,
+      "MATURITIES": -400,
+      "ROLLOVERS": 150,
+      "EARLY_BREAK": -300,
+      "PRODUCT_MIGRATION": -50,
+      "INT_CAP": 6
+    },
+    "residual": 0,
+    "steps": [
+      {
+        "event": "E1",
+        "included": true,
+        "amount": 250,
+        "balance": 1450
+      },
+      {
+        "event": "E2",
+        "included": true,
+        "amount": -400,
+        "balance": 1050
+      },
+      {
+        "event": "E3",
+        "included": true,
+        "amount": 150,
+        "balance": 1200
+      },
+      {
+        "event": "E4",
+        "included": true,
+        "amount": -300,
+        "balance": 900
+      },
+      {
+        "event": "E5",
+        "included": true,
+        "amount": -50,
+        "balance": 850
+      },
+      {
+        "event": "E6",
+        "included": true,
+        "amount": 6,
+        "balance": 856
+      },
+      {
+        "event": "E7",
+        "included": true,
+        "amount": 80,
+        "balance": 936
+      }
+    ],
+    "decision": "RELEASE",
+    "approver": "Treasury reviewer",
+    "evidence_owners": [
+      "Finance - Interest Accounting",
+      "Finance - Product Hierarchy",
+      "Retail Deposits Product Control"
+    ]
+  },
+  "V-SIGN": {
+    "side": "liability",
+    "opening": 1200,
+    "closing": 956,
+    "movement": -244,
+    "drivers": {
+      "NEW_PLACEMENTS": 250,
+      "MATURITIES": -400,
+      "ROLLOVERS": 150,
+      "EARLY_BREAK": -300,
+      "PRODUCT_MIGRATION": 50,
+      "INT_CAP": 6
+    },
+    "residual": 0,
+    "steps": [
+      {
+        "event": "E1",
+        "included": true,
+        "amount": 250,
+        "balance": 1450
+      },
+      {
+        "event": "E2",
+        "included": true,
+        "amount": -400,
+        "balance": 1050
+      },
+      {
+        "event": "E3",
+        "included": true,
+        "amount": 150,
+        "balance": 1200
+      },
+      {
+        "event": "E4",
+        "included": true,
+        "amount": -300,
+        "balance": 900
+      },
+      {
+        "event": "E5",
+        "included": true,
+        "amount": 50,
+        "balance": 950
+      },
+      {
+        "event": "E6",
+        "included": true,
+        "amount": 6,
+        "balance": 956
+      },
+      {
+        "event": "E7",
+        "included": false,
+        "balance": 956
+      }
+    ],
+    "decision": "RELEASE",
+    "approver": "Treasury reviewer",
+    "evidence_owners": [
+      "Finance - Interest Accounting",
+      "Finance - Product Hierarchy",
+      "Retail Deposits Product Control"
+    ]
+  },
+  "V-PARTY": {
+    "side": "asset",
+    "fixed_term_claim": 454,
+    "instant_access_claim": 50,
+    "total_claim_on_bank": 504,
+    "interest_income": 4,
+    "equity_change": 4,
+    "bank_ftd_line_change_for_D1": -46
+  },
+  "evidence": {
+    "as_of": "2027-02-28",
+    "extracted_on": "2027-03-02",
+    "lag_days": 5
+  },
+  "approver": "Treasury reviewer",
+  "limitation_categories": {
+    "L-CAUSE": "explains what moved, not why customers behaved as they did",
+    "L-COMPLETE": "extract checks cannot prove the source system captured every event",
+    "L-RULE": "the freshness lag is a local rule and may differ elsewhere",
+    "L-SAMPLE": "one month's trace says nothing about other months"
+  },
+  "reassessment": {
+    "opening": 856,
+    "closing": 791,
+    "movement": -65,
+    "steps": [
+      {
+        "event": "R1",
+        "balance": 936
+      },
+      {
+        "event": "R2",
+        "balance": 786
+      },
+      {
+        "event": "R3",
+        "balance": 791
+      }
+    ]
+  },
+  "glossary_terms": [
+    "liability",
+    "movement",
+    "driver",
+    "residual",
+    "as-of date",
+    "freshness lag"
+  ]
+}

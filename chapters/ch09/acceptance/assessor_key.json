@@ -1,0 +1,51 @@
+{
+ "C1": {
+  "disposition": "REJECT",
+  "codes": [
+   "E3"
+  ],
+  "value": "1850",
+  "governed": "2000",
+  "governed_extracts": [
+   "EX-DOM-1130-F",
+   "EX-DOM-1031-F"
+  ],
+  "recomputes_from_own_sources": true
+ },
+ "C2": {
+  "disposition": "RESOURCE",
+  "codes": [
+   "E3"
+  ],
+  "value": "300",
+  "governed": "300",
+  "governed_extracts": [
+   "EX-DCB-1130-F",
+   "EX-DCB-1031-F"
+  ],
+  "recomputes_from_own_sources": true
+ },
+ "C3": {
+  "disposition": "ACCEPT",
+  "codes": [],
+  "value": "2000",
+  "governed": "2000",
+  "governed_extracts": [
+   "EX-DOM-1130-F",
+   "EX-DOM-1031-F"
+  ]
+ },
+ "C4": {
+  "disposition": "REJECT",
+  "codes": [
+   "E5"
+  ],
+  "value": "1460",
+  "governed": "2000",
+  "governed_extracts": [
+   "EX-DOM-1130-F",
+   "EX-DOM-1031-F"
+  ],
+  "recomputes_from_own_sources": true
+ }
+}

@@ -1,0 +1,66 @@
+{
+ "people": [
+  {
+   "id": "P-01",
+   "name": "M. Ilunga",
+   "role": "DS",
+   "unit": "Retail Deposits Product Control",
+   "left_on": null,
+   "absences": []
+  },
+  {
+   "id": "P-02",
+   "name": "A. Brandt",
+   "role": "DS",
+   "unit": "Retail Deposits Product Control",
+   "left_on": null,
+   "absences": []
+  },
+  {
+   "id": "P-03",
+   "name": "S. Varga",
+   "role": "EN",
+   "unit": "Finance Systems",
+   "left_on": null,
+   "absences": []
+  },
+  {
+   "id": "P-04",
+   "name": "J. Moreau",
+   "role": "EN",
+   "unit": "Finance Systems",
+   "left_on": null,
+   "absences": []
+  },
+  {
+   "id": "P-05",
+   "name": "T. Lindqvist",
+   "role": "PO",
+   "unit": "Finance Systems platform",
+   "left_on": null,
+   "absences": [],
+   "holds_fallback_role": true
+  },
+  {
+   "id": "P-06",
+   "name": "K. Osei",
+   "role": "PO-team",
+   "unit": "Finance Systems platform",
+   "left_on": "2026-12-01",
+   "absences": []
+  },
+  {
+   "id": "P-07",
+   "name": "R. Haddad",
+   "role": "PO-team",
+   "unit": "Finance Systems platform",
+   "left_on": null,
+   "absences": [
+    {
+     "from": "2026-12-14",
+     "to": "2026-12-24"
+    }
+   ]
+  }
+ ]
+}

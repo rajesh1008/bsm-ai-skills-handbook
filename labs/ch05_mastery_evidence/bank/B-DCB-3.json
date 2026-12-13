@@ -1,0 +1,67 @@
+{
+  "case_id": "B-DCB-3",
+  "setting": "DCB",
+  "institution": "Digital Cooperative Bank",
+  "line_id": "MSAV",
+  "local_label": "member savings",
+  "line_owner": "Member Services Finance",
+  "opening_date": "2026-11-30",
+  "closing_date": "2026-12-31",
+  "opening_k": 58900,
+  "closing_k": 59123,
+  "lag_days": 5,
+  "local_rule_ref": "DCB offline tool rule R-3: extracts within 5 calendar days of close, labelled MSAV",
+  "permitted_drivers": [
+    "MS_DEP",
+    "MS_WDL",
+    "MS_INT",
+    "MS_CLOSE"
+  ],
+  "crosswalk": {
+    "MS_DEP": "NEW_PLACEMENTS (member deposits)",
+    "MS_WDL": "withdrawals (no neutral fixed-term equivalent)",
+    "MS_INT": "INT_CAP (credited monthly)",
+    "MS_CLOSE": "account closures"
+  },
+  "evidence": [
+    {
+      "driver": "MS_DEP",
+      "amount_k": 2310,
+      "owner": "Member Services Finance",
+      "as_of": "2026-12-31",
+      "extracted_on": "2027-01-02",
+      "label_line": "MSAV"
+    },
+    {
+      "driver": "MS_WDL",
+      "amount_k": -2045,
+      "owner": "Member Services Finance",
+      "as_of": "2026-12-31",
+      "extracted_on": "2027-01-02",
+      "label_line": "MSAV"
+    },
+    {
+      "driver": "MS_INT",
+      "amount_k": 118,
+      "owner": "Rates Committee Secretariat",
+      "as_of": "2026-11-30",
+      "extracted_on": "2027-01-02",
+      "label_line": "MSAV"
+    },
+    {
+      "driver": "MS_CLOSE",
+      "amount_k": -160,
+      "owner": "Member Services Finance",
+      "as_of": "2026-12-31",
+      "extracted_on": "2027-01-02",
+      "label_line": "MSAV"
+    }
+  ],
+  "parent": "B-DCB-2",
+  "controlled_factor": {
+    "driver": "MS_INT",
+    "field": "as_of",
+    "from": "2026-12-31",
+    "to": "2026-11-30"
+  }
+}

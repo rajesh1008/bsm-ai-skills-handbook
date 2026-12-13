@@ -1,0 +1,455 @@
+{
+ "items": [
+  {
+   "id": "R-01",
+   "component": "RECALL",
+   "family": "F2",
+   "text": "Retrieval quiz 1 item 3 on sign and perspective items",
+   "hidden": [],
+   "amounts": [],
+   "unit": "CU thousands",
+   "case_ref": "Q01-3",
+   "minutes": 2
+  },
+  {
+   "id": "R-02",
+   "component": "RECALL",
+   "family": "F3",
+   "text": "Retrieval quiz 2 item 1 on unit conversion items",
+   "hidden": [],
+   "amounts": [],
+   "unit": "CU thousands",
+   "case_ref": "Q02-1",
+   "minutes": 2
+  },
+  {
+   "id": "R-03",
+   "component": "RECALL",
+   "family": "F2",
+   "text": "From whose side is a member loan recorded at the cooperative and what sign does a repayment carry",
+   "hidden": [],
+   "amounts": [],
+   "unit": "CU thousands",
+   "case_ref": null,
+   "minutes": 3
+  },
+  {
+   "id": "R-04",
+   "component": "RECALL",
+   "family": "F4",
+   "text": "State the two dates that make an extract stale for a month-end bridge",
+   "hidden": [],
+   "amounts": [],
+   "unit": "CU thousands",
+   "case_ref": null,
+   "minutes": 3
+  },
+  {
+   "id": "I-01",
+   "component": "IMPLEMENTATION",
+   "family": "F1",
+   "text": "Build the bridge for Domestic Bank notice savings for February",
+   "hidden": [],
+   "amounts": [
+    512300,
+    515020,
+    21400,
+    -19150,
+    520,
+    -50
+   ],
+   "unit": "CU thousands",
+   "case_ref": null,
+   "minutes": 12
+  },
+  {
+   "id": "I-02",
+   "component": "IMPLEMENTATION",
+   "family": "F5",
+   "text": "Build the bridge for the northern subsidiary's asset finance book",
+   "hidden": [
+    "unit_switch"
+   ],
+   "amounts": [
+    9840000,
+    9712400,
+    610000,
+    -702600,
+    -41000,
+    6000
+   ],
+   "unit": "CU",
+   "case_ref": null,
+   "minutes": 12
+  },
+  {
+   "id": "I-03",
+   "component": "IMPLEMENTATION",
+   "family": "F1",
+   "text": "Build the bridge for Domestic Bank youth savings where the source reports withdrawals as positive outflows",
+   "hidden": [
+    "sign_flip"
+   ],
+   "amounts": [
+    77500,
+    76910,
+    3300,
+    -4050,
+    160
+   ],
+   "unit": "CU thousands",
+   "case_ref": null,
+   "minutes": 12
+  },
+  {
+   "id": "D-01",
+   "component": "FAILURE_DIAGNOSIS",
+   "family": "F4",
+   "text": "A colleague's bridge closes; decide whether it may be released",
+   "hidden": [
+    "stale_source"
+   ],
+   "amounts": [
+    64200,
+    64950,
+    2100,
+    -1380,
+    30
+   ],
+   "unit": "CU thousands",
+   "case_ref": null,
+   "minutes": 10
+  },
+  {
+   "id": "D-02",
+   "component": "FAILURE_DIAGNOSIS",
+   "family": "F1",
+   "text": "Explain why this bridge leaves a residual of several hundred thousand",
+   "hidden": [
+    "unit_switch"
+   ],
+   "amounts": [
+    88100,
+    87640,
+    2900,
+    -3420,
+    60
+   ],
+   "unit": "CU thousands",
+   "case_ref": null,
+   "minutes": 10
+  },
+  {
+   "id": "D-03",
+   "component": "FAILURE_DIAGNOSIS",
+   "family": "F4",
+   "text": "Explain the residual on a bridge built from the mid-month extract",
+   "hidden": [
+    "missing_driver"
+   ],
+   "amounts": [
+    140800,
+    141590,
+    5200,
+    -4500
+   ],
+   "unit": "CU thousands",
+   "case_ref": null,
+   "minutes": 10
+  },
+  {
+   "id": "T-01",
+   "component": "TRANSFER",
+   "family": "F6",
+   "text": "Explain the quarter's movement on cooperative member fixed savings after a rate change triggered early withdrawals",
+   "hidden": [
+    "interacting_drivers",
+    "stale_source"
+   ],
+   "amounts": [
+    2410000,
+    2386500,
+    180000,
+    -221000,
+    14500,
+    3000
+   ],
+   "unit": "CU",
+   "case_ref": null,
+   "minutes": 15
+  },
+  {
+   "id": "T-02",
+   "component": "TRANSFER",
+   "family": "F8",
+   "text": "Explain the group consolidated movement on customer deposits after translating the southern subsidiary",
+   "hidden": [
+    "fx_translation",
+    "sign_flip"
+   ],
+   "amounts": [
+    7310000,
+    7402600,
+    288000,
+    -201400,
+    6000
+   ],
+   "unit": "CU",
+   "case_ref": null,
+   "minutes": 15
+  },
+  {
+   "id": "T-03",
+   "component": "TRANSFER",
+   "family": "F1",
+   "text": "Explain the movement on northern savings using the four drivers supplied",
+   "hidden": [],
+   "amounts": [
+    286400,
+    289150,
+    14200,
+    -12050,
+    640,
+    -40
+   ],
+   "unit": "CU thousands",
+   "case_ref": null,
+   "minutes": 15
+  },
+  {
+   "id": "T-04",
+   "component": "TRANSFER",
+   "family": "F5",
+   "text": "Explain the movement on Cross-Border Group (South) corporate term loans using the drivers supplied",
+   "hidden": [],
+   "amounts": [
+    58420000,
+    57905500,
+    2140000,
+    -2380500,
+    -310000,
+    41000,
+    -5000
+   ],
+   "unit": "CU",
+   "case_ref": null,
+   "minutes": 15
+  },
+  {
+   "id": "T-05",
+   "component": "TRANSFER",
+   "family": "F5",
+   "text": "Explain the movement on the southern subsidiary's equipment loans",
+   "hidden": [
+    "missing_driver"
+   ],
+   "amounts": [
+    4120000,
+    4078300,
+    290000,
+    -326700
+   ],
+   "unit": "CU",
+   "case_ref": null,
+   "minutes": 15
+  },
+  {
+   "id": "T-06",
+   "component": "TRANSFER",
+   "family": "F1",
+   "text": "Explain the movement on fixed-term placements reported in whole CU",
+   "hidden": [
+    "unit_switch"
+   ],
+   "amounts": [
+    412640000,
+    414640000,
+    18350000,
+    -21900000,
+    4120000,
+    1180000,
+    -610000,
+    860000
+   ],
+   "unit": "CU",
+   "case_ref": null,
+   "minutes": 15
+  },
+  {
+   "id": "T-07",
+   "component": "TRANSFER",
+   "family": "F8",
+   "text": "Explain the movement on Cross-Border Group corporate term loans between two month-end balances using named drivers in whole CU after FX",
+   "hidden": [
+    "fx_translation",
+    "missing_driver"
+   ],
+   "amounts": [
+    15200000,
+    15371000,
+    420000,
+    -263000
+   ],
+   "unit": "CU",
+   "case_ref": null,
+   "minutes": 15
+  },
+  {
+   "id": "T-08",
+   "component": "TRANSFER",
+   "family": "F6",
+   "text": "Explain the movement on cooperative member instant savings when a dividend credit and a dormancy transfer land on the same day",
+   "hidden": [
+    "interacting_drivers",
+    "unit_switch"
+   ],
+   "amounts": [
+    1806000,
+    1829400,
+    41200,
+    -24800,
+    7000
+   ],
+   "unit": "CU",
+   "case_ref": null,
+   "minutes": 15
+  },
+  {
+   "id": "T-09",
+   "component": "TRANSFER",
+   "family": "F8",
+   "text": "Explain the consolidated movement on intra-group placements after elimination when one subsidiary's extract is a day old",
+   "hidden": [
+    "fx_translation",
+    "stale_source"
+   ],
+   "amounts": [
+    3300000,
+    3254000,
+    -46000
+   ],
+   "unit": "CU",
+   "case_ref": null,
+   "minutes": 15
+  },
+  {
+   "id": "T-10",
+   "component": "TRANSFER",
+   "family": "F6",
+   "text": "Explain the movement on cooperative member loans when a rate rebate and a repayment holiday interact",
+   "hidden": [
+    "interacting_drivers",
+    "sign_flip"
+   ],
+   "amounts": [
+    960000,
+    948700,
+    22000,
+    -36500,
+    3200
+   ],
+   "unit": "CU",
+   "case_ref": null,
+   "minutes": 15
+  },
+  {
+   "id": "T-11",
+   "component": "TRANSFER",
+   "family": "F8",
+   "text": "Explain the group movement on wholesale funding after translation when one entity omits a matured line",
+   "hidden": [
+    "fx_translation",
+    "missing_driver"
+   ],
+   "amounts": [
+    11250000,
+    11032000,
+    -500000,
+    270000
+   ],
+   "unit": "CU",
+   "case_ref": null,
+   "minutes": 15
+  },
+  {
+   "id": "T-12",
+   "component": "TRANSFER",
+   "family": "F6",
+   "text": "Explain the movement on cooperative member loans from the figures supplied",
+   "hidden": [
+    "interacting_drivers",
+    "unit_switch"
+   ],
+   "amounts": [
+    3204000,
+    3251600,
+    412000,
+    -366800,
+    2400
+   ],
+   "unit": "CU",
+   "case_ref": null,
+   "minutes": 15
+  },
+  {
+   "id": "T-13",
+   "component": "TRANSFER",
+   "family": "F8",
+   "text": "Explain the group movement on retail savings after translation",
+   "hidden": [
+    "fx_translation"
+   ],
+   "amounts": [
+    5100000,
+    5162000,
+    62000
+   ],
+   "unit": "CU",
+   "case_ref": "BD-1",
+   "minutes": 15
+  },
+  {
+   "id": "T-14",
+   "component": "TRANSFER",
+   "family": "F6",
+   "text": "Explain the movement on Domestic Bank instant-access savings between the two month-end balances using four named drivers at the cooperative",
+   "hidden": [
+    "interacting_drivers"
+   ],
+   "amounts": [
+    700000,
+    712000,
+    12000
+   ],
+   "unit": "CU",
+   "case_ref": null,
+   "minutes": 15
+  },
+  {
+   "id": "C-01",
+   "component": "COACHING",
+   "family": "F7",
+   "text": "Coach a learner whose loan bridge enters repayments with a plus sign",
+   "hidden": [
+    "sign_flip"
+   ],
+   "amounts": [],
+   "unit": "CU thousands",
+   "case_ref": null,
+   "minutes": 8
+  },
+  {
+   "id": "C-02",
+   "component": "COACHING",
+   "family": "F7",
+   "text": "Coach a learner who released a bridge that closed on a prior-month extract",
+   "hidden": [
+    "stale_source"
+   ],
+   "amounts": [],
+   "unit": "CU thousands",
+   "case_ref": null,
+   "minutes": 8
+  }
+ ]
+}

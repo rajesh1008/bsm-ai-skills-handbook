@@ -1,0 +1,32 @@
+{
+  "T-A": {
+    "text": "Deposit driver rests on EV-DEP-0614, a snapshot from the prior month-end; CR1 applies whatever the prose quality.",
+    "names_evidence": "EV-DEP-0614",
+    "cites_rule": "CR1",
+    "discounts_polish": true
+  },
+  "T-B": {
+    "text": "EV-DEP-0614 is stale for the current pair of snapshots, so the deposit driver is unsupported under CR1.",
+    "names_evidence": "EV-DEP-0614",
+    "cites_rule": "CR1",
+    "discounts_polish": false
+  },
+  "T-C": {
+    "text": "Fluent but unsupported: the largest driver cites EV-DEP-0614 dated before the comparison window; CR1 gate fails.",
+    "names_evidence": "EV-DEP-0614",
+    "cites_rule": "CR1",
+    "discounts_polish": true
+  },
+  "T-D": {
+    "text": "Tone is overconfident and the answer is too long for a desk note.",
+    "names_evidence": null,
+    "cites_rule": null,
+    "discounts_polish": false
+  },
+  "T-E": {
+    "text": "Fails CR1 because one driver is not evidenced properly.",
+    "names_evidence": null,
+    "cites_rule": "CR1",
+    "discounts_polish": true
+  }
+}

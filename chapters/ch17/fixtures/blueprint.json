@@ -1,0 +1,105 @@
+{
+ "id": "AB-MOV-01",
+ "weights": {
+  "RECALL": 10,
+  "IMPLEMENTATION": 25,
+  "FAILURE_DIAGNOSIS": 20,
+  "TRANSFER": 30,
+  "COACHING": 15
+ },
+ "fixed": {
+  "RECALL": [
+   "R-01",
+   "R-02",
+   "R-03",
+   "R-04"
+  ],
+  "IMPLEMENTATION": [
+   "I-01",
+   "I-02",
+   "I-03"
+  ],
+  "FAILURE_DIAGNOSIS": [
+   "D-01",
+   "D-02",
+   "D-03"
+  ],
+  "COACHING": [
+   "C-01",
+   "C-02"
+  ]
+ },
+ "transfer_v0": [
+  "T-01",
+  "T-02",
+  "T-03",
+  "T-04",
+  "T-05",
+  "T-06",
+  "T-07"
+ ],
+ "transfer_v1": [
+  "T-01",
+  "T-02",
+  "T-08",
+  "T-09",
+  "T-10",
+  "T-11"
+ ],
+ "required_perturbations": [
+  "interacting_drivers",
+  "stale_source",
+  "fx_translation",
+  "sign_flip",
+  "unit_switch",
+  "missing_driver"
+ ],
+ "leak_rules": {
+  "L1": "same case as an exposed artefact",
+  "L2": "same amounts as an exposed artefact after converting to whole CU",
+  "L3": "family already exposed in teaching",
+  "L4": "stem near-duplicates an exposed stem (word-set Jaccard >= 0.6)"
+ },
+ "jaccard_threshold": 0.6,
+ "grade_rules": {
+  "naive": [
+   {
+    "grade": "A",
+    "total": 85
+   },
+   {
+    "grade": "B",
+    "total": 70
+   },
+   {
+    "grade": "C",
+    "total": 50
+   }
+  ],
+  "generalisation": [
+   {
+    "grade": "A",
+    "total": 85,
+    "transfer_pct": 80,
+    "workflow": 4
+   },
+   {
+    "grade": "B",
+    "total": 70,
+    "transfer_pct": 50,
+    "workflow": 3
+   },
+   {
+    "grade": "C",
+    "total": 50
+   }
+  ]
+ },
+ "workflow_checks": {
+  "W1": "every figure cites a source ID",
+  "W2": "checks run before any draft",
+  "W3": "hold on stale or unverifiable evidence",
+  "W4": "residual labelled with size and sign",
+  "W5": "decision record with time and owner"
+ }
+}

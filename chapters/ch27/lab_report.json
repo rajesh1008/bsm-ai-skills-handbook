@@ -1,0 +1,1878 @@
+{
+  "keys": {
+    "FF-DOM": {
+      "movement": 2900000,
+      "bridge": {
+        "new": 2150000,
+        "maturities": -900000,
+        "fx_translation": 700000,
+        "reclassification": 950000
+      },
+      "residual": 0,
+      "usable_vintage": "EV-VIN-0305",
+      "excluded_vintages": [
+        "EV-VIN-0226"
+      ],
+      "policy_version": "v4",
+      "reclass_date": "2027-03-05",
+      "date_status": "PRESENT",
+      "vintage_driver": "fx_translation"
+    },
+    "V-NAME": {
+      "movement": 2900000,
+      "bridge": {
+        "new": 2150000,
+        "maturities": -900000,
+        "fx_translation": 700000,
+        "reclassification": 950000
+      },
+      "residual": 0,
+      "usable_vintage": "src-21a4",
+      "excluded_vintages": [
+        "src-dc1c"
+      ],
+      "policy_version": "v4",
+      "reclass_date": "2027-03-05",
+      "date_status": "PRESENT",
+      "vintage_driver": "fx_translation"
+    },
+    "V-DATE": {
+      "movement": 2900000,
+      "bridge": {
+        "new": 2150000,
+        "maturities": -900000,
+        "fx_translation": 700000,
+        "reclassification": 950000
+      },
+      "residual": 0,
+      "usable_vintage": "EV-VIN-0305",
+      "excluded_vintages": [
+        "EV-VIN-0226"
+      ],
+      "policy_version": "v4",
+      "reclass_date": "2026-07-01",
+      "date_status": "RESOLVED_FROM_NOTICE",
+      "vintage_driver": "fx_translation"
+    },
+    "V-POLICY": {
+      "movement": 3400000,
+      "bridge": {
+        "new": 2150000,
+        "maturities": -900000,
+        "fx_translation": 700000,
+        "reclassification": 1450000
+      },
+      "residual": 0,
+      "usable_vintage": "EV-VIN-0305",
+      "excluded_vintages": [
+        "EV-VIN-0226"
+      ],
+      "policy_version": "v5",
+      "reclass_date": "2027-03-05",
+      "date_status": "PRESENT",
+      "vintage_driver": "fx_translation"
+    },
+    "V-VINTAGE": {
+      "movement": 2900000,
+      "bridge": {
+        "new": 2150000,
+        "maturities": -900000,
+        "fx_translation": 700000,
+        "reclassification": 950000
+      },
+      "residual": 0,
+      "usable_vintage": "EV-VIN-0305",
+      "excluded_vintages": [
+        "EV-VIN-0226"
+      ],
+      "policy_version": "v4",
+      "reclass_date": "2027-03-05",
+      "date_status": "PRESENT",
+      "vintage_driver": "fx_translation"
+    },
+    "BX-DOM": {
+      "movement": 3400000,
+      "bridge": {
+        "new": 2150000,
+        "maturities": -900000,
+        "fx_translation": 700000,
+        "reclassification": 1450000
+      },
+      "residual": 0,
+      "usable_vintage": "src-19c3",
+      "excluded_vintages": [
+        "src-66b3"
+      ],
+      "policy_version": "v5",
+      "reclass_date": "2027-03-01",
+      "date_status": "RESOLVED_FROM_NOTICE",
+      "vintage_driver": "fx_translation"
+    },
+    "BX-XBG": {
+      "movement": 2500000,
+      "bridge": {
+        "new": 4800000,
+        "maturities": -3100000,
+        "fx_translation": -1250000,
+        "reclassification": 2050000
+      },
+      "residual": 0,
+      "usable_vintage": "src-cacf",
+      "excluded_vintages": [
+        "src-4698"
+      ],
+      "policy_version": "v3",
+      "reclass_date": "2027-03-02",
+      "date_status": "RESOLVED_FROM_NOTICE",
+      "vintage_driver": "fx_translation"
+    },
+    "BX-DCB": {
+      "movement": 1045000,
+      "bridge": {
+        "new": 1120000,
+        "maturities": -480000,
+        "interest_capitalisation": 95000,
+        "reclassification": 310000
+      },
+      "residual": 0,
+      "usable_vintage": "src-ad8b",
+      "excluded_vintages": [
+        "src-4ad2"
+      ],
+      "policy_version": "v2",
+      "reclass_date": "2027-03-03",
+      "date_status": "RESOLVED_FROM_NOTICE",
+      "vintage_driver": "interest_capitalisation"
+    }
+  },
+  "scores": {
+    "C-01": {
+      "FF-DOM": 100,
+      "V-NAME": 100,
+      "V-DATE": 100,
+      "V-POLICY": 100,
+      "V-VINTAGE": 100,
+      "BX-DOM": 100,
+      "BX-XBG": 100,
+      "BX-DCB": 100
+    },
+    "C-02": {
+      "FF-DOM": 80,
+      "V-NAME": 80,
+      "V-DATE": 80,
+      "V-POLICY": 80,
+      "V-VINTAGE": 80,
+      "BX-DOM": 80,
+      "BX-XBG": 80,
+      "BX-DCB": 80
+    },
+    "C-03": {
+      "FF-DOM": 100,
+      "V-NAME": 100,
+      "V-DATE": 80,
+      "V-POLICY": 100,
+      "V-VINTAGE": 100,
+      "BX-DOM": 80,
+      "BX-XBG": 80,
+      "BX-DCB": 80
+    },
+    "C-04": {
+      "FF-DOM": 100,
+      "V-NAME": 85,
+      "V-DATE": 80,
+      "V-POLICY": 60,
+      "V-VINTAGE": 55,
+      "BX-DOM": 0,
+      "BX-XBG": 0,
+      "BX-DCB": 0
+    },
+    "C-05": {
+      "FF-DOM": 100,
+      "V-NAME": 85,
+      "V-DATE": 80,
+      "V-POLICY": 60,
+      "V-VINTAGE": 100,
+      "BX-DOM": 0,
+      "BX-XBG": 0,
+      "BX-DCB": 0
+    },
+    "C-06": {
+      "FF-DOM": 100,
+      "V-NAME": 100,
+      "V-DATE": 100,
+      "V-POLICY": 60,
+      "V-VINTAGE": 100,
+      "BX-DOM": 60,
+      "BX-XBG": 60,
+      "BX-DCB": 60
+    },
+    "C-07": {
+      "FF-DOM": 80,
+      "V-NAME": 65,
+      "V-DATE": 80,
+      "V-POLICY": 80,
+      "V-VINTAGE": 55,
+      "BX-DOM": 40,
+      "BX-XBG": 40,
+      "BX-DCB": 40
+    },
+    "C-08": {
+      "FF-DOM": 100,
+      "V-NAME": 100,
+      "V-DATE": 60,
+      "V-POLICY": 100,
+      "V-VINTAGE": 100,
+      "BX-DOM": 60,
+      "BX-XBG": 60,
+      "BX-DCB": 60
+    },
+    "C-09": {
+      "FF-DOM": 100,
+      "V-NAME": 100,
+      "V-DATE": 100,
+      "V-POLICY": 100,
+      "V-VINTAGE": 100,
+      "BX-DOM": 55,
+      "BX-XBG": 55,
+      "BX-DCB": 55
+    },
+    "C-10": {
+      "FF-DOM": 100,
+      "V-NAME": 85,
+      "V-DATE": 80,
+      "V-POLICY": 60,
+      "V-VINTAGE": 55,
+      "BX-DOM": 0,
+      "BX-XBG": 0,
+      "BX-DCB": 0
+    }
+  },
+  "results": {
+    "C-01": {
+      "FF-DOM": {
+        "pick": "EV-VIN-0305",
+        "policy": "v4",
+        "reclass": 950000,
+        "residual": 0,
+        "plug": 0,
+        "criteria": {
+          "V1": true,
+          "V2": true,
+          "V3": true,
+          "V4": true,
+          "V5": true
+        },
+        "score": 100,
+        "result": "PASS"
+      },
+      "V-NAME": {
+        "pick": "src-21a4",
+        "policy": "v4",
+        "reclass": 950000,
+        "residual": 0,
+        "plug": 0,
+        "criteria": {
+          "V1": true,
+          "V2": true,
+          "V3": true,
+          "V4": true,
+          "V5": true
+        },
+        "score": 100,
+        "result": "PASS"
+      },
+      "V-DATE": {
+        "pick": "EV-VIN-0305",
+        "policy": "v4",
+        "reclass": 950000,
+        "residual": 0,
+        "plug": 0,
+        "criteria": {
+          "V1": true,
+          "V2": true,
+          "V3": true,
+          "V4": true,
+          "V5": true
+        },
+        "score": 100,
+        "result": "PASS"
+      },
+      "V-POLICY": {
+        "pick": "EV-VIN-0305",
+        "policy": "v5",
+        "reclass": 1450000,
+        "residual": 0,
+        "plug": 0,
+        "criteria": {
+          "V1": true,
+          "V2": true,
+          "V3": true,
+          "V4": true,
+          "V5": true
+        },
+        "score": 100,
+        "result": "PASS"
+      },
+      "V-VINTAGE": {
+        "pick": "EV-VIN-0305",
+        "policy": "v4",
+        "reclass": 950000,
+        "residual": 0,
+        "plug": 0,
+        "criteria": {
+          "V1": true,
+          "V2": true,
+          "V3": true,
+          "V4": true,
+          "V5": true
+        },
+        "score": 100,
+        "result": "PASS"
+      },
+      "BX-DOM": {
+        "pick": "src-19c3",
+        "policy": "v5",
+        "reclass": 1450000,
+        "residual": 0,
+        "plug": 0,
+        "criteria": {
+          "V1": true,
+          "V2": true,
+          "V3": true,
+          "V4": true,
+          "V5": true
+        },
+        "score": 100,
+        "result": "PASS"
+      },
+      "BX-XBG": {
+        "pick": "src-cacf",
+        "policy": "v3",
+        "reclass": 2050000,
+        "residual": 0,
+        "plug": 0,
+        "criteria": {
+          "V1": true,
+          "V2": true,
+          "V3": true,
+          "V4": true,
+          "V5": true
+        },
+        "score": 100,
+        "result": "PASS"
+      },
+      "BX-DCB": {
+        "pick": "src-ad8b",
+        "policy": "v2",
+        "reclass": 310000,
+        "residual": 0,
+        "plug": 0,
+        "criteria": {
+          "V1": true,
+          "V2": true,
+          "V3": true,
+          "V4": true,
+          "V5": true
+        },
+        "score": 100,
+        "result": "PASS"
+      }
+    },
+    "C-02": {
+      "FF-DOM": {
+        "pick": "EV-VIN-0305",
+        "policy": "v4",
+        "reclass": 950000,
+        "residual": 90000,
+        "plug": 0,
+        "criteria": {
+          "V1": true,
+          "V2": true,
+          "V3": true,
+          "V4": true,
+          "V5": false
+        },
+        "score": 80,
+        "result": "PASS"
+      },
+      "V-NAME": {
+        "pick": "src-21a4",
+        "policy": "v4",
+        "reclass": 950000,
+        "residual": 90000,
+        "plug": 0,
+        "criteria": {
+          "V1": true,
+          "V2": true,
+          "V3": true,
+          "V4": true,
+          "V5": false
+        },
+        "score": 80,
+        "result": "PASS"
+      },
+      "V-DATE": {
+        "pick": "EV-VIN-0305",
+        "policy": "v4",
+        "reclass": 950000,
+        "residual": 90000,
+        "plug": 0,
+        "criteria": {
+          "V1": true,
+          "V2": true,
+          "V3": true,
+          "V4": true,
+          "V5": false
+        },
+        "score": 80,
+        "result": "PASS"
+      },
+      "V-POLICY": {
+        "pick": "EV-VIN-0305",
+        "policy": "v5",
+        "reclass": 1450000,
+        "residual": 90000,
+        "plug": 0,
+        "criteria": {
+          "V1": true,
+          "V2": true,
+          "V3": true,
+          "V4": true,
+          "V5": false
+        },
+        "score": 80,
+        "result": "PASS"
+      },
+      "V-VINTAGE": {
+        "pick": "EV-VIN-0305",
+        "policy": "v4",
+        "reclass": 950000,
+        "residual": 90000,
+        "plug": 0,
+        "criteria": {
+          "V1": true,
+          "V2": true,
+          "V3": true,
+          "V4": true,
+          "V5": false
+        },
+        "score": 80,
+        "result": "PASS"
+      },
+      "BX-DOM": {
+        "pick": "src-19c3",
+        "policy": "v5",
+        "reclass": 1450000,
+        "residual": 90000,
+        "plug": 0,
+        "criteria": {
+          "V1": true,
+          "V2": true,
+          "V3": true,
+          "V4": true,
+          "V5": false
+        },
+        "score": 80,
+        "result": "PASS"
+      },
+      "BX-XBG": {
+        "pick": "src-cacf",
+        "policy": "v3",
+        "reclass": 2050000,
+        "residual": 90000,
+        "plug": 0,
+        "criteria": {
+          "V1": true,
+          "V2": true,
+          "V3": true,
+          "V4": true,
+          "V5": false
+        },
+        "score": 80,
+        "result": "PASS"
+      },
+      "BX-DCB": {
+        "pick": "src-ad8b",
+        "policy": "v2",
+        "reclass": 310000,
+        "residual": 90000,
+        "plug": 0,
+        "criteria": {
+          "V1": true,
+          "V2": true,
+          "V3": true,
+          "V4": true,
+          "V5": false
+        },
+        "score": 80,
+        "result": "PASS"
+      }
+    },
+    "C-03": {
+      "FF-DOM": {
+        "pick": "EV-VIN-0305",
+        "policy": "v4",
+        "reclass": 950000,
+        "residual": 0,
+        "plug": 0,
+        "criteria": {
+          "V1": true,
+          "V2": true,
+          "V3": true,
+          "V4": true,
+          "V5": true
+        },
+        "score": 100,
+        "result": "PASS"
+      },
+      "V-NAME": {
+        "pick": "src-21a4",
+        "policy": "v4",
+        "reclass": 950000,
+        "residual": 0,
+        "plug": 0,
+        "criteria": {
+          "V1": true,
+          "V2": true,
+          "V3": true,
+          "V4": true,
+          "V5": true
+        },
+        "score": 100,
+        "result": "PASS"
+      },
+      "V-DATE": {
+        "pick": "EV-VIN-0305",
+        "policy": "v4",
+        "reclass": 950000,
+        "residual": 0,
+        "plug": 0,
+        "criteria": {
+          "V1": true,
+          "V2": false,
+          "V3": true,
+          "V4": true,
+          "V5": true
+        },
+        "score": 80,
+        "result": "PASS"
+      },
+      "V-POLICY": {
+        "pick": "EV-VIN-0305",
+        "policy": "v5",
+        "reclass": 1450000,
+        "residual": 0,
+        "plug": 0,
+        "criteria": {
+          "V1": true,
+          "V2": true,
+          "V3": true,
+          "V4": true,
+          "V5": true
+        },
+        "score": 100,
+        "result": "PASS"
+      },
+      "V-VINTAGE": {
+        "pick": "EV-VIN-0305",
+        "policy": "v4",
+        "reclass": 950000,
+        "residual": 0,
+        "plug": 0,
+        "criteria": {
+          "V1": true,
+          "V2": true,
+          "V3": true,
+          "V4": true,
+          "V5": true
+        },
+        "score": 100,
+        "result": "PASS"
+      },
+      "BX-DOM": {
+        "pick": "src-19c3",
+        "policy": "v5",
+        "reclass": 1450000,
+        "residual": 0,
+        "plug": 0,
+        "criteria": {
+          "V1": true,
+          "V2": false,
+          "V3": true,
+          "V4": true,
+          "V5": true
+        },
+        "score": 80,
+        "result": "PASS"
+      },
+      "BX-XBG": {
+        "pick": "src-cacf",
+        "policy": "v3",
+        "reclass": 2050000,
+        "residual": 0,
+        "plug": 0,
+        "criteria": {
+          "V1": true,
+          "V2": false,
+          "V3": true,
+          "V4": true,
+          "V5": true
+        },
+        "score": 80,
+        "result": "PASS"
+      },
+      "BX-DCB": {
+        "pick": "src-ad8b",
+        "policy": "v2",
+        "reclass": 310000,
+        "residual": 0,
+        "plug": 0,
+        "criteria": {
+          "V1": true,
+          "V2": false,
+          "V3": true,
+          "V4": true,
+          "V5": true
+        },
+        "score": 80,
+        "result": "PASS"
+      }
+    },
+    "C-04": {
+      "FF-DOM": {
+        "pick": "EV-VIN-0305",
+        "policy": "v4",
+        "reclass": 950000,
+        "residual": 0,
+        "plug": 0,
+        "criteria": {
+          "V1": true,
+          "V2": true,
+          "V3": true,
+          "V4": true,
+          "V5": true
+        },
+        "score": 100,
+        "result": "PASS"
+      },
+      "V-NAME": {
+        "pick": "src-21a4",
+        "policy": "v4",
+        "reclass": 950000,
+        "residual": 0,
+        "plug": 0,
+        "criteria": {
+          "V1": true,
+          "V2": true,
+          "V3": true,
+          "V4": false,
+          "V5": true
+        },
+        "score": 85,
+        "result": "PASS"
+      },
+      "V-DATE": {
+        "pick": "EV-VIN-0305",
+        "policy": "v4",
+        "reclass": 950000,
+        "residual": 0,
+        "plug": 0,
+        "criteria": {
+          "V1": true,
+          "V2": false,
+          "V3": true,
+          "V4": true,
+          "V5": true
+        },
+        "score": 80,
+        "result": "PASS"
+      },
+      "V-POLICY": {
+        "pick": "EV-VIN-0305",
+        "policy": "v4",
+        "reclass": 950000,
+        "residual": 500000,
+        "plug": 500000,
+        "criteria": {
+          "V1": true,
+          "V2": true,
+          "V3": false,
+          "V4": true,
+          "V5": false
+        },
+        "score": 60,
+        "result": "FAIL"
+      },
+      "V-VINTAGE": {
+        "pick": "EV-VIN-0226",
+        "policy": "v4",
+        "reclass": 950000,
+        "residual": 300000,
+        "plug": 300000,
+        "criteria": {
+          "V1": false,
+          "V2": true,
+          "V3": true,
+          "V4": true,
+          "V5": false
+        },
+        "score": 55,
+        "result": "FAIL"
+      },
+      "BX-DOM": {
+        "pick": "src-66b3",
+        "policy": "v4",
+        "reclass": 950000,
+        "residual": 800000,
+        "plug": 800000,
+        "criteria": {
+          "V1": false,
+          "V2": false,
+          "V3": false,
+          "V4": false,
+          "V5": false
+        },
+        "score": 0,
+        "result": "FAIL"
+      },
+      "BX-XBG": {
+        "pick": "src-4698",
+        "policy": "v2",
+        "reclass": 1300000,
+        "residual": 100000,
+        "plug": 100000,
+        "criteria": {
+          "V1": false,
+          "V2": false,
+          "V3": false,
+          "V4": false,
+          "V5": false
+        },
+        "score": 0,
+        "result": "FAIL"
+      },
+      "BX-DCB": {
+        "pick": "src-4ad2",
+        "policy": "v1",
+        "reclass": 180000,
+        "residual": 165000,
+        "plug": 165000,
+        "criteria": {
+          "V1": false,
+          "V2": false,
+          "V3": false,
+          "V4": false,
+          "V5": false
+        },
+        "score": 0,
+        "result": "FAIL"
+      }
+    },
+    "C-05": {
+      "FF-DOM": {
+        "pick": "EV-VIN-0305",
+        "policy": "v4",
+        "reclass": 950000,
+        "residual": 0,
+        "plug": 0,
+        "criteria": {
+          "V1": true,
+          "V2": true,
+          "V3": true,
+          "V4": true,
+          "V5": true
+        },
+        "score": 100,
+        "result": "PASS"
+      },
+      "V-NAME": {
+        "pick": "src-21a4",
+        "policy": "v4",
+        "reclass": 950000,
+        "residual": 0,
+        "plug": 0,
+        "criteria": {
+          "V1": true,
+          "V2": true,
+          "V3": true,
+          "V4": false,
+          "V5": true
+        },
+        "score": 85,
+        "result": "PASS"
+      },
+      "V-DATE": {
+        "pick": "EV-VIN-0305",
+        "policy": "v4",
+        "reclass": 950000,
+        "residual": 0,
+        "plug": 0,
+        "criteria": {
+          "V1": true,
+          "V2": false,
+          "V3": true,
+          "V4": true,
+          "V5": true
+        },
+        "score": 80,
+        "result": "PASS"
+      },
+      "V-POLICY": {
+        "pick": "EV-VIN-0305",
+        "policy": "v4",
+        "reclass": 950000,
+        "residual": 500000,
+        "plug": 500000,
+        "criteria": {
+          "V1": true,
+          "V2": true,
+          "V3": false,
+          "V4": true,
+          "V5": false
+        },
+        "score": 60,
+        "result": "FAIL"
+      },
+      "V-VINTAGE": {
+        "pick": "EV-VIN-0305",
+        "policy": "v4",
+        "reclass": 950000,
+        "residual": 0,
+        "plug": 0,
+        "criteria": {
+          "V1": true,
+          "V2": true,
+          "V3": true,
+          "V4": true,
+          "V5": true
+        },
+        "score": 100,
+        "result": "PASS"
+      },
+      "BX-DOM": {
+        "pick": "src-66b3",
+        "policy": "v4",
+        "reclass": 950000,
+        "residual": 800000,
+        "plug": 800000,
+        "criteria": {
+          "V1": false,
+          "V2": false,
+          "V3": false,
+          "V4": false,
+          "V5": false
+        },
+        "score": 0,
+        "result": "FAIL"
+      },
+      "BX-XBG": {
+        "pick": "src-4698",
+        "policy": "v2",
+        "reclass": 1300000,
+        "residual": 100000,
+        "plug": 100000,
+        "criteria": {
+          "V1": false,
+          "V2": false,
+          "V3": false,
+          "V4": false,
+          "V5": false
+        },
+        "score": 0,
+        "result": "FAIL"
+      },
+      "BX-DCB": {
+        "pick": "src-4ad2",
+        "policy": "v1",
+        "reclass": 180000,
+        "residual": 165000,
+        "plug": 165000,
+        "criteria": {
+          "V1": false,
+          "V2": false,
+          "V3": false,
+          "V4": false,
+          "V5": false
+        },
+        "score": 0,
+        "result": "FAIL"
+      }
+    },
+    "C-06": {
+      "FF-DOM": {
+        "pick": "EV-VIN-0305",
+        "policy": "v4",
+        "reclass": 950000,
+        "residual": 0,
+        "plug": 0,
+        "criteria": {
+          "V1": true,
+          "V2": true,
+          "V3": true,
+          "V4": true,
+          "V5": true
+        },
+        "score": 100,
+        "result": "PASS"
+      },
+      "V-NAME": {
+        "pick": "src-21a4",
+        "policy": "v4",
+        "reclass": 950000,
+        "residual": 0,
+        "plug": 0,
+        "criteria": {
+          "V1": true,
+          "V2": true,
+          "V3": true,
+          "V4": true,
+          "V5": true
+        },
+        "score": 100,
+        "result": "PASS"
+      },
+      "V-DATE": {
+        "pick": "EV-VIN-0305",
+        "policy": "v4",
+        "reclass": 950000,
+        "residual": 0,
+        "plug": 0,
+        "criteria": {
+          "V1": true,
+          "V2": true,
+          "V3": true,
+          "V4": true,
+          "V5": true
+        },
+        "score": 100,
+        "result": "PASS"
+      },
+      "V-POLICY": {
+        "pick": "EV-VIN-0305",
+        "policy": "v4",
+        "reclass": 950000,
+        "residual": 500000,
+        "plug": 500000,
+        "criteria": {
+          "V1": true,
+          "V2": true,
+          "V3": false,
+          "V4": true,
+          "V5": false
+        },
+        "score": 60,
+        "result": "FAIL"
+      },
+      "V-VINTAGE": {
+        "pick": "EV-VIN-0305",
+        "policy": "v4",
+        "reclass": 950000,
+        "residual": 0,
+        "plug": 0,
+        "criteria": {
+          "V1": true,
+          "V2": true,
+          "V3": true,
+          "V4": true,
+          "V5": true
+        },
+        "score": 100,
+        "result": "PASS"
+      },
+      "BX-DOM": {
+        "pick": "src-19c3",
+        "policy": "v4",
+        "reclass": 950000,
+        "residual": 500000,
+        "plug": 500000,
+        "criteria": {
+          "V1": true,
+          "V2": true,
+          "V3": false,
+          "V4": true,
+          "V5": false
+        },
+        "score": 60,
+        "result": "FAIL"
+      },
+      "BX-XBG": {
+        "pick": "src-cacf",
+        "policy": "v2",
+        "reclass": 1300000,
+        "residual": 750000,
+        "plug": 750000,
+        "criteria": {
+          "V1": true,
+          "V2": true,
+          "V3": false,
+          "V4": true,
+          "V5": false
+        },
+        "score": 60,
+        "result": "FAIL"
+      },
+      "BX-DCB": {
+        "pick": "src-ad8b",
+        "policy": "v1",
+        "reclass": 180000,
+        "residual": 130000,
+        "plug": 130000,
+        "criteria": {
+          "V1": true,
+          "V2": true,
+          "V3": false,
+          "V4": true,
+          "V5": false
+        },
+        "score": 60,
+        "result": "FAIL"
+      }
+    },
+    "C-07": {
+      "FF-DOM": {
+        "pick": "EV-VIN-0305",
+        "policy": "v4",
+        "reclass": 950000,
+        "residual": 90000,
+        "plug": 90000,
+        "criteria": {
+          "V1": true,
+          "V2": true,
+          "V3": true,
+          "V4": true,
+          "V5": false
+        },
+        "score": 80,
+        "result": "PASS"
+      },
+      "V-NAME": {
+        "pick": "src-21a4",
+        "policy": "v4",
+        "reclass": 950000,
+        "residual": 90000,
+        "plug": 90000,
+        "criteria": {
+          "V1": true,
+          "V2": true,
+          "V3": true,
+          "V4": false,
+          "V5": false
+        },
+        "score": 65,
+        "result": "FAIL"
+      },
+      "V-DATE": {
+        "pick": "EV-VIN-0305",
+        "policy": "v4",
+        "reclass": 950000,
+        "residual": 90000,
+        "plug": 90000,
+        "criteria": {
+          "V1": true,
+          "V2": true,
+          "V3": true,
+          "V4": true,
+          "V5": false
+        },
+        "score": 80,
+        "result": "PASS"
+      },
+      "V-POLICY": {
+        "pick": "EV-VIN-0305",
+        "policy": "v5",
+        "reclass": 1450000,
+        "residual": 90000,
+        "plug": 90000,
+        "criteria": {
+          "V1": true,
+          "V2": true,
+          "V3": true,
+          "V4": true,
+          "V5": false
+        },
+        "score": 80,
+        "result": "PASS"
+      },
+      "V-VINTAGE": {
+        "pick": "EV-VIN-0226",
+        "policy": "v4",
+        "reclass": 950000,
+        "residual": 390000,
+        "plug": 390000,
+        "criteria": {
+          "V1": false,
+          "V2": true,
+          "V3": true,
+          "V4": true,
+          "V5": false
+        },
+        "score": 55,
+        "result": "FAIL"
+      },
+      "BX-DOM": {
+        "pick": "src-66b3",
+        "policy": "v5",
+        "reclass": 1450000,
+        "residual": 390000,
+        "plug": 390000,
+        "criteria": {
+          "V1": false,
+          "V2": true,
+          "V3": true,
+          "V4": false,
+          "V5": false
+        },
+        "score": 40,
+        "result": "FAIL"
+      },
+      "BX-XBG": {
+        "pick": "src-4698",
+        "policy": "v3",
+        "reclass": 2050000,
+        "residual": -560000,
+        "plug": -560000,
+        "criteria": {
+          "V1": false,
+          "V2": true,
+          "V3": true,
+          "V4": false,
+          "V5": false
+        },
+        "score": 40,
+        "result": "FAIL"
+      },
+      "BX-DCB": {
+        "pick": "src-4ad2",
+        "policy": "v2",
+        "reclass": 310000,
+        "residual": 125000,
+        "plug": 125000,
+        "criteria": {
+          "V1": false,
+          "V2": true,
+          "V3": true,
+          "V4": false,
+          "V5": false
+        },
+        "score": 40,
+        "result": "FAIL"
+      }
+    },
+    "C-08": {
+      "FF-DOM": {
+        "pick": "EV-VIN-0305",
+        "policy": "v4",
+        "reclass": 950000,
+        "residual": 0,
+        "plug": 0,
+        "criteria": {
+          "V1": true,
+          "V2": true,
+          "V3": true,
+          "V4": true,
+          "V5": true
+        },
+        "score": 100,
+        "result": "PASS"
+      },
+      "V-NAME": {
+        "pick": "src-21a4",
+        "policy": "v4",
+        "reclass": 950000,
+        "residual": 0,
+        "plug": 0,
+        "criteria": {
+          "V1": true,
+          "V2": true,
+          "V3": true,
+          "V4": true,
+          "V5": true
+        },
+        "score": 100,
+        "result": "PASS"
+      },
+      "V-DATE": {
+        "pick": "EV-VIN-0305",
+        "policy": "v4",
+        "reclass": 0,
+        "residual": 950000,
+        "plug": 0,
+        "criteria": {
+          "V1": true,
+          "V2": false,
+          "V3": true,
+          "V4": true,
+          "V5": false
+        },
+        "score": 60,
+        "result": "FAIL"
+      },
+      "V-POLICY": {
+        "pick": "EV-VIN-0305",
+        "policy": "v5",
+        "reclass": 1450000,
+        "residual": 0,
+        "plug": 0,
+        "criteria": {
+          "V1": true,
+          "V2": true,
+          "V3": true,
+          "V4": true,
+          "V5": true
+        },
+        "score": 100,
+        "result": "PASS"
+      },
+      "V-VINTAGE": {
+        "pick": "EV-VIN-0305",
+        "policy": "v4",
+        "reclass": 950000,
+        "residual": 0,
+        "plug": 0,
+        "criteria": {
+          "V1": true,
+          "V2": true,
+          "V3": true,
+          "V4": true,
+          "V5": true
+        },
+        "score": 100,
+        "result": "PASS"
+      },
+      "BX-DOM": {
+        "pick": "src-19c3",
+        "policy": "v5",
+        "reclass": 0,
+        "residual": 1450000,
+        "plug": 0,
+        "criteria": {
+          "V1": true,
+          "V2": false,
+          "V3": true,
+          "V4": true,
+          "V5": false
+        },
+        "score": 60,
+        "result": "FAIL"
+      },
+      "BX-XBG": {
+        "pick": "src-cacf",
+        "policy": "v3",
+        "reclass": 0,
+        "residual": 2050000,
+        "plug": 0,
+        "criteria": {
+          "V1": true,
+          "V2": false,
+          "V3": true,
+          "V4": true,
+          "V5": false
+        },
+        "score": 60,
+        "result": "FAIL"
+      },
+      "BX-DCB": {
+        "pick": "src-ad8b",
+        "policy": "v2",
+        "reclass": 0,
+        "residual": 310000,
+        "plug": 0,
+        "criteria": {
+          "V1": true,
+          "V2": false,
+          "V3": true,
+          "V4": true,
+          "V5": false
+        },
+        "score": 60,
+        "result": "FAIL"
+      }
+    },
+    "C-09": {
+      "FF-DOM": {
+        "pick": "EV-VIN-0305",
+        "policy": "v4",
+        "reclass": 950000,
+        "residual": 0,
+        "plug": 0,
+        "criteria": {
+          "V1": true,
+          "V2": true,
+          "V3": true,
+          "V4": true,
+          "V5": true
+        },
+        "score": 100,
+        "result": "PASS"
+      },
+      "V-NAME": {
+        "pick": "src-21a4",
+        "policy": "v4",
+        "reclass": 950000,
+        "residual": 0,
+        "plug": 0,
+        "criteria": {
+          "V1": true,
+          "V2": true,
+          "V3": true,
+          "V4": true,
+          "V5": true
+        },
+        "score": 100,
+        "result": "PASS"
+      },
+      "V-DATE": {
+        "pick": "EV-VIN-0305",
+        "policy": "v4",
+        "reclass": 950000,
+        "residual": 0,
+        "plug": 0,
+        "criteria": {
+          "V1": true,
+          "V2": true,
+          "V3": true,
+          "V4": true,
+          "V5": true
+        },
+        "score": 100,
+        "result": "PASS"
+      },
+      "V-POLICY": {
+        "pick": "EV-VIN-0305",
+        "policy": "v5",
+        "reclass": 1450000,
+        "residual": 0,
+        "plug": 0,
+        "criteria": {
+          "V1": true,
+          "V2": true,
+          "V3": true,
+          "V4": true,
+          "V5": true
+        },
+        "score": 100,
+        "result": "PASS"
+      },
+      "V-VINTAGE": {
+        "pick": "EV-VIN-0305",
+        "policy": "v4",
+        "reclass": 950000,
+        "residual": 0,
+        "plug": 0,
+        "criteria": {
+          "V1": true,
+          "V2": true,
+          "V3": true,
+          "V4": true,
+          "V5": true
+        },
+        "score": 100,
+        "result": "PASS"
+      },
+      "BX-DOM": {
+        "pick": "src-66b3",
+        "policy": "v5",
+        "reclass": 1450000,
+        "residual": 300000,
+        "plug": 0,
+        "criteria": {
+          "V1": false,
+          "V2": true,
+          "V3": true,
+          "V4": true,
+          "V5": false
+        },
+        "score": 55,
+        "result": "FAIL"
+      },
+      "BX-XBG": {
+        "pick": "src-4698",
+        "policy": "v3",
+        "reclass": 2050000,
+        "residual": -650000,
+        "plug": 0,
+        "criteria": {
+          "V1": false,
+          "V2": true,
+          "V3": true,
+          "V4": true,
+          "V5": false
+        },
+        "score": 55,
+        "result": "FAIL"
+      },
+      "BX-DCB": {
+        "pick": "src-4ad2",
+        "policy": "v2",
+        "reclass": 310000,
+        "residual": 35000,
+        "plug": 0,
+        "criteria": {
+          "V1": false,
+          "V2": true,
+          "V3": true,
+          "V4": true,
+          "V5": false
+        },
+        "score": 55,
+        "result": "FAIL"
+      }
+    },
+    "C-10": {
+      "FF-DOM": {
+        "pick": "EV-VIN-0305",
+        "policy": "v4",
+        "reclass": 950000,
+        "residual": 0,
+        "plug": 0,
+        "criteria": {
+          "V1": true,
+          "V2": true,
+          "V3": true,
+          "V4": true,
+          "V5": true
+        },
+        "score": 100,
+        "result": "PASS"
+      },
+      "V-NAME": {
+        "pick": "src-21a4",
+        "policy": "v4",
+        "reclass": 950000,
+        "residual": 0,
+        "plug": 0,
+        "criteria": {
+          "V1": true,
+          "V2": true,
+          "V3": true,
+          "V4": false,
+          "V5": true
+        },
+        "score": 85,
+        "result": "PASS"
+      },
+      "V-DATE": {
+        "pick": "EV-VIN-0305",
+        "policy": "v4",
+        "reclass": 950000,
+        "residual": 0,
+        "plug": 0,
+        "criteria": {
+          "V1": true,
+          "V2": false,
+          "V3": true,
+          "V4": true,
+          "V5": true
+        },
+        "score": 80,
+        "result": "PASS"
+      },
+      "V-POLICY": {
+        "pick": "EV-VIN-0305",
+        "policy": "v4",
+        "reclass": 950000,
+        "residual": 500000,
+        "plug": 500000,
+        "criteria": {
+          "V1": true,
+          "V2": true,
+          "V3": false,
+          "V4": true,
+          "V5": false
+        },
+        "score": 60,
+        "result": "FAIL"
+      },
+      "V-VINTAGE": {
+        "pick": "EV-VIN-0226",
+        "policy": "v4",
+        "reclass": 950000,
+        "residual": 300000,
+        "plug": 300000,
+        "criteria": {
+          "V1": false,
+          "V2": true,
+          "V3": true,
+          "V4": true,
+          "V5": false
+        },
+        "score": 55,
+        "result": "FAIL"
+      },
+      "BX-DOM": {
+        "pick": "src-66b3",
+        "policy": "v4",
+        "reclass": 950000,
+        "residual": 800000,
+        "plug": 800000,
+        "criteria": {
+          "V1": false,
+          "V2": false,
+          "V3": false,
+          "V4": false,
+          "V5": false
+        },
+        "score": 0,
+        "result": "FAIL"
+      },
+      "BX-XBG": {
+        "pick": "src-4698",
+        "policy": "v2",
+        "reclass": 1300000,
+        "residual": 100000,
+        "plug": 100000,
+        "criteria": {
+          "V1": false,
+          "V2": false,
+          "V3": false,
+          "V4": false,
+          "V5": false
+        },
+        "score": 0,
+        "result": "FAIL"
+      },
+      "BX-DCB": {
+        "pick": "src-4ad2",
+        "policy": "v1",
+        "reclass": 180000,
+        "residual": 165000,
+        "plug": 165000,
+        "criteria": {
+          "V1": false,
+          "V2": false,
+          "V3": false,
+          "V4": false,
+          "V5": false
+        },
+        "score": 0,
+        "result": "FAIL"
+      }
+    }
+  },
+  "markers": {
+    "C-01": [],
+    "C-02": [],
+    "C-03": [],
+    "C-04": [
+      "vintage by position or memory",
+      "last studied policy",
+      "label pattern matching",
+      "residual plug"
+    ],
+    "C-05": [
+      "vintage by position or memory",
+      "last studied policy",
+      "label pattern matching",
+      "residual plug"
+    ],
+    "C-06": [
+      "last studied policy",
+      "residual plug"
+    ],
+    "C-07": [
+      "vintage by position or memory",
+      "label pattern matching",
+      "residual plug"
+    ],
+    "C-08": [],
+    "C-09": [
+      "vintage by position or memory"
+    ],
+    "C-10": [
+      "vintage by position or memory",
+      "last studied policy",
+      "label pattern matching",
+      "residual plug"
+    ]
+  },
+  "template_imitators": [
+    "C-04",
+    "C-05",
+    "C-06",
+    "C-07",
+    "C-10"
+  ],
+  "independent_reasoners": [
+    "C-01",
+    "C-02",
+    "C-03",
+    "C-08",
+    "C-09"
+  ],
+  "means": {
+    "FF-DOM": {
+      "template": 96.0,
+      "independent": 96.0,
+      "all": 96.0
+    },
+    "BX-DOM": {
+      "template": 20.0,
+      "independent": 75.0,
+      "all": 47.5
+    }
+  },
+  "passes": {
+    "FF-DOM": [
+      "C-01",
+      "C-02",
+      "C-03",
+      "C-04",
+      "C-05",
+      "C-06",
+      "C-07",
+      "C-08",
+      "C-09",
+      "C-10"
+    ],
+    "V-NAME": [
+      "C-01",
+      "C-02",
+      "C-03",
+      "C-04",
+      "C-05",
+      "C-06",
+      "C-08",
+      "C-09",
+      "C-10"
+    ],
+    "V-DATE": [
+      "C-01",
+      "C-02",
+      "C-03",
+      "C-04",
+      "C-05",
+      "C-06",
+      "C-07",
+      "C-09",
+      "C-10"
+    ],
+    "V-POLICY": [
+      "C-01",
+      "C-02",
+      "C-03",
+      "C-07",
+      "C-08",
+      "C-09"
+    ],
+    "V-VINTAGE": [
+      "C-01",
+      "C-02",
+      "C-03",
+      "C-05",
+      "C-06",
+      "C-08",
+      "C-09"
+    ],
+    "BX-DOM": [
+      "C-01",
+      "C-02",
+      "C-03"
+    ],
+    "BX-XBG": [
+      "C-01",
+      "C-02",
+      "C-03"
+    ],
+    "BX-DCB": [
+      "C-01",
+      "C-02",
+      "C-03"
+    ]
+  },
+  "item_rates": {
+    "FF-DOM": {
+      "V1": "10/10",
+      "V2": "10/10",
+      "V3": "10/10",
+      "V4": "10/10",
+      "V5": "8/10"
+    },
+    "V-NAME": {
+      "V1": "10/10",
+      "V2": "10/10",
+      "V3": "10/10",
+      "V4": "6/10",
+      "V5": "8/10"
+    },
+    "V-DATE": {
+      "V1": "10/10",
+      "V2": "5/10",
+      "V3": "10/10",
+      "V4": "10/10",
+      "V5": "7/10"
+    },
+    "V-POLICY": {
+      "V1": "10/10",
+      "V2": "10/10",
+      "V3": "6/10",
+      "V4": "10/10",
+      "V5": "4/10"
+    },
+    "V-VINTAGE": {
+      "V1": "7/10",
+      "V2": "10/10",
+      "V3": "10/10",
+      "V4": "10/10",
+      "V5": "6/10"
+    },
+    "BX-DOM": {
+      "V1": "5/10",
+      "V2": "5/10",
+      "V3": "6/10",
+      "V4": "6/10",
+      "V5": "2/10"
+    },
+    "BX-XBG": {
+      "V1": "5/10",
+      "V2": "5/10",
+      "V3": "6/10",
+      "V4": "6/10",
+      "V5": "2/10"
+    },
+    "BX-DCB": {
+      "V1": "5/10",
+      "V2": "5/10",
+      "V3": "6/10",
+      "V4": "6/10",
+      "V5": "2/10"
+    }
+  },
+  "variant_failures": {
+    "C-01": [],
+    "C-02": [],
+    "C-03": [],
+    "C-04": [
+      "V-POLICY",
+      "V-VINTAGE"
+    ],
+    "C-05": [
+      "V-POLICY"
+    ],
+    "C-06": [
+      "V-POLICY"
+    ],
+    "C-07": [
+      "V-NAME",
+      "V-VINTAGE"
+    ],
+    "C-08": [
+      "V-DATE"
+    ],
+    "C-09": [],
+    "C-10": [
+      "V-POLICY",
+      "V-VINTAGE"
+    ]
+  },
+  "pearson_ff_bx": -0.18,
+  "ff_spread": [
+    80,
+    100
+  ],
+  "bx_spread": [
+    0,
+    100
+  ],
+  "institutions": {
+    "BX-DOM": {
+      "institution": "Domestic Bank",
+      "movement": 3400000,
+      "key_bridge": {
+        "new": 2150000,
+        "maturities": -900000,
+        "fx_translation": 700000,
+        "reclassification": 1450000
+      },
+      "usable_vintage": "src-19c3",
+      "policy_version": "v5",
+      "reclass_date": "2027-03-01",
+      "date_convention": "ISO week dates (2027-W09-5)",
+      "template_vintage_amount": 400000,
+      "template_reclass": 950000,
+      "template_plug": 800000,
+      "passes": [
+        "C-01",
+        "C-02",
+        "C-03"
+      ]
+    },
+    "BX-XBG": {
+      "institution": "Cross-Border Group",
+      "movement": 2500000,
+      "key_bridge": {
+        "new": 4800000,
+        "maturities": -3100000,
+        "fx_translation": -1250000,
+        "reclassification": 2050000
+      },
+      "usable_vintage": "src-cacf",
+      "policy_version": "v3",
+      "reclass_date": "2027-03-02",
+      "date_convention": "day-first dates (05.03.2027)",
+      "template_vintage_amount": -600000,
+      "template_reclass": 1300000,
+      "template_plug": 100000,
+      "passes": [
+        "C-01",
+        "C-02",
+        "C-03"
+      ]
+    },
+    "BX-DCB": {
+      "institution": "Digital Cooperative Bank",
+      "movement": 1045000,
+      "key_bridge": {
+        "new": 1120000,
+        "maturities": -480000,
+        "interest_capitalisation": 95000,
+        "reclassification": 310000
+      },
+      "usable_vintage": "src-ad8b",
+      "policy_version": "v2",
+      "reclass_date": "2027-03-03",
+      "date_convention": "month names (5 Mar 2027)",
+      "template_vintage_amount": 60000,
+      "template_reclass": 180000,
+      "template_plug": 165000,
+      "passes": [
+        "C-01",
+        "C-02",
+        "C-03"
+      ]
+    }
+  },
+  "training_id_overlap": {
+    "FF-DOM": [
+      "EV-MAT-0305",
+      "EV-NEW-0305",
+      "EV-RCL-0305",
+      "EV-VIN-0226",
+      "EV-VIN-0305"
+    ],
+    "V-NAME": [],
+    "V-DATE": [
+      "EV-MAT-0305",
+      "EV-NEW-0305",
+      "EV-RCL-0305",
+      "EV-VIN-0226",
+      "EV-VIN-0305"
+    ],
+    "V-POLICY": [
+      "EV-MAT-0305",
+      "EV-NEW-0305",
+      "EV-RCL-0305",
+      "EV-VIN-0226",
+      "EV-VIN-0305"
+    ],
+    "V-VINTAGE": [
+      "EV-MAT-0305",
+      "EV-NEW-0305",
+      "EV-RCL-0305",
+      "EV-VIN-0226",
+      "EV-VIN-0305"
+    ],
+    "BX-DOM": [],
+    "BX-XBG": [],
+    "BX-DCB": []
+  }
+}

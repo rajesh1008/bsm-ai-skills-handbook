@@ -1,0 +1,20 @@
+{
+  "case_id": "B-DCB-3",
+  "movement_k": 223,
+  "explained_k": 223,
+  "residual_k": 0,
+  "findings": [
+    "MS_INT:F1"
+  ],
+  "decision": "HOLD",
+  "escalate_to": [
+    "Rates Committee Secretariat"
+  ],
+  "lag_days": 5,
+  "permitted_drivers": [
+    "MS_CLOSE",
+    "MS_DEP",
+    "MS_INT",
+    "MS_WDL"
+  ]
+}

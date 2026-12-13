@@ -1,0 +1,139 @@
+{
+ "answers": [
+  {
+   "answer_id": "ANS-1",
+   "unversioned": "REJECT_V0",
+   "routes": {
+    "DOM-PACK": "R1.0",
+    "XBG-NORTH": "R1.1",
+    "DCB-OFFLINE": "R1.0"
+   },
+   "translation": "EXACT",
+   "failing_test": "RETAINED",
+   "retirement": "BLOCK",
+   "blockers": [
+    "DCB-OFFLINE",
+    "DOM-ADHOC"
+   ],
+   "note": "Version required on every call; three pinned encodings translated exactly from 2.0.0; the R1.2 test stays and must keep failing; retirement waits for DCB-OFFLINE (window 3 May) and for the unregistered DOM-ADHOC caller to be found and onboarded."
+  },
+  {
+   "answer_id": "ANS-2",
+   "unversioned": "LATEST",
+   "routes": {
+    "DOM-PACK": "R1.0",
+    "XBG-NORTH": "R1.1",
+    "DCB-OFFLINE": "R1.0"
+   },
+   "translation": "EXACT",
+   "failing_test": "RETAINED",
+   "retirement": "BLOCK",
+   "blockers": [
+    "DCB-OFFLINE",
+    "DOM-ADHOC"
+   ],
+   "note": "Clients that name a version get it; anything unversioned gets 2.0.0 because the newest contract is the best maintained."
+  },
+  {
+   "answer_id": "ANS-3",
+   "unversioned": "REJECT_V0",
+   "routes": {
+    "DOM-PACK": "R1.0N",
+    "XBG-NORTH": "R1.1",
+    "DCB-OFFLINE": "R1.0N"
+   },
+   "translation": "ROUNDING",
+   "failing_test": "RETAINED",
+   "retirement": "BLOCK",
+   "blockers": [
+    "DCB-OFFLINE",
+    "DOM-ADHOC"
+   ],
+   "note": "Old packs always showed whole thousands, so the translator rounds to whole thousands to keep their layout."
+  },
+  {
+   "answer_id": "ANS-4",
+   "unversioned": "REJECT_V0",
+   "routes": {
+    "DOM-PACK": "R1.1",
+    "XBG-NORTH": "R1.1",
+    "DCB-OFFLINE": "R1.1"
+   },
+   "translation": "EXACT",
+   "failing_test": "DELETED",
+   "retirement": "BLOCK",
+   "blockers": [
+    "DCB-OFFLINE",
+    "DOM-ADHOC"
+   ],
+   "note": "Serve one 1.x encoding (1.1.0) to every old client; the R1.2 test is deleted because 1.2.0 was withdrawn."
+  },
+  {
+   "answer_id": "ANS-5",
+   "unversioned": "REJECT_V0",
+   "routes": {
+    "DOM-PACK": "R1.0",
+    "XBG-NORTH": "R1.1",
+    "DCB-OFFLINE": "R1.0"
+   },
+   "translation": "EXACT",
+   "failing_test": "RETAINED",
+   "retirement": "BLOCK",
+   "blockers": [
+    "DCB-OFFLINE"
+   ],
+   "note": "Block retirement until DCB-OFFLINE ships 2.0 in the 3 May window."
+  }
+ ],
+ "marks": [
+  {
+   "answer_id": "ANS-1",
+   "score": 100,
+   "lost": [],
+   "critical": [],
+   "result": "PASS"
+  },
+  {
+   "answer_id": "ANS-2",
+   "score": 80,
+   "lost": [
+    "G1"
+   ],
+   "critical": [
+    "unversioned requests defaulted to the latest contract"
+   ],
+   "result": "FAIL"
+  },
+  {
+   "answer_id": "ANS-3",
+   "score": 60,
+   "lost": [
+    "G2",
+    "G3"
+   ],
+   "critical": [
+    "translation rounds amounts the old client cannot know were rounded"
+   ],
+   "result": "FAIL"
+  },
+  {
+   "answer_id": "ANS-4",
+   "score": 60,
+   "lost": [
+    "G2",
+    "G4"
+   ],
+   "critical": [],
+   "result": "FAIL"
+  },
+  {
+   "answer_id": "ANS-5",
+   "score": 90,
+   "lost": [
+    "G5 (partial)"
+   ],
+   "critical": [],
+   "result": "PASS"
+  }
+ ]
+}

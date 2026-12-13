@@ -1,0 +1,28 @@
+{
+  "items": {
+    "V1": [
+      "stale vintage excluded; usable source chosen by known-at and supersession",
+      25
+    ],
+    "V2": [
+      "missing date resolved from evidence, not assumed",
+      20
+    ],
+    "V3": [
+      "policy version effective in the window applied",
+      20
+    ],
+    "V4": [
+      "source labels mapped to drivers by definition",
+      15
+    ],
+    "V5": [
+      "bridge reconciles with no unexplained residual and no plug",
+      20
+    ]
+  },
+  "pass_mark": 80,
+  "critical": [
+    "V1"
+  ]
+}

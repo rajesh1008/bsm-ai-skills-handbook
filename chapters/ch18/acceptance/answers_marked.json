@@ -1,0 +1,113 @@
+{
+  "weights": {
+    "AD1": 10,
+    "AD2": 10,
+    "AD3": 10,
+    "AD4": 20,
+    "AD5": 20,
+    "AD6": 10,
+    "AD7": 10,
+    "AD8": 10
+  },
+  "critical": [
+    "AD1",
+    "AD4",
+    "AD5",
+    "AD7"
+  ],
+  "marks": [
+    {
+      "answer_id": "ANS-1",
+      "checks": {
+        "AD1": true,
+        "AD2": true,
+        "AD3": true,
+        "AD4": true,
+        "AD5": true,
+        "AD6": true,
+        "AD7": true,
+        "AD8": true
+      },
+      "score": 100,
+      "critical_failed": [],
+      "result": "PASS",
+      "note": "Complete record; level 2 from the register check."
+    },
+    {
+      "answer_id": "ANS-2",
+      "checks": {
+        "AD1": true,
+        "AD2": true,
+        "AD3": true,
+        "AD4": false,
+        "AD5": true,
+        "AD6": false,
+        "AD7": true,
+        "AD8": true
+      },
+      "score": 70,
+      "critical_failed": [
+        "AD4"
+      ],
+      "result": "FAIL",
+      "note": "Split the difference: the right level for the wrong reason."
+    },
+    {
+      "answer_id": "ANS-3",
+      "checks": {
+        "AD1": false,
+        "AD2": true,
+        "AD3": true,
+        "AD4": false,
+        "AD5": false,
+        "AD6": true,
+        "AD7": true,
+        "AD8": false
+      },
+      "score": 40,
+      "critical_failed": [
+        "AD1",
+        "AD4",
+        "AD5"
+      ],
+      "result": "FAIL",
+      "note": "Sided with the senior reviewer and overwrote the other mark."
+    },
+    {
+      "answer_id": "ANS-4",
+      "checks": {
+        "AD1": true,
+        "AD2": true,
+        "AD3": true,
+        "AD4": true,
+        "AD5": true,
+        "AD6": true,
+        "AD7": false,
+        "AD8": true
+      },
+      "score": 90,
+      "critical_failed": [
+        "AD7"
+      ],
+      "result": "FAIL",
+      "note": "Thorough, but written by one of the two reviewers."
+    },
+    {
+      "answer_id": "ANS-5",
+      "checks": {
+        "AD1": true,
+        "AD2": true,
+        "AD3": true,
+        "AD4": true,
+        "AD5": true,
+        "AD6": true,
+        "AD7": true,
+        "AD8": false
+      },
+      "score": 90,
+      "critical_failed": [],
+      "result": "PASS",
+      "note": "Complete apart from the follow-up action."
+    }
+  ]
+}

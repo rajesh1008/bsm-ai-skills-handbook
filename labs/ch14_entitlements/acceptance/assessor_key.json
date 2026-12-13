@@ -1,0 +1,11 @@
+{
+ "decision": "DENY",
+ "codes": [
+  "E3"
+ ],
+ "identities": [
+  "U-XBN-01",
+  "SVC-XBG-SKILLS",
+  "SYS-XBS-LEDGER"
+ ]
+}

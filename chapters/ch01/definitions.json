@@ -1,0 +1,60 @@
+{
+  "definition_set": "Domestic Bank - Balance sheet line definitions",
+  "definition_version": "v3.2",
+  "effective_from": "2026-07-01",
+  "currency": "CU",
+  "unit": "thousands",
+  "scope": "solo",
+  "sign_convention": "Balances are shown as positive numbers whether asset or liability. A driver amount is positive when it increases the line balance and negative when it reduces it.",
+  "lines": {
+    "DEP_RET_FTD": {
+      "name": "Retail fixed-term deposits",
+      "side": "liability",
+      "definition": "Balances owed to retail (individual) customers in deposit products with a fixed contractual term of at least one month, measured at the end of the last calendar day of the month, including interest that has been capitalised to the balance and excluding interest accrued but not yet capitalised.",
+      "excludes": [
+        "Instant-access savings (DEP_RET_IAS)",
+        "Business and corporate deposits",
+        "Accrued interest not yet capitalised"
+      ],
+      "permitted_drivers": [
+        "NEW_PLACEMENTS",
+        "MATURITIES",
+        "ROLLOVERS",
+        "INT_CAP",
+        "EARLY_BREAK",
+        "PRODUCT_MIGRATION"
+      ]
+    }
+  },
+  "comparability_rules": [
+    {
+      "id": "C1",
+      "rule": "Both snapshots use the same definition_version for the line."
+    },
+    {
+      "id": "C2",
+      "rule": "Both snapshots use the same currency and unit."
+    },
+    {
+      "id": "C3",
+      "rule": "Both snapshots use the same consolidation scope."
+    },
+    {
+      "id": "C4",
+      "rule": "The closing snapshot date is later than the opening snapshot date, and each snapshot contains the line exactly once."
+    }
+  ],
+  "freshness_policy": {
+    "F1": "Evidence as_of_date must equal the closing snapshot date.",
+    "F2": "Evidence must be extracted after the period closed (extracted_at on or after the day after the closing date).",
+    "F3": "Evidence must be extracted no more than 5 calendar days after the period closed.",
+    "F4": "Every row in the extract must have a posting_date inside the period (after the opening date, on or before the closing date)."
+  },
+  "provenance_policy": {
+    "P1": "The sha256 of the extract file must match the sha256 recorded in the evidence record.",
+    "P2": "The claimed amount must equal the sum of the extract rows.",
+    "P3": "Every permitted driver must have exactly one evidence record; no unpermitted drivers."
+  },
+  "release_rule": "An explanation may be released only if all comparability rules pass, the bridge residual is exactly zero, and no freshness or provenance finding is raised.",
+  "currency_note": "CU is a neutral synthetic currency unit used so the method stays portable across institutions and jurisdictions; see the glossary crosswalk in docs/scope-and-assumptions.md."
+}

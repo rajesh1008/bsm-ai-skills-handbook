@@ -1,0 +1,7 @@
+{
+  "id": "fig-9-1-one-label-two-measures",
+  "caption": "Figure 9.1: One label, two measures. Left: the label Deposits in the finance pack (hatched) means fixed-term deposits only; in the treasury pack it means customer deposits. Right: the loan-to-deposit ratio computed with each meaning. Only the treasury figure matches metric card MC-LDR.",
+  "alt": "Two bar charts. Left: GL-PACK Deposits 414,640 and TMI Deposits 638,140 CU thousands. Right: TMI loan-to-deposit ratio 81.48 per cent, matching the card, and GL-PACK 125.40 per cent, computed with fixed-term deposits only as denominator.",
+  "source": "labs/ch09_evidence_card/evidence.py",
+  "data": "fig-9-1-one-label-two-measures.csv"
+}

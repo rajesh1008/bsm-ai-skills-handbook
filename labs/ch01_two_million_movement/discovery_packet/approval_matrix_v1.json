@@ -1,0 +1,14 @@
+{
+  "id": "AM-1",
+  "title": "Treasury approval matrix - month-end commentary",
+  "version": "1",
+  "effective_from": "2026-03-01",
+  "superseded_on": "2026-09-15",
+  "actions": [
+    {"action": "prepare_commentary", "performer": "Treasury analyst", "approver": null, "tool_may_perform": false},
+    {"action": "release_commentary", "performer": "Treasury analyst", "approver": null, "tool_may_perform": false, "note": "Analyst self-checks and releases."},
+    {"action": "waive_freshness_finding", "performer": "Head of Treasury", "approver": null, "tool_may_perform": false},
+    {"action": "correct_evidence", "performer": "Evidence owner", "approver": null, "tool_may_perform": false},
+    {"action": "resolve_policy_conflict", "performer": "Head of Treasury", "approver": null, "tool_may_perform": false}
+  ]
+}

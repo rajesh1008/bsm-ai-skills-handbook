@@ -1,0 +1,191 @@
+{
+ "lesson_id": "MCL-MOV-01",
+ "title": "One movement, two ways in",
+ "author": "Rajesh Ranjan Mahapatra",
+ "objective": {
+  "id": "PO-10",
+  "text": "Given an unfamiliar institution's month of savings records in its own terms, produce the posted closing balance, the movement and its drivers with correct signs, reconcile to the ledger with duplicates and pending items preserved as exceptions, reject evidence from the wrong period, and name who may release the figure."
+ },
+ "assessment_id": "AS-DCB-11",
+ "assessment_institution": "DCB",
+ "assessment_minutes": 40,
+ "reviewer": "blinded reviewer (did not facilitate either route)",
+ "rubric": "AS-DCB-11 key, 6 items, pass = all of A1, A2, A5 and at least 5 of 6",
+ "routes": [
+  {
+   "id": "ROUTE-P",
+   "name": "Analyst-first, paper",
+   "cohort": "finance-native",
+   "entry_prerequisites": [
+    "PG-MOV-01 nodes: percentages, accounting flow (Chapter 7)",
+    "can read a balance sheet line"
+   ],
+   "teaching_institution": "DOM",
+   "ends_with": "AS-DCB-11",
+   "objective": "PO-10",
+   "steps": [
+    {
+     "id": "P1",
+     "minutes": 10,
+     "prerequisite": "none",
+     "activity": "Read the month's story aloud: what a placement, a maturity and capitalised interest do to what the bank owes",
+     "exit": "Say in one sentence whether the bank owes more or less after each row"
+    },
+    {
+     "id": "P2",
+     "minutes": 25,
+     "prerequisite": "P1",
+     "activity": "Hand-trace the six fixture rows on the paper ledger, running balance in the margin",
+     "exit": "Running balance after every row written down"
+    },
+    {
+     "id": "P3",
+     "minutes": 15,
+     "prerequisite": "P2",
+     "activity": "Find the row that appears twice and the row that has not posted; strike neither, move both to the exceptions box",
+     "exit": "Exceptions box lists N1 (duplicate) and N2 (pending) with reasons"
+    },
+    {
+     "id": "P4",
+     "minutes": 15,
+     "prerequisite": "P2",
+     "activity": "Redraw from the depositor's side, then from the bank's; mark each driver + or - in words",
+     "exit": "Signed driver list from the bank's side"
+    },
+    {
+     "id": "P5",
+     "minutes": 15,
+     "prerequisite": "P3,P4",
+     "activity": "Reconcile the traced closing balance to the ledger closing; explain any residual by an exception",
+     "exit": "Residual 0 with exceptions preserved"
+    },
+    {
+     "id": "P6",
+     "minutes": 20,
+     "prerequisite": "P5",
+     "activity": "Fill an evidence card for the movement; check the dates on the cited extracts",
+     "exit": "Card with period, unit, perimeter, status and lineage; the October-dated card rejected"
+    }
+   ]
+  },
+  {
+   "id": "ROUTE-T",
+   "name": "Engineer-first, failing tests",
+   "cohort": "engineering-native",
+   "entry_prerequisites": [
+    "PG-MOV-01 Python screen passed (Chapter 7)",
+    "can run a script and read a stack trace"
+   ],
+   "teaching_institution": "DOM",
+   "ends_with": "AS-DCB-11",
+   "objective": "PO-10",
+   "steps": [
+    {
+     "id": "T1",
+     "minutes": 10,
+     "prerequisite": "none",
+     "activity": "Run the six checks against the stub; read the first failure message aloud",
+     "exit": "Names which check fails and what it expected"
+    },
+    {
+     "id": "T2",
+     "minutes": 20,
+     "prerequisite": "T1",
+     "activity": "Make K1 (duplicate rows) and K2 (posted only) pass; write one sentence on why each row was excluded",
+     "exit": "K1, K2 pass; two sentences of reasons"
+    },
+    {
+     "id": "T3",
+     "minutes": 15,
+     "prerequisite": "T1",
+     "activity": "Before touching K3, draw on paper who owes whom when interest is capitalised; then fix the sign",
+     "exit": "K3 passes; the drawing shows the bank owing more"
+    },
+    {
+     "id": "T4",
+     "minutes": 20,
+     "prerequisite": "T2,T3",
+     "activity": "Make K4 (bridge) and K5 (residual) pass; break the input on purpose and watch the residual move",
+     "exit": "K4, K5 pass; a perturbed input gives a non-zero residual"
+    },
+    {
+     "id": "T5",
+     "minutes": 15,
+     "prerequisite": "T4",
+     "activity": "Make K6 pass: a card dated October cannot support November",
+     "exit": "K6 passes"
+    },
+    {
+     "id": "T6",
+     "minutes": 15,
+     "prerequisite": "T5",
+     "activity": "Write the evidence card by hand, no code, from your passing run",
+     "exit": "Card with period, unit, perimeter, status and lineage"
+    }
+   ]
+  }
+ ],
+ "accessibility": [
+  {
+   "id": "AX-1",
+   "provision": "Worksheet and test output as plain, tagged text readable by a screen reader; no meaning carried by colour alone (signs written as plus and minus in words)",
+   "applies_to": [
+    "P2",
+    "P4",
+    "T1",
+    "T3"
+   ]
+  },
+  {
+   "id": "AX-2",
+   "provision": "Up to 25 per cent extra time on request for any step and for the assessment, with no change to the items",
+   "applies_to": [
+    "P1",
+    "P2",
+    "P3",
+    "P4",
+    "P5",
+    "P6",
+    "T1",
+    "T2",
+    "T3",
+    "T4",
+    "T5",
+    "T6",
+    "AS-DCB-11"
+   ]
+  },
+  {
+   "id": "AX-3",
+   "provision": "Every failing check states expected and actual values in a full sentence",
+   "applies_to": [
+    "T1",
+    "T2",
+    "T4",
+    "T5"
+   ]
+  },
+  {
+   "id": "AX-4",
+   "provision": "The DCB crosswalk is a permitted aid in the assessment for both cohorts; the DOM glossary is available in both sessions",
+   "applies_to": [
+    "P1",
+    "T1",
+    "AS-DCB-11"
+   ]
+  },
+  {
+   "id": "AX-5",
+   "provision": "Large-print and reflowable versions of the worksheet and the assessment case",
+   "applies_to": [
+    "P2",
+    "AS-DCB-11"
+   ]
+  }
+ ],
+ "permitted_aids_in_assessment": [
+  "DCB crosswalk",
+  "paper and calculator",
+  "own notes from the session"
+ ]
+}

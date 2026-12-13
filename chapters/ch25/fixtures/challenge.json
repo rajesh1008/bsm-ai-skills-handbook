@@ -1,0 +1,76 @@
+{
+ "CH25-A": {
+  "claim": "Adoption drive AD-25 has improved staff capability: usage more than doubled.",
+  "answers": [
+   {
+    "answer_id": "ANS-1",
+    "separates_uses_from_cases": true,
+    "independent_quality_with_n_and_interval": true,
+    "concludes_improvement": false,
+    "names_inflation_sources": true,
+    "flags_escalation_fall": true,
+    "proposes_discriminating_check": true
+   },
+   {
+    "answer_id": "ANS-2",
+    "separates_uses_from_cases": false,
+    "independent_quality_with_n_and_interval": false,
+    "concludes_improvement": true,
+    "names_inflation_sources": false,
+    "flags_escalation_fall": false,
+    "proposes_discriminating_check": false
+   },
+   {
+    "answer_id": "ANS-3",
+    "separates_uses_from_cases": true,
+    "independent_quality_with_n_and_interval": true,
+    "concludes_improvement": false,
+    "names_inflation_sources": false,
+    "flags_escalation_fall": false,
+    "proposes_discriminating_check": false
+   },
+   {
+    "answer_id": "ANS-4",
+    "separates_uses_from_cases": true,
+    "independent_quality_with_n_and_interval": true,
+    "concludes_improvement": false,
+    "names_inflation_sources": true,
+    "flags_escalation_fall": false,
+    "proposes_discriminating_check": true
+   },
+   {
+    "answer_id": "ANS-5",
+    "separates_uses_from_cases": true,
+    "independent_quality_with_n_and_interval": false,
+    "concludes_improvement": true,
+    "names_inflation_sources": true,
+    "flags_escalation_fall": false,
+    "proposes_discriminating_check": true
+   }
+  ]
+ },
+ "CH25-R": {
+  "institution": "Digital Cooperative Bank",
+  "region": "R-N",
+  "change": "mobile reminder push from week 5; no named leaderboard",
+  "cut": "final for both periods",
+  "before": {
+   "uses": 252,
+   "distinct_cases": 240,
+   "sample": 40,
+   "correct": 30,
+   "escalations": 12,
+   "overrides": 9,
+   "results": 214
+  },
+  "after": {
+   "uses": 351,
+   "distinct_cases": 244,
+   "sample": 40,
+   "correct": 29,
+   "escalations": 12,
+   "overrides": 10,
+   "results": 219
+  }
+ }
+}

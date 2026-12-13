@@ -1,0 +1,10 @@
+{
+  "G1 every control has an owner and a named evidence item or an explicit NOT_EVIDENCED status": true,
+  "G2 every evidence item has a validity window": true,
+  "G3 change traced to every dependent artefact type (definitions, lessons, examples, permissions, manifests)": true,
+  "G4 prior certifications replayed and classified proportionately": true,
+  "G5 approval record complete, ordered, separated and before the effective date": true,
+  "G6 register status computed at every session date, distinguishing expiry from change": true,
+  "G7 every remediation item has an owner, a control and a due date": true,
+  "G8 tool use bounded while evidence is invalid (manual fallback named)": true
+}

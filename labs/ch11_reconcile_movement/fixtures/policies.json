@@ -1,0 +1,76 @@
+{
+ "DOM": {
+  "entity_name": "Domestic Bank",
+  "line_id": "DEP_RET_FTD",
+  "unit": "CU thousands",
+  "definition_version": "v3.2",
+  "scope": "solo",
+  "sign_convention": "liability_positive",
+  "tolerance": "0",
+  "known_at_cutoff": "2026-12-03T12:00",
+  "permitted_drivers": [
+   "NEW_PLACEMENTS",
+   "MATURITIES",
+   "ROLLOVERS",
+   "INT_CAP",
+   "EARLY_BREAK",
+   "PRODUCT_MIGRATION"
+  ],
+  "required_drivers": [
+   "NEW_PLACEMENTS",
+   "MATURITIES",
+   "ROLLOVERS",
+   "INT_CAP",
+   "EARLY_BREAK"
+  ],
+  "missing_input_policy": "ABSTAIN",
+  "decision_right": "Treasury reviewer releases; trainer-analyst prepares and a second person checks"
+ },
+ "XBG": {
+  "entity_name": "Cross-Border Group",
+  "line_id": "TD-N",
+  "unit": "CU thousands",
+  "definition_version": "G-2.1",
+  "scope": "group-clock",
+  "sign_convention": "liability_negative",
+  "tolerance": "0",
+  "known_at_cutoff": "2026-12-02T18:00",
+  "permitted_drivers": [
+   "NEW_PLACEMENTS",
+   "MATURITIES",
+   "ROLLOVERS",
+   "INT_CAP",
+   "EARLY_BREAK"
+  ],
+  "required_drivers": [
+   "NEW_PLACEMENTS",
+   "MATURITIES",
+   "ROLLOVERS",
+   "INT_CAP",
+   "EARLY_BREAK"
+  ],
+  "missing_input_policy": "ABSTAIN_UNLESS_NIL_ATTESTED",
+  "decision_right": "Group Finance consolidation reviewer releases; local treasury owns the driver sources"
+ },
+ "DCB": {
+  "entity_name": "Digital Cooperative Bank",
+  "line_id": "MSAV-P",
+  "unit": "CU thousands",
+  "definition_version": "M-1.4",
+  "scope": "solo",
+  "sign_convention": "liability_positive",
+  "tolerance": "0",
+  "known_at_cutoff": "2026-12-01T12:00",
+  "permitted_drivers": [
+   "MEMBER_DEPOSITS",
+   "MEMBER_WITHDRAWALS",
+   "DIVIDEND_CREDIT"
+  ],
+  "required_drivers": [
+   "MEMBER_DEPOSITS",
+   "MEMBER_WITHDRAWALS"
+  ],
+  "missing_input_policy": "ABSTAIN",
+  "decision_right": "Duty officer releases offline; finance lead reviews the next working day"
+ }
+}

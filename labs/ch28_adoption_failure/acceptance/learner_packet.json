@@ -1,0 +1,35 @@
+{
+ "packet": "CH28-A",
+ "institution": "Cross-Border Group",
+ "team": "XBG-S",
+ "tool": "SK-MOV-2.4",
+ "strata": [
+  "SIMPLE",
+  "MULTI"
+ ],
+ "claim": "Exceptions rose from 13 per cent to 19 per cent after SK-MOV-2.4 went live on XBG-S; please confirm the tool is the cause.",
+ "concurrent_changes": [],
+ "cells": {
+  "before": {
+   "SIMPLE": [
+    160,
+    16
+   ],
+   "MULTI": [
+    40,
+    10
+   ]
+  },
+  "after": {
+   "SIMPLE": [
+    80,
+    8
+   ],
+   "MULTI": [
+    120,
+    30
+   ]
+  }
+ },
+ "note": "After go-live the desk absorbed the multi-currency queue of a closed branch."
+}

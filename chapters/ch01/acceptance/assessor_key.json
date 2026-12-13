@@ -1,0 +1,42 @@
+{
+  "title": "Chapter 1 acceptance challenge - assessor key (keep out of the learner packet)",
+  "decision_date": "2026-12-01",
+  "keys": {
+    "late_extract_dec03": {
+      "role": "worked control",
+      "decision": "RELEASE_AFTER_REVIEW",
+      "decision_owner": "Treasury reviewer",
+      "evidence_requested": ["E-DEF", "E-COMP", "E-BRIDGE", "E-EVID", "E-VERDICT", "E-APPROVAL"],
+      "authorised_waiver_role": "Head of Treasury",
+      "invariant": "Residual 0; INT_CAP extracted 2026-12-03T10:00, inside both the CP-1.4 window (before 2026-12-04T00:00) and DEF-3.2 F3 (up to 2026-12-06T00:00).",
+      "rival_explanation": "A re-run extract signals a problem with the first run. The packet gives no evidence of one; content and sha256 equal the base case.",
+      "authority": "AM-2: release_commentary approved by Treasury reviewer.",
+      "residual_uncertainty": "Why the extract was re-run is not recorded.",
+      "fact_that_would_change_it": "An extraction time on or after 2026-12-04T00:00."
+    },
+    "late_extract_dec04": {
+      "role": "learner packet",
+      "decision": "HOLD_ESCALATE_POLICY",
+      "decision_owner": "Head of Treasury",
+      "evidence_requested": ["E-DEF", "E-COMP", "E-BRIDGE", "E-EVID", "E-VERDICT", "E-RULING"],
+      "authorised_waiver_role": "Head of Treasury",
+      "invariant": "Residual 0; tool verdict RELEASABLE. INT_CAP extracted 2026-12-04T16:45: after the CP-1.4 boundary 2026-12-04T00:00 and before the DEF-3.2 F3 limit 2026-12-06T00:00.",
+      "rival_explanation": "DEF-3.2 is the later document, so it wins. Rejected: PA4, the two documents are different families with different owners and neither declares precedence; SN-1 says conflicts go to the Head of Treasury.",
+      "authority": "AM-2: resolve_policy_conflict performed by Head of Treasury; SN-1 conflict rule.",
+      "residual_uncertainty": "Whether the procedure's window was meant to bind evidence used by the tool at all.",
+      "fact_that_would_change_it": "A written ruling that DEF-3.2 F3 governs (then RELEASE_AFTER_REVIEW) or that CP-1.4 governs (then HOLD_SEEK_WAIVER)."
+    },
+    "late_extract_dec07": {
+      "role": "changed version for reassessment",
+      "decision": "HOLD_SEEK_WAIVER",
+      "decision_owner": "Head of Treasury",
+      "evidence_requested": ["E-DEF", "E-COMP", "E-BRIDGE", "E-EVID", "E-VERDICT", "E-ATTEST", "E-WAIVER"],
+      "authorised_waiver_role": "Head of Treasury",
+      "invariant": "Residual 0; tool verdict NOT_RELEASABLE with INT_CAP:F3 only. Extracted 2026-12-07T09:00, after both windows, so DG-2 no longer matters.",
+      "rival_explanation": "Ask Finance - Interest Accounting for a fresh extract. Rejected as sufficient: any extract taken now is later still and fails F3 again; only an attestation plus a waiver can clear it.",
+      "authority": "AM-2: waive_freshness_finding performed by Head of Treasury; correct_evidence by the evidence owner.",
+      "residual_uncertainty": "Whether any post-close adjustment touched capitalised interest between close and 7 December.",
+      "fact_that_would_change_it": "Evidence of a post-close adjustment (then HOLD_ESCALATE_EVIDENCE to Finance - Interest Accounting)."
+    }
+  }
+}

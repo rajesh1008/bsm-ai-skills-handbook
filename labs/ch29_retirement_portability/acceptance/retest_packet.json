@@ -1,0 +1,63 @@
+{
+ "packet": "CH29-R",
+ "institution": "Digital Cooperative Bank",
+ "retired": "SK-MOV-3.1",
+ "replacement": "SK-MOV-3.2",
+ "retired_at": "2027-02-02T09:00",
+ "notice": "Package 3.1 marked retired in the branch sync catalogue; cached packages expire 7 days after last sync.",
+ "items": [
+  {
+   "item": "PKG-B01",
+   "kind": "package",
+   "probe": {
+    "response": "CAPABILITY_RETIRED",
+    "fallback_shown": true,
+    "last_sync": "2027-02-02"
+   }
+  },
+  {
+   "item": "PKG-B02",
+   "kind": "package",
+   "probe": {
+    "response": "OK",
+    "served_by": "SK-MOV-3.2",
+    "last_sync": "2027-02-02"
+   }
+  },
+  {
+   "item": "PKG-B03",
+   "kind": "package",
+   "probe": null,
+   "note": "branch offline since 2027-01-27; last sync before retirement"
+  },
+  {
+   "item": "PKG-B04",
+   "kind": "package",
+   "probe": {
+    "response": "OK",
+    "served_by": "SK-MOV-3.1",
+    "last_sync": "2027-01-29"
+   }
+  },
+  {
+   "item": "L-DCB-PAPER",
+   "kind": "lesson",
+   "probe": {
+    "references": [
+     "M-1"
+    ],
+    "obsolete_notice": true
+   }
+  },
+  {
+   "item": "L-DCB-16",
+   "kind": "lesson",
+   "probe": {
+    "references": [
+     "SK-MOV-3.1"
+    ],
+    "obsolete_notice": false
+   }
+  }
+ ]
+}

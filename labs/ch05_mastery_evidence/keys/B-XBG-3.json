@@ -1,0 +1,21 @@
+{
+  "case_id": "B-XBG-3",
+  "movement_k": 416,
+  "explained_k": 416,
+  "residual_k": 0,
+  "findings": [
+    "TD_BRK:F3"
+  ],
+  "decision": "HOLD",
+  "escalate_to": [
+    "Subsidiary Finance - Deposits"
+  ],
+  "lag_days": 7,
+  "permitted_drivers": [
+    "TD_BRK",
+    "TD_INT",
+    "TD_MAT",
+    "TD_NEW",
+    "TD_ROLL"
+  ]
+}

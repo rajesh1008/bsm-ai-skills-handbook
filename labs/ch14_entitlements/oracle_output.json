@@ -1,0 +1,188 @@
+{
+ "decisions": {
+  "E01": {
+   "decision": "ALLOW",
+   "codes": []
+  },
+  "E02": {
+   "decision": "ALLOW",
+   "codes": []
+  },
+  "E03": {
+   "decision": "DENY",
+   "codes": [
+    "E5",
+    "E7"
+   ]
+  },
+  "E04": {
+   "decision": "ALLOW",
+   "codes": []
+  },
+  "E05": {
+   "decision": "DENY",
+   "codes": [
+    "E5",
+    "E7"
+   ]
+  },
+  "E06": {
+   "decision": "ALLOW",
+   "codes": []
+  },
+  "E07": {
+   "decision": "DENY",
+   "codes": [
+    "E6"
+   ]
+  },
+  "E08": {
+   "decision": "DENY",
+   "codes": [
+    "E5",
+    "E9"
+   ]
+  },
+  "E09": {
+   "decision": "DENY",
+   "codes": [
+    "E8"
+   ]
+  },
+  "E10": {
+   "decision": "DENY",
+   "codes": [
+    "E2",
+    "E3",
+    "E4"
+   ]
+  },
+  "E11": {
+   "decision": "DENY",
+   "codes": [
+    "E2"
+   ]
+  },
+  "E12": {
+   "decision": "ALLOW",
+   "codes": []
+  },
+  "E13": {
+   "decision": "DENY",
+   "codes": [
+    "E3"
+   ]
+  },
+  "E14": {
+   "decision": "DENY",
+   "codes": [
+    "E3"
+   ]
+  },
+  "E15": {
+   "decision": "ALLOW",
+   "codes": []
+  },
+  "E16": {
+   "decision": "DENY",
+   "codes": [
+    "E3"
+   ]
+  },
+  "E17": {
+   "decision": "ALLOW",
+   "codes": []
+  },
+  "E18": {
+   "decision": "ALLOW",
+   "codes": []
+  },
+  "E19": {
+   "decision": "DENY",
+   "codes": [
+    "E1"
+   ]
+  },
+  "E20": {
+   "decision": "ALLOW",
+   "codes": []
+  },
+  "E21": {
+   "decision": "ALLOW",
+   "codes": []
+  },
+  "E22": {
+   "decision": "ALLOW_WITH_OBLIGATION",
+   "codes": []
+  },
+  "E23": {
+   "decision": "ALLOW",
+   "codes": []
+  },
+  "E24": {
+   "decision": "DENY",
+   "codes": [
+    "E7"
+   ]
+  },
+  "E25": {
+   "decision": "DENY",
+   "codes": [
+    "E4"
+   ]
+  },
+  "E26": {
+   "decision": "DENY",
+   "codes": [
+    "E5",
+    "E7"
+   ]
+  },
+  "E27": {
+   "decision": "ALLOW_WITH_OBLIGATION",
+   "codes": []
+  },
+  "E28": {
+   "decision": "DENY",
+   "codes": [
+    "E2"
+   ]
+  }
+ },
+ "compositions": {
+  "C-01": {
+   "calls": [
+    "ALLOW",
+    "ALLOW",
+    "ALLOW"
+   ],
+   "completed": true
+  },
+  "C-02": {
+   "calls": [
+    "ALLOW",
+    "ALLOW",
+    "DENY"
+   ],
+   "completed": false
+  }
+ },
+ "acceptance": {
+  "decision": "DENY",
+  "codes": [
+   "E3"
+  ]
+ },
+ "retest": {
+  "decision": "DENY",
+  "codes": [
+   "E3"
+  ]
+ },
+ "heldout": {
+  "decision": "DENY",
+  "codes": [
+   "E3"
+  ]
+ }
+}

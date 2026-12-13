@@ -1,0 +1,78 @@
+{
+  "pair": {
+    "agree": 6,
+    "kappa": 0.444,
+    "p1_correct": 7,
+    "rfin_correct": 9
+  },
+  "small_hours": {
+    "TRAINER": 6.0,
+    "ASSESSOR": 3.75,
+    "BLIND_REVIEWER": 3.75,
+    "ADJUDICATOR": 1.0,
+    "DEFINITION_OWNER": 1.0,
+    "SKILL_OWNER": 3.0,
+    "RELEASE_APPROVER": 1.0
+  },
+  "small_total": 19.5,
+  "multi_total": 103.0,
+  "violations": {
+    "D-COPY": [
+      "C1",
+      "C2",
+      "C3",
+      "C5",
+      "C6",
+      "C7"
+    ],
+    "D-ATT": [
+      "C7"
+    ],
+    "D-PLAY": []
+  },
+  "evidence": {
+    "L-S1": "CERTIFY",
+    "L-S2": "NOT_CERTIFIED",
+    "L-S3": "CERTIFY",
+    "L-S4": "NOT_CERTIFIED",
+    "L-S5": "HOLD"
+  },
+  "attendance": {
+    "L-S1": "CERTIFY",
+    "L-S2": "CERTIFY",
+    "L-S3": "NOT_CERTIFIED",
+    "L-S4": "CERTIFY",
+    "L-S5": "CERTIFY"
+  },
+  "release": {
+    "HUB": "RELEASE",
+    "DESK-DE": "RELEASE",
+    "DESK-FR": "HOLD",
+    "DESK-ES": "HOLD"
+  },
+  "pooled": [
+    41,
+    48
+  ],
+  "pooled_rate": 0.854,
+  "coverage": {
+    "DOM": 2.133,
+    "XBG": 1.167,
+    "DCB": 0.593
+  },
+  "challenge": {
+    "CH26-A": {
+      "L-A1": "CERTIFY",
+      "L-A2": "HOLD",
+      "L-A3": "CERTIFY",
+      "L-A4": "NOT_CERTIFIED"
+    },
+    "CH26-R": {
+      "L-B1": "CERTIFY",
+      "L-B2": "CERTIFY",
+      "L-B3": "NOT_CERTIFIED",
+      "L-B4": "HOLD",
+      "L-B5": "NOT_CERTIFIED"
+    }
+  }
+}

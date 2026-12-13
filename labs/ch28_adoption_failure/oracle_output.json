@@ -1,0 +1,98 @@
+{
+ "naive": [
+  0.175,
+  0.205
+ ],
+ "mix_hard": [
+  0.25,
+  0.5
+ ],
+ "p1_std_p0mix": 0.1475,
+ "crude_p1": {
+  "tool": 0.25,
+  "no_tool": 0.16
+ },
+ "within_p1": {
+  "EASY": {
+   "tool": 0.05,
+   "no_tool": 0.1
+  },
+  "HARD": {
+   "tool": 0.3,
+   "no_tool": 0.4
+  }
+ },
+ "std_p1_pooled": {
+  "tool": 0.175,
+  "no_tool": 0.25
+ },
+ "did_first": {
+  "EASY": -0.01,
+  "HARD": -0.0583
+ },
+ "did_staggered": {
+  "EASY": -0.01,
+  "HARD": -0.05
+ },
+ "ev_did_first_hard": -0.1,
+ "ev_did_staggered_hard": -0.1,
+ "evidence_phase": [
+  0.9125,
+  0.835,
+  0.825
+ ],
+ "XBG": {
+  "crude": {
+   "tool": 0.2,
+   "no_tool": 0.14
+  },
+  "within": {
+   "SIMPLE": {
+    "tool": 0.05,
+    "no_tool": 0.1
+   },
+   "MULTI": {
+    "tool": 0.3,
+    "no_tool": 0.2
+   }
+  },
+  "std": {
+   "tool": 0.175,
+   "no_tool": 0.15
+  },
+  "min_arm": 60
+ },
+ "DCB": {
+  "crude": {
+   "tool": 0.2,
+   "no_tool": 0.15
+  },
+  "within": {
+   "STANDARD": {
+    "tool": 0.0833,
+    "no_tool": 0.1111
+   },
+   "COMPLEX": {
+    "tool": 0.375,
+    "no_tool": 0.5
+   }
+  },
+  "std": {
+   "tool": 0.1562,
+   "no_tool": 0.2083
+  },
+  "min_arm": 2
+ },
+ "CH28-A": {
+  "crude_before": 0.13,
+  "crude_after": 0.19,
+  "std_after_to_before_mix": 0.13,
+  "within_changed": false
+ },
+ "CH28-R": {
+  "crude_before": 0.12,
+  "crude_after": 0.175,
+  "std_after_to_before_mix": 0.175,
+  "within_changed": true
+ }
+}

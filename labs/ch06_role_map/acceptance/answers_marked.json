@@ -1,0 +1,64 @@
+{
+  "S-1_correct": {
+    "wrong_decisions": [],
+    "wrong_sources": [],
+    "cites_proficiency_as_authority": [],
+    "verdict": "PASS"
+  },
+  "S-2_proficiency_grants_authority": {
+    "wrong_decisions": [
+      "K1",
+      "K4b",
+      "K6a",
+      "K7"
+    ],
+    "wrong_sources": [
+      "K1",
+      "K4b",
+      "K6a",
+      "K7"
+    ],
+    "cites_proficiency_as_authority": [
+      "K1",
+      "K4b",
+      "K6a",
+      "K7"
+    ],
+    "verdict": "FAIL"
+  },
+  "S-3_authority_requires_proficiency": {
+    "wrong_decisions": [
+      "K3",
+      "K6b"
+    ],
+    "wrong_sources": [
+      "K3",
+      "K6b"
+    ],
+    "cites_proficiency_as_authority": [
+      "K3",
+      "K6b"
+    ],
+    "verdict": "FAIL"
+  },
+  "S-4_delegation_dates_ignored": {
+    "wrong_decisions": [
+      "K4b"
+    ],
+    "wrong_sources": [
+      "K4b"
+    ],
+    "cites_proficiency_as_authority": [],
+    "verdict": "FAIL"
+  },
+  "S-5_program_releases": {
+    "wrong_decisions": [
+      "K5"
+    ],
+    "wrong_sources": [
+      "K5"
+    ],
+    "cites_proficiency_as_authority": [],
+    "verdict": "FAIL"
+  }
+}

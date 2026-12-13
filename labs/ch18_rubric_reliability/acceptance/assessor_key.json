@@ -1,0 +1,18 @@
+{
+  "case": "MS-12",
+  "original": {
+    "REV-A": 3,
+    "REV-B": 1
+  },
+  "disputed": "SRC-XBG-388",
+  "vintage": "2026-10-31",
+  "reconciles": false,
+  "final": 2,
+  "clause": "E2",
+  "anchor": "ANC-2",
+  "rubric": "RR-MOV-01 v1.0",
+  "reviewers": [
+    "REV-A",
+    "REV-B"
+  ]
+}

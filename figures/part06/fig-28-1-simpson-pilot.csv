@@ -1,0 +1,4 @@
+view,tool_rate,no_tool_rate,tool_k_n,no_tool_k_n
+crude (all cases),0.25,0.16,50/200,32/200
+within EASY,0.05,0.1,2/40,16/160
+within HARD,0.3,0.4,48/160,16/40

@@ -1,0 +1,7 @@
+{
+  "id": "fig-9-2-extract-timeline",
+  "caption": "Figure 9.2: Each marker is one extract, placed by when it existed (horizontal, in time order, not to scale) and which month-end it describes (vertical); the hollow square is provisional. Dotted lines are three query times for the November balance: the governed query abstains until the final extract exists, while the naive query always answers.",
+  "alt": "Timeline. Extracts: 30 Sep final 410,790 (1 Oct); 31 Oct final 412,640 (2 Nov); 30 Nov provisional 414,100 (1 Dec); 30 Nov final 414,640 (2 Dec). At 15 Nov the governed query abstains and the naive query returns 412,640; at 1 Dec 12:00 governed abstains, naive returns 414,100; at 3 Dec both return 414,640.",
+  "source": "labs/ch09_evidence_card/evidence.py",
+  "data": "fig-9-2-extract-timeline.csv"
+}

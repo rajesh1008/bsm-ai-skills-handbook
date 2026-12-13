@@ -1,0 +1,62 @@
+{
+ "note": "Synthetic cohort of ten learners and one blind-retest learner. Responses follow diagnostic.order.",
+ "cohort": {
+  "L-20": {
+   "role": "AN",
+   "responses": "BACABCACBBACABC",
+   "background": "treasury analyst, eighteen months on the desk"
+  },
+  "L-21": {
+   "role": "AN",
+   "responses": "CBAAACACBBACABC",
+   "background": "computer science graduate, two years writing Python, three weeks in treasury"
+  },
+  "L-22": {
+   "role": "AN",
+   "responses": "BACBBAACBBACBAA",
+   "background": "economics graduate, no programming"
+  },
+  "L-23": {
+   "role": "AN",
+   "responses": "BACABCBAABACABC",
+   "background": "former branch operations lead"
+  },
+  "L-24": {
+   "role": "AN",
+   "responses": "BACABCACBABBABC",
+   "background": "management accountant moving into treasury"
+  },
+  "L-25": {
+   "role": "AN",
+   "responses": "BACABCBCBBACABC",
+   "background": "treasury analyst, four years"
+  },
+  "L-26": {
+   "role": "AN",
+   "responses": "BCCACCACBCAAABC",
+   "background": "graduate trainee on rotation"
+  },
+  "L-27": {
+   "role": "RV",
+   "responses": "AACABCACBBACABC",
+   "background": "senior treasury reviewer"
+  },
+  "L-28": {
+   "role": "EN",
+   "responses": "BBCAACAABBACABC",
+   "background": "finance systems engineer"
+  },
+  "L-29": {
+   "role": "DS",
+   "responses": "BACABCACCAACABC",
+   "background": "product control data steward"
+  }
+ },
+ "retest": {
+  "L-31": {
+   "role": "AN",
+   "responses": "BABAACBCBBACABC",
+   "background": "data engineer, three years of Python, new to treasury"
+  }
+ }
+}

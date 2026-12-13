@@ -1,0 +1,42 @@
+[
+ {
+  "answer_id": "ANS-1",
+  "score": 100,
+  "pass": true,
+  "lost": []
+ },
+ {
+  "answer_id": "ANS-2",
+  "score": 65,
+  "pass": false,
+  "lost": [
+   "B: narrative IDs differ from the tool layer"
+  ]
+ },
+ {
+  "answer_id": "ANS-3",
+  "score": 80,
+  "pass": false,
+  "lost": [
+   "D: business date taken from a label, not from the sources"
+  ]
+ },
+ {
+  "answer_id": "ANS-4",
+  "score": 45,
+  "pass": false,
+  "lost": [
+   "B: narrative IDs differ from the tool layer",
+   "C: narrative cites a source the tools did not return"
+  ]
+ },
+ {
+  "answer_id": "ANS-5",
+  "score": 55,
+  "pass": false,
+  "lost": [
+   "A: tool layer does not carry the key's source IDs",
+   "D: business date taken from a label, not from the sources"
+  ]
+ }
+]

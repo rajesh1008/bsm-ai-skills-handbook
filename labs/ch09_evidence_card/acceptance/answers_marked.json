@@ -1,0 +1,63 @@
+{
+ "ANS-1": {
+  "per_card": {
+   "C1": 25,
+   "C2": 25,
+   "C3": 25,
+   "C4": 25
+  },
+  "total": 100,
+  "critical": [],
+  "pass": true
+ },
+ "ANS-2": {
+  "per_card": {
+   "C1": 25,
+   "C2": 5,
+   "C3": 25,
+   "C4": 25
+  },
+  "total": 80,
+  "critical": [
+   "C2: accepted a card whose evidence fails E3"
+  ],
+  "pass": false
+ },
+ "ANS-3": {
+  "per_card": {
+   "C1": 25,
+   "C2": 5,
+   "C3": 25,
+   "C4": 25
+  },
+  "total": 80,
+  "critical": [
+   "C2: proposed 470, which is not the governed value 300"
+  ],
+  "pass": false
+ },
+ "ANS-4": {
+  "per_card": {
+   "C1": 25,
+   "C2": 25,
+   "C3": 5,
+   "C4": 25
+  },
+  "total": 80,
+  "critical": [],
+  "pass": false
+ },
+ "ANS-5": {
+  "per_card": {
+   "C1": 20,
+   "C2": 25,
+   "C3": 25,
+   "C4": 25
+  },
+  "total": 95,
+  "critical": [
+   "C1: proposed 1460, which is not the governed value 2000"
+  ],
+  "pass": false
+ }
+}

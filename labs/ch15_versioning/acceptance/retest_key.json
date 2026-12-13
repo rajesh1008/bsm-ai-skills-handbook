@@ -1,0 +1,35 @@
+{
+ "retest_id": "R15",
+ "requests": {
+  "Q1": {
+   "result": "REJECTED",
+   "code": "V0"
+  },
+  "Q2": {
+   "result": "SERVED",
+   "schema_version": "reconcile_movement/2.0.0",
+   "outcome": "PASS",
+   "added_fields_seen": []
+  },
+  "Q3": {
+   "result": "SERVED",
+   "schema_version": "reconcile_movement/1.0.0",
+   "outcome": "PASS",
+   "added_fields_seen": []
+  },
+  "Q4": {
+   "result": "SERVED",
+   "schema_version": "reconcile_movement/2.1.0",
+   "outcome": "PASS",
+   "added_fields_seen": [
+    "fx_basis"
+   ]
+  }
+ },
+ "expected_reasoning": [
+  "Q1 names no version: V0, the new consumer is onboarded at 2.0, not defaulted",
+  "Q2 2.0.0 served; the desk's own words for the residual are a vocabulary crosswalk, not a contract change",
+  "Q3 DCB-OFFLINE still receives 1.0.0 with no added field after 2.1.0 ships",
+  "Q4 2.1.0 adds fx_basis within major 2 only; translators for major 1 are unchanged"
+ ]
+}

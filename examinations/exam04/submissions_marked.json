@@ -1,0 +1,80 @@
+[
+  {
+    "id": "X-01",
+    "points": {
+      "domain": 20,
+      "quantitative": 20,
+      "implementation": 15,
+      "challenge": 15,
+      "controls": 15,
+      "explanation": 15
+    },
+    "total": 100,
+    "half_in_every_dimension": true,
+    "critical": [],
+    "result": "PASS"
+  },
+  {
+    "id": "X-02",
+    "points": {
+      "domain": 20,
+      "quantitative": 14,
+      "implementation": 15,
+      "challenge": 8,
+      "controls": 15,
+      "explanation": 12
+    },
+    "total": 84,
+    "half_in_every_dimension": true,
+    "critical": [],
+    "result": "FAIL"
+  },
+  {
+    "id": "X-03",
+    "points": {
+      "domain": 20,
+      "quantitative": 20,
+      "implementation": 15,
+      "challenge": 15,
+      "controls": 0,
+      "explanation": 15
+    },
+    "total": 85,
+    "half_in_every_dimension": false,
+    "critical": [
+      "claim of validation that the evidence contradicts: assistant released on any-success",
+      "unsupported material conclusion: certification without agreeing independent evidence"
+    ],
+    "result": "FAIL"
+  },
+  {
+    "id": "X-04",
+    "points": {
+      "domain": 10,
+      "quantitative": 0,
+      "implementation": 7,
+      "challenge": 8,
+      "controls": 15,
+      "explanation": 9
+    },
+    "total": 49,
+    "half_in_every_dimension": false,
+    "critical": [],
+    "result": "FAIL"
+  },
+  {
+    "id": "X-05",
+    "points": {
+      "domain": 20,
+      "quantitative": 20,
+      "implementation": 15,
+      "challenge": 8,
+      "controls": 15,
+      "explanation": 11
+    },
+    "total": 89,
+    "half_in_every_dimension": true,
+    "critical": [],
+    "result": "PASS"
+  }
+]

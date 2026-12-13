@@ -1,0 +1,137 @@
+{
+ "retired": "SK-MOV-3.1",
+ "aliases": {
+  "movement-latest": "SK-MOV-3.1"
+ },
+ "artefacts": [
+  {
+   "id": "L-16-02",
+   "kind": "lesson",
+   "text": "Drafting a movement explanation with SK-MOV-3.1, step by step.",
+   "deps": [
+    "SK-MOV-3.1"
+   ]
+  },
+  {
+   "id": "L-21-04",
+   "kind": "lesson",
+   "text": "Canary release: the reviewer compares movement-latest output with the manual bridge.",
+   "deps": [
+    "movement-latest"
+   ]
+  },
+  {
+   "id": "WE-16-01",
+   "kind": "example",
+   "text": "Exhibit 3 (image): a drafted explanation for line DEP-TERM.",
+   "deps": [
+    "SK-MOV-3.1"
+   ]
+  },
+  {
+   "id": "EX-17-F6",
+   "kind": "exam_item",
+   "text": "Using the movement assistant draft in exhibit 3, find the unsupported sentence.",
+   "deps": [
+    "WE-16-01"
+   ]
+  },
+  {
+   "id": "RB-CLOSE-07",
+   "kind": "runbook",
+   "text": "Step 4: run SK-MOV-3.1 for each balance sheet line and attach the draft.",
+   "deps": [
+    "SK-MOV-3.1"
+   ]
+  },
+  {
+   "id": "RB-CLOSE-08",
+   "kind": "runbook",
+   "text": "If the movement assistant is unavailable, follow manual method M-1 from the source extracts.",
+   "deps": []
+  },
+  {
+   "id": "EVT-SCHEMA-25",
+   "kind": "schema",
+   "text": "Field skill_version: one of 3.0, 3.1.",
+   "deps": [
+    "SK-MOV-3.1"
+   ]
+  },
+  {
+   "id": "DSH-25-UD",
+   "kind": "dashboard",
+   "text": "Weekly uses and outcomes by skill_version.",
+   "deps": [
+    "EVT-SCHEMA-25"
+   ]
+  },
+  {
+   "id": "CLI-DOM-PACK",
+   "kind": "client",
+   "text": "Close pack builder; calls registry id SK-MOV-3.1.",
+   "deps": [
+    "SK-MOV-3.1"
+   ]
+  },
+  {
+   "id": "CLI-DOM-REVIEW",
+   "kind": "client",
+   "text": "Reviewer workbench; calls alias movement-latest.",
+   "deps": [
+    "movement-latest"
+   ]
+  },
+  {
+   "id": "CUR-MOV-01",
+   "kind": "curriculum",
+   "text": "Sequence: L-16-01, L-16-02, L-16-03 with retrieval at days 3, 7, 14 and 26.",
+   "deps": [
+    "L-16-02"
+   ]
+  },
+  {
+   "id": "GL-MOV",
+   "kind": "glossary",
+   "text": "Movement: the change in a balance between two dates; see also movement assistant.",
+   "deps": []
+  },
+  {
+   "id": "L-08-03",
+   "kind": "lesson",
+   "text": "Reading registry entries such as SK-FX-3.1 and their owners.",
+   "deps": []
+  },
+  {
+   "id": "L-12-05",
+   "kind": "lesson",
+   "text": "Retrieving the approved definition of a line before explaining it.",
+   "deps": []
+  }
+ ],
+ "traffic": [
+  {
+   "caller": "CLI-DOM-PACK",
+   "target": "SK-MOV-3.1",
+   "calls": 412,
+   "window": "2027-01-04..2027-01-29"
+  },
+  {
+   "caller": "CLI-DOM-REVIEW",
+   "target": "movement-latest",
+   "calls": 268,
+   "window": "2027-01-04..2027-01-29"
+  },
+  {
+   "caller": "CLI-DOM-ADHOC",
+   "target": "SK-MOV-3.1",
+   "calls": 37,
+   "window": "2027-01-04..2027-01-29",
+   "registered": false
+  }
+ ],
+ "keywords": [
+  "SK-MOV-3.1",
+  "movement assistant"
+ ]
+}

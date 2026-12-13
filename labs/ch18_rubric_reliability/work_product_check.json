@@ -1,0 +1,10 @@
+{
+  "M1 every response double-marked by two named reviewers": true,
+  "M2 marking blind (no reviewer saw the other's mark; orders differ)": true,
+  "M3 responses anonymised (no learner identifier in the reviewer packet)": true,
+  "M4 anchors cover every level of the scale": true,
+  "M5 agreement matrix sums to the sample size": true,
+  "M6 raw and chance-adjusted agreement reported with expected agreement and skew": true,
+  "M7 every meaningful disagreement adjudicated with original marks retained": true,
+  "M8 rubric version recorded on every mark": true
+}

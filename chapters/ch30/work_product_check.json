@@ -1,0 +1,10 @@
+{
+ "S1_learner_decisions_cite_unaided_evidence_only": true,
+ "S2_system_decisions_cite_held_out_evidence_only": true,
+ "S3_nobody_on_both_panels": true,
+ "S4_no_trainer_or_builder_signs_own_work": true,
+ "S5_two_signers_per_panel": true,
+ "S6_every_candidate_and_skill_decided_and_matches_oracle": true,
+ "S7_critical_findings_carried_to_decisions": true,
+ "S8_changed_assumptions_recorded": true
+}

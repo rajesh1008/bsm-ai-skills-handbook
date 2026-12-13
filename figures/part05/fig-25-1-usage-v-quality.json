@@ -1,0 +1,7 @@
+{
+  "id": "fig-25-1-usage-v-quality",
+  "caption": "Figure 25.1: Usage at DOM-T2 more than doubles after the adoption drive, from 102 uses to 222, but distinct cases move only from 100 to 104; the growth is repeat runs and probes. The blind sample is 26 of 32 correct in both periods, with the same interval.",
+  "alt": "Stacked weekly bars of uses for weeks 1 to 8: distinct cases 24, 26, 25, 25, 26, 26, 26, 26; repeat runs zero before week 5 then 6, 10, 11, 13; probes 0, 0, 0, 2, then 16, 19, 21, 22. A side panel shows independently correct share 26 of 32 in both periods, interval 0.647 to 0.911.",
+  "source": "labs/ch25_platform_observability/observability.py",
+  "data": "fig-25-1-usage-v-quality.csv"
+}

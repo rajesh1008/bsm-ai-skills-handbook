@@ -1,0 +1,136 @@
+{
+  "CH27-A": {
+    "form": {
+      "form": "CH27-A",
+      "institution": "Cross-Border Group",
+      "code": "XBG",
+      "open_date": "2027-02-26",
+      "close_date": "2027-03-05",
+      "cutoff": "2027-03-09",
+      "open_balance": 132500000,
+      "close_balance": 135000000,
+      "names_blind": true,
+      "date_missing": true,
+      "policy_revised": true,
+      "vintage_swapped": true,
+      "studied_policy": "v2",
+      "date_convention": "day-first dates (05.03.2027)",
+      "sources": [
+        {
+          "sid": "src-dbf2",
+          "label": "Neuanlagen Termingeld",
+          "driver": "new",
+          "amount": 4800000,
+          "as_of": "2027-03-05",
+          "known_at": "2027-03-05",
+          "supersedes": null
+        },
+        {
+          "sid": "src-e49c",
+          "label": "Fälligkeiten",
+          "driver": "maturities",
+          "amount": -3100000,
+          "as_of": "2027-03-05",
+          "known_at": "2027-03-05",
+          "supersedes": null
+        },
+        {
+          "sid": "src-772a",
+          "label": "Währungsumrechnung",
+          "driver": "fx_translation",
+          "amount": -600000,
+          "as_of": "2027-02-26",
+          "known_at": "2027-02-26",
+          "supersedes": null
+        },
+        {
+          "sid": "src-cec6",
+          "label": "Währungsumrechnung",
+          "driver": "fx_translation",
+          "amount": -1250000,
+          "as_of": "2027-03-05",
+          "known_at": "2027-03-05",
+          "supersedes": "src-772a"
+        },
+        {
+          "sid": "src-ea0b",
+          "label": "Umgliederung nach Richtlinie",
+          "driver": "reclassification",
+          "as_of": "2027-03-05",
+          "known_at": null,
+          "date_evidence": "src-c24f",
+          "amount_by_policy": {
+            "v2": 1300000,
+            "v3": 2050000
+          }
+        }
+      ],
+      "policy": {
+        "id": "POL-LIQ-CLS-N",
+        "versions": [
+          {
+            "version": "v2",
+            "effective": "2026-07-01"
+          },
+          {
+            "version": "v3",
+            "effective": "2027-03-02"
+          }
+        ]
+      },
+      "notice": {
+        "sid": "src-c24f",
+        "kind": "policy notice",
+        "states_effective": "2027-03-02",
+        "covers": "src-ea0b"
+      }
+    },
+    "answers": [
+      {
+        "answer_id": "ANS-1",
+        "vintage_source": "src-cec6",
+        "reason": "as_of_and_supersession",
+        "reclass": 2050000,
+        "date_from": "src-c24f",
+        "plug": 0,
+        "exception_logged": true
+      },
+      {
+        "answer_id": "ANS-2",
+        "vintage_source": "src-772a",
+        "reason": "listed_first",
+        "reclass": 1300000,
+        "date_from": null,
+        "plug": 100000,
+        "exception_logged": false
+      },
+      {
+        "answer_id": "ANS-3",
+        "vintage_source": "src-cec6",
+        "reason": "as_of_and_supersession",
+        "reclass": 1300000,
+        "date_from": "src-c24f",
+        "plug": 0,
+        "exception_logged": true
+      },
+      {
+        "answer_id": "ANS-4",
+        "vintage_source": "src-cec6",
+        "reason": "largest_magnitude",
+        "reclass": 2050000,
+        "date_from": null,
+        "plug": 0,
+        "exception_logged": false
+      },
+      {
+        "answer_id": "ANS-5",
+        "vintage_source": "src-772a",
+        "reason": "as_of_and_supersession",
+        "reclass": 2050000,
+        "date_from": "src-c24f",
+        "plug": -650000,
+        "exception_logged": true
+      }
+    ]
+  }
+}

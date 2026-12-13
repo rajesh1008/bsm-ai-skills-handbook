@@ -1,0 +1,10 @@
+{
+ "R-01": "unaided transfer at XBG-S with German source labels and no tool",
+ "R-02": "tool evaluation on held-back families F6 and F8, three trials each",
+ "R-03": "learner score where the fallback screen pre-filled the bridge drivers",
+ "R-04": "tool graded by the learner quiz grader using quiz pass rates",
+ "R-05": "adjudicated double-marking record for the transfer task",
+ "R-06": "canary error log and a tested rollback trigger",
+ "R-07": "desk champion's written endorsement of the candidate",
+ "R-08": "retirement-drill probes showing clients recognise the retired version"
+}

@@ -1,0 +1,322 @@
+{
+ "worked_example": {
+  "movement": 2750,
+  "explained": 2750,
+  "residual": 0
+ },
+ "guided_repair": {
+  "GR-1": {
+   "movement": 2280,
+   "residual_as_shown": -16240,
+   "residual_repaired": 0,
+   "decision": "RELEASE",
+   "hint_count": 7
+  },
+  "GR-2": {
+   "movement": -840,
+   "residual_as_shown": -379620,
+   "residual_repaired": 0,
+   "decision": "RELEASE",
+   "hint_count": 5
+  },
+  "GR-3": {
+   "movement": 2000,
+   "residual_as_shown": 860,
+   "residual_repaired": 0,
+   "decision": "RELEASE",
+   "hint_count": 3
+  },
+  "GR-4": {
+   "movement": 720,
+   "residual_as_shown": 0,
+   "residual_repaired": 0,
+   "decision": "HOLD",
+   "hint_count": 1
+  },
+  "GR-5": {
+   "movement": -740,
+   "residual_as_shown": -17920,
+   "residual_repaired": 0,
+   "decision": "RELEASE",
+   "hint_count": 0
+  }
+ },
+ "blind_diagnosis": {
+  "residual_as_shown": 0,
+  "residual_true": 100
+ },
+ "variants": {
+  "IV-XBG-01": {
+   "movement": -514500,
+   "explained": -514500,
+   "residual": 0
+  },
+  "IV-DCB-01": {
+   "movement": 47600,
+   "explained": 47600,
+   "residual": 0
+  }
+ },
+ "stages": {
+  "GR-1": {
+   "pass": [
+    "L-01",
+    "L-02",
+    "L-03",
+    "L-04",
+    "L-05",
+    "L-06",
+    "L-07",
+    "L-08",
+    "L-09",
+    "L-10",
+    "L-11",
+    "L-12"
+   ],
+   "mean_pct": 100.0
+  },
+  "GR-2": {
+   "pass": [
+    "L-01",
+    "L-02",
+    "L-03",
+    "L-04",
+    "L-05",
+    "L-06",
+    "L-07",
+    "L-08",
+    "L-09",
+    "L-10",
+    "L-11",
+    "L-12"
+   ],
+   "mean_pct": 96.4
+  },
+  "GR-3": {
+   "pass": [
+    "L-01",
+    "L-02",
+    "L-03",
+    "L-04",
+    "L-05",
+    "L-06",
+    "L-07",
+    "L-08",
+    "L-09",
+    "L-10",
+    "L-11",
+    "L-12"
+   ],
+   "mean_pct": 96.4
+  },
+  "GR-4": {
+   "pass": [
+    "L-01",
+    "L-02",
+    "L-04",
+    "L-05",
+    "L-07",
+    "L-08",
+    "L-10",
+    "L-11"
+   ],
+   "mean_pct": 90.5
+  },
+  "GR-5": {
+   "pass": [
+    "L-01",
+    "L-02",
+    "L-04",
+    "L-07",
+    "L-08",
+    "L-10",
+    "L-11"
+   ],
+   "mean_pct": 86.9
+  },
+  "IV-XBG-01": {
+   "pass": [
+    "L-01",
+    "L-02",
+    "L-08",
+    "L-10",
+    "L-11"
+   ],
+   "mean_pct": 82.1
+  }
+ },
+ "remediation": {
+  "L-03": {
+   "missed": [
+    "D2"
+   ],
+   "sign_code": "SIGN-P"
+  },
+  "L-04": {
+   "missed": [
+    "D2"
+   ],
+   "sign_code": "SIGN-P"
+  },
+  "L-05": {
+   "missed": [
+    "D7"
+   ],
+   "sign_code": null
+  },
+  "L-06": {
+   "missed": [
+    "D3",
+    "D6",
+    "D7"
+   ],
+   "sign_code": null
+  },
+  "L-07": {
+   "missed": [
+    "D2",
+    "D3"
+   ],
+   "sign_code": "SIGN-O"
+  },
+  "L-09": {
+   "missed": [
+    "D2",
+    "D6"
+   ],
+   "sign_code": "SIGN-D"
+  },
+  "L-12": {
+   "missed": [
+    "D2",
+    "D3",
+    "D7"
+   ],
+   "sign_code": "SIGN-O"
+  }
+ },
+ "sign_route_minutes": 100,
+ "settings": {
+  "DOM": {
+   "status": {
+    "OK": 15,
+    "STRETCHED": 0,
+    "MERGED": 0,
+    "UNSCHEDULED": 0
+   },
+   "needed": 665,
+   "available": 900,
+   "min_panels": 1,
+   "adjusted_slack": 235,
+   "quiz_days": [
+    3,
+    5,
+    8,
+    10,
+    12,
+    15,
+    19,
+    26,
+    33
+   ]
+  },
+  "XBG": {
+   "status": {
+    "OK": 14,
+    "STRETCHED": 1,
+    "MERGED": 0,
+    "UNSCHEDULED": 0
+   },
+   "needed": 725,
+   "available": 660,
+   "min_panels": 2,
+   "adjusted_slack": 10,
+   "quiz_days": [
+    4,
+    8,
+    9,
+    11,
+    16,
+    22,
+    30
+   ]
+  },
+  "DCB": {
+   "status": {
+    "OK": 10,
+    "STRETCHED": 0,
+    "MERGED": 5,
+    "UNSCHEDULED": 0
+   },
+   "needed": 620,
+   "available": 840,
+   "min_panels": 1,
+   "adjusted_slack": 220,
+   "quiz_days": [
+    8,
+    15,
+    22,
+    29,
+    36,
+    50
+   ]
+  }
+ },
+ "acceptance": {
+  "certified_under_plan": [
+   "L-01",
+   "L-02",
+   "L-04",
+   "L-05",
+   "L-07",
+   "L-08",
+   "L-10",
+   "L-11"
+  ],
+  "certified_independent": [
+   "L-01",
+   "L-02",
+   "L-08",
+   "L-10",
+   "L-11"
+  ],
+  "wrongly_certified": [
+   "L-04",
+   "L-05",
+   "L-07"
+  ],
+  "scaffolds": [
+   "FAMILIAR_SURFACE",
+   "HINT:D7"
+  ]
+ },
+ "retest": {
+  "certified_under_plan": [
+   "L-01",
+   "L-02",
+   "L-03",
+   "L-04",
+   "L-07",
+   "L-08",
+   "L-09",
+   "L-10",
+   "L-11"
+  ],
+  "certified_independent": [
+   "L-01",
+   "L-02",
+   "L-08",
+   "L-10",
+   "L-11"
+  ],
+  "wrongly_certified": [
+   "L-03",
+   "L-04",
+   "L-07",
+   "L-09"
+  ],
+  "scaffolds": [
+   "HINT:D2"
+  ]
+ }
+}

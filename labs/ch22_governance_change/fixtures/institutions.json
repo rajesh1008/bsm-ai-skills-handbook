@@ -1,0 +1,35 @@
+{
+ "DOM": {
+  "name": "Domestic Bank",
+  "approvers": [
+   "head of treasury",
+   "trainer-generalist",
+   "second-person reviewer"
+  ],
+  "controls": 4,
+  "register": "one spreadsheet register reviewed monthly"
+ },
+ "XBG": {
+  "name": "Cross-Border Group",
+  "approvers": [
+   "policy owner",
+   "business unit head XBG-N",
+   "skill owner",
+   "training lead",
+   "second line risk"
+  ],
+  "controls": 8,
+  "register": "group register with entity columns; entity owners attest"
+ },
+ "DCB": {
+  "name": "Digital Cooperative Bank",
+  "approvers": [
+   "member services lead",
+   "tool steward",
+   "board risk delegate",
+   "remote reviewer"
+  ],
+  "controls": 5,
+  "register": "register entries carried inside the signed offline package with expiry dates"
+ }
+}

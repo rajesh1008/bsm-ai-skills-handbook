@@ -1,0 +1,190 @@
+{
+ "C1": {
+  "card_id": "C1",
+  "claim": "Retail fixed-term deposits rose by 1,850 CU thousands in November 2026.",
+  "metric_id": "MC-FTD-MOV",
+  "metric_version": 1,
+  "value": "1850",
+  "unit": "CU thousands",
+  "period_end": "2026-11-30",
+  "perimeter": "DOM-RETAIL",
+  "extracts": {
+   "closing": "EX-DOM-1031-F",
+   "opening": "EX-DOM-0930-F"
+  },
+  "lineage": [
+   {
+    "step": "L1",
+    "inputs": [
+     "EX-DOM-1031-F"
+    ],
+    "operation": "sum",
+    "detail": "FTD lines in EX-DOM-1031-F",
+    "output": "412640"
+   },
+   {
+    "step": "L2",
+    "inputs": [
+     "EX-DOM-0930-F"
+    ],
+    "operation": "sum",
+    "detail": "FTD lines in EX-DOM-0930-F",
+    "output": "410790"
+   },
+   {
+    "step": "L3",
+    "inputs": [
+     "L1",
+     "L2"
+    ],
+    "operation": "subtract",
+    "detail": "closing minus opening",
+    "output": "1850"
+   }
+  ],
+  "owner": "Finance - Product Control",
+  "prepared_by": "analyst A-03",
+  "checked_by": "reviewer R-01"
+ },
+ "C2": {
+  "card_id": "C2",
+  "claim": "Member savings rose by 300 CU thousands in November 2026.",
+  "metric_id": "MC-MSAV-MOV",
+  "metric_version": 1,
+  "value": "300",
+  "unit": "CU thousands",
+  "period_end": "2026-11-30",
+  "perimeter": "DCB-MEMBERS",
+  "extracts": {
+   "closing": "EX-DCB-1031-F",
+   "opening": "EX-DCB-0930-F"
+  },
+  "lineage": [
+   {
+    "step": "L1",
+    "inputs": [
+     "EX-DCB-1031-F"
+    ],
+    "operation": "sum",
+    "detail": "MSAV lines posted only in EX-DCB-1031-F",
+    "output": "48500"
+   },
+   {
+    "step": "L2",
+    "inputs": [
+     "EX-DCB-0930-F"
+    ],
+    "operation": "sum",
+    "detail": "MSAV lines posted only in EX-DCB-0930-F",
+    "output": "48200"
+   },
+   {
+    "step": "L3",
+    "inputs": [
+     "L1",
+     "L2"
+    ],
+    "operation": "subtract",
+    "detail": "closing minus opening",
+    "output": "300"
+   }
+  ],
+  "owner": "DCB Finance (one person; duty officer as deputy)",
+  "prepared_by": "analyst D-01",
+  "checked_by": "duty officer D-02"
+ },
+ "C3": {
+  "card_id": "C3",
+  "claim": "Retail fixed-term deposits rose by 2,000 CU thousands in November 2026.",
+  "metric_id": "MC-FTD-MOV",
+  "metric_version": 1,
+  "value": "2000",
+  "unit": "CU thousands",
+  "period_end": "2026-11-30",
+  "perimeter": "DOM-RETAIL",
+  "extracts": {
+   "closing": "EX-DOM-1130-F",
+   "opening": "EX-DOM-1031-F"
+  },
+  "lineage": [
+   {
+    "step": "L1",
+    "inputs": [
+     "EX-DOM-1130-F"
+    ],
+    "operation": "sum",
+    "detail": "FTD lines in EX-DOM-1130-F",
+    "output": "414640"
+   },
+   {
+    "step": "L2",
+    "inputs": [
+     "EX-DOM-1031-F"
+    ],
+    "operation": "sum",
+    "detail": "FTD lines in EX-DOM-1031-F",
+    "output": "412640"
+   },
+   {
+    "step": "L3",
+    "inputs": [
+     "L1",
+     "L2"
+    ],
+    "operation": "subtract",
+    "detail": "closing minus opening",
+    "output": "2000"
+   }
+  ],
+  "owner": "Finance - Product Control",
+  "prepared_by": "analyst A-03",
+  "checked_by": "reviewer R-01"
+ },
+ "C4": {
+  "card_id": "C4",
+  "claim": "Retail fixed-term deposits rose by 1,460 CU thousands in November 2026.",
+  "metric_id": "MC-FTD-MOV",
+  "metric_version": 1,
+  "value": "1460",
+  "unit": "CU thousands",
+  "period_end": "2026-11-30",
+  "perimeter": "DOM-RETAIL",
+  "extracts": {
+   "closing": "EX-DOM-1130-P",
+   "opening": "EX-DOM-1031-F"
+  },
+  "lineage": [
+   {
+    "step": "L1",
+    "inputs": [
+     "EX-DOM-1130-P"
+    ],
+    "operation": "sum",
+    "detail": "FTD lines in EX-DOM-1130-P",
+    "output": "414100"
+   },
+   {
+    "step": "L2",
+    "inputs": [
+     "EX-DOM-1031-F"
+    ],
+    "operation": "sum",
+    "detail": "FTD lines in EX-DOM-1031-F",
+    "output": "412640"
+   },
+   {
+    "step": "L3",
+    "inputs": [
+     "L1",
+     "L2"
+    ],
+    "operation": "subtract",
+    "detail": "closing minus opening",
+    "output": "1460"
+   }
+  ],
+  "owner": "Finance - Product Control",
+  "prepared_by": "analyst A-03",
+  "checked_by": "reviewer R-01"
+ }
+}

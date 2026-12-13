@@ -1,0 +1,10 @@
+{
+  "X1_no_training_identifier_in_blind_forms": true,
+  "X2_missing_date_resolvable_from_evidence": true,
+  "X3_revised_policy_effective_inside_window": true,
+  "X4_vintages_swapped": true,
+  "X5_keys_reconcile_exactly": true,
+  "X6_one_factor_variants_present": true,
+  "X7_blind_form_discriminates_where_familiar_does_not": true,
+  "X8_retest_uses_a_different_stale_mechanism": true
+}

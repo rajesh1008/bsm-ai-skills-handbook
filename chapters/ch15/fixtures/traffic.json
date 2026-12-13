@@ -1,0 +1,50 @@
+{
+ "window": [
+  "2027-03-01",
+  "2027-03-30"
+ ],
+ "rows": [
+  {
+   "caller": "DOM-PACK",
+   "declared_version": "2.0",
+   "requests": 42,
+   "last_seen": "2027-03-30"
+  },
+  {
+   "caller": "DOM-REVIEW",
+   "declared_version": "2.0",
+   "requests": 40,
+   "last_seen": "2027-03-30"
+  },
+  {
+   "caller": "XBG-CONSOL",
+   "declared_version": "2.0",
+   "requests": 118,
+   "last_seen": "2027-03-30"
+  },
+  {
+   "caller": "XBG-NORTH",
+   "declared_version": "1.1",
+   "requests": 31,
+   "last_seen": "2027-03-09"
+  },
+  {
+   "caller": "XBG-NORTH",
+   "declared_version": "2.0",
+   "requests": 57,
+   "last_seen": "2027-03-30"
+  },
+  {
+   "caller": "DCB-OFFLINE",
+   "declared_version": "1.0",
+   "requests": 210,
+   "last_seen": "2027-03-30"
+  },
+  {
+   "caller": "DOM-ADHOC",
+   "declared_version": "1.0",
+   "requests": 6,
+   "last_seen": "2027-03-26"
+  }
+ ]
+}

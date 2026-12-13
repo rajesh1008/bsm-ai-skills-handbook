@@ -1,0 +1,5 @@
+item_id,item_version,task_family,item_kind,effective_from,effective_to,lineage
+R-01,1,FTD_MOVEMENT,RECALL,2026-07-01,2026-10-31,lesson/terminology_quiz.json (earlier wording)
+R-01,2,FTD_MOVEMENT,RECALL,2026-11-01,,lesson/terminology_quiz.json
+T-01,1,FTD_MOVEMENT,TRANSFER,2026-11-01,,lesson/diagnostic_cards.json
+T-02,1,FTD_MOVEMENT,TRANSFER,2026-11-01,,blind variant of the diagnostic cards

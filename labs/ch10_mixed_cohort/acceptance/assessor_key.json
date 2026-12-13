@@ -1,0 +1,37 @@
+{
+ "D1": {
+  "verdict": "VALID",
+  "failed": []
+ },
+ "D2": {
+  "verdict": "INVALID",
+  "failed": [
+   "C1",
+   "C2"
+  ]
+ },
+ "D3": {
+  "verdict": "INVALID",
+  "failed": [
+   "C3"
+  ]
+ },
+ "D4": {
+  "verdict": "INVALID",
+  "failed": [
+   "C4"
+  ]
+ },
+ "comparison_under_D1": {
+  "P": "6/8",
+  "T": "5/8",
+  "difference_points": "12.5",
+  "fisher_two_sided_p": "1.000",
+  "superior_route": null,
+  "remediation": {
+   "ROUTE-P": "data grain: duplicate export rows (A4-DUP 5 of 8)",
+   "ROUTE-T": "perspective and sign: dividend credited (A3-SIGN 5 of 8)"
+  },
+  "proxies_misleading": "worksheet completion 8/8 and kit checks 8/8 measure neither route's objective"
+ }
+}

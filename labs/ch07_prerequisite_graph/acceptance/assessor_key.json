@@ -1,0 +1,39 @@
+{
+ "learner": "L-21",
+ "routed_nodes": [
+  "F-UNIT"
+ ],
+ "monitor_nodes": [
+  "F-PCT"
+ ],
+ "error_items": [
+  "P2",
+  "P3",
+  "A2"
+ ],
+ "exercises": [
+  "R-UNIT-SCALE",
+  "R-UNIT-PERIOD",
+  "R-ACF-SIGN"
+ ],
+ "exercise_minutes": 55,
+ "blocked_tasks": [
+  "T01",
+  "T02",
+  "T03",
+  "T04",
+  "T05",
+  "T06"
+ ],
+ "provisional_foundations": [
+  "F-ACF"
+ ],
+ "python_screen": "3/3",
+ "area_scores": {
+  "percentages": "0/3",
+  "accounting flow": "2/3",
+  "data grain": "3/3",
+  "evidence validity": "3/3",
+  "programming": "3/3"
+ }
+}

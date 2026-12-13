@@ -1,0 +1,10 @@
+{
+ "R1_retirement_and_replacement_times_stated": true,
+ "R2_fallback_measured_against_baseline": true,
+ "R3_practice_recency_reported": true,
+ "R4_capacity_scenarios": true,
+ "R5_dependents_from_trace_match_oracle": true,
+ "R6_replacement_compatible_and_tested": true,
+ "R7_every_dependent_probed": true,
+ "R8_recognition_matches_oracle_and_open_items_listed": true
+}

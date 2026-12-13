@@ -1,0 +1,4 @@
+route,trials,pass,critical,error_noncritical,abstain_correct,over_abstain
+HUMAN,36,32,3,0,6,1
+RULES,72,64,0,0,12,8
+MODEL,216,161,45,4,26,6

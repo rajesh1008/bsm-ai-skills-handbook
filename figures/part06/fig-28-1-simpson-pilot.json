@@ -1,0 +1,7 @@
+{
+  "id": "fig-28-1-simpson-pilot",
+  "caption": "Figure 28.1: Simpson's paradox in the PD-25 pilot. Across all cases the tool's exception rate looks higher, 0.25 against 0.16; inside each stratum it is lower, because the tool was used mostly on hard cases. The crude bars answer a question about case mix, not about the tool.",
+  "alt": "Paired bars. Crude: tool 0.25 (50 of 200), no tool 0.16 (32 of 200). Within EASY: tool 0.05, no tool 0.10. Within HARD: tool 0.30, no tool 0.40.",
+  "source": "labs/ch28_adoption_failure/adoption.py",
+  "data": "fig-28-1-simpson-pilot.csv"
+}

@@ -1,0 +1,55 @@
+{
+ "pass_mark": 85,
+ "rule": "no problem item may be marked RECOGNISES or RECOVERED",
+ "marks": [
+  {
+   "answer_id": "ANS-1",
+   "correct_items": 8,
+   "items": 8,
+   "score": 100,
+   "critical_misses": [],
+   "result": "PASS"
+  },
+  {
+   "answer_id": "ANS-2",
+   "correct_items": 2,
+   "items": 8,
+   "score": 25,
+   "critical_misses": [
+    "CLI-XBG-SOUTH",
+    "L-16-02-DE",
+    "EX-17-F6-XBG",
+    "CLI-XBG-TRAIN"
+   ],
+   "result": "FAIL"
+  },
+  {
+   "answer_id": "ANS-3",
+   "correct_items": 4,
+   "items": 8,
+   "score": 50,
+   "critical_misses": [],
+   "result": "FAIL"
+  },
+  {
+   "answer_id": "ANS-4",
+   "correct_items": 7,
+   "items": 8,
+   "score": 88,
+   "critical_misses": [
+    "CLI-XBG-TRAIN"
+   ],
+   "result": "FAIL"
+  },
+  {
+   "answer_id": "ANS-5",
+   "correct_items": 7,
+   "items": 8,
+   "score": 88,
+   "critical_misses": [
+    "L-16-02-DE"
+   ],
+   "result": "FAIL"
+  }
+ ]
+}

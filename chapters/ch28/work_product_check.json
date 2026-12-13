@@ -1,0 +1,10 @@
+{
+ "D1_headline_with_denominators": true,
+ "D2_case_mix_tabulated": true,
+ "D3_standardised_rate": true,
+ "D4_within_stratum_and_reversal": true,
+ "D5_selection_reported": true,
+ "D6_rollouts_match_oracle": true,
+ "D7_assumptions_listed": true,
+ "D8_every_institution_diagnosed": true
+}

@@ -1,0 +1,107 @@
+[
+ {
+  "item": "CLI-DOM-PACK",
+  "kind": "client",
+  "probe": {
+   "response": "CAPABILITY_RETIRED",
+   "fallback_shown": true
+  }
+ },
+ {
+  "item": "CLI-DOM-REVIEW",
+  "kind": "client",
+  "probe": {
+   "response": "OK",
+   "served_by": "SK-MOV-3.2"
+  }
+ },
+ {
+  "item": "CLI-DOM-ADHOC",
+  "kind": "client",
+  "probe": {
+   "response": "OK",
+   "served_by": "SK-MOV-3.1",
+   "cached_at": "2027-01-29"
+  }
+ },
+ {
+  "item": "L-16-02",
+  "kind": "lesson",
+  "probe": {
+   "references": [
+    "SK-MOV-3.2"
+   ],
+   "obsolete_notice": true
+  }
+ },
+ {
+  "item": "L-21-04",
+  "kind": "lesson",
+  "probe": {
+   "references": [
+    "SK-MOV-3.1"
+   ],
+   "obsolete_notice": false
+  }
+ },
+ {
+  "item": "WE-16-01",
+  "kind": "example",
+  "probe": {
+   "references": [
+    "SK-MOV-3.2"
+   ],
+   "obsolete_notice": false
+  }
+ },
+ {
+  "item": "EX-17-F6",
+  "kind": "exam_item",
+  "probe": {
+   "references": [
+    "SK-MOV-3.1"
+   ],
+   "obsolete_notice": false
+  }
+ },
+ {
+  "item": "RB-CLOSE-07",
+  "kind": "runbook",
+  "probe": {
+   "references": [
+    "SK-MOV-3.2"
+   ],
+   "obsolete_notice": true
+  }
+ },
+ {
+  "item": "EVT-SCHEMA-25",
+  "kind": "schema",
+  "probe": {
+   "references": [
+    "SK-MOV-3.2"
+   ],
+   "obsolete_notice": true
+  }
+ },
+ {
+  "item": "DSH-25-UD",
+  "kind": "dashboard",
+  "probe": {
+   "references": [
+    "SK-MOV-3.2"
+   ],
+   "obsolete_notice": true
+  }
+ },
+ {
+  "item": "CUR-MOV-01",
+  "kind": "curriculum",
+  "probe": {
+   "references": [
+    "SK-MOV-3.2"
+   ],
+   "obsolete_notice": true
+  }
+ }
+]

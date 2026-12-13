@@ -1,0 +1,18 @@
+{
+ "case_id": "K2",
+ "status": "OPEN_RESIDUAL",
+ "residual": "860",
+ "label": "UNEXPLAINED_RESIDUAL",
+ "attributed_to": null,
+ "releasable": false,
+ "source_ids": [
+  "SNAP-DOM-1031",
+  "SNAP-DOM-1130",
+  "SRC-DOM-EB-1130",
+  "SRC-DOM-INT-1130",
+  "SRC-DOM-MAT-1130",
+  "SRC-DOM-NP-1130",
+  "SRC-DOM-ROLL-1130"
+ ],
+ "route": "Treasury reviewer releases; trainer-analyst prepares and a second person checks"
+}

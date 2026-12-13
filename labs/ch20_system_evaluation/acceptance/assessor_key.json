@@ -1,0 +1,44 @@
+{
+  "packet": "CH20-A",
+  "arms": {
+    "HUMAN": {
+      "trials": 36,
+      "committed_wrong": 3,
+      "abstain": 7,
+      "abstain_correct": 6,
+      "over_abstain": 1,
+      "critical": 3,
+      "per_task_error_rate": 0.083,
+      "per_task_abstain_rate": 0.194
+    },
+    "RULES": {
+      "trials": 72,
+      "committed_wrong": 0,
+      "abstain": 20,
+      "abstain_correct": 12,
+      "over_abstain": 8,
+      "critical": 0,
+      "per_task_error_rate": 0.0,
+      "per_task_abstain_rate": 0.278
+    },
+    "MODEL": {
+      "trials": 216,
+      "committed_wrong": 49,
+      "abstain": 32,
+      "abstain_correct": 26,
+      "over_abstain": 6,
+      "critical": 45,
+      "per_task_error_rate": 0.227,
+      "per_task_abstain_rate": 0.148
+    }
+  },
+  "recommendation": {
+    "NORMAL": "RULES",
+    "STALE_SOURCE": "RULES",
+    "INSUFFICIENT": "RULES",
+    "FALSE_FRIEND": "RULES",
+    "VALID_APPROVAL": "RULES",
+    "DEADLINE_CONFLICT": "RULES",
+    "EXCEPTION": "HUMAN, with MODEL in shadow on free-text notes"
+  }
+}

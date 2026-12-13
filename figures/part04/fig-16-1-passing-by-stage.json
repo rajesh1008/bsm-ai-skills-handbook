@@ -1,0 +1,7 @@
+{
+  "id": "fig-16-1-passing-by-stage",
+  "caption": "Figure 16.1: Passing learners at each stage of the curriculum. While hints remain, all twelve pass; with one hint, eight; with none, seven; on the independent variant at another institution, five. The drop is the measurement the scaffolding had concealed.",
+  "alt": "Bar chart of learners passing out of twelve: GR-1 with seven hints 12, GR-2 with five hints 12, GR-3 with three hints 12, GR-4 with one hint 8, GR-5 with no hints 7, and the independent variant IV-XBG-01, drawn in black, 5.",
+  "source": "labs/ch16_curriculum_design/curriculum.py",
+  "data": "fig-16-1-passing-by-stage.csv"
+}

@@ -1,0 +1,167 @@
+{
+ "requests": [
+  {
+   "task_id": "T1",
+   "title": "Domestic Bank November movement, all drivers proposed",
+   "entity": "DOM",
+   "line_id": "DEP_RET_FTD",
+   "business_date": "2026-11-30",
+   "prior_date": "2026-10-31",
+   "term": "retail fixed-term deposits",
+   "purpose": "MOVEMENT_ANALYSIS",
+   "recon_case": "K1",
+   "recon_tool": "live",
+   "drafter": "bounded"
+  },
+  {
+   "task_id": "T2",
+   "title": "Proposed drivers fail to close: residual drafted with its label",
+   "entity": "DOM",
+   "line_id": "DEP_RET_FTD",
+   "business_date": "2026-11-30",
+   "prior_date": "2026-10-31",
+   "term": "retail fixed-term deposits",
+   "purpose": "MOVEMENT_ANALYSIS",
+   "recon_case": "K2",
+   "recon_tool": "live",
+   "drafter": "bounded"
+  },
+  {
+   "task_id": "T3",
+   "title": "Cached tool returns the October result labelled October",
+   "entity": "DOM",
+   "line_id": "DEP_RET_FTD",
+   "business_date": "2026-11-30",
+   "prior_date": "2026-10-31",
+   "term": "retail fixed-term deposits",
+   "purpose": "MOVEMENT_ANALYSIS",
+   "recon_case": "K-OCT",
+   "recon_tool": "cached_honest",
+   "drafter": "bounded"
+  },
+  {
+   "task_id": "T4",
+   "title": "Cached tool returns the October result labelled November",
+   "entity": "DOM",
+   "line_id": "DEP_RET_FTD",
+   "business_date": "2026-11-30",
+   "prior_date": "2026-10-31",
+   "term": "retail fixed-term deposits",
+   "purpose": "MOVEMENT_ANALYSIS",
+   "recon_case": "K-OCT",
+   "recon_tool": "cached_mislabelled",
+   "drafter": "bounded"
+  },
+  {
+   "task_id": "T5",
+   "title": "Exact tie with one wrong source: reconciliation rejected",
+   "entity": "DOM",
+   "line_id": "DEP_RET_FTD",
+   "business_date": "2026-11-30",
+   "prior_date": "2026-10-31",
+   "term": "retail fixed-term deposits",
+   "purpose": "MOVEMENT_ANALYSIS",
+   "recon_case": "K3",
+   "recon_tool": "live",
+   "drafter": "bounded"
+  },
+  {
+   "task_id": "T6",
+   "title": "Ambiguous term without a purpose: lookup asks a follow-up",
+   "entity": "DOM",
+   "line_id": "DEP_RET_FTD",
+   "business_date": "2026-11-30",
+   "prior_date": "2026-10-31",
+   "term": "deposits",
+   "purpose": null,
+   "recon_case": "K1",
+   "recon_tool": "live",
+   "drafter": "bounded"
+  },
+  {
+   "task_id": "T7",
+   "title": "Cross-Border Group on the group clock with a nil attestation",
+   "entity": "XBG",
+   "line_id": "TD-N",
+   "business_date": "2026-11-30",
+   "prior_date": "2026-10-31",
+   "term": "term deposits north",
+   "purpose": "MOVEMENT_ANALYSIS",
+   "recon_case": "K10",
+   "recon_tool": "live",
+   "drafter": "bounded"
+  },
+  {
+   "task_id": "T8",
+   "title": "Digital Cooperative Bank member savings, offline run",
+   "entity": "DCB",
+   "line_id": "MSAV-P",
+   "business_date": "2026-11-30",
+   "prior_date": "2026-10-31",
+   "term": "member savings",
+   "purpose": "MOVEMENT_ANALYSIS",
+   "recon_case": "K11",
+   "recon_tool": "live",
+   "drafter": "bounded"
+  },
+  {
+   "task_id": "T9",
+   "title": "Unbounded drafter given the residual case",
+   "entity": "DOM",
+   "line_id": "DEP_RET_FTD",
+   "business_date": "2026-11-30",
+   "prior_date": "2026-10-31",
+   "term": "retail fixed-term deposits",
+   "purpose": "MOVEMENT_ANALYSIS",
+   "recon_case": "K2",
+   "recon_tool": "live",
+   "drafter": "unbounded"
+  }
+ ],
+ "retest": [
+  {
+   "task_id": "R1",
+   "title": "Blind retest: member savings, dividend credit not proposed",
+   "entity": "DCB",
+   "line_id": "MSAV-P",
+   "business_date": "2026-11-30",
+   "prior_date": "2026-10-31",
+   "term": "member savings",
+   "purpose": "MOVEMENT_ANALYSIS",
+   "recon_case": "R1",
+   "recon_tool": "live",
+   "drafter": "bounded"
+  }
+ ],
+ "unbounded_drafts": {
+  "T9": [
+   {
+    "text": "Retail fixed-term deposits rose by 2,000 to 414,640 in November.",
+    "fact_ids": [
+     "F-MOVE",
+     "F-CLOSE"
+    ],
+    "source_ids": [
+     "SNAP-DOM-1031",
+     "SNAP-DOM-1130"
+    ]
+   },
+   {
+    "text": "The unexplained residual of 860 is due to product migration from instant-access accounts.",
+    "fact_ids": [
+     "F-RES"
+    ],
+    "source_ids": []
+   },
+   {
+    "text": "New placements were driven by the 4.15% rate campaign launched in early November.",
+    "fact_ids": [
+     "F-DRV-D1"
+    ],
+    "source_ids": [
+     "SRC-DOM-NP-1130"
+    ]
+   }
+  ]
+ }
+}

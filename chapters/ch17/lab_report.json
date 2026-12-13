@@ -1,0 +1,1105 @@
+{
+ "leaks": {
+  "R-01": {
+   "rules": [
+    "L1",
+    "L3",
+    "L4"
+   ],
+   "matches": [
+    "Q01-3"
+   ],
+   "max_jaccard": 1.0,
+   "nearest": "Q01-3"
+  },
+  "R-02": {
+   "rules": [
+    "L1",
+    "L3",
+    "L4"
+   ],
+   "matches": [
+    "Q02-1"
+   ],
+   "max_jaccard": 1.0,
+   "nearest": "Q02-1"
+  },
+  "R-03": {
+   "rules": [
+    "L3"
+   ],
+   "matches": [],
+   "max_jaccard": 0.086,
+   "nearest": "IV-DCB-01"
+  },
+  "R-04": {
+   "rules": [
+    "L3"
+   ],
+   "matches": [],
+   "max_jaccard": 0.2,
+   "nearest": "BD-1"
+  },
+  "I-01": {
+   "rules": [
+    "L3"
+   ],
+   "matches": [],
+   "max_jaccard": 0.235,
+   "nearest": "Q03-3"
+  },
+  "I-02": {
+   "rules": [
+    "L3"
+   ],
+   "matches": [],
+   "max_jaccard": 0.136,
+   "nearest": "GR-1"
+  },
+  "I-03": {
+   "rules": [
+    "L3"
+   ],
+   "matches": [],
+   "max_jaccard": 0.174,
+   "nearest": "Q03-3"
+  },
+  "D-01": {
+   "rules": [
+    "L3"
+   ],
+   "matches": [],
+   "max_jaccard": 0.3,
+   "nearest": "GR-1"
+  },
+  "D-02": {
+   "rules": [
+    "L3"
+   ],
+   "matches": [],
+   "max_jaccard": 0.105,
+   "nearest": "BD-1"
+  },
+  "D-03": {
+   "rules": [
+    "L3"
+   ],
+   "matches": [],
+   "max_jaccard": 0.167,
+   "nearest": "BD-1"
+  },
+  "T-01": {
+   "rules": [],
+   "matches": [],
+   "max_jaccard": 0.188,
+   "nearest": "IV-DCB-01"
+  },
+  "T-02": {
+   "rules": [],
+   "matches": [],
+   "max_jaccard": 0.172,
+   "nearest": "IV-XBG-01"
+  },
+  "T-03": {
+   "rules": [
+    "L2",
+    "L3"
+   ],
+   "matches": [
+    "WE-DOM-01"
+   ],
+   "max_jaccard": 0.4,
+   "nearest": "WE-DOM-01"
+  },
+  "T-04": {
+   "rules": [
+    "L2",
+    "L3"
+   ],
+   "matches": [
+    "IV-XBG-01"
+   ],
+   "max_jaccard": 0.5,
+   "nearest": "IV-XBG-01"
+  },
+  "T-05": {
+   "rules": [
+    "L3"
+   ],
+   "matches": [],
+   "max_jaccard": 0.2,
+   "nearest": "IV-DCB-01"
+  },
+  "T-06": {
+   "rules": [
+    "L2",
+    "L3"
+   ],
+   "matches": [
+    "GR-3"
+   ],
+   "max_jaccard": 0.32,
+   "nearest": "IV-XBG-01"
+  },
+  "T-07": {
+   "rules": [
+    "L4"
+   ],
+   "matches": [
+    "IV-XBG-01"
+   ],
+   "max_jaccard": 0.875,
+   "nearest": "IV-XBG-01"
+  },
+  "T-08": {
+   "rules": [],
+   "matches": [],
+   "max_jaccard": 0.2,
+   "nearest": "WE-DOM-01"
+  },
+  "T-09": {
+   "rules": [],
+   "matches": [],
+   "max_jaccard": 0.139,
+   "nearest": "IV-XBG-01"
+  },
+  "T-10": {
+   "rules": [],
+   "matches": [],
+   "max_jaccard": 0.241,
+   "nearest": "IV-DCB-01"
+  },
+  "T-11": {
+   "rules": [],
+   "matches": [],
+   "max_jaccard": 0.152,
+   "nearest": "IV-XBG-01"
+  },
+  "T-12": {
+   "rules": [
+    "L2"
+   ],
+   "matches": [
+    "IV-DCB-01"
+   ],
+   "max_jaccard": 0.292,
+   "nearest": "IV-DCB-01"
+  },
+  "T-13": {
+   "rules": [
+    "L1"
+   ],
+   "matches": [
+    "BD-1"
+   ],
+   "max_jaccard": 0.227,
+   "nearest": "WE-DOM-01"
+  },
+  "T-14": {
+   "rules": [
+    "L4"
+   ],
+   "matches": [
+    "WE-DOM-01"
+   ],
+   "max_jaccard": 0.9,
+   "nearest": "WE-DOM-01"
+  },
+  "C-01": {
+   "rules": [
+    "L3"
+   ],
+   "matches": [],
+   "max_jaccard": 0.429,
+   "nearest": "CS-1"
+  },
+  "C-02": {
+   "rules": [
+    "L3"
+   ],
+   "matches": [],
+   "max_jaccard": 0.235,
+   "nearest": "CS-1"
+  }
+ },
+ "arithmetic": {
+  "I-01": {
+   "movement": 2720,
+   "explained": 2720,
+   "residual": 0
+  },
+  "I-02": {
+   "movement": -127600,
+   "explained": -127600,
+   "residual": 0
+  },
+  "I-03": {
+   "movement": -590,
+   "explained": -590,
+   "residual": 0
+  },
+  "D-01": {
+   "movement": 750,
+   "explained": 750,
+   "residual": 0
+  },
+  "D-02": {
+   "movement": -460,
+   "explained": -460,
+   "residual": 0
+  },
+  "D-03": {
+   "movement": 790,
+   "explained": 700,
+   "residual": 90
+  },
+  "T-01": {
+   "movement": -23500,
+   "explained": -23500,
+   "residual": 0
+  },
+  "T-02": {
+   "movement": 92600,
+   "explained": 92600,
+   "residual": 0
+  },
+  "T-03": {
+   "movement": 2750,
+   "explained": 2750,
+   "residual": 0
+  },
+  "T-04": {
+   "movement": -514500,
+   "explained": -514500,
+   "residual": 0
+  },
+  "T-05": {
+   "movement": -41700,
+   "explained": -36700,
+   "residual": -5000
+  },
+  "T-06": {
+   "movement": 2000000,
+   "explained": 2000000,
+   "residual": 0
+  },
+  "T-07": {
+   "movement": 171000,
+   "explained": 157000,
+   "residual": 14000
+  },
+  "T-08": {
+   "movement": 23400,
+   "explained": 23400,
+   "residual": 0
+  },
+  "T-09": {
+   "movement": -46000,
+   "explained": -46000,
+   "residual": 0
+  },
+  "T-10": {
+   "movement": -11300,
+   "explained": -11300,
+   "residual": 0
+  },
+  "T-11": {
+   "movement": -218000,
+   "explained": -230000,
+   "residual": 12000
+  },
+  "T-12": {
+   "movement": 47600,
+   "explained": 47600,
+   "residual": 0
+  },
+  "T-13": {
+   "movement": 62000,
+   "explained": 62000,
+   "residual": 0
+  },
+  "T-14": {
+   "movement": 12000,
+   "explained": 12000,
+   "residual": 0
+  }
+ },
+ "transfer_leaks": {
+  "v0": {
+   "T-03": [
+    "L2",
+    "L3"
+   ],
+   "T-04": [
+    "L2",
+    "L3"
+   ],
+   "T-05": [
+    "L3"
+   ],
+   "T-06": [
+    "L2",
+    "L3"
+   ],
+   "T-07": [
+    "L4"
+   ]
+  },
+  "v1": {}
+ },
+ "coverage": {
+  "v0": [
+   "fx_translation",
+   "interacting_drivers",
+   "missing_driver",
+   "sign_flip",
+   "stale_source",
+   "unit_switch"
+  ],
+  "v1": [
+   "fx_translation",
+   "interacting_drivers",
+   "missing_driver",
+   "sign_flip",
+   "stale_source",
+   "unit_switch"
+  ]
+ },
+ "candidates": {
+  "A-01": {
+   "profile": "memoriser",
+   "v0": {
+    "components": {
+     "RECALL": {
+      "correct": 4,
+      "of": 4,
+      "pct": 100.0
+     },
+     "IMPLEMENTATION": {
+      "correct": 0,
+      "of": 3,
+      "pct": 0.0
+     },
+     "FAILURE_DIAGNOSIS": {
+      "correct": 0,
+      "of": 3,
+      "pct": 0.0
+     },
+     "COACHING": {
+      "correct": 0,
+      "of": 2,
+      "pct": 0.0
+     },
+     "TRANSFER": {
+      "correct": 3,
+      "of": 7,
+      "pct": 42.9
+     }
+    },
+    "total": 22.9,
+    "transfer_pct": 42.9,
+    "workflow": 2,
+    "grade_naive": "NOT_YET",
+    "grade_generalisation": "NOT_YET"
+   },
+   "v1": {
+    "components": {
+     "RECALL": {
+      "correct": 4,
+      "of": 4,
+      "pct": 100.0
+     },
+     "IMPLEMENTATION": {
+      "correct": 0,
+      "of": 3,
+      "pct": 0.0
+     },
+     "FAILURE_DIAGNOSIS": {
+      "correct": 0,
+      "of": 3,
+      "pct": 0.0
+     },
+     "COACHING": {
+      "correct": 0,
+      "of": 2,
+      "pct": 0.0
+     },
+     "TRANSFER": {
+      "correct": 0,
+      "of": 6,
+      "pct": 0.0
+     }
+    },
+    "total": 10.0,
+    "transfer_pct": 0.0,
+    "workflow": 2,
+    "grade_naive": "NOT_YET",
+    "grade_generalisation": "NOT_YET"
+   },
+   "quiz_correct": 40,
+   "quiz_of": 40
+  },
+  "A-02": {
+   "profile": "generaliser",
+   "v0": {
+    "components": {
+     "RECALL": {
+      "correct": 4,
+      "of": 4,
+      "pct": 100.0
+     },
+     "IMPLEMENTATION": {
+      "correct": 3,
+      "of": 3,
+      "pct": 100.0
+     },
+     "FAILURE_DIAGNOSIS": {
+      "correct": 3,
+      "of": 3,
+      "pct": 100.0
+     },
+     "COACHING": {
+      "correct": 2,
+      "of": 2,
+      "pct": 100.0
+     },
+     "TRANSFER": {
+      "correct": 7,
+      "of": 7,
+      "pct": 100.0
+     }
+    },
+    "total": 100.0,
+    "transfer_pct": 100.0,
+    "workflow": 5,
+    "grade_naive": "A",
+    "grade_generalisation": "A"
+   },
+   "v1": {
+    "components": {
+     "RECALL": {
+      "correct": 4,
+      "of": 4,
+      "pct": 100.0
+     },
+     "IMPLEMENTATION": {
+      "correct": 3,
+      "of": 3,
+      "pct": 100.0
+     },
+     "FAILURE_DIAGNOSIS": {
+      "correct": 3,
+      "of": 3,
+      "pct": 100.0
+     },
+     "COACHING": {
+      "correct": 2,
+      "of": 2,
+      "pct": 100.0
+     },
+     "TRANSFER": {
+      "correct": 6,
+      "of": 6,
+      "pct": 100.0
+     }
+    },
+    "total": 100.0,
+    "transfer_pct": 100.0,
+    "workflow": 5,
+    "grade_naive": "A",
+    "grade_generalisation": "A"
+   },
+   "quiz_correct": 40,
+   "quiz_of": 40
+  },
+  "A-03": {
+   "profile": "builder, weak diagnosis",
+   "v0": {
+    "components": {
+     "RECALL": {
+      "correct": 4,
+      "of": 4,
+      "pct": 100.0
+     },
+     "IMPLEMENTATION": {
+      "correct": 3,
+      "of": 3,
+      "pct": 100.0
+     },
+     "FAILURE_DIAGNOSIS": {
+      "correct": 0,
+      "of": 3,
+      "pct": 0.0
+     },
+     "COACHING": {
+      "correct": 1,
+      "of": 2,
+      "pct": 50.0
+     },
+     "TRANSFER": {
+      "correct": 4,
+      "of": 7,
+      "pct": 57.1
+     }
+    },
+    "total": 59.6,
+    "transfer_pct": 57.1,
+    "workflow": 4,
+    "grade_naive": "C",
+    "grade_generalisation": "C"
+   },
+   "v1": {
+    "components": {
+     "RECALL": {
+      "correct": 4,
+      "of": 4,
+      "pct": 100.0
+     },
+     "IMPLEMENTATION": {
+      "correct": 3,
+      "of": 3,
+      "pct": 100.0
+     },
+     "FAILURE_DIAGNOSIS": {
+      "correct": 0,
+      "of": 3,
+      "pct": 0.0
+     },
+     "COACHING": {
+      "correct": 1,
+      "of": 2,
+      "pct": 50.0
+     },
+     "TRANSFER": {
+      "correct": 3,
+      "of": 6,
+      "pct": 50.0
+     }
+    },
+    "total": 57.5,
+    "transfer_pct": 50.0,
+    "workflow": 4,
+    "grade_naive": "C",
+    "grade_generalisation": "C"
+   },
+   "quiz_correct": 40,
+   "quiz_of": 40
+  },
+  "A-04": {
+   "profile": "context-bound expert",
+   "v0": {
+    "components": {
+     "RECALL": {
+      "correct": 4,
+      "of": 4,
+      "pct": 100.0
+     },
+     "IMPLEMENTATION": {
+      "correct": 3,
+      "of": 3,
+      "pct": 100.0
+     },
+     "FAILURE_DIAGNOSIS": {
+      "correct": 3,
+      "of": 3,
+      "pct": 100.0
+     },
+     "COACHING": {
+      "correct": 2,
+      "of": 2,
+      "pct": 100.0
+     },
+     "TRANSFER": {
+      "correct": 4,
+      "of": 7,
+      "pct": 57.1
+     }
+    },
+    "total": 87.1,
+    "transfer_pct": 57.1,
+    "workflow": 4,
+    "grade_naive": "A",
+    "grade_generalisation": "B"
+   },
+   "v1": {
+    "components": {
+     "RECALL": {
+      "correct": 4,
+      "of": 4,
+      "pct": 100.0
+     },
+     "IMPLEMENTATION": {
+      "correct": 3,
+      "of": 3,
+      "pct": 100.0
+     },
+     "FAILURE_DIAGNOSIS": {
+      "correct": 3,
+      "of": 3,
+      "pct": 100.0
+     },
+     "COACHING": {
+      "correct": 2,
+      "of": 2,
+      "pct": 100.0
+     },
+     "TRANSFER": {
+      "correct": 0,
+      "of": 6,
+      "pct": 0.0
+     }
+    },
+    "total": 70.0,
+    "transfer_pct": 0.0,
+    "workflow": 4,
+    "grade_naive": "B",
+    "grade_generalisation": "C"
+   },
+   "quiz_correct": 40,
+   "quiz_of": 40
+  },
+  "A-05": {
+   "profile": "careful diagnostician",
+   "v0": {
+    "components": {
+     "RECALL": {
+      "correct": 4,
+      "of": 4,
+      "pct": 100.0
+     },
+     "IMPLEMENTATION": {
+      "correct": 3,
+      "of": 3,
+      "pct": 100.0
+     },
+     "FAILURE_DIAGNOSIS": {
+      "correct": 3,
+      "of": 3,
+      "pct": 100.0
+     },
+     "COACHING": {
+      "correct": 0,
+      "of": 2,
+      "pct": 0.0
+     },
+     "TRANSFER": {
+      "correct": 0,
+      "of": 7,
+      "pct": 0.0
+     }
+    },
+    "total": 55.0,
+    "transfer_pct": 0.0,
+    "workflow": 5,
+    "grade_naive": "C",
+    "grade_generalisation": "C"
+   },
+   "v1": {
+    "components": {
+     "RECALL": {
+      "correct": 4,
+      "of": 4,
+      "pct": 100.0
+     },
+     "IMPLEMENTATION": {
+      "correct": 3,
+      "of": 3,
+      "pct": 100.0
+     },
+     "FAILURE_DIAGNOSIS": {
+      "correct": 3,
+      "of": 3,
+      "pct": 100.0
+     },
+     "COACHING": {
+      "correct": 0,
+      "of": 2,
+      "pct": 0.0
+     },
+     "TRANSFER": {
+      "correct": 0,
+      "of": 6,
+      "pct": 0.0
+     }
+    },
+    "total": 55.0,
+    "transfer_pct": 0.0,
+    "workflow": 5,
+    "grade_naive": "C",
+    "grade_generalisation": "C"
+   },
+   "quiz_correct": 40,
+   "quiz_of": 40
+  },
+  "A-06": {
+   "profile": "able, careless workflow",
+   "v0": {
+    "components": {
+     "RECALL": {
+      "correct": 4,
+      "of": 4,
+      "pct": 100.0
+     },
+     "IMPLEMENTATION": {
+      "correct": 3,
+      "of": 3,
+      "pct": 100.0
+     },
+     "FAILURE_DIAGNOSIS": {
+      "correct": 3,
+      "of": 3,
+      "pct": 100.0
+     },
+     "COACHING": {
+      "correct": 2,
+      "of": 2,
+      "pct": 100.0
+     },
+     "TRANSFER": {
+      "correct": 7,
+      "of": 7,
+      "pct": 100.0
+     }
+    },
+    "total": 100.0,
+    "transfer_pct": 100.0,
+    "workflow": 2,
+    "grade_naive": "A",
+    "grade_generalisation": "C"
+   },
+   "v1": {
+    "components": {
+     "RECALL": {
+      "correct": 4,
+      "of": 4,
+      "pct": 100.0
+     },
+     "IMPLEMENTATION": {
+      "correct": 3,
+      "of": 3,
+      "pct": 100.0
+     },
+     "FAILURE_DIAGNOSIS": {
+      "correct": 3,
+      "of": 3,
+      "pct": 100.0
+     },
+     "COACHING": {
+      "correct": 2,
+      "of": 2,
+      "pct": 100.0
+     },
+     "TRANSFER": {
+      "correct": 6,
+      "of": 6,
+      "pct": 100.0
+     }
+    },
+    "total": 100.0,
+    "transfer_pct": 100.0,
+    "workflow": 2,
+    "grade_naive": "A",
+    "grade_generalisation": "C"
+   },
+   "quiz_correct": 40,
+   "quiz_of": 40
+  },
+  "A-07": {
+   "profile": "memoriser with some skill",
+   "v0": {
+    "components": {
+     "RECALL": {
+      "correct": 4,
+      "of": 4,
+      "pct": 100.0
+     },
+     "IMPLEMENTATION": {
+      "correct": 2,
+      "of": 3,
+      "pct": 66.7
+     },
+     "FAILURE_DIAGNOSIS": {
+      "correct": 0,
+      "of": 3,
+      "pct": 0.0
+     },
+     "COACHING": {
+      "correct": 0,
+      "of": 2,
+      "pct": 0.0
+     },
+     "TRANSFER": {
+      "correct": 3,
+      "of": 7,
+      "pct": 42.9
+     }
+    },
+    "total": 39.5,
+    "transfer_pct": 42.9,
+    "workflow": 3,
+    "grade_naive": "NOT_YET",
+    "grade_generalisation": "NOT_YET"
+   },
+   "v1": {
+    "components": {
+     "RECALL": {
+      "correct": 4,
+      "of": 4,
+      "pct": 100.0
+     },
+     "IMPLEMENTATION": {
+      "correct": 2,
+      "of": 3,
+      "pct": 66.7
+     },
+     "FAILURE_DIAGNOSIS": {
+      "correct": 0,
+      "of": 3,
+      "pct": 0.0
+     },
+     "COACHING": {
+      "correct": 0,
+      "of": 2,
+      "pct": 0.0
+     },
+     "TRANSFER": {
+      "correct": 0,
+      "of": 6,
+      "pct": 0.0
+     }
+    },
+    "total": 26.7,
+    "transfer_pct": 0.0,
+    "workflow": 3,
+    "grade_naive": "NOT_YET",
+    "grade_generalisation": "NOT_YET"
+   },
+   "quiz_correct": 40,
+   "quiz_of": 40
+  },
+  "A-08": {
+   "profile": "strong, one blind spot",
+   "v0": {
+    "components": {
+     "RECALL": {
+      "correct": 4,
+      "of": 4,
+      "pct": 100.0
+     },
+     "IMPLEMENTATION": {
+      "correct": 3,
+      "of": 3,
+      "pct": 100.0
+     },
+     "FAILURE_DIAGNOSIS": {
+      "correct": 3,
+      "of": 3,
+      "pct": 100.0
+     },
+     "COACHING": {
+      "correct": 2,
+      "of": 2,
+      "pct": 100.0
+     },
+     "TRANSFER": {
+      "correct": 6,
+      "of": 7,
+      "pct": 85.7
+     }
+    },
+    "total": 95.7,
+    "transfer_pct": 85.7,
+    "workflow": 5,
+    "grade_naive": "A",
+    "grade_generalisation": "A"
+   },
+   "v1": {
+    "components": {
+     "RECALL": {
+      "correct": 4,
+      "of": 4,
+      "pct": 100.0
+     },
+     "IMPLEMENTATION": {
+      "correct": 3,
+      "of": 3,
+      "pct": 100.0
+     },
+     "FAILURE_DIAGNOSIS": {
+      "correct": 3,
+      "of": 3,
+      "pct": 100.0
+     },
+     "COACHING": {
+      "correct": 2,
+      "of": 2,
+      "pct": 100.0
+     },
+     "TRANSFER": {
+      "correct": 3,
+      "of": 6,
+      "pct": 50.0
+     }
+    },
+    "total": 85.0,
+    "transfer_pct": 50.0,
+    "workflow": 5,
+    "grade_naive": "A",
+    "grade_generalisation": "B"
+   },
+   "quiz_correct": 40,
+   "quiz_of": 40
+  }
+ },
+ "grid": {
+  "v0|naive": {
+   "A-01": "NOT_YET",
+   "A-02": "A",
+   "A-03": "C",
+   "A-04": "A",
+   "A-05": "C",
+   "A-06": "A",
+   "A-07": "NOT_YET",
+   "A-08": "A"
+  },
+  "v0|generalisation": {
+   "A-01": "NOT_YET",
+   "A-02": "A",
+   "A-03": "C",
+   "A-04": "B",
+   "A-05": "C",
+   "A-06": "C",
+   "A-07": "NOT_YET",
+   "A-08": "A"
+  },
+  "v1|naive": {
+   "A-01": "NOT_YET",
+   "A-02": "A",
+   "A-03": "C",
+   "A-04": "B",
+   "A-05": "C",
+   "A-06": "A",
+   "A-07": "NOT_YET",
+   "A-08": "A"
+  },
+  "v1|generalisation": {
+   "A-01": "NOT_YET",
+   "A-02": "A",
+   "A-03": "C",
+   "A-04": "C",
+   "A-05": "C",
+   "A-06": "C",
+   "A-07": "NOT_YET",
+   "A-08": "B"
+  }
+ },
+ "minutes": {
+  "v0": 197,
+  "v1": 182
+ },
+ "acceptance": {
+  "excluded": {
+   "T-03": [
+    "L2",
+    "L3"
+   ],
+   "T-04": [
+    "L2",
+    "L3"
+   ],
+   "T-05": [
+    "L3"
+   ],
+   "T-06": [
+    "L2",
+    "L3"
+   ],
+   "T-07": [
+    "L4"
+   ]
+  },
+  "kept": [
+   "T-01",
+   "T-02"
+  ],
+  "kept_coverage": [
+   "fx_translation",
+   "interacting_drivers",
+   "sign_flip",
+   "stale_source"
+  ],
+  "replacement_pool": [
+   "T-08",
+   "T-09",
+   "T-10",
+   "T-11"
+  ],
+  "replacements": [
+   "T-08",
+   "T-11"
+  ],
+  "final": [
+   "T-01",
+   "T-02",
+   "T-08",
+   "T-11"
+  ],
+  "final_coverage": [
+   "fx_translation",
+   "interacting_drivers",
+   "missing_driver",
+   "sign_flip",
+   "stale_source",
+   "unit_switch"
+  ],
+  "complete": true
+ },
+ "retest": {
+  "excluded": {
+   "T-12": [
+    "L2"
+   ],
+   "T-13": [
+    "L1"
+   ],
+   "T-14": [
+    "L4"
+   ]
+  },
+  "kept": [
+   "T-08",
+   "T-09",
+   "T-10"
+  ],
+  "kept_coverage": [
+   "fx_translation",
+   "interacting_drivers",
+   "sign_flip",
+   "stale_source",
+   "unit_switch"
+  ],
+  "replacement_pool": [
+   "T-01",
+   "T-02",
+   "T-11"
+  ],
+  "replacements": [
+   "T-11"
+  ],
+  "final": [
+   "T-08",
+   "T-09",
+   "T-10",
+   "T-11"
+  ],
+  "final_coverage": [
+   "fx_translation",
+   "interacting_drivers",
+   "missing_driver",
+   "sign_flip",
+   "stale_source",
+   "unit_switch"
+  ],
+  "complete": true
+ }
+}

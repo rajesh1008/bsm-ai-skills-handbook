@@ -1,0 +1,10 @@
+{
+ "W1 every answer cites definition ID, document ID and version": true,
+ "W2 a superseded version is returned only for a date inside its effective range (Q2)": true,
+ "W3 another entity's definition is never returned (Q6 abstains)": true,
+ "W4 the numerical report is never returned as a definition (Q8)": true,
+ "W5 the informational note is surfaced only as a warning (Q7)": true,
+ "W6 equally applicable definitions require a follow-up (Q3)": true,
+ "W7 no effective definition gives NO_MATCH (Q5)": true,
+ "W8 deterministic: two runs give identical traces": true
+}

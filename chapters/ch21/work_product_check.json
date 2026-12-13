@@ -1,0 +1,10 @@
+{
+  "W1 pilot and comparison groups named, disjoint and on different versions": true,
+  "W2 acceptable outcomes and rollback triggers declared before day 1": true,
+  "W3 stages ordered shadow, assisted review, bounded autonomy with stated review rules": true,
+  "W4 at least one trigger watches tool behaviour, not only committed outcomes": true,
+  "W5 every error mapped to an owner, an action and a rollback decision": true,
+  "W6 manual process named and kept as the fallback for every stage": true,
+  "W7 training and tool effects separated (2x2 with tool-off probe)": true,
+  "W8 rollback target pinned to a named previous version (never latest)": true
+}

@@ -1,0 +1,32 @@
+{
+ "learner": "L-21",
+ "role": "AN",
+ "background": "computer science graduate, two years writing Python, three weeks in treasury",
+ "diagnostic": "DIAG-MOV-01 v1.0",
+ "responses": {
+  "P1": "C",
+  "P2": "B",
+  "P3": "A",
+  "A1": "A",
+  "A2": "A",
+  "A3": "C",
+  "G1": "A",
+  "G2": "C",
+  "G3": "B",
+  "V1": "B",
+  "V2": "A",
+  "V3": "C",
+  "Y1": "A",
+  "Y2": "B",
+  "Y3": "C"
+ },
+ "work_sample": {
+  "task": "Sum the driver extract and state the month's movement for the pack (pack unit: CU millions).",
+  "script": "movement = sum(Fraction(r['amount']) for r in rows)  # extract amounts are in CU thousands",
+  "script_result": "2000",
+  "pack_sentence": "Fixed-term deposits rose by CU 2,000 million in November.",
+  "unit_tests_written": 3,
+  "unit_tests_passing": 3
+ },
+ "question": "Diagnose this learner. Name the root competency, cite the evidence, assign remediation, state which tasks they may not perform unaided, and plan the retest."
+}

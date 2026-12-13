@@ -1,0 +1,7 @@
+{
+  "id": "fig-25-2-monitor-rules",
+  "caption": "Figure 25.2: The unsupported-conclusion monitor under two rules. The weekly rule fires in week 2 on two results out of twenty-one, a false alarm, and again in weeks 7 and 8. The two-week pooled rule with a minimum denominator of 40 stays quiet in week 2 and fires in the same week as the weekly rule when release 2.2.1 arrives.",
+  "alt": "Line chart over weeks 1 to 8 with threshold 0.08. Weekly rate: 0.05, 0.095, 0.048, 0.05, 0.043, 0.043, 0.13, 0.174. Pooled rate from week 2: 0.073, 0.071, 0.049, 0.047, 0.043, 0.087, 0.152. Weeks 7 and 8 shaded for skill 2.2.1.",
+  "source": "labs/ch25_platform_observability/observability.py",
+  "data": "fig-25-2-monitor-rules.csv"
+}

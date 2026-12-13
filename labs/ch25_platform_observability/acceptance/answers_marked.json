@@ -1,0 +1,69 @@
+{
+  "marks": [
+    {
+      "answer_id": "ANS-1",
+      "criteria": {
+        "UQ1": true,
+        "UQ2": true,
+        "UQ3": true,
+        "UQ4": true,
+        "UQ5": true,
+        "UQ6": true
+      },
+      "score": 100,
+      "result": "PASS"
+    },
+    {
+      "answer_id": "ANS-2",
+      "criteria": {
+        "UQ1": false,
+        "UQ2": false,
+        "UQ3": false,
+        "UQ4": false,
+        "UQ5": false,
+        "UQ6": false
+      },
+      "score": 0,
+      "result": "FAIL"
+    },
+    {
+      "answer_id": "ANS-3",
+      "criteria": {
+        "UQ1": true,
+        "UQ2": true,
+        "UQ3": true,
+        "UQ4": false,
+        "UQ5": false,
+        "UQ6": false
+      },
+      "score": 60,
+      "result": "FAIL"
+    },
+    {
+      "answer_id": "ANS-4",
+      "criteria": {
+        "UQ1": true,
+        "UQ2": true,
+        "UQ3": true,
+        "UQ4": true,
+        "UQ5": false,
+        "UQ6": true
+      },
+      "score": 85,
+      "result": "PASS"
+    },
+    {
+      "answer_id": "ANS-5",
+      "criteria": {
+        "UQ1": true,
+        "UQ2": false,
+        "UQ3": false,
+        "UQ4": true,
+        "UQ5": false,
+        "UQ6": true
+      },
+      "score": 45,
+      "result": "FAIL"
+    }
+  ]
+}

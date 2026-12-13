@@ -1,0 +1,11 @@
+{
+  "id": "CH24-A",
+  "responses": [
+    "AMB-01a",
+    "AMB-01b"
+  ],
+  "term": "core deposits",
+  "movement_cu": 2000000,
+  "rubric": "RB-MOV-T v1 with calibration rules CR1-CR5",
+  "task": "Score both presentations, give one disposition for each, explain the treatment and state the escalation."
+}

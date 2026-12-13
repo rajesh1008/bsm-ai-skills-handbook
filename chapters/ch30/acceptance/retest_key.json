@@ -1,0 +1,12 @@
+{
+ "classes": {
+  "R-01": "HUMAN_TRANSFER",
+  "R-02": "SYSTEM_RELEASE",
+  "R-03": "CONTAMINATED",
+  "R-04": "CONTAMINATED",
+  "R-05": "HUMAN_TRANSFER",
+  "R-06": "SYSTEM_RELEASE",
+  "R-07": "CONTAMINATED",
+  "R-08": "SYSTEM_RELEASE"
+ }
+}

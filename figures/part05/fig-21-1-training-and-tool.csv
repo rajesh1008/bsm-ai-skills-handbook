@@ -1,0 +1,5 @@
+group,design,change_aided,change_tool_off
+G1,trained + tool,14,5
+G2,trained + no tool,8,8
+G3,untrained + tool,9,-1
+G4,untrained + no tool,2,2

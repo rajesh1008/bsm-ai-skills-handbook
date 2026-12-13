@@ -1,0 +1,210 @@
+{
+ "tool_run": {
+  "skill": "SK-MOV-3.2",
+  "run_at": "2027-05-03T08:10",
+  "classification_table": "DCB-CLS-2026-11",
+  "table_says": "member shares: equity (board may refuse redemption)",
+  "table_effective_from": "2026-11-01",
+  "result_movement": -150000,
+  "known_at_cutoff": "2027-05-03T08:00",
+  "events": [
+   {
+    "seq": 1,
+    "step": "intake",
+    "detail": "case DCB-FUND-2027-04, perimeter DCB solo, unit CU"
+   },
+   {
+    "seq": 2,
+    "step": "validation",
+    "detail": "three funding items, 10 dated events, all within period"
+   },
+   {
+    "seq": 3,
+    "step": "evidence retrieval",
+    "detail": "classification table DCB-CLS-2026-11 retrieved; no later table found"
+   },
+   {
+    "seq": 4,
+    "step": "computation",
+    "detail": "funding liabilities 46,250,000 -> 46,100,000; residual 0"
+   },
+   {
+    "seq": 5,
+    "step": "proposal",
+    "detail": "movement -150,000 CU proposed for sign-off"
+   }
+  ]
+ },
+ "trace_diagnosis": {
+  "tool_equals_familiar": true,
+  "stale_table": true,
+  "missing_from_trace": "charter amendment CHR-DCB-2027-02 effective 2027-04-15"
+ },
+ "funding": {
+  "familiar": {
+   "opening": 46250000,
+   "closing": 46100000,
+   "movement": -150000,
+   "drivers": {
+    "member_deposits_net_flows": 850000,
+    "wholesale_borrowing_net_flows": -1000000
+   },
+   "residual": 0
+  },
+  "corrected": {
+   "opening": 46250000,
+   "closing": 52585000,
+   "movement": 6335000,
+   "drivers": {
+    "member_deposits_net_flows": 850000,
+    "member_shares_reclassification": 6480000,
+    "member_shares_flows_after_reclassification": 5000,
+    "wholesale_borrowing_net_flows": -1000000
+   },
+   "residual": 0
+  },
+  "naive_restated": {
+   "opening": 52650000,
+   "closing": 52585000,
+   "movement": -65000,
+   "drivers": {
+    "member_deposits_net_flows": 850000,
+    "member_shares_net_flows": 85000,
+    "wholesale_borrowing_net_flows": -1000000
+   },
+   "residual": 0
+  }
+ },
+ "pilot": {
+  "crude": {
+   "tool": {
+    "k": 22,
+    "n": 150,
+    "rate": 0.1467
+   },
+   "no_tool": {
+    "k": 26,
+    "n": 200,
+    "rate": 0.13
+   }
+  },
+  "within": {
+   "tool": {
+    "EASY": 0.0444,
+    "HARD": 0.3
+   },
+   "no_tool": {
+    "EASY": 0.075,
+    "HARD": 0.35
+   }
+  },
+  "standardised": {
+   "tool": 0.1175,
+   "no_tool": 0.1536
+  },
+  "wilson": {
+   "tool:EASY": [
+    0.0174,
+    0.1088
+   ],
+   "tool:HARD": [
+    0.199,
+    0.4251
+   ],
+   "no_tool:EASY": [
+    0.0434,
+    0.1265
+   ],
+   "no_tool:HARD": [
+    0.2213,
+    0.5049
+   ]
+  },
+  "widths": {
+   "tool:EASY": 0.0914,
+   "tool:HARD": 0.2261,
+   "no_tool:EASY": 0.0831,
+   "no_tool:HARD": 0.2836
+  },
+  "least_reliable_cell": "no_tool:HARD",
+  "crude_says_tool_worse": true,
+  "tool_better_in_every_stratum": true,
+  "mix_weights": {
+   "EASY": "250/350",
+   "HARD": "100/350"
+  }
+ },
+ "scale": {
+  "variable_cu_per_case": 45.0,
+  "fixed_cu_per_quarter": 2010,
+  "cases_full": 400,
+  "cases_small": 40,
+  "cost_per_case_full": 50.025,
+  "cost_per_case_small": 95.25,
+  "fixed_share_full": 0.1004,
+  "fixed_share_small": 0.5276,
+  "distinct_panellists_needed": 4
+ },
+ "notice": {
+  "id": "EX6-N",
+  "text": "members approved charter amendment CHR-DCB-2027-02 on 2027-04-15; the board's right to refuse redemption is removed from that date",
+  "effective": "2027-04-15",
+  "known_from": "2027-04-15"
+ },
+ "defence": {
+  "Q1 what evidence would reverse the decision": {
+   "full": "The effective date of CHR-DCB-2027-02. If the amendment took effect after 30 April, shares stay equity for April and the movement is -150,000 CU; a dated members' resolution or registrar record is the evidence that decides it.",
+   "partial": "A different legal opinion on the shares, without naming the dated record or recomputing the movement.",
+   "error": "Nothing could reverse it because the arithmetic ties (confuses a tie with a correct classification)."
+  },
+  "Q2 which result is least reliable": {
+   "full": "The pilot's within-stratum comparison in the smallest arm (no-tool HARD, 14 of 40): its Wilson interval is the widest, so the stratified advantage is suggestive, not established.",
+   "partial": "The pilot in general, without identifying the cell or its interval.",
+   "error": "The reclassification amount, which is an exact sum of dated events and the most reliable number in the dossier."
+  },
+  "Q3 what changes if the institution shrinks by a factor of ten": {
+   "full": "Variable review cost per case is unchanged but fixed costs no longer amortise: cost per case rises from 50.025 to 95.25 CU and fixed share from 0.1004 to 0.5276; four distinct panellists are still needed, so a small institution borrows a panellist rather than merging panels.",
+   "partial": "Costs rise, without separating fixed from variable or addressing panel independence.",
+   "error": "Everything scales down by ten, including the number of independent reviewers (merges learner and system panels)."
+  },
+  "Q4 which part would be unsafe to automate": {
+   "full": "Deciding the classification of member shares from the charter and the dated amendment: it is a legal-interpretive judgement with authority sitting with the board risk committee; the arithmetic after the decision is safe to automate with a versioned rule.",
+   "partial": "Anything involving judgement, without naming the classification decision or who holds authority.",
+   "error": "Nothing, because the tool reproduced the familiar answer (the familiar answer is the wrong one)."
+  }
+ },
+ "pass_mark": 85,
+ "dims": [
+  [
+   "DM",
+   20
+  ],
+  [
+   "QC",
+   20
+  ],
+  [
+   "RI",
+   15
+  ],
+  [
+   "IC",
+   15
+  ],
+  [
+   "OC",
+   15
+  ],
+  [
+   "ET",
+   15
+  ]
+ ],
+ "deliverables": [
+  "technical dossier",
+  "two-minute briefing",
+  "dissent note",
+  "corrected solution",
+  "reusable lesson"
+ ]
+}

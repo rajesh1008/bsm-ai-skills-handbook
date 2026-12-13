@@ -1,0 +1,643 @@
+{
+ "registry_id": "SR-TRY-01",
+ "snapshot": "2026-12-01",
+ "owner_of_registry": "PO",
+ "note": "Synthetic software registry for the movement job. People, approvals and costs are fictional; amounts in CU.",
+ "policy": {
+  "RP-1": "Every entry names an accountable owner effective on every date the entry is active.",
+  "RP-2": "If the named owner has left or is absent, the named deputy acts as owner until reassignment; if the deputy is also unavailable, the holder of the fallback role is owner of last resort.",
+  "RP-3": "An approval names one consumer, one skill version, an approver and an expiry date (inclusive); a call outside a valid approval is refused.",
+  "RP-4": "No approval may run beyond the entry's retirement date.",
+  "RP-5": "A skill may only be called by another skill through an approval naming that skill as consumer, for a dependency version inside the declared range.",
+  "fallback_role": "PO"
+ },
+ "skills": [
+  {
+   "id": "SK-DEF-01",
+   "name": "Definition lookup",
+   "purpose": "Return the governing definition, permitted drivers and freshness rules for a balance-sheet line at a business date.",
+   "kind": "deterministic lookup",
+   "owner_history": [
+    {
+     "from": "2026-01-01",
+     "to": null,
+     "owner": "P-01",
+     "deputy": "P-02"
+    }
+   ],
+   "versions": [
+    {
+     "version": "1.0.0",
+     "status": "superseded",
+     "released": "2026-01-15",
+     "inputs": {
+      "line_code": "str"
+     },
+     "outputs": [
+      "definition_id",
+      "permitted_drivers"
+     ],
+     "permissions": {
+      "read": [
+       "definitions_store"
+      ],
+      "write": [],
+      "external": []
+     },
+     "dependencies": [
+      {
+       "source": "DEF-REG",
+       "version": "v2"
+      }
+     ],
+     "side_effects": [],
+     "failure_codes": [
+      {
+       "code": "DEF-404",
+       "meaning": "line code unknown",
+       "consumer_action": "stop; do not guess a neighbouring line",
+       "escalate_to": "DS"
+      },
+      {
+       "code": "DEF-503",
+       "meaning": "definitions store unavailable",
+       "consumer_action": "retry twice, then use the printed definition set and record the fallback",
+       "escalate_to": "PO"
+      }
+     ],
+     "cost": {
+      "unit": "CU",
+      "per_call": "0.002",
+      "fixed_per_month": "40"
+     }
+    },
+    {
+     "version": "1.1.0",
+     "status": "active",
+     "released": "2026-07-01",
+     "inputs": {
+      "line_code": "str",
+      "as_of": "date"
+     },
+     "outputs": [
+      "definition_id",
+      "definition_version",
+      "permitted_drivers",
+      "freshness_rules"
+     ],
+     "permissions": {
+      "read": [
+       "definitions_store"
+      ],
+      "write": [],
+      "external": []
+     },
+     "dependencies": [
+      {
+       "source": "DEF-REG",
+       "version": "v3"
+      }
+     ],
+     "side_effects": [],
+     "failure_codes": [
+      {
+       "code": "DEF-404",
+       "meaning": "line code unknown",
+       "consumer_action": "stop; do not guess a neighbouring line",
+       "escalate_to": "DS"
+      },
+      {
+       "code": "DEF-410",
+       "meaning": "definition superseded at as_of",
+       "consumer_action": "stop; request the definition effective at as_of",
+       "escalate_to": "DS"
+      },
+      {
+       "code": "DEF-503",
+       "meaning": "definitions store unavailable",
+       "consumer_action": "retry twice, then use the printed definition set and record the fallback",
+       "escalate_to": "PO"
+      }
+     ],
+     "cost": {
+      "unit": "CU",
+      "per_call": "0.002",
+      "fixed_per_month": "40"
+     }
+    }
+   ],
+   "approvals": [
+    {
+     "id": "APR-0101",
+     "consumer": "SK-REC-01",
+     "version": "1.1.0",
+     "approved_by": "P-05",
+     "from": "2026-07-01",
+     "expires": "2027-06-30"
+    },
+    {
+     "id": "APR-0102",
+     "consumer": "SK-COM-01",
+     "version": "1.1.0",
+     "approved_by": "P-05",
+     "from": "2026-07-01",
+     "expires": "2027-06-30"
+    },
+    {
+     "id": "APR-0103",
+     "consumer": "AN-DESK",
+     "version": "1.1.0",
+     "approved_by": "P-05",
+     "from": "2026-07-01",
+     "expires": "2028-01-31"
+    }
+   ],
+   "retirement": {
+    "criteria": [
+     "the enterprise glossary service reaches parity on every deposit line",
+     "the definitions store moves to schema v4"
+    ],
+    "date": "2027-12-31"
+   }
+  },
+  {
+   "id": "SK-REC-01",
+   "name": "Movement reconciliation",
+   "purpose": "Bridge one line's opening balance to its closing balance from driver extracts, flag stale or mislabelled evidence and report the residual (contract SC-MOV-01).",
+   "kind": "deterministic computation",
+   "owner_history": [
+    {
+     "from": "2026-03-01",
+     "to": null,
+     "owner": "P-03",
+     "deputy": "P-04"
+    }
+   ],
+   "versions": [
+    {
+     "version": "1.1.0",
+     "status": "superseded",
+     "released": "2026-05-01",
+     "inputs": {
+      "opening_snapshot": "SC-MOV-01 v1 snapshot",
+      "closing_snapshot": "SC-MOV-01 v1 snapshot",
+      "driver_extracts": "SC-MOV-01 v1 extract[]"
+     },
+     "outputs": [
+      "bridge",
+      "residual",
+      "freshness_flags"
+     ],
+     "permissions": {
+      "read": [
+       "deposit_extracts_account_level"
+      ],
+      "write": [],
+      "external": []
+     },
+     "dependencies": [
+      {
+       "skill": "SK-DEF-01",
+       "range": "^1.1"
+      }
+     ],
+     "side_effects": [],
+     "failure_codes": [
+      {
+       "code": "REC-RES",
+       "meaning": "residual is not zero",
+       "consumer_action": "do not release; escalate the residual",
+       "escalate_to": "AN"
+      },
+      {
+       "code": "REC-STALE",
+       "meaning": "a driver breaks a freshness rule",
+       "consumer_action": "do not release; escalate to the extract owner",
+       "escalate_to": "DS"
+      },
+      {
+       "code": "REC-SCHEMA",
+       "meaning": "input does not match the contract",
+       "consumer_action": "stop; contact the skill owner",
+       "escalate_to": "EN"
+      },
+      {
+       "code": "REC-DEP",
+       "meaning": "definition lookup unavailable",
+       "consumer_action": "stop; manual bridge with a check receipt",
+       "escalate_to": "AN"
+      }
+     ],
+     "cost": {
+      "unit": "CU",
+      "per_call": "0.05",
+      "fixed_per_month": "120"
+     }
+    },
+    {
+     "version": "2.0.0",
+     "status": "active",
+     "released": "2026-11-02",
+     "inputs": {
+      "opening_snapshot": "SC-MOV-01 v2 snapshot",
+      "closing_snapshot": "SC-MOV-01 v2 snapshot",
+      "driver_extracts": "SC-MOV-01 v2 extract[]"
+     },
+     "outputs": [
+      "bridge",
+      "residual",
+      "freshness_flags",
+      "check_receipt"
+     ],
+     "permissions": {
+      "read": [
+       "deposit_extracts_account_level"
+      ],
+      "write": [
+       "receipt_store"
+      ],
+      "external": []
+     },
+     "dependencies": [
+      {
+       "skill": "SK-DEF-01",
+       "range": "^1.1"
+      }
+     ],
+     "side_effects": [
+      "appends one check receipt per run to receipt_store (append-only)"
+     ],
+     "failure_codes": [
+      {
+       "code": "REC-RES",
+       "meaning": "residual is not zero",
+       "consumer_action": "do not release; escalate the residual",
+       "escalate_to": "AN"
+      },
+      {
+       "code": "REC-STALE",
+       "meaning": "a driver breaks a freshness rule",
+       "consumer_action": "do not release; escalate to the extract owner",
+       "escalate_to": "DS"
+      },
+      {
+       "code": "REC-SCHEMA",
+       "meaning": "input does not match the contract",
+       "consumer_action": "stop; contact the skill owner",
+       "escalate_to": "EN"
+      },
+      {
+       "code": "REC-DEP",
+       "meaning": "definition lookup unavailable",
+       "consumer_action": "stop; manual bridge with a check receipt",
+       "escalate_to": "AN"
+      },
+      {
+       "code": "REC-RCPT",
+       "meaning": "receipt store refused the write",
+       "consumer_action": "do not release; the pack has no receipt",
+       "escalate_to": "PO"
+      }
+     ],
+     "cost": {
+      "unit": "CU",
+      "per_call": "0.05",
+      "fixed_per_month": "120"
+     }
+    }
+   ],
+   "approvals": [
+    {
+     "id": "APR-0201",
+     "consumer": "AN-DESK",
+     "version": "1.1.0",
+     "approved_by": "P-05",
+     "from": "2026-05-01",
+     "expires": "2026-11-30"
+    },
+    {
+     "id": "APR-0202",
+     "consumer": "SK-COM-01",
+     "version": "1.1.0",
+     "approved_by": "P-05",
+     "from": "2026-06-01",
+     "expires": "2026-11-30"
+    },
+    {
+     "id": "APR-0204",
+     "consumer": "AN-DESK",
+     "version": "2.0.0",
+     "approved_by": "P-05",
+     "from": "2026-11-02",
+     "expires": "2027-05-31"
+    },
+    {
+     "id": "APR-0205",
+     "consumer": "SK-COM-01",
+     "version": "2.0.0",
+     "approved_by": "P-05",
+     "from": "2026-12-01",
+     "expires": "2027-05-31"
+    }
+   ],
+   "retirement": {
+    "criteria": [
+     "contract SC-MOV-01 v3 is released and approved",
+     "the deposit extracts move to a new feed"
+    ],
+    "date": "2028-06-30"
+   }
+  },
+  {
+   "id": "SK-COM-01",
+   "name": "Commentary generator",
+   "purpose": "Draft the month-end commentary for one line from a reconciled bridge, using approved templates; refuse when the bridge has a residual or a freshness flag.",
+   "kind": "template",
+   "owner_history": [
+    {
+     "from": "2026-04-01",
+     "to": "2026-10-14",
+     "owner": "P-03",
+     "deputy": "P-04"
+    },
+    {
+     "from": "2026-10-15",
+     "to": null,
+     "owner": "P-06",
+     "deputy": "P-07"
+    }
+   ],
+   "versions": [
+    {
+     "version": "1.2.0",
+     "status": "active",
+     "released": "2026-06-01",
+     "inputs": {
+      "bridge": "SK-REC-01 v1 output",
+      "template": "TPL-COM v4"
+     },
+     "outputs": [
+      "draft_commentary"
+     ],
+     "permissions": {
+      "read": [
+       "template_library"
+      ],
+      "write": [
+       "pack_drafts_folder"
+      ],
+      "external": []
+     },
+     "dependencies": [
+      {
+       "skill": "SK-REC-01",
+       "range": "^1.1"
+      },
+      {
+       "skill": "SK-DEF-01",
+       "range": "^1.1"
+      }
+     ],
+     "side_effects": [
+      "writes one draft file per line and month to pack_drafts_folder, replacing an earlier draft of the same line and month"
+     ],
+     "failure_codes": [
+      {
+       "code": "COM-RESIDUAL",
+       "meaning": "bridge has a non-zero residual",
+       "consumer_action": "no draft; analyst explains the residual first",
+       "escalate_to": "AN"
+      },
+      {
+       "code": "COM-STALE",
+       "meaning": "bridge carries a freshness flag",
+       "consumer_action": "no draft; resolve the flag first",
+       "escalate_to": "AN"
+      },
+      {
+       "code": "COM-TPL",
+       "meaning": "template missing or retired",
+       "consumer_action": "stop; contact the skill owner",
+       "escalate_to": "PO"
+      }
+     ],
+     "cost": {
+      "unit": "CU",
+      "per_call": "0.01",
+      "fixed_per_month": "25"
+     }
+    },
+    {
+     "version": "1.3.0",
+     "status": "pending",
+     "released": null,
+     "inputs": {
+      "bridge": "SK-REC-01 v2 output",
+      "receipt": "check_receipt",
+      "template": "TPL-COM v5"
+     },
+     "outputs": [
+      "draft_commentary",
+      "receipt_reference"
+     ],
+     "permissions": {
+      "read": [
+       "template_library",
+       "receipt_store"
+      ],
+      "write": [
+       "pack_drafts_folder"
+      ],
+      "external": []
+     },
+     "dependencies": [
+      {
+       "skill": "SK-REC-01",
+       "range": "^2.0"
+      },
+      {
+       "skill": "SK-DEF-01",
+       "range": "^1.1"
+      }
+     ],
+     "side_effects": [
+      "writes one draft file per line and month to pack_drafts_folder, replacing an earlier draft of the same line and month"
+     ],
+     "failure_codes": [
+      {
+       "code": "COM-RESIDUAL",
+       "meaning": "bridge has a non-zero residual",
+       "consumer_action": "no draft; analyst explains the residual first",
+       "escalate_to": "AN"
+      },
+      {
+       "code": "COM-STALE",
+       "meaning": "bridge carries a freshness flag",
+       "consumer_action": "no draft; resolve the flag first",
+       "escalate_to": "AN"
+      },
+      {
+       "code": "COM-NORCPT",
+       "meaning": "no check receipt for the bridge",
+       "consumer_action": "no draft; obtain the receipt",
+       "escalate_to": "AN"
+      },
+      {
+       "code": "COM-TPL",
+       "meaning": "template missing or retired",
+       "consumer_action": "stop; contact the skill owner",
+       "escalate_to": "PO"
+      }
+     ],
+     "cost": {
+      "unit": "CU",
+      "per_call": "0.01",
+      "fixed_per_month": "25"
+     }
+    },
+    {
+     "version": "2.0.0",
+     "status": "proposed",
+     "released": null,
+     "inputs": {
+      "bridge": "SK-REC-01 v2 output",
+      "receipt": "check_receipt",
+      "evidence_refs": "evidence reference[]"
+     },
+     "outputs": [
+      "draft_commentary",
+      "claim_evidence_map"
+     ],
+     "permissions": {
+      "read": [
+       "template_library",
+       "receipt_store"
+      ],
+      "write": [
+       "pack_drafts_folder"
+      ],
+      "external": [
+       "hosted language model endpoint"
+      ]
+     },
+     "dependencies": [
+      {
+       "skill": "SK-REC-01",
+       "range": "^2.0"
+      },
+      {
+       "skill": "SK-DEF-01",
+       "range": "^1.1"
+      }
+     ],
+     "side_effects": [
+      "writes one draft file per line and month to pack_drafts_folder, replacing an earlier draft of the same line and month",
+      "sends the aggregated bridge and driver labels to an external model endpoint"
+     ],
+     "failure_codes": [
+      {
+       "code": "COM-RESIDUAL",
+       "meaning": "bridge has a non-zero residual",
+       "consumer_action": "no draft; analyst explains the residual first",
+       "escalate_to": "AN"
+      },
+      {
+       "code": "COM-STALE",
+       "meaning": "bridge carries a freshness flag",
+       "consumer_action": "no draft; resolve the flag first",
+       "escalate_to": "AN"
+      },
+      {
+       "code": "COM-UNSUPPORTED",
+       "meaning": "a generated sentence cites no evidence or contradicts the bridge",
+       "consumer_action": "discard the draft; use the template version",
+       "escalate_to": "AN"
+      },
+      {
+       "code": "COM-EXT",
+       "meaning": "model endpoint unavailable or over budget",
+       "consumer_action": "fall back to the template version",
+       "escalate_to": "PO"
+      }
+     ],
+     "cost": {
+      "unit": "CU",
+      "per_call": "0.40",
+      "fixed_per_month": "60"
+     },
+     "kind": "language model"
+    }
+   ],
+   "approvals": [
+    {
+     "id": "APR-0301",
+     "consumer": "AN-DESK",
+     "version": "1.2.0",
+     "approved_by": "P-05",
+     "from": "2026-06-01",
+     "expires": "2026-11-30"
+    }
+   ],
+   "retirement": {
+    "criteria": [
+     "template TPL-COM is retired",
+     "an approved replacement passes the commentary benchmark"
+    ],
+    "date": "2027-06-30"
+   }
+  }
+ ],
+ "usage_november": {
+  "SK-DEF-01": 1240,
+  "SK-REC-01": 310,
+  "SK-COM-01": 95
+ },
+ "settings": {
+  "DOM": {
+   "name": "Domestic Bank",
+   "form": "one spreadsheet tab kept by the treasury generalist",
+   "review_date": "2026-11-01",
+   "reminder_days": 30,
+   "review_minutes": 30
+  },
+  "XBG": {
+   "name": "Cross-Border Group",
+   "form": "group registry with subsidiary deployments",
+   "account_level_sources": [
+    "deposit_extracts_account_level"
+   ],
+   "deployments": [
+    {
+     "skill": "SK-DEF-01",
+     "version": "1.1.0",
+     "scope": "group",
+     "config": "group definition set plus S2 crosswalk"
+    },
+    {
+     "skill": "SK-REC-01",
+     "version": "2.0.0",
+     "scope": "S2-local",
+     "config": "S2 extract feeds; receipt copied to group"
+    },
+    {
+     "skill": "SK-REC-01",
+     "version": "2.0.0",
+     "scope": "group",
+     "config": "proposed group-hosted run for all subsidiaries"
+    },
+    {
+     "skill": "SK-COM-01",
+     "version": "1.2.0",
+     "scope": "group",
+     "config": "aggregated bridge only"
+    }
+   ]
+  },
+  "DCB": {
+   "name": "Digital Cooperative Bank",
+   "form": "registry snapshot bundled with the offline tool",
+   "bundle_snapshot": "2026-11-15",
+   "check_date": "2026-12-07"
+  }
+ }
+}

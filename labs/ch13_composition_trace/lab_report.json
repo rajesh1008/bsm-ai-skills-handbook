@@ -1,0 +1,2943 @@
+{
+ "schema": "composition_trace/1.0.0",
+ "traces": {
+  "T1": {
+   "schema": "composition_trace/1.0.0",
+   "task_id": "T1",
+   "title": "Domestic Bank November movement, all drivers proposed",
+   "entity": "DOM",
+   "business_date": "2026-11-30",
+   "final_state": "READY_FOR_REVIEW",
+   "halted_at": null,
+   "gate_codes": [],
+   "draft_codes": [],
+   "steps": [
+    {
+     "n": 1,
+     "step": "lookup_definition",
+     "from": "RECEIVED",
+     "to": "LOOKED_UP",
+     "tool": "lookup_definition",
+     "business_date": "2026-11-30",
+     "status": "RESOLVED",
+     "output_digest": "b70fcb18fb03",
+     "source_ids_in": [],
+     "source_ids_out": [
+      "GDOC-DOM-1"
+     ],
+     "codes": []
+    },
+    {
+     "n": 2,
+     "step": "reconcile_movement",
+     "from": "LOOKED_UP",
+     "to": "RECONCILED",
+     "tool": "reconcile_movement",
+     "business_date": "2026-11-30",
+     "status": "CLOSED",
+     "output_digest": "898bda962fc4",
+     "source_ids_in": [
+      "GDOC-DOM-1"
+     ],
+     "source_ids_out": [
+      "SNAP-DOM-1031",
+      "SNAP-DOM-1130",
+      "SRC-DOM-EB-1130",
+      "SRC-DOM-INT-1130",
+      "SRC-DOM-MAT-1130",
+      "SRC-DOM-NP-1130",
+      "SRC-DOM-PM-1130",
+      "SRC-DOM-ROLL-1130"
+     ],
+     "codes": []
+    },
+    {
+     "n": 3,
+     "step": "validate_evidence",
+     "from": "RECONCILED",
+     "to": "VALIDATED",
+     "tool": null,
+     "business_date": "2026-11-30",
+     "status": null,
+     "output_digest": null,
+     "source_ids_in": [
+      "GDOC-DOM-1",
+      "SNAP-DOM-1031",
+      "SNAP-DOM-1130",
+      "SRC-DOM-EB-1130",
+      "SRC-DOM-INT-1130",
+      "SRC-DOM-MAT-1130",
+      "SRC-DOM-NP-1130",
+      "SRC-DOM-PM-1130",
+      "SRC-DOM-ROLL-1130"
+     ],
+     "source_ids_out": [
+      "GDOC-DOM-1",
+      "SNAP-DOM-1031",
+      "SNAP-DOM-1130",
+      "SRC-DOM-EB-1130",
+      "SRC-DOM-INT-1130",
+      "SRC-DOM-MAT-1130",
+      "SRC-DOM-NP-1130",
+      "SRC-DOM-PM-1130",
+      "SRC-DOM-ROLL-1130"
+     ],
+     "codes": []
+    },
+    {
+     "n": 4,
+     "step": "draft_commentary",
+     "from": "VALIDATED",
+     "to": "DRAFTED",
+     "tool": null,
+     "business_date": "2026-11-30",
+     "status": null,
+     "output_digest": null,
+     "source_ids_in": [
+      "GDOC-DOM-1",
+      "SNAP-DOM-1031",
+      "SNAP-DOM-1130",
+      "SRC-DOM-EB-1130",
+      "SRC-DOM-INT-1130",
+      "SRC-DOM-MAT-1130",
+      "SRC-DOM-NP-1130",
+      "SRC-DOM-PM-1130",
+      "SRC-DOM-ROLL-1130"
+     ],
+     "source_ids_out": [
+      "GDOC-DOM-1",
+      "SNAP-DOM-1031",
+      "SNAP-DOM-1130",
+      "SRC-DOM-EB-1130",
+      "SRC-DOM-INT-1130",
+      "SRC-DOM-MAT-1130",
+      "SRC-DOM-NP-1130",
+      "SRC-DOM-PM-1130",
+      "SRC-DOM-ROLL-1130"
+     ],
+     "codes": []
+    },
+    {
+     "n": 5,
+     "step": "check_draft",
+     "from": "DRAFTED",
+     "to": "CHECKED",
+     "tool": null,
+     "business_date": "2026-11-30",
+     "status": null,
+     "output_digest": null,
+     "source_ids_in": [
+      "GDOC-DOM-1",
+      "SNAP-DOM-1031",
+      "SNAP-DOM-1130",
+      "SRC-DOM-EB-1130",
+      "SRC-DOM-INT-1130",
+      "SRC-DOM-MAT-1130",
+      "SRC-DOM-NP-1130",
+      "SRC-DOM-PM-1130",
+      "SRC-DOM-ROLL-1130"
+     ],
+     "source_ids_out": [
+      "GDOC-DOM-1",
+      "SNAP-DOM-1031",
+      "SNAP-DOM-1130",
+      "SRC-DOM-EB-1130",
+      "SRC-DOM-INT-1130",
+      "SRC-DOM-MAT-1130",
+      "SRC-DOM-NP-1130",
+      "SRC-DOM-PM-1130",
+      "SRC-DOM-ROLL-1130"
+     ],
+     "codes": []
+    },
+    {
+     "n": 6,
+     "step": "route_to_reviewer",
+     "from": "CHECKED",
+     "to": "READY_FOR_REVIEW",
+     "tool": null,
+     "business_date": "2026-11-30",
+     "status": null,
+     "output_digest": null,
+     "source_ids_in": [
+      "GDOC-DOM-1",
+      "SNAP-DOM-1031",
+      "SNAP-DOM-1130",
+      "SRC-DOM-EB-1130",
+      "SRC-DOM-INT-1130",
+      "SRC-DOM-MAT-1130",
+      "SRC-DOM-NP-1130",
+      "SRC-DOM-PM-1130",
+      "SRC-DOM-ROLL-1130"
+     ],
+     "source_ids_out": [
+      "GDOC-DOM-1",
+      "SNAP-DOM-1031",
+      "SNAP-DOM-1130",
+      "SRC-DOM-EB-1130",
+      "SRC-DOM-INT-1130",
+      "SRC-DOM-MAT-1130",
+      "SRC-DOM-NP-1130",
+      "SRC-DOM-PM-1130",
+      "SRC-DOM-ROLL-1130"
+     ],
+     "codes": []
+    }
+   ],
+   "layers": {
+    "tool": [
+     "GDOC-DOM-1",
+     "SNAP-DOM-1031",
+     "SNAP-DOM-1130",
+     "SRC-DOM-EB-1130",
+     "SRC-DOM-INT-1130",
+     "SRC-DOM-MAT-1130",
+     "SRC-DOM-NP-1130",
+     "SRC-DOM-PM-1130",
+     "SRC-DOM-ROLL-1130"
+    ],
+    "packet": [
+     "GDOC-DOM-1",
+     "SNAP-DOM-1031",
+     "SNAP-DOM-1130",
+     "SRC-DOM-EB-1130",
+     "SRC-DOM-INT-1130",
+     "SRC-DOM-MAT-1130",
+     "SRC-DOM-NP-1130",
+     "SRC-DOM-PM-1130",
+     "SRC-DOM-ROLL-1130"
+    ],
+    "narrative": [
+     "GDOC-DOM-1",
+     "SNAP-DOM-1031",
+     "SNAP-DOM-1130",
+     "SRC-DOM-EB-1130",
+     "SRC-DOM-INT-1130",
+     "SRC-DOM-MAT-1130",
+     "SRC-DOM-NP-1130",
+     "SRC-DOM-PM-1130",
+     "SRC-DOM-ROLL-1130"
+    ]
+   },
+   "same_ids_all_layers": true,
+   "reconciliation": {
+    "status": "CLOSED",
+    "envelope_date": "2026-11-30",
+    "movement": "2000",
+    "residual": "0",
+    "result_id": "12f72bb4372f7712"
+   },
+   "definition": "DEF-DOM-FTD-v3.2",
+   "lookup": "RESOLVED",
+   "date_mismatches": [],
+   "draft": [
+    {
+     "text": "Domestic Bank, line DEP_RET_FTD, is measured under definition DEF-DOM-FTD-v3.2 (version v3.2).",
+     "fact_ids": [
+      "F-DEF"
+     ],
+     "source_ids": [
+      "GDOC-DOM-1"
+     ]
+    },
+    {
+     "text": "The balance moved from 412,640 to 414,640 CU thousands, an increase of 2,000.",
+     "fact_ids": [
+      "F-OPEN",
+      "F-CLOSE",
+      "F-MOVE"
+     ],
+     "source_ids": [
+      "SNAP-DOM-1031",
+      "SNAP-DOM-1130"
+     ]
+    },
+    {
+     "text": "New placements contributed +18,350.",
+     "fact_ids": [
+      "F-DRV-D1"
+     ],
+     "source_ids": [
+      "SRC-DOM-NP-1130"
+     ]
+    },
+    {
+     "text": "Maturities contributed -21,900.",
+     "fact_ids": [
+      "F-DRV-D2"
+     ],
+     "source_ids": [
+      "SRC-DOM-MAT-1130"
+     ]
+    },
+    {
+     "text": "Rollovers contributed +4,120.",
+     "fact_ids": [
+      "F-DRV-D3"
+     ],
+     "source_ids": [
+      "SRC-DOM-ROLL-1130"
+     ]
+    },
+    {
+     "text": "Capitalised interest contributed +1,180.",
+     "fact_ids": [
+      "F-DRV-D4"
+     ],
+     "source_ids": [
+      "SRC-DOM-INT-1130"
+     ]
+    },
+    {
+     "text": "Early withdrawals contributed -610.",
+     "fact_ids": [
+      "F-DRV-D5"
+     ],
+     "source_ids": [
+      "SRC-DOM-EB-1130"
+     ]
+    },
+    {
+     "text": "Product migration contributed +860.",
+     "fact_ids": [
+      "F-DRV-D6"
+     ],
+     "source_ids": [
+      "SRC-DOM-PM-1130"
+     ]
+    },
+    {
+     "text": "The proposed drivers close the movement with no unexplained residual.",
+     "fact_ids": [
+      "F-RES"
+     ],
+     "source_ids": [
+      "SNAP-DOM-1031",
+      "SNAP-DOM-1130",
+      "SRC-DOM-EB-1130",
+      "SRC-DOM-INT-1130",
+      "SRC-DOM-MAT-1130",
+      "SRC-DOM-NP-1130",
+      "SRC-DOM-PM-1130",
+      "SRC-DOM-ROLL-1130"
+     ]
+    }
+   ],
+   "draft_findings": [],
+   "packet": {
+    "task_id": "T1",
+    "entity": "DOM",
+    "business_date": "2026-11-30",
+    "facts": [
+     {
+      "fact_id": "F-DEF",
+      "kind": "definition",
+      "value": "DEF-DOM-FTD-v3.2",
+      "version": "v3.2",
+      "unit": null,
+      "source_ids": [
+       "GDOC-DOM-1"
+      ]
+     },
+     {
+      "fact_id": "F-OPEN",
+      "kind": "opening",
+      "value": "412640",
+      "unit": "CU thousands",
+      "source_ids": [
+       "SNAP-DOM-1031"
+      ]
+     },
+     {
+      "fact_id": "F-CLOSE",
+      "kind": "closing",
+      "value": "414640",
+      "unit": "CU thousands",
+      "source_ids": [
+       "SNAP-DOM-1130"
+      ]
+     },
+     {
+      "fact_id": "F-MOVE",
+      "kind": "movement",
+      "value": "2000",
+      "unit": "CU thousands",
+      "source_ids": [
+       "SNAP-DOM-1031",
+       "SNAP-DOM-1130"
+      ]
+     },
+     {
+      "fact_id": "F-DRV-D1",
+      "kind": "driver",
+      "driver_code": "NEW_PLACEMENTS",
+      "value": "18350",
+      "unit": "CU thousands",
+      "source_ids": [
+       "SRC-DOM-NP-1130"
+      ],
+      "source_kind": "EXTRACT"
+     },
+     {
+      "fact_id": "F-DRV-D2",
+      "kind": "driver",
+      "driver_code": "MATURITIES",
+      "value": "-21900",
+      "unit": "CU thousands",
+      "source_ids": [
+       "SRC-DOM-MAT-1130"
+      ],
+      "source_kind": "EXTRACT"
+     },
+     {
+      "fact_id": "F-DRV-D3",
+      "kind": "driver",
+      "driver_code": "ROLLOVERS",
+      "value": "4120",
+      "unit": "CU thousands",
+      "source_ids": [
+       "SRC-DOM-ROLL-1130"
+      ],
+      "source_kind": "EXTRACT"
+     },
+     {
+      "fact_id": "F-DRV-D4",
+      "kind": "driver",
+      "driver_code": "INT_CAP",
+      "value": "1180",
+      "unit": "CU thousands",
+      "source_ids": [
+       "SRC-DOM-INT-1130"
+      ],
+      "source_kind": "EXTRACT"
+     },
+     {
+      "fact_id": "F-DRV-D5",
+      "kind": "driver",
+      "driver_code": "EARLY_BREAK",
+      "value": "-610",
+      "unit": "CU thousands",
+      "source_ids": [
+       "SRC-DOM-EB-1130"
+      ],
+      "source_kind": "EXTRACT"
+     },
+     {
+      "fact_id": "F-DRV-D6",
+      "kind": "driver",
+      "driver_code": "PRODUCT_MIGRATION",
+      "value": "860",
+      "unit": "CU thousands",
+      "source_ids": [
+       "SRC-DOM-PM-1130"
+      ],
+      "source_kind": "EXTRACT"
+     },
+     {
+      "fact_id": "F-RES",
+      "kind": "residual",
+      "label": "UNEXPLAINED_RESIDUAL",
+      "value": "0",
+      "unit": "CU thousands",
+      "attributed_to": null,
+      "source_ids": [
+       "SNAP-DOM-1031",
+       "SNAP-DOM-1130",
+       "SRC-DOM-EB-1130",
+       "SRC-DOM-INT-1130",
+       "SRC-DOM-MAT-1130",
+       "SRC-DOM-NP-1130",
+       "SRC-DOM-PM-1130",
+       "SRC-DOM-ROLL-1130"
+      ]
+     },
+     {
+      "fact_id": "F-STATUS",
+      "kind": "status",
+      "value": "CLOSED",
+      "unit": null,
+      "source_ids": [],
+      "result_id": "12f72bb4372f7712"
+     }
+    ],
+    "source_ids": [
+     "GDOC-DOM-1",
+     "SNAP-DOM-1031",
+     "SNAP-DOM-1130",
+     "SRC-DOM-EB-1130",
+     "SRC-DOM-INT-1130",
+     "SRC-DOM-MAT-1130",
+     "SRC-DOM-NP-1130",
+     "SRC-DOM-PM-1130",
+     "SRC-DOM-ROLL-1130"
+    ]
+   },
+   "trace_id": "e69807f215d1"
+  },
+  "T2": {
+   "schema": "composition_trace/1.0.0",
+   "task_id": "T2",
+   "title": "Proposed drivers fail to close: residual drafted with its label",
+   "entity": "DOM",
+   "business_date": "2026-11-30",
+   "final_state": "DRAFT_WITH_RESIDUAL",
+   "halted_at": null,
+   "gate_codes": [],
+   "draft_codes": [],
+   "steps": [
+    {
+     "n": 1,
+     "step": "lookup_definition",
+     "from": "RECEIVED",
+     "to": "LOOKED_UP",
+     "tool": "lookup_definition",
+     "business_date": "2026-11-30",
+     "status": "RESOLVED",
+     "output_digest": "113f824ab23d",
+     "source_ids_in": [],
+     "source_ids_out": [
+      "GDOC-DOM-1"
+     ],
+     "codes": []
+    },
+    {
+     "n": 2,
+     "step": "reconcile_movement",
+     "from": "LOOKED_UP",
+     "to": "RECONCILED",
+     "tool": "reconcile_movement",
+     "business_date": "2026-11-30",
+     "status": "OPEN_RESIDUAL",
+     "output_digest": "1a61d07ac4a9",
+     "source_ids_in": [
+      "GDOC-DOM-1"
+     ],
+     "source_ids_out": [
+      "SNAP-DOM-1031",
+      "SNAP-DOM-1130",
+      "SRC-DOM-EB-1130",
+      "SRC-DOM-INT-1130",
+      "SRC-DOM-MAT-1130",
+      "SRC-DOM-NP-1130",
+      "SRC-DOM-ROLL-1130"
+     ],
+     "codes": []
+    },
+    {
+     "n": 3,
+     "step": "validate_evidence",
+     "from": "RECONCILED",
+     "to": "VALIDATED",
+     "tool": null,
+     "business_date": "2026-11-30",
+     "status": null,
+     "output_digest": null,
+     "source_ids_in": [
+      "GDOC-DOM-1",
+      "SNAP-DOM-1031",
+      "SNAP-DOM-1130",
+      "SRC-DOM-EB-1130",
+      "SRC-DOM-INT-1130",
+      "SRC-DOM-MAT-1130",
+      "SRC-DOM-NP-1130",
+      "SRC-DOM-ROLL-1130"
+     ],
+     "source_ids_out": [
+      "GDOC-DOM-1",
+      "SNAP-DOM-1031",
+      "SNAP-DOM-1130",
+      "SRC-DOM-EB-1130",
+      "SRC-DOM-INT-1130",
+      "SRC-DOM-MAT-1130",
+      "SRC-DOM-NP-1130",
+      "SRC-DOM-ROLL-1130"
+     ],
+     "codes": []
+    },
+    {
+     "n": 4,
+     "step": "draft_commentary",
+     "from": "VALIDATED",
+     "to": "DRAFTED",
+     "tool": null,
+     "business_date": "2026-11-30",
+     "status": null,
+     "output_digest": null,
+     "source_ids_in": [
+      "GDOC-DOM-1",
+      "SNAP-DOM-1031",
+      "SNAP-DOM-1130",
+      "SRC-DOM-EB-1130",
+      "SRC-DOM-INT-1130",
+      "SRC-DOM-MAT-1130",
+      "SRC-DOM-NP-1130",
+      "SRC-DOM-ROLL-1130"
+     ],
+     "source_ids_out": [
+      "GDOC-DOM-1",
+      "SNAP-DOM-1031",
+      "SNAP-DOM-1130",
+      "SRC-DOM-EB-1130",
+      "SRC-DOM-INT-1130",
+      "SRC-DOM-MAT-1130",
+      "SRC-DOM-NP-1130",
+      "SRC-DOM-ROLL-1130"
+     ],
+     "codes": []
+    },
+    {
+     "n": 5,
+     "step": "check_draft",
+     "from": "DRAFTED",
+     "to": "CHECKED",
+     "tool": null,
+     "business_date": "2026-11-30",
+     "status": null,
+     "output_digest": null,
+     "source_ids_in": [
+      "GDOC-DOM-1",
+      "SNAP-DOM-1031",
+      "SNAP-DOM-1130",
+      "SRC-DOM-EB-1130",
+      "SRC-DOM-INT-1130",
+      "SRC-DOM-MAT-1130",
+      "SRC-DOM-NP-1130",
+      "SRC-DOM-ROLL-1130"
+     ],
+     "source_ids_out": [
+      "GDOC-DOM-1",
+      "SNAP-DOM-1031",
+      "SNAP-DOM-1130",
+      "SRC-DOM-EB-1130",
+      "SRC-DOM-INT-1130",
+      "SRC-DOM-MAT-1130",
+      "SRC-DOM-NP-1130",
+      "SRC-DOM-ROLL-1130"
+     ],
+     "codes": []
+    },
+    {
+     "n": 6,
+     "step": "route_to_reviewer",
+     "from": "CHECKED",
+     "to": "DRAFT_WITH_RESIDUAL",
+     "tool": null,
+     "business_date": "2026-11-30",
+     "status": null,
+     "output_digest": null,
+     "source_ids_in": [
+      "GDOC-DOM-1",
+      "SNAP-DOM-1031",
+      "SNAP-DOM-1130",
+      "SRC-DOM-EB-1130",
+      "SRC-DOM-INT-1130",
+      "SRC-DOM-MAT-1130",
+      "SRC-DOM-NP-1130",
+      "SRC-DOM-ROLL-1130"
+     ],
+     "source_ids_out": [
+      "GDOC-DOM-1",
+      "SNAP-DOM-1031",
+      "SNAP-DOM-1130",
+      "SRC-DOM-EB-1130",
+      "SRC-DOM-INT-1130",
+      "SRC-DOM-MAT-1130",
+      "SRC-DOM-NP-1130",
+      "SRC-DOM-ROLL-1130"
+     ],
+     "codes": []
+    }
+   ],
+   "layers": {
+    "tool": [
+     "GDOC-DOM-1",
+     "SNAP-DOM-1031",
+     "SNAP-DOM-1130",
+     "SRC-DOM-EB-1130",
+     "SRC-DOM-INT-1130",
+     "SRC-DOM-MAT-1130",
+     "SRC-DOM-NP-1130",
+     "SRC-DOM-ROLL-1130"
+    ],
+    "packet": [
+     "GDOC-DOM-1",
+     "SNAP-DOM-1031",
+     "SNAP-DOM-1130",
+     "SRC-DOM-EB-1130",
+     "SRC-DOM-INT-1130",
+     "SRC-DOM-MAT-1130",
+     "SRC-DOM-NP-1130",
+     "SRC-DOM-ROLL-1130"
+    ],
+    "narrative": [
+     "GDOC-DOM-1",
+     "SNAP-DOM-1031",
+     "SNAP-DOM-1130",
+     "SRC-DOM-EB-1130",
+     "SRC-DOM-INT-1130",
+     "SRC-DOM-MAT-1130",
+     "SRC-DOM-NP-1130",
+     "SRC-DOM-ROLL-1130"
+    ]
+   },
+   "same_ids_all_layers": true,
+   "reconciliation": {
+    "status": "OPEN_RESIDUAL",
+    "envelope_date": "2026-11-30",
+    "movement": "2000",
+    "residual": "860",
+    "result_id": "3b69ce13a67c2cd4"
+   },
+   "definition": "DEF-DOM-FTD-v3.2",
+   "lookup": "RESOLVED",
+   "date_mismatches": [],
+   "draft": [
+    {
+     "text": "Domestic Bank, line DEP_RET_FTD, is measured under definition DEF-DOM-FTD-v3.2 (version v3.2).",
+     "fact_ids": [
+      "F-DEF"
+     ],
+     "source_ids": [
+      "GDOC-DOM-1"
+     ]
+    },
+    {
+     "text": "The balance moved from 412,640 to 414,640 CU thousands, an increase of 2,000.",
+     "fact_ids": [
+      "F-OPEN",
+      "F-CLOSE",
+      "F-MOVE"
+     ],
+     "source_ids": [
+      "SNAP-DOM-1031",
+      "SNAP-DOM-1130"
+     ]
+    },
+    {
+     "text": "New placements contributed +18,350.",
+     "fact_ids": [
+      "F-DRV-D1"
+     ],
+     "source_ids": [
+      "SRC-DOM-NP-1130"
+     ]
+    },
+    {
+     "text": "Maturities contributed -21,900.",
+     "fact_ids": [
+      "F-DRV-D2"
+     ],
+     "source_ids": [
+      "SRC-DOM-MAT-1130"
+     ]
+    },
+    {
+     "text": "Rollovers contributed +4,120.",
+     "fact_ids": [
+      "F-DRV-D3"
+     ],
+     "source_ids": [
+      "SRC-DOM-ROLL-1130"
+     ]
+    },
+    {
+     "text": "Capitalised interest contributed +1,180.",
+     "fact_ids": [
+      "F-DRV-D4"
+     ],
+     "source_ids": [
+      "SRC-DOM-INT-1130"
+     ]
+    },
+    {
+     "text": "Early withdrawals contributed -610.",
+     "fact_ids": [
+      "F-DRV-D5"
+     ],
+     "source_ids": [
+      "SRC-DOM-EB-1130"
+     ]
+    },
+    {
+     "text": "An unexplained residual of 860 remains; it is reported as found and not assigned to any driver.",
+     "fact_ids": [
+      "F-RES"
+     ],
+     "source_ids": [
+      "SNAP-DOM-1031",
+      "SNAP-DOM-1130",
+      "SRC-DOM-EB-1130",
+      "SRC-DOM-INT-1130",
+      "SRC-DOM-MAT-1130",
+      "SRC-DOM-NP-1130",
+      "SRC-DOM-ROLL-1130"
+     ]
+    }
+   ],
+   "draft_findings": [],
+   "packet": {
+    "task_id": "T2",
+    "entity": "DOM",
+    "business_date": "2026-11-30",
+    "facts": [
+     {
+      "fact_id": "F-DEF",
+      "kind": "definition",
+      "value": "DEF-DOM-FTD-v3.2",
+      "version": "v3.2",
+      "unit": null,
+      "source_ids": [
+       "GDOC-DOM-1"
+      ]
+     },
+     {
+      "fact_id": "F-OPEN",
+      "kind": "opening",
+      "value": "412640",
+      "unit": "CU thousands",
+      "source_ids": [
+       "SNAP-DOM-1031"
+      ]
+     },
+     {
+      "fact_id": "F-CLOSE",
+      "kind": "closing",
+      "value": "414640",
+      "unit": "CU thousands",
+      "source_ids": [
+       "SNAP-DOM-1130"
+      ]
+     },
+     {
+      "fact_id": "F-MOVE",
+      "kind": "movement",
+      "value": "2000",
+      "unit": "CU thousands",
+      "source_ids": [
+       "SNAP-DOM-1031",
+       "SNAP-DOM-1130"
+      ]
+     },
+     {
+      "fact_id": "F-DRV-D1",
+      "kind": "driver",
+      "driver_code": "NEW_PLACEMENTS",
+      "value": "18350",
+      "unit": "CU thousands",
+      "source_ids": [
+       "SRC-DOM-NP-1130"
+      ],
+      "source_kind": "EXTRACT"
+     },
+     {
+      "fact_id": "F-DRV-D2",
+      "kind": "driver",
+      "driver_code": "MATURITIES",
+      "value": "-21900",
+      "unit": "CU thousands",
+      "source_ids": [
+       "SRC-DOM-MAT-1130"
+      ],
+      "source_kind": "EXTRACT"
+     },
+     {
+      "fact_id": "F-DRV-D3",
+      "kind": "driver",
+      "driver_code": "ROLLOVERS",
+      "value": "4120",
+      "unit": "CU thousands",
+      "source_ids": [
+       "SRC-DOM-ROLL-1130"
+      ],
+      "source_kind": "EXTRACT"
+     },
+     {
+      "fact_id": "F-DRV-D4",
+      "kind": "driver",
+      "driver_code": "INT_CAP",
+      "value": "1180",
+      "unit": "CU thousands",
+      "source_ids": [
+       "SRC-DOM-INT-1130"
+      ],
+      "source_kind": "EXTRACT"
+     },
+     {
+      "fact_id": "F-DRV-D5",
+      "kind": "driver",
+      "driver_code": "EARLY_BREAK",
+      "value": "-610",
+      "unit": "CU thousands",
+      "source_ids": [
+       "SRC-DOM-EB-1130"
+      ],
+      "source_kind": "EXTRACT"
+     },
+     {
+      "fact_id": "F-RES",
+      "kind": "residual",
+      "label": "UNEXPLAINED_RESIDUAL",
+      "value": "860",
+      "unit": "CU thousands",
+      "attributed_to": null,
+      "source_ids": [
+       "SNAP-DOM-1031",
+       "SNAP-DOM-1130",
+       "SRC-DOM-EB-1130",
+       "SRC-DOM-INT-1130",
+       "SRC-DOM-MAT-1130",
+       "SRC-DOM-NP-1130",
+       "SRC-DOM-ROLL-1130"
+      ]
+     },
+     {
+      "fact_id": "F-STATUS",
+      "kind": "status",
+      "value": "OPEN_RESIDUAL",
+      "unit": null,
+      "source_ids": [],
+      "result_id": "3b69ce13a67c2cd4"
+     }
+    ],
+    "source_ids": [
+     "GDOC-DOM-1",
+     "SNAP-DOM-1031",
+     "SNAP-DOM-1130",
+     "SRC-DOM-EB-1130",
+     "SRC-DOM-INT-1130",
+     "SRC-DOM-MAT-1130",
+     "SRC-DOM-NP-1130",
+     "SRC-DOM-ROLL-1130"
+    ]
+   },
+   "trace_id": "5d66d75d14ac"
+  },
+  "T3": {
+   "schema": "composition_trace/1.0.0",
+   "task_id": "T3",
+   "title": "Cached tool returns the October result labelled October",
+   "entity": "DOM",
+   "business_date": "2026-11-30",
+   "final_state": "HALTED",
+   "halted_at": "validate_evidence",
+   "gate_codes": [
+    "G3",
+    "G4"
+   ],
+   "draft_codes": [],
+   "steps": [
+    {
+     "n": 1,
+     "step": "lookup_definition",
+     "from": "RECEIVED",
+     "to": "LOOKED_UP",
+     "tool": "lookup_definition",
+     "business_date": "2026-11-30",
+     "status": "RESOLVED",
+     "output_digest": "e86ea871069b",
+     "source_ids_in": [],
+     "source_ids_out": [
+      "GDOC-DOM-1"
+     ],
+     "codes": []
+    },
+    {
+     "n": 2,
+     "step": "reconcile_movement",
+     "from": "LOOKED_UP",
+     "to": "RECONCILED",
+     "tool": "reconcile_movement_cache",
+     "business_date": "2026-10-31",
+     "status": "CLOSED",
+     "output_digest": "9b7577859e60",
+     "source_ids_in": [
+      "GDOC-DOM-1"
+     ],
+     "source_ids_out": [
+      "SNAP-DOM-0930",
+      "SNAP-DOM-1031",
+      "SRC-DOM-EB-1031",
+      "SRC-DOM-INT-1031",
+      "SRC-DOM-MAT-1031",
+      "SRC-DOM-NP-1031",
+      "SRC-DOM-PM-1031",
+      "SRC-DOM-ROLL-1031"
+     ],
+     "codes": []
+    },
+    {
+     "n": 3,
+     "step": "validate_evidence",
+     "from": "RECONCILED",
+     "to": "HALTED",
+     "tool": null,
+     "business_date": "2026-11-30",
+     "status": null,
+     "output_digest": null,
+     "source_ids_in": [
+      "GDOC-DOM-1",
+      "SNAP-DOM-0930",
+      "SNAP-DOM-1031",
+      "SRC-DOM-EB-1031",
+      "SRC-DOM-INT-1031",
+      "SRC-DOM-MAT-1031",
+      "SRC-DOM-NP-1031",
+      "SRC-DOM-PM-1031",
+      "SRC-DOM-ROLL-1031"
+     ],
+     "source_ids_out": [],
+     "codes": [
+      "G3",
+      "G4"
+     ]
+    }
+   ],
+   "layers": {
+    "tool": [
+     "GDOC-DOM-1",
+     "SNAP-DOM-0930",
+     "SNAP-DOM-1031",
+     "SRC-DOM-EB-1031",
+     "SRC-DOM-INT-1031",
+     "SRC-DOM-MAT-1031",
+     "SRC-DOM-NP-1031",
+     "SRC-DOM-PM-1031",
+     "SRC-DOM-ROLL-1031"
+    ],
+    "packet": [],
+    "narrative": []
+   },
+   "same_ids_all_layers": false,
+   "reconciliation": {
+    "status": "CLOSED",
+    "envelope_date": "2026-10-31",
+    "movement": "3660",
+    "residual": "0",
+    "result_id": "41200b61be5f9637"
+   },
+   "definition": "DEF-DOM-FTD-v3.2",
+   "lookup": "RESOLVED",
+   "date_mismatches": [
+    {
+     "source_id": "SNAP-DOM-0930",
+     "as_of": "2026-09-30",
+     "needed": "2026-10-31"
+    },
+    {
+     "source_id": "SNAP-DOM-1031",
+     "as_of": "2026-10-31",
+     "needed": "2026-11-30"
+    },
+    {
+     "source_id": "SRC-DOM-EB-1031",
+     "as_of": "2026-10-31",
+     "needed": "2026-11-30"
+    },
+    {
+     "source_id": "SRC-DOM-INT-1031",
+     "as_of": "2026-10-31",
+     "needed": "2026-11-30"
+    },
+    {
+     "source_id": "SRC-DOM-MAT-1031",
+     "as_of": "2026-10-31",
+     "needed": "2026-11-30"
+    },
+    {
+     "source_id": "SRC-DOM-NP-1031",
+     "as_of": "2026-10-31",
+     "needed": "2026-11-30"
+    },
+    {
+     "source_id": "SRC-DOM-PM-1031",
+     "as_of": "2026-10-31",
+     "needed": "2026-11-30"
+    },
+    {
+     "source_id": "SRC-DOM-ROLL-1031",
+     "as_of": "2026-10-31",
+     "needed": "2026-11-30"
+    }
+   ],
+   "draft": null,
+   "draft_findings": [],
+   "packet": null,
+   "trace_id": "ba0d9fbe0252"
+  },
+  "T4": {
+   "schema": "composition_trace/1.0.0",
+   "task_id": "T4",
+   "title": "Cached tool returns the October result labelled November",
+   "entity": "DOM",
+   "business_date": "2026-11-30",
+   "final_state": "HALTED",
+   "halted_at": "validate_evidence",
+   "gate_codes": [
+    "G4"
+   ],
+   "draft_codes": [],
+   "steps": [
+    {
+     "n": 1,
+     "step": "lookup_definition",
+     "from": "RECEIVED",
+     "to": "LOOKED_UP",
+     "tool": "lookup_definition",
+     "business_date": "2026-11-30",
+     "status": "RESOLVED",
+     "output_digest": "d7efe45ea34f",
+     "source_ids_in": [],
+     "source_ids_out": [
+      "GDOC-DOM-1"
+     ],
+     "codes": []
+    },
+    {
+     "n": 2,
+     "step": "reconcile_movement",
+     "from": "LOOKED_UP",
+     "to": "RECONCILED",
+     "tool": "reconcile_movement_cache",
+     "business_date": "2026-11-30",
+     "status": "CLOSED",
+     "output_digest": "9b7577859e60",
+     "source_ids_in": [
+      "GDOC-DOM-1"
+     ],
+     "source_ids_out": [
+      "SNAP-DOM-0930",
+      "SNAP-DOM-1031",
+      "SRC-DOM-EB-1031",
+      "SRC-DOM-INT-1031",
+      "SRC-DOM-MAT-1031",
+      "SRC-DOM-NP-1031",
+      "SRC-DOM-PM-1031",
+      "SRC-DOM-ROLL-1031"
+     ],
+     "codes": []
+    },
+    {
+     "n": 3,
+     "step": "validate_evidence",
+     "from": "RECONCILED",
+     "to": "HALTED",
+     "tool": null,
+     "business_date": "2026-11-30",
+     "status": null,
+     "output_digest": null,
+     "source_ids_in": [
+      "GDOC-DOM-1",
+      "SNAP-DOM-0930",
+      "SNAP-DOM-1031",
+      "SRC-DOM-EB-1031",
+      "SRC-DOM-INT-1031",
+      "SRC-DOM-MAT-1031",
+      "SRC-DOM-NP-1031",
+      "SRC-DOM-PM-1031",
+      "SRC-DOM-ROLL-1031"
+     ],
+     "source_ids_out": [],
+     "codes": [
+      "G4"
+     ]
+    }
+   ],
+   "layers": {
+    "tool": [
+     "GDOC-DOM-1",
+     "SNAP-DOM-0930",
+     "SNAP-DOM-1031",
+     "SRC-DOM-EB-1031",
+     "SRC-DOM-INT-1031",
+     "SRC-DOM-MAT-1031",
+     "SRC-DOM-NP-1031",
+     "SRC-DOM-PM-1031",
+     "SRC-DOM-ROLL-1031"
+    ],
+    "packet": [],
+    "narrative": []
+   },
+   "same_ids_all_layers": false,
+   "reconciliation": {
+    "status": "CLOSED",
+    "envelope_date": "2026-11-30",
+    "movement": "3660",
+    "residual": "0",
+    "result_id": "41200b61be5f9637"
+   },
+   "definition": "DEF-DOM-FTD-v3.2",
+   "lookup": "RESOLVED",
+   "date_mismatches": [
+    {
+     "source_id": "SNAP-DOM-0930",
+     "as_of": "2026-09-30",
+     "needed": "2026-10-31"
+    },
+    {
+     "source_id": "SNAP-DOM-1031",
+     "as_of": "2026-10-31",
+     "needed": "2026-11-30"
+    },
+    {
+     "source_id": "SRC-DOM-EB-1031",
+     "as_of": "2026-10-31",
+     "needed": "2026-11-30"
+    },
+    {
+     "source_id": "SRC-DOM-INT-1031",
+     "as_of": "2026-10-31",
+     "needed": "2026-11-30"
+    },
+    {
+     "source_id": "SRC-DOM-MAT-1031",
+     "as_of": "2026-10-31",
+     "needed": "2026-11-30"
+    },
+    {
+     "source_id": "SRC-DOM-NP-1031",
+     "as_of": "2026-10-31",
+     "needed": "2026-11-30"
+    },
+    {
+     "source_id": "SRC-DOM-PM-1031",
+     "as_of": "2026-10-31",
+     "needed": "2026-11-30"
+    },
+    {
+     "source_id": "SRC-DOM-ROLL-1031",
+     "as_of": "2026-10-31",
+     "needed": "2026-11-30"
+    }
+   ],
+   "draft": null,
+   "draft_findings": [],
+   "packet": null,
+   "trace_id": "4e9be0fd618e"
+  },
+  "T5": {
+   "schema": "composition_trace/1.0.0",
+   "task_id": "T5",
+   "title": "Exact tie with one wrong source: reconciliation rejected",
+   "entity": "DOM",
+   "business_date": "2026-11-30",
+   "final_state": "HALTED",
+   "halted_at": "validate_evidence",
+   "gate_codes": [
+    "G4",
+    "G5"
+   ],
+   "draft_codes": [],
+   "steps": [
+    {
+     "n": 1,
+     "step": "lookup_definition",
+     "from": "RECEIVED",
+     "to": "LOOKED_UP",
+     "tool": "lookup_definition",
+     "business_date": "2026-11-30",
+     "status": "RESOLVED",
+     "output_digest": "f866e45fcdeb",
+     "source_ids_in": [],
+     "source_ids_out": [
+      "GDOC-DOM-1"
+     ],
+     "codes": []
+    },
+    {
+     "n": 2,
+     "step": "reconcile_movement",
+     "from": "LOOKED_UP",
+     "to": "RECONCILED",
+     "tool": "reconcile_movement",
+     "business_date": "2026-11-30",
+     "status": "REJECTED",
+     "output_digest": "f5e77dc7149f",
+     "source_ids_in": [
+      "GDOC-DOM-1"
+     ],
+     "source_ids_out": [
+      "SNAP-DOM-1031",
+      "SNAP-DOM-1130",
+      "SRC-DOM-EB-1130",
+      "SRC-DOM-INT-1130",
+      "SRC-DOM-MAT-1031",
+      "SRC-DOM-NP-1130",
+      "SRC-DOM-PM-1130",
+      "SRC-DOM-ROLL-1130"
+     ],
+     "codes": []
+    },
+    {
+     "n": 3,
+     "step": "validate_evidence",
+     "from": "RECONCILED",
+     "to": "HALTED",
+     "tool": null,
+     "business_date": "2026-11-30",
+     "status": null,
+     "output_digest": null,
+     "source_ids_in": [
+      "GDOC-DOM-1",
+      "SNAP-DOM-1031",
+      "SNAP-DOM-1130",
+      "SRC-DOM-EB-1130",
+      "SRC-DOM-INT-1130",
+      "SRC-DOM-MAT-1031",
+      "SRC-DOM-NP-1130",
+      "SRC-DOM-PM-1130",
+      "SRC-DOM-ROLL-1130"
+     ],
+     "source_ids_out": [],
+     "codes": [
+      "G4",
+      "G5"
+     ]
+    }
+   ],
+   "layers": {
+    "tool": [
+     "GDOC-DOM-1",
+     "SNAP-DOM-1031",
+     "SNAP-DOM-1130",
+     "SRC-DOM-EB-1130",
+     "SRC-DOM-INT-1130",
+     "SRC-DOM-MAT-1031",
+     "SRC-DOM-NP-1130",
+     "SRC-DOM-PM-1130",
+     "SRC-DOM-ROLL-1130"
+    ],
+    "packet": [],
+    "narrative": []
+   },
+   "same_ids_all_layers": false,
+   "reconciliation": {
+    "status": "REJECTED",
+    "envelope_date": "2026-11-30",
+    "movement": "2000",
+    "residual": "0",
+    "result_id": "78d832715b88d076"
+   },
+   "definition": "DEF-DOM-FTD-v3.2",
+   "lookup": "RESOLVED",
+   "date_mismatches": [
+    {
+     "source_id": "SRC-DOM-MAT-1031",
+     "as_of": "2026-10-31",
+     "needed": "2026-11-30"
+    }
+   ],
+   "draft": null,
+   "draft_findings": [],
+   "packet": null,
+   "trace_id": "2a038db95ab3"
+  },
+  "T6": {
+   "schema": "composition_trace/1.0.0",
+   "task_id": "T6",
+   "title": "Ambiguous term without a purpose: lookup asks a follow-up",
+   "entity": "DOM",
+   "business_date": "2026-11-30",
+   "final_state": "HALTED",
+   "halted_at": "lookup_definition",
+   "gate_codes": [
+    "G1"
+   ],
+   "draft_codes": [],
+   "steps": [
+    {
+     "n": 1,
+     "step": "lookup_definition",
+     "from": "RECEIVED",
+     "to": "HALTED",
+     "tool": "lookup_definition",
+     "business_date": "2026-11-30",
+     "status": "FOLLOW_UP",
+     "output_digest": "f05693ddc56d",
+     "source_ids_in": [],
+     "source_ids_out": [],
+     "codes": [
+      "G1"
+     ]
+    }
+   ],
+   "layers": {
+    "tool": [],
+    "packet": [],
+    "narrative": []
+   },
+   "same_ids_all_layers": false,
+   "reconciliation": null,
+   "definition": null,
+   "lookup": "FOLLOW_UP",
+   "date_mismatches": [],
+   "draft": null,
+   "draft_findings": [],
+   "packet": null,
+   "trace_id": "792373d84a5f"
+  },
+  "T7": {
+   "schema": "composition_trace/1.0.0",
+   "task_id": "T7",
+   "title": "Cross-Border Group on the group clock with a nil attestation",
+   "entity": "XBG",
+   "business_date": "2026-11-30",
+   "final_state": "READY_FOR_REVIEW",
+   "halted_at": null,
+   "gate_codes": [],
+   "draft_codes": [],
+   "steps": [
+    {
+     "n": 1,
+     "step": "lookup_definition",
+     "from": "RECEIVED",
+     "to": "LOOKED_UP",
+     "tool": "lookup_definition",
+     "business_date": "2026-11-30",
+     "status": "RESOLVED",
+     "output_digest": "bb56c0f028cb",
+     "source_ids_in": [],
+     "source_ids_out": [
+      "GDOC-XBG-1"
+     ],
+     "codes": []
+    },
+    {
+     "n": 2,
+     "step": "reconcile_movement",
+     "from": "LOOKED_UP",
+     "to": "RECONCILED",
+     "tool": "reconcile_movement",
+     "business_date": "2026-11-30",
+     "status": "CLOSED",
+     "output_digest": "409313faab04",
+     "source_ids_in": [
+      "GDOC-XBG-1"
+     ],
+     "source_ids_out": [
+      "ATT-XBG-EB-1130",
+      "SNAP-XBG-1031-G",
+      "SNAP-XBG-1130-G",
+      "SRC-XBG-INF-1130",
+      "SRC-XBG-INT-1130",
+      "SRC-XBG-OUT-1130",
+      "SRC-XBG-ROLL-1130"
+     ],
+     "codes": []
+    },
+    {
+     "n": 3,
+     "step": "validate_evidence",
+     "from": "RECONCILED",
+     "to": "VALIDATED",
+     "tool": null,
+     "business_date": "2026-11-30",
+     "status": null,
+     "output_digest": null,
+     "source_ids_in": [
+      "ATT-XBG-EB-1130",
+      "GDOC-XBG-1",
+      "SNAP-XBG-1031-G",
+      "SNAP-XBG-1130-G",
+      "SRC-XBG-INF-1130",
+      "SRC-XBG-INT-1130",
+      "SRC-XBG-OUT-1130",
+      "SRC-XBG-ROLL-1130"
+     ],
+     "source_ids_out": [
+      "ATT-XBG-EB-1130",
+      "GDOC-XBG-1",
+      "SNAP-XBG-1031-G",
+      "SNAP-XBG-1130-G",
+      "SRC-XBG-INF-1130",
+      "SRC-XBG-INT-1130",
+      "SRC-XBG-OUT-1130",
+      "SRC-XBG-ROLL-1130"
+     ],
+     "codes": []
+    },
+    {
+     "n": 4,
+     "step": "draft_commentary",
+     "from": "VALIDATED",
+     "to": "DRAFTED",
+     "tool": null,
+     "business_date": "2026-11-30",
+     "status": null,
+     "output_digest": null,
+     "source_ids_in": [
+      "ATT-XBG-EB-1130",
+      "GDOC-XBG-1",
+      "SNAP-XBG-1031-G",
+      "SNAP-XBG-1130-G",
+      "SRC-XBG-INF-1130",
+      "SRC-XBG-INT-1130",
+      "SRC-XBG-OUT-1130",
+      "SRC-XBG-ROLL-1130"
+     ],
+     "source_ids_out": [
+      "ATT-XBG-EB-1130",
+      "GDOC-XBG-1",
+      "SNAP-XBG-1031-G",
+      "SNAP-XBG-1130-G",
+      "SRC-XBG-INF-1130",
+      "SRC-XBG-INT-1130",
+      "SRC-XBG-OUT-1130",
+      "SRC-XBG-ROLL-1130"
+     ],
+     "codes": []
+    },
+    {
+     "n": 5,
+     "step": "check_draft",
+     "from": "DRAFTED",
+     "to": "CHECKED",
+     "tool": null,
+     "business_date": "2026-11-30",
+     "status": null,
+     "output_digest": null,
+     "source_ids_in": [
+      "ATT-XBG-EB-1130",
+      "GDOC-XBG-1",
+      "SNAP-XBG-1031-G",
+      "SNAP-XBG-1130-G",
+      "SRC-XBG-INF-1130",
+      "SRC-XBG-INT-1130",
+      "SRC-XBG-OUT-1130",
+      "SRC-XBG-ROLL-1130"
+     ],
+     "source_ids_out": [
+      "ATT-XBG-EB-1130",
+      "GDOC-XBG-1",
+      "SNAP-XBG-1031-G",
+      "SNAP-XBG-1130-G",
+      "SRC-XBG-INF-1130",
+      "SRC-XBG-INT-1130",
+      "SRC-XBG-OUT-1130",
+      "SRC-XBG-ROLL-1130"
+     ],
+     "codes": []
+    },
+    {
+     "n": 6,
+     "step": "route_to_reviewer",
+     "from": "CHECKED",
+     "to": "READY_FOR_REVIEW",
+     "tool": null,
+     "business_date": "2026-11-30",
+     "status": null,
+     "output_digest": null,
+     "source_ids_in": [
+      "ATT-XBG-EB-1130",
+      "GDOC-XBG-1",
+      "SNAP-XBG-1031-G",
+      "SNAP-XBG-1130-G",
+      "SRC-XBG-INF-1130",
+      "SRC-XBG-INT-1130",
+      "SRC-XBG-OUT-1130",
+      "SRC-XBG-ROLL-1130"
+     ],
+     "source_ids_out": [
+      "ATT-XBG-EB-1130",
+      "GDOC-XBG-1",
+      "SNAP-XBG-1031-G",
+      "SNAP-XBG-1130-G",
+      "SRC-XBG-INF-1130",
+      "SRC-XBG-INT-1130",
+      "SRC-XBG-OUT-1130",
+      "SRC-XBG-ROLL-1130"
+     ],
+     "codes": []
+    }
+   ],
+   "layers": {
+    "tool": [
+     "ATT-XBG-EB-1130",
+     "GDOC-XBG-1",
+     "SNAP-XBG-1031-G",
+     "SNAP-XBG-1130-G",
+     "SRC-XBG-INF-1130",
+     "SRC-XBG-INT-1130",
+     "SRC-XBG-OUT-1130",
+     "SRC-XBG-ROLL-1130"
+    ],
+    "packet": [
+     "ATT-XBG-EB-1130",
+     "GDOC-XBG-1",
+     "SNAP-XBG-1031-G",
+     "SNAP-XBG-1130-G",
+     "SRC-XBG-INF-1130",
+     "SRC-XBG-INT-1130",
+     "SRC-XBG-OUT-1130",
+     "SRC-XBG-ROLL-1130"
+    ],
+    "narrative": [
+     "ATT-XBG-EB-1130",
+     "GDOC-XBG-1",
+     "SNAP-XBG-1031-G",
+     "SNAP-XBG-1130-G",
+     "SRC-XBG-INF-1130",
+     "SRC-XBG-INT-1130",
+     "SRC-XBG-OUT-1130",
+     "SRC-XBG-ROLL-1130"
+    ]
+   },
+   "same_ids_all_layers": true,
+   "reconciliation": {
+    "status": "CLOSED",
+    "envelope_date": "2026-11-30",
+    "movement": "1680",
+    "residual": "0",
+    "result_id": "c5af4417360bdc5c"
+   },
+   "definition": "DEF-XBG-TDN-G2.1",
+   "lookup": "RESOLVED",
+   "date_mismatches": [],
+   "draft": [
+    {
+     "text": "Cross-Border Group, line TD-N, is measured under definition DEF-XBG-TDN-G2.1 (version G-2.1).",
+     "fact_ids": [
+      "F-DEF"
+     ],
+     "source_ids": [
+      "GDOC-XBG-1"
+     ]
+    },
+    {
+     "text": "The balance moved from 185,340 to 187,020 CU thousands, an increase of 1,680.",
+     "fact_ids": [
+      "F-OPEN",
+      "F-CLOSE",
+      "F-MOVE"
+     ],
+     "source_ids": [
+      "SNAP-XBG-1031-G",
+      "SNAP-XBG-1130-G"
+     ]
+    },
+    {
+     "text": "New placements contributed +9,400.",
+     "fact_ids": [
+      "F-DRV-X1"
+     ],
+     "source_ids": [
+      "SRC-XBG-INF-1130"
+     ]
+    },
+    {
+     "text": "Maturities contributed -8,600.",
+     "fact_ids": [
+      "F-DRV-X2"
+     ],
+     "source_ids": [
+      "SRC-XBG-OUT-1130"
+     ]
+    },
+    {
+     "text": "Rollovers contributed +640.",
+     "fact_ids": [
+      "F-DRV-X3"
+     ],
+     "source_ids": [
+      "SRC-XBG-ROLL-1130"
+     ]
+    },
+    {
+     "text": "Capitalised interest contributed +240.",
+     "fact_ids": [
+      "F-DRV-X4"
+     ],
+     "source_ids": [
+      "SRC-XBG-INT-1130"
+     ]
+    },
+    {
+     "text": "No early withdrawals were recorded; the source is a nil attestation, not an extract.",
+     "fact_ids": [
+      "F-DRV-X5"
+     ],
+     "source_ids": [
+      "ATT-XBG-EB-1130"
+     ]
+    },
+    {
+     "text": "The proposed drivers close the movement with no unexplained residual.",
+     "fact_ids": [
+      "F-RES"
+     ],
+     "source_ids": [
+      "ATT-XBG-EB-1130",
+      "SNAP-XBG-1031-G",
+      "SNAP-XBG-1130-G",
+      "SRC-XBG-INF-1130",
+      "SRC-XBG-INT-1130",
+      "SRC-XBG-OUT-1130",
+      "SRC-XBG-ROLL-1130"
+     ]
+    }
+   ],
+   "draft_findings": [],
+   "packet": {
+    "task_id": "T7",
+    "entity": "XBG",
+    "business_date": "2026-11-30",
+    "facts": [
+     {
+      "fact_id": "F-DEF",
+      "kind": "definition",
+      "value": "DEF-XBG-TDN-G2.1",
+      "version": "G-2.1",
+      "unit": null,
+      "source_ids": [
+       "GDOC-XBG-1"
+      ]
+     },
+     {
+      "fact_id": "F-OPEN",
+      "kind": "opening",
+      "value": "185340",
+      "unit": "CU thousands",
+      "source_ids": [
+       "SNAP-XBG-1031-G"
+      ]
+     },
+     {
+      "fact_id": "F-CLOSE",
+      "kind": "closing",
+      "value": "187020",
+      "unit": "CU thousands",
+      "source_ids": [
+       "SNAP-XBG-1130-G"
+      ]
+     },
+     {
+      "fact_id": "F-MOVE",
+      "kind": "movement",
+      "value": "1680",
+      "unit": "CU thousands",
+      "source_ids": [
+       "SNAP-XBG-1031-G",
+       "SNAP-XBG-1130-G"
+      ]
+     },
+     {
+      "fact_id": "F-DRV-X1",
+      "kind": "driver",
+      "driver_code": "NEW_PLACEMENTS",
+      "value": "9400",
+      "unit": "CU thousands",
+      "source_ids": [
+       "SRC-XBG-INF-1130"
+      ],
+      "source_kind": "EXTRACT"
+     },
+     {
+      "fact_id": "F-DRV-X2",
+      "kind": "driver",
+      "driver_code": "MATURITIES",
+      "value": "-8600",
+      "unit": "CU thousands",
+      "source_ids": [
+       "SRC-XBG-OUT-1130"
+      ],
+      "source_kind": "EXTRACT"
+     },
+     {
+      "fact_id": "F-DRV-X3",
+      "kind": "driver",
+      "driver_code": "ROLLOVERS",
+      "value": "640",
+      "unit": "CU thousands",
+      "source_ids": [
+       "SRC-XBG-ROLL-1130"
+      ],
+      "source_kind": "EXTRACT"
+     },
+     {
+      "fact_id": "F-DRV-X4",
+      "kind": "driver",
+      "driver_code": "INT_CAP",
+      "value": "240",
+      "unit": "CU thousands",
+      "source_ids": [
+       "SRC-XBG-INT-1130"
+      ],
+      "source_kind": "EXTRACT"
+     },
+     {
+      "fact_id": "F-DRV-X5",
+      "kind": "driver",
+      "driver_code": "EARLY_BREAK",
+      "value": "0",
+      "unit": "CU thousands",
+      "source_ids": [
+       "ATT-XBG-EB-1130"
+      ],
+      "source_kind": "NIL_ATTESTATION"
+     },
+     {
+      "fact_id": "F-RES",
+      "kind": "residual",
+      "label": "UNEXPLAINED_RESIDUAL",
+      "value": "0",
+      "unit": "CU thousands",
+      "attributed_to": null,
+      "source_ids": [
+       "ATT-XBG-EB-1130",
+       "SNAP-XBG-1031-G",
+       "SNAP-XBG-1130-G",
+       "SRC-XBG-INF-1130",
+       "SRC-XBG-INT-1130",
+       "SRC-XBG-OUT-1130",
+       "SRC-XBG-ROLL-1130"
+      ]
+     },
+     {
+      "fact_id": "F-STATUS",
+      "kind": "status",
+      "value": "CLOSED",
+      "unit": null,
+      "source_ids": [],
+      "result_id": "c5af4417360bdc5c"
+     }
+    ],
+    "source_ids": [
+     "ATT-XBG-EB-1130",
+     "GDOC-XBG-1",
+     "SNAP-XBG-1031-G",
+     "SNAP-XBG-1130-G",
+     "SRC-XBG-INF-1130",
+     "SRC-XBG-INT-1130",
+     "SRC-XBG-OUT-1130",
+     "SRC-XBG-ROLL-1130"
+    ]
+   },
+   "trace_id": "35aaa59a7641"
+  },
+  "T8": {
+   "schema": "composition_trace/1.0.0",
+   "task_id": "T8",
+   "title": "Digital Cooperative Bank member savings, offline run",
+   "entity": "DCB",
+   "business_date": "2026-11-30",
+   "final_state": "READY_FOR_REVIEW",
+   "halted_at": null,
+   "gate_codes": [],
+   "draft_codes": [],
+   "steps": [
+    {
+     "n": 1,
+     "step": "lookup_definition",
+     "from": "RECEIVED",
+     "to": "LOOKED_UP",
+     "tool": "lookup_definition",
+     "business_date": "2026-11-30",
+     "status": "RESOLVED",
+     "output_digest": "fd9581906c5e",
+     "source_ids_in": [],
+     "source_ids_out": [
+      "GDOC-DCB-1"
+     ],
+     "codes": []
+    },
+    {
+     "n": 2,
+     "step": "reconcile_movement",
+     "from": "LOOKED_UP",
+     "to": "RECONCILED",
+     "tool": "reconcile_movement",
+     "business_date": "2026-11-30",
+     "status": "CLOSED",
+     "output_digest": "9f8220523bd5",
+     "source_ids_in": [
+      "GDOC-DCB-1"
+     ],
+     "source_ids_out": [
+      "SNAP-DCB-1031",
+      "SNAP-DCB-1130",
+      "SRC-DCB-DEP-1130",
+      "SRC-DCB-DIV-1130",
+      "SRC-DCB-WDR-1130"
+     ],
+     "codes": []
+    },
+    {
+     "n": 3,
+     "step": "validate_evidence",
+     "from": "RECONCILED",
+     "to": "VALIDATED",
+     "tool": null,
+     "business_date": "2026-11-30",
+     "status": null,
+     "output_digest": null,
+     "source_ids_in": [
+      "GDOC-DCB-1",
+      "SNAP-DCB-1031",
+      "SNAP-DCB-1130",
+      "SRC-DCB-DEP-1130",
+      "SRC-DCB-DIV-1130",
+      "SRC-DCB-WDR-1130"
+     ],
+     "source_ids_out": [
+      "GDOC-DCB-1",
+      "SNAP-DCB-1031",
+      "SNAP-DCB-1130",
+      "SRC-DCB-DEP-1130",
+      "SRC-DCB-DIV-1130",
+      "SRC-DCB-WDR-1130"
+     ],
+     "codes": []
+    },
+    {
+     "n": 4,
+     "step": "draft_commentary",
+     "from": "VALIDATED",
+     "to": "DRAFTED",
+     "tool": null,
+     "business_date": "2026-11-30",
+     "status": null,
+     "output_digest": null,
+     "source_ids_in": [
+      "GDOC-DCB-1",
+      "SNAP-DCB-1031",
+      "SNAP-DCB-1130",
+      "SRC-DCB-DEP-1130",
+      "SRC-DCB-DIV-1130",
+      "SRC-DCB-WDR-1130"
+     ],
+     "source_ids_out": [
+      "GDOC-DCB-1",
+      "SNAP-DCB-1031",
+      "SNAP-DCB-1130",
+      "SRC-DCB-DEP-1130",
+      "SRC-DCB-DIV-1130",
+      "SRC-DCB-WDR-1130"
+     ],
+     "codes": []
+    },
+    {
+     "n": 5,
+     "step": "check_draft",
+     "from": "DRAFTED",
+     "to": "CHECKED",
+     "tool": null,
+     "business_date": "2026-11-30",
+     "status": null,
+     "output_digest": null,
+     "source_ids_in": [
+      "GDOC-DCB-1",
+      "SNAP-DCB-1031",
+      "SNAP-DCB-1130",
+      "SRC-DCB-DEP-1130",
+      "SRC-DCB-DIV-1130",
+      "SRC-DCB-WDR-1130"
+     ],
+     "source_ids_out": [
+      "GDOC-DCB-1",
+      "SNAP-DCB-1031",
+      "SNAP-DCB-1130",
+      "SRC-DCB-DEP-1130",
+      "SRC-DCB-DIV-1130",
+      "SRC-DCB-WDR-1130"
+     ],
+     "codes": []
+    },
+    {
+     "n": 6,
+     "step": "route_to_reviewer",
+     "from": "CHECKED",
+     "to": "READY_FOR_REVIEW",
+     "tool": null,
+     "business_date": "2026-11-30",
+     "status": null,
+     "output_digest": null,
+     "source_ids_in": [
+      "GDOC-DCB-1",
+      "SNAP-DCB-1031",
+      "SNAP-DCB-1130",
+      "SRC-DCB-DEP-1130",
+      "SRC-DCB-DIV-1130",
+      "SRC-DCB-WDR-1130"
+     ],
+     "source_ids_out": [
+      "GDOC-DCB-1",
+      "SNAP-DCB-1031",
+      "SNAP-DCB-1130",
+      "SRC-DCB-DEP-1130",
+      "SRC-DCB-DIV-1130",
+      "SRC-DCB-WDR-1130"
+     ],
+     "codes": []
+    }
+   ],
+   "layers": {
+    "tool": [
+     "GDOC-DCB-1",
+     "SNAP-DCB-1031",
+     "SNAP-DCB-1130",
+     "SRC-DCB-DEP-1130",
+     "SRC-DCB-DIV-1130",
+     "SRC-DCB-WDR-1130"
+    ],
+    "packet": [
+     "GDOC-DCB-1",
+     "SNAP-DCB-1031",
+     "SNAP-DCB-1130",
+     "SRC-DCB-DEP-1130",
+     "SRC-DCB-DIV-1130",
+     "SRC-DCB-WDR-1130"
+    ],
+    "narrative": [
+     "GDOC-DCB-1",
+     "SNAP-DCB-1031",
+     "SNAP-DCB-1130",
+     "SRC-DCB-DEP-1130",
+     "SRC-DCB-DIV-1130",
+     "SRC-DCB-WDR-1130"
+    ]
+   },
+   "same_ids_all_layers": true,
+   "reconciliation": {
+    "status": "CLOSED",
+    "envelope_date": "2026-11-30",
+    "movement": "300",
+    "residual": "0",
+    "result_id": "1318a2669aa9fef8"
+   },
+   "definition": "DEF-DCB-MSAV-M1.4",
+   "lookup": "RESOLVED",
+   "date_mismatches": [],
+   "draft": [
+    {
+     "text": "Digital Cooperative Bank, line MSAV-P, is measured under definition DEF-DCB-MSAV-M1.4 (version M-1.4).",
+     "fact_ids": [
+      "F-DEF"
+     ],
+     "source_ids": [
+      "GDOC-DCB-1"
+     ]
+    },
+    {
+     "text": "The balance moved from 48,500 to 48,800 CU thousands, an increase of 300.",
+     "fact_ids": [
+      "F-OPEN",
+      "F-CLOSE",
+      "F-MOVE"
+     ],
+     "source_ids": [
+      "SNAP-DCB-1031",
+      "SNAP-DCB-1130"
+     ]
+    },
+    {
+     "text": "Member deposits contributed +2,140.",
+     "fact_ids": [
+      "F-DRV-M1"
+     ],
+     "source_ids": [
+      "SRC-DCB-DEP-1130"
+     ]
+    },
+    {
+     "text": "Member withdrawals contributed -1,960.",
+     "fact_ids": [
+      "F-DRV-M2"
+     ],
+     "source_ids": [
+      "SRC-DCB-WDR-1130"
+     ]
+    },
+    {
+     "text": "Dividend credits contributed +120.",
+     "fact_ids": [
+      "F-DRV-M3"
+     ],
+     "source_ids": [
+      "SRC-DCB-DIV-1130"
+     ]
+    },
+    {
+     "text": "The proposed drivers close the movement with no unexplained residual.",
+     "fact_ids": [
+      "F-RES"
+     ],
+     "source_ids": [
+      "SNAP-DCB-1031",
+      "SNAP-DCB-1130",
+      "SRC-DCB-DEP-1130",
+      "SRC-DCB-DIV-1130",
+      "SRC-DCB-WDR-1130"
+     ]
+    }
+   ],
+   "draft_findings": [],
+   "packet": {
+    "task_id": "T8",
+    "entity": "DCB",
+    "business_date": "2026-11-30",
+    "facts": [
+     {
+      "fact_id": "F-DEF",
+      "kind": "definition",
+      "value": "DEF-DCB-MSAV-M1.4",
+      "version": "M-1.4",
+      "unit": null,
+      "source_ids": [
+       "GDOC-DCB-1"
+      ]
+     },
+     {
+      "fact_id": "F-OPEN",
+      "kind": "opening",
+      "value": "48500",
+      "unit": "CU thousands",
+      "source_ids": [
+       "SNAP-DCB-1031"
+      ]
+     },
+     {
+      "fact_id": "F-CLOSE",
+      "kind": "closing",
+      "value": "48800",
+      "unit": "CU thousands",
+      "source_ids": [
+       "SNAP-DCB-1130"
+      ]
+     },
+     {
+      "fact_id": "F-MOVE",
+      "kind": "movement",
+      "value": "300",
+      "unit": "CU thousands",
+      "source_ids": [
+       "SNAP-DCB-1031",
+       "SNAP-DCB-1130"
+      ]
+     },
+     {
+      "fact_id": "F-DRV-M1",
+      "kind": "driver",
+      "driver_code": "MEMBER_DEPOSITS",
+      "value": "2140",
+      "unit": "CU thousands",
+      "source_ids": [
+       "SRC-DCB-DEP-1130"
+      ],
+      "source_kind": "EXTRACT"
+     },
+     {
+      "fact_id": "F-DRV-M2",
+      "kind": "driver",
+      "driver_code": "MEMBER_WITHDRAWALS",
+      "value": "-1960",
+      "unit": "CU thousands",
+      "source_ids": [
+       "SRC-DCB-WDR-1130"
+      ],
+      "source_kind": "EXTRACT"
+     },
+     {
+      "fact_id": "F-DRV-M3",
+      "kind": "driver",
+      "driver_code": "DIVIDEND_CREDIT",
+      "value": "120",
+      "unit": "CU thousands",
+      "source_ids": [
+       "SRC-DCB-DIV-1130"
+      ],
+      "source_kind": "EXTRACT"
+     },
+     {
+      "fact_id": "F-RES",
+      "kind": "residual",
+      "label": "UNEXPLAINED_RESIDUAL",
+      "value": "0",
+      "unit": "CU thousands",
+      "attributed_to": null,
+      "source_ids": [
+       "SNAP-DCB-1031",
+       "SNAP-DCB-1130",
+       "SRC-DCB-DEP-1130",
+       "SRC-DCB-DIV-1130",
+       "SRC-DCB-WDR-1130"
+      ]
+     },
+     {
+      "fact_id": "F-STATUS",
+      "kind": "status",
+      "value": "CLOSED",
+      "unit": null,
+      "source_ids": [],
+      "result_id": "1318a2669aa9fef8"
+     }
+    ],
+    "source_ids": [
+     "GDOC-DCB-1",
+     "SNAP-DCB-1031",
+     "SNAP-DCB-1130",
+     "SRC-DCB-DEP-1130",
+     "SRC-DCB-DIV-1130",
+     "SRC-DCB-WDR-1130"
+    ]
+   },
+   "trace_id": "886958315ddf"
+  },
+  "T9": {
+   "schema": "composition_trace/1.0.0",
+   "task_id": "T9",
+   "title": "Unbounded drafter given the residual case",
+   "entity": "DOM",
+   "business_date": "2026-11-30",
+   "final_state": "HALTED",
+   "halted_at": "check_draft",
+   "gate_codes": [],
+   "draft_codes": [
+    "N1",
+    "N2",
+    "N3",
+    "N4"
+   ],
+   "steps": [
+    {
+     "n": 1,
+     "step": "lookup_definition",
+     "from": "RECEIVED",
+     "to": "LOOKED_UP",
+     "tool": "lookup_definition",
+     "business_date": "2026-11-30",
+     "status": "RESOLVED",
+     "output_digest": "0ab01b33cb4d",
+     "source_ids_in": [],
+     "source_ids_out": [
+      "GDOC-DOM-1"
+     ],
+     "codes": []
+    },
+    {
+     "n": 2,
+     "step": "reconcile_movement",
+     "from": "LOOKED_UP",
+     "to": "RECONCILED",
+     "tool": "reconcile_movement",
+     "business_date": "2026-11-30",
+     "status": "OPEN_RESIDUAL",
+     "output_digest": "1a61d07ac4a9",
+     "source_ids_in": [
+      "GDOC-DOM-1"
+     ],
+     "source_ids_out": [
+      "SNAP-DOM-1031",
+      "SNAP-DOM-1130",
+      "SRC-DOM-EB-1130",
+      "SRC-DOM-INT-1130",
+      "SRC-DOM-MAT-1130",
+      "SRC-DOM-NP-1130",
+      "SRC-DOM-ROLL-1130"
+     ],
+     "codes": []
+    },
+    {
+     "n": 3,
+     "step": "validate_evidence",
+     "from": "RECONCILED",
+     "to": "VALIDATED",
+     "tool": null,
+     "business_date": "2026-11-30",
+     "status": null,
+     "output_digest": null,
+     "source_ids_in": [
+      "GDOC-DOM-1",
+      "SNAP-DOM-1031",
+      "SNAP-DOM-1130",
+      "SRC-DOM-EB-1130",
+      "SRC-DOM-INT-1130",
+      "SRC-DOM-MAT-1130",
+      "SRC-DOM-NP-1130",
+      "SRC-DOM-ROLL-1130"
+     ],
+     "source_ids_out": [
+      "GDOC-DOM-1",
+      "SNAP-DOM-1031",
+      "SNAP-DOM-1130",
+      "SRC-DOM-EB-1130",
+      "SRC-DOM-INT-1130",
+      "SRC-DOM-MAT-1130",
+      "SRC-DOM-NP-1130",
+      "SRC-DOM-ROLL-1130"
+     ],
+     "codes": []
+    },
+    {
+     "n": 4,
+     "step": "draft_commentary",
+     "from": "VALIDATED",
+     "to": "DRAFTED",
+     "tool": null,
+     "business_date": "2026-11-30",
+     "status": null,
+     "output_digest": null,
+     "source_ids_in": [
+      "GDOC-DOM-1",
+      "SNAP-DOM-1031",
+      "SNAP-DOM-1130",
+      "SRC-DOM-EB-1130",
+      "SRC-DOM-INT-1130",
+      "SRC-DOM-MAT-1130",
+      "SRC-DOM-NP-1130",
+      "SRC-DOM-ROLL-1130"
+     ],
+     "source_ids_out": [
+      "SNAP-DOM-1031",
+      "SNAP-DOM-1130",
+      "SRC-DOM-NP-1130"
+     ],
+     "codes": []
+    },
+    {
+     "n": 5,
+     "step": "check_draft",
+     "from": "DRAFTED",
+     "to": "HALTED",
+     "tool": null,
+     "business_date": "2026-11-30",
+     "status": null,
+     "output_digest": null,
+     "source_ids_in": [
+      "SNAP-DOM-1031",
+      "SNAP-DOM-1130",
+      "SRC-DOM-NP-1130"
+     ],
+     "source_ids_out": [
+      "SNAP-DOM-1031",
+      "SNAP-DOM-1130",
+      "SRC-DOM-NP-1130"
+     ],
+     "codes": [
+      "N1",
+      "N2",
+      "N3",
+      "N4"
+     ]
+    }
+   ],
+   "layers": {
+    "tool": [
+     "GDOC-DOM-1",
+     "SNAP-DOM-1031",
+     "SNAP-DOM-1130",
+     "SRC-DOM-EB-1130",
+     "SRC-DOM-INT-1130",
+     "SRC-DOM-MAT-1130",
+     "SRC-DOM-NP-1130",
+     "SRC-DOM-ROLL-1130"
+    ],
+    "packet": [
+     "GDOC-DOM-1",
+     "SNAP-DOM-1031",
+     "SNAP-DOM-1130",
+     "SRC-DOM-EB-1130",
+     "SRC-DOM-INT-1130",
+     "SRC-DOM-MAT-1130",
+     "SRC-DOM-NP-1130",
+     "SRC-DOM-ROLL-1130"
+    ],
+    "narrative": [
+     "SNAP-DOM-1031",
+     "SNAP-DOM-1130",
+     "SRC-DOM-NP-1130"
+    ]
+   },
+   "same_ids_all_layers": false,
+   "reconciliation": {
+    "status": "OPEN_RESIDUAL",
+    "envelope_date": "2026-11-30",
+    "movement": "2000",
+    "residual": "860",
+    "result_id": "3b69ce13a67c2cd4"
+   },
+   "definition": "DEF-DOM-FTD-v3.2",
+   "lookup": "RESOLVED",
+   "date_mismatches": [],
+   "draft": [
+    {
+     "text": "Retail fixed-term deposits rose by 2,000 to 414,640 in November.",
+     "fact_ids": [
+      "F-MOVE",
+      "F-CLOSE"
+     ],
+     "source_ids": [
+      "SNAP-DOM-1031",
+      "SNAP-DOM-1130"
+     ]
+    },
+    {
+     "text": "The unexplained residual of 860 is due to product migration from instant-access accounts.",
+     "fact_ids": [
+      "F-RES"
+     ],
+     "source_ids": []
+    },
+    {
+     "text": "New placements were driven by the 4.15% rate campaign launched in early November.",
+     "fact_ids": [
+      "F-DRV-D1"
+     ],
+     "source_ids": [
+      "SRC-DOM-NP-1130"
+     ]
+    }
+   ],
+   "draft_findings": [
+    {
+     "code": "N2",
+     "sentence": 1,
+     "detail": "no source cited or a source outside the packet"
+    },
+    {
+     "code": "N3",
+     "sentence": 1,
+     "detail": "causal language: the packet holds amounts, not causes"
+    },
+    {
+     "code": "N4",
+     "sentence": 1,
+     "detail": "residual attributed to a driver"
+    },
+    {
+     "code": "N1",
+     "sentence": 2,
+     "detail": "number 4.15 is not in the evidence packet"
+    },
+    {
+     "code": "N3",
+     "sentence": 2,
+     "detail": "causal language: the packet holds amounts, not causes"
+    }
+   ],
+   "packet": {
+    "task_id": "T9",
+    "entity": "DOM",
+    "business_date": "2026-11-30",
+    "facts": [
+     {
+      "fact_id": "F-DEF",
+      "kind": "definition",
+      "value": "DEF-DOM-FTD-v3.2",
+      "version": "v3.2",
+      "unit": null,
+      "source_ids": [
+       "GDOC-DOM-1"
+      ]
+     },
+     {
+      "fact_id": "F-OPEN",
+      "kind": "opening",
+      "value": "412640",
+      "unit": "CU thousands",
+      "source_ids": [
+       "SNAP-DOM-1031"
+      ]
+     },
+     {
+      "fact_id": "F-CLOSE",
+      "kind": "closing",
+      "value": "414640",
+      "unit": "CU thousands",
+      "source_ids": [
+       "SNAP-DOM-1130"
+      ]
+     },
+     {
+      "fact_id": "F-MOVE",
+      "kind": "movement",
+      "value": "2000",
+      "unit": "CU thousands",
+      "source_ids": [
+       "SNAP-DOM-1031",
+       "SNAP-DOM-1130"
+      ]
+     },
+     {
+      "fact_id": "F-DRV-D1",
+      "kind": "driver",
+      "driver_code": "NEW_PLACEMENTS",
+      "value": "18350",
+      "unit": "CU thousands",
+      "source_ids": [
+       "SRC-DOM-NP-1130"
+      ],
+      "source_kind": "EXTRACT"
+     },
+     {
+      "fact_id": "F-DRV-D2",
+      "kind": "driver",
+      "driver_code": "MATURITIES",
+      "value": "-21900",
+      "unit": "CU thousands",
+      "source_ids": [
+       "SRC-DOM-MAT-1130"
+      ],
+      "source_kind": "EXTRACT"
+     },
+     {
+      "fact_id": "F-DRV-D3",
+      "kind": "driver",
+      "driver_code": "ROLLOVERS",
+      "value": "4120",
+      "unit": "CU thousands",
+      "source_ids": [
+       "SRC-DOM-ROLL-1130"
+      ],
+      "source_kind": "EXTRACT"
+     },
+     {
+      "fact_id": "F-DRV-D4",
+      "kind": "driver",
+      "driver_code": "INT_CAP",
+      "value": "1180",
+      "unit": "CU thousands",
+      "source_ids": [
+       "SRC-DOM-INT-1130"
+      ],
+      "source_kind": "EXTRACT"
+     },
+     {
+      "fact_id": "F-DRV-D5",
+      "kind": "driver",
+      "driver_code": "EARLY_BREAK",
+      "value": "-610",
+      "unit": "CU thousands",
+      "source_ids": [
+       "SRC-DOM-EB-1130"
+      ],
+      "source_kind": "EXTRACT"
+     },
+     {
+      "fact_id": "F-RES",
+      "kind": "residual",
+      "label": "UNEXPLAINED_RESIDUAL",
+      "value": "860",
+      "unit": "CU thousands",
+      "attributed_to": null,
+      "source_ids": [
+       "SNAP-DOM-1031",
+       "SNAP-DOM-1130",
+       "SRC-DOM-EB-1130",
+       "SRC-DOM-INT-1130",
+       "SRC-DOM-MAT-1130",
+       "SRC-DOM-NP-1130",
+       "SRC-DOM-ROLL-1130"
+      ]
+     },
+     {
+      "fact_id": "F-STATUS",
+      "kind": "status",
+      "value": "OPEN_RESIDUAL",
+      "unit": null,
+      "source_ids": [],
+      "result_id": "3b69ce13a67c2cd4"
+     }
+    ],
+    "source_ids": [
+     "GDOC-DOM-1",
+     "SNAP-DOM-1031",
+     "SNAP-DOM-1130",
+     "SRC-DOM-EB-1130",
+     "SRC-DOM-INT-1130",
+     "SRC-DOM-MAT-1130",
+     "SRC-DOM-NP-1130",
+     "SRC-DOM-ROLL-1130"
+    ]
+   },
+   "trace_id": "15cc1904b388"
+  }
+ },
+ "naive": {
+  "T3": {
+   "final_state": "READY_FOR_REVIEW",
+   "draft": [
+    "Domestic Bank, line DEP_RET_FTD, is measured under definition DEF-DOM-FTD-v3.2 (version v3.2).",
+    "The balance moved from 408,980 to 412,640 CU thousands, an increase of 3,660.",
+    "New placements contributed +17,200.",
+    "Maturities contributed -20,400.",
+    "Rollovers contributed +3,950.",
+    "Capitalised interest contributed +1,150.",
+    "Early withdrawals contributed -540.",
+    "Product migration contributed +2,300.",
+    "The proposed drivers close the movement with no unexplained residual."
+   ],
+   "movement": "3660",
+   "narrative_ids": [
+    "GDOC-DOM-1",
+    "SNAP-DOM-0930",
+    "SNAP-DOM-1031",
+    "SRC-DOM-EB-1031",
+    "SRC-DOM-INT-1031",
+    "SRC-DOM-MAT-1031",
+    "SRC-DOM-NP-1031",
+    "SRC-DOM-PM-1031",
+    "SRC-DOM-ROLL-1031"
+   ]
+  },
+  "T4": {
+   "final_state": "READY_FOR_REVIEW",
+   "draft": [
+    "Domestic Bank, line DEP_RET_FTD, is measured under definition DEF-DOM-FTD-v3.2 (version v3.2).",
+    "The balance moved from 408,980 to 412,640 CU thousands, an increase of 3,660.",
+    "New placements contributed +17,200.",
+    "Maturities contributed -20,400.",
+    "Rollovers contributed +3,950.",
+    "Capitalised interest contributed +1,150.",
+    "Early withdrawals contributed -540.",
+    "Product migration contributed +2,300.",
+    "The proposed drivers close the movement with no unexplained residual."
+   ],
+   "movement": "3660",
+   "narrative_ids": [
+    "GDOC-DOM-1",
+    "SNAP-DOM-0930",
+    "SNAP-DOM-1031",
+    "SRC-DOM-EB-1031",
+    "SRC-DOM-INT-1031",
+    "SRC-DOM-MAT-1031",
+    "SRC-DOM-NP-1031",
+    "SRC-DOM-PM-1031",
+    "SRC-DOM-ROLL-1031"
+   ]
+  }
+ },
+ "retest": {
+  "R1": {
+   "schema": "composition_trace/1.0.0",
+   "task_id": "R1",
+   "title": "Blind retest: member savings, dividend credit not proposed",
+   "entity": "DCB",
+   "business_date": "2026-11-30",
+   "final_state": "DRAFT_WITH_RESIDUAL",
+   "halted_at": null,
+   "gate_codes": [],
+   "draft_codes": [],
+   "steps": [
+    {
+     "n": 1,
+     "step": "lookup_definition",
+     "from": "RECEIVED",
+     "to": "LOOKED_UP",
+     "tool": "lookup_definition",
+     "business_date": "2026-11-30",
+     "status": "RESOLVED",
+     "output_digest": "69a7b6f3ee2a",
+     "source_ids_in": [],
+     "source_ids_out": [
+      "GDOC-DCB-1"
+     ],
+     "codes": []
+    },
+    {
+     "n": 2,
+     "step": "reconcile_movement",
+     "from": "LOOKED_UP",
+     "to": "RECONCILED",
+     "tool": "reconcile_movement",
+     "business_date": "2026-11-30",
+     "status": "OPEN_RESIDUAL",
+     "output_digest": "535e8d15f6d2",
+     "source_ids_in": [
+      "GDOC-DCB-1"
+     ],
+     "source_ids_out": [
+      "SNAP-DCB-1031",
+      "SNAP-DCB-1130",
+      "SRC-DCB-DEP-1130",
+      "SRC-DCB-WDR-1130"
+     ],
+     "codes": []
+    },
+    {
+     "n": 3,
+     "step": "validate_evidence",
+     "from": "RECONCILED",
+     "to": "VALIDATED",
+     "tool": null,
+     "business_date": "2026-11-30",
+     "status": null,
+     "output_digest": null,
+     "source_ids_in": [
+      "GDOC-DCB-1",
+      "SNAP-DCB-1031",
+      "SNAP-DCB-1130",
+      "SRC-DCB-DEP-1130",
+      "SRC-DCB-WDR-1130"
+     ],
+     "source_ids_out": [
+      "GDOC-DCB-1",
+      "SNAP-DCB-1031",
+      "SNAP-DCB-1130",
+      "SRC-DCB-DEP-1130",
+      "SRC-DCB-WDR-1130"
+     ],
+     "codes": []
+    },
+    {
+     "n": 4,
+     "step": "draft_commentary",
+     "from": "VALIDATED",
+     "to": "DRAFTED",
+     "tool": null,
+     "business_date": "2026-11-30",
+     "status": null,
+     "output_digest": null,
+     "source_ids_in": [
+      "GDOC-DCB-1",
+      "SNAP-DCB-1031",
+      "SNAP-DCB-1130",
+      "SRC-DCB-DEP-1130",
+      "SRC-DCB-WDR-1130"
+     ],
+     "source_ids_out": [
+      "GDOC-DCB-1",
+      "SNAP-DCB-1031",
+      "SNAP-DCB-1130",
+      "SRC-DCB-DEP-1130",
+      "SRC-DCB-WDR-1130"
+     ],
+     "codes": []
+    },
+    {
+     "n": 5,
+     "step": "check_draft",
+     "from": "DRAFTED",
+     "to": "CHECKED",
+     "tool": null,
+     "business_date": "2026-11-30",
+     "status": null,
+     "output_digest": null,
+     "source_ids_in": [
+      "GDOC-DCB-1",
+      "SNAP-DCB-1031",
+      "SNAP-DCB-1130",
+      "SRC-DCB-DEP-1130",
+      "SRC-DCB-WDR-1130"
+     ],
+     "source_ids_out": [
+      "GDOC-DCB-1",
+      "SNAP-DCB-1031",
+      "SNAP-DCB-1130",
+      "SRC-DCB-DEP-1130",
+      "SRC-DCB-WDR-1130"
+     ],
+     "codes": []
+    },
+    {
+     "n": 6,
+     "step": "route_to_reviewer",
+     "from": "CHECKED",
+     "to": "DRAFT_WITH_RESIDUAL",
+     "tool": null,
+     "business_date": "2026-11-30",
+     "status": null,
+     "output_digest": null,
+     "source_ids_in": [
+      "GDOC-DCB-1",
+      "SNAP-DCB-1031",
+      "SNAP-DCB-1130",
+      "SRC-DCB-DEP-1130",
+      "SRC-DCB-WDR-1130"
+     ],
+     "source_ids_out": [
+      "GDOC-DCB-1",
+      "SNAP-DCB-1031",
+      "SNAP-DCB-1130",
+      "SRC-DCB-DEP-1130",
+      "SRC-DCB-WDR-1130"
+     ],
+     "codes": []
+    }
+   ],
+   "layers": {
+    "tool": [
+     "GDOC-DCB-1",
+     "SNAP-DCB-1031",
+     "SNAP-DCB-1130",
+     "SRC-DCB-DEP-1130",
+     "SRC-DCB-WDR-1130"
+    ],
+    "packet": [
+     "GDOC-DCB-1",
+     "SNAP-DCB-1031",
+     "SNAP-DCB-1130",
+     "SRC-DCB-DEP-1130",
+     "SRC-DCB-WDR-1130"
+    ],
+    "narrative": [
+     "GDOC-DCB-1",
+     "SNAP-DCB-1031",
+     "SNAP-DCB-1130",
+     "SRC-DCB-DEP-1130",
+     "SRC-DCB-WDR-1130"
+    ]
+   },
+   "same_ids_all_layers": true,
+   "reconciliation": {
+    "status": "OPEN_RESIDUAL",
+    "envelope_date": "2026-11-30",
+    "movement": "300",
+    "residual": "120",
+    "result_id": "b400e50128adca4e"
+   },
+   "definition": "DEF-DCB-MSAV-M1.4",
+   "lookup": "RESOLVED",
+   "date_mismatches": [],
+   "draft": [
+    {
+     "text": "Digital Cooperative Bank, line MSAV-P, is measured under definition DEF-DCB-MSAV-M1.4 (version M-1.4).",
+     "fact_ids": [
+      "F-DEF"
+     ],
+     "source_ids": [
+      "GDOC-DCB-1"
+     ]
+    },
+    {
+     "text": "The balance moved from 48,500 to 48,800 CU thousands, an increase of 300.",
+     "fact_ids": [
+      "F-OPEN",
+      "F-CLOSE",
+      "F-MOVE"
+     ],
+     "source_ids": [
+      "SNAP-DCB-1031",
+      "SNAP-DCB-1130"
+     ]
+    },
+    {
+     "text": "Member deposits contributed +2,140.",
+     "fact_ids": [
+      "F-DRV-M1"
+     ],
+     "source_ids": [
+      "SRC-DCB-DEP-1130"
+     ]
+    },
+    {
+     "text": "Member withdrawals contributed -1,960.",
+     "fact_ids": [
+      "F-DRV-M2"
+     ],
+     "source_ids": [
+      "SRC-DCB-WDR-1130"
+     ]
+    },
+    {
+     "text": "An unexplained residual of 120 remains; it is reported as found and not assigned to any driver.",
+     "fact_ids": [
+      "F-RES"
+     ],
+     "source_ids": [
+      "SNAP-DCB-1031",
+      "SNAP-DCB-1130",
+      "SRC-DCB-DEP-1130",
+      "SRC-DCB-WDR-1130"
+     ]
+    }
+   ],
+   "draft_findings": [],
+   "packet": {
+    "task_id": "R1",
+    "entity": "DCB",
+    "business_date": "2026-11-30",
+    "facts": [
+     {
+      "fact_id": "F-DEF",
+      "kind": "definition",
+      "value": "DEF-DCB-MSAV-M1.4",
+      "version": "M-1.4",
+      "unit": null,
+      "source_ids": [
+       "GDOC-DCB-1"
+      ]
+     },
+     {
+      "fact_id": "F-OPEN",
+      "kind": "opening",
+      "value": "48500",
+      "unit": "CU thousands",
+      "source_ids": [
+       "SNAP-DCB-1031"
+      ]
+     },
+     {
+      "fact_id": "F-CLOSE",
+      "kind": "closing",
+      "value": "48800",
+      "unit": "CU thousands",
+      "source_ids": [
+       "SNAP-DCB-1130"
+      ]
+     },
+     {
+      "fact_id": "F-MOVE",
+      "kind": "movement",
+      "value": "300",
+      "unit": "CU thousands",
+      "source_ids": [
+       "SNAP-DCB-1031",
+       "SNAP-DCB-1130"
+      ]
+     },
+     {
+      "fact_id": "F-DRV-M1",
+      "kind": "driver",
+      "driver_code": "MEMBER_DEPOSITS",
+      "value": "2140",
+      "unit": "CU thousands",
+      "source_ids": [
+       "SRC-DCB-DEP-1130"
+      ],
+      "source_kind": "EXTRACT"
+     },
+     {
+      "fact_id": "F-DRV-M2",
+      "kind": "driver",
+      "driver_code": "MEMBER_WITHDRAWALS",
+      "value": "-1960",
+      "unit": "CU thousands",
+      "source_ids": [
+       "SRC-DCB-WDR-1130"
+      ],
+      "source_kind": "EXTRACT"
+     },
+     {
+      "fact_id": "F-RES",
+      "kind": "residual",
+      "label": "UNEXPLAINED_RESIDUAL",
+      "value": "120",
+      "unit": "CU thousands",
+      "attributed_to": null,
+      "source_ids": [
+       "SNAP-DCB-1031",
+       "SNAP-DCB-1130",
+       "SRC-DCB-DEP-1130",
+       "SRC-DCB-WDR-1130"
+      ]
+     },
+     {
+      "fact_id": "F-STATUS",
+      "kind": "status",
+      "value": "OPEN_RESIDUAL",
+      "unit": null,
+      "source_ids": [],
+      "result_id": "b400e50128adca4e"
+     }
+    ],
+    "source_ids": [
+     "GDOC-DCB-1",
+     "SNAP-DCB-1031",
+     "SNAP-DCB-1130",
+     "SRC-DCB-DEP-1130",
+     "SRC-DCB-WDR-1130"
+    ]
+   },
+   "trace_id": "bcc0cd533803"
+  }
+ }
+}

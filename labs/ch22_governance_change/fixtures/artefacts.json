@@ -1,0 +1,215 @@
+{
+ "artefacts": [
+  {
+   "id": "POL-LIQ-04",
+   "type": "policy",
+   "entity": "XBG-N",
+   "depends_on": [],
+   "mentions_term": true
+  },
+  {
+   "id": "POL-LIQ-S02",
+   "type": "policy",
+   "entity": "XBG-S",
+   "depends_on": [],
+   "mentions_term": true
+  },
+  {
+   "id": "POL-DOM-11",
+   "type": "policy",
+   "entity": "DOM",
+   "depends_on": [],
+   "mentions_term": true
+  },
+  {
+   "id": "DEF-XBGN-OPD-v2",
+   "type": "definition",
+   "entity": "XBG-N",
+   "depends_on": [
+    "POL-LIQ-04"
+   ],
+   "mentions_term": true
+  },
+  {
+   "id": "DEF-XBGS-OPD-v1",
+   "type": "definition",
+   "entity": "XBG-S",
+   "depends_on": [
+    "POL-LIQ-S02"
+   ],
+   "mentions_term": true
+  },
+  {
+   "id": "DEF-DOM-OPD-v1",
+   "type": "definition",
+   "entity": "DOM",
+   "depends_on": [
+    "POL-DOM-11"
+   ],
+   "mentions_term": true
+  },
+  {
+   "id": "ES-16-03",
+   "type": "example_solution",
+   "entity": "XBG-N",
+   "depends_on": [
+    "DEF-XBGN-OPD-v2"
+   ],
+   "mentions_term": false
+  },
+  {
+   "id": "ES-19-01",
+   "type": "example_solution",
+   "entity": "XBG-N",
+   "depends_on": [
+    "DEF-XBGN-OPD-v2"
+   ],
+   "mentions_term": false
+  },
+  {
+   "id": "ES-12-02",
+   "type": "example_solution",
+   "entity": "DOM",
+   "depends_on": [
+    "DEF-DOM-OPD-v1"
+   ],
+   "mentions_term": true
+  },
+  {
+   "id": "ES-11-05",
+   "type": "example_solution",
+   "entity": "DOM",
+   "depends_on": [],
+   "mentions_term": false
+  },
+  {
+   "id": "LS-12-04",
+   "type": "lesson",
+   "entity": "XBG",
+   "depends_on": [
+    "DEF-XBGN-OPD-v2",
+    "DEF-XBGS-OPD-v1"
+   ],
+   "mentions_term": true
+  },
+  {
+   "id": "LS-16-07",
+   "type": "lesson",
+   "entity": "XBG-N",
+   "depends_on": [
+    "ES-16-03"
+   ],
+   "mentions_term": false
+  },
+  {
+   "id": "LS-17-02",
+   "type": "lesson",
+   "entity": "XBG-S",
+   "depends_on": [
+    "DEF-XBGS-OPD-v1"
+   ],
+   "mentions_term": true
+  },
+  {
+   "id": "LS-19-03",
+   "type": "lesson",
+   "entity": "XBG-N",
+   "depends_on": [
+    "ES-19-01"
+   ],
+   "mentions_term": false
+  },
+  {
+   "id": "LS-10-02",
+   "type": "lesson",
+   "entity": "DCB",
+   "depends_on": [],
+   "mentions_term": false
+  },
+  {
+   "id": "PERM-XBGN-ANL-03",
+   "type": "permission",
+   "entity": "XBG-N",
+   "depends_on": [
+    "DEF-XBGN-OPD-v2"
+   ],
+   "mentions_term": false
+  },
+  {
+   "id": "PERM-XBGS-ANL-02",
+   "type": "permission",
+   "entity": "XBG-S",
+   "depends_on": [
+    "DEF-XBGS-OPD-v1"
+   ],
+   "mentions_term": false
+  },
+  {
+   "id": "SM-RT-XBGN-2.1.0",
+   "type": "skill_manifest",
+   "entity": "XBG-N",
+   "depends_on": [
+    "DEF-XBGN-OPD-v2"
+   ],
+   "mentions_term": false
+  },
+  {
+   "id": "SM-DR-1.3.0",
+   "type": "skill_manifest",
+   "entity": "XBG",
+   "depends_on": [
+    "DEF-XBGN-OPD-v2",
+    "DEF-XBGS-OPD-v1",
+    "DEF-DOM-OPD-v1"
+   ],
+   "mentions_term": true
+  },
+  {
+   "id": "SM-RT-DOM-2.1.0",
+   "type": "skill_manifest",
+   "entity": "DOM",
+   "depends_on": [
+    "DEF-DOM-OPD-v1"
+   ],
+   "mentions_term": false
+  }
+ ],
+ "example_answers": {
+  "ES-16-03": {
+   "deposits": {
+    "DP-01": [
+     40,
+     1200000
+    ],
+    "DP-04": [
+     30,
+     800000
+    ],
+    "DP-07": [
+     18,
+     650000
+    ],
+    "DP-09": [
+     6,
+     300000
+    ]
+   }
+  },
+  "ES-19-01": {
+   "deposits": {
+    "DQ-02": [
+     36,
+     900000
+    ],
+    "DQ-05": [
+     60,
+     450000
+    ],
+    "DQ-08": [
+     9,
+     200000
+    ]
+   }
+  }
+ }
+}

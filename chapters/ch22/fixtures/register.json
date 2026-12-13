@@ -1,0 +1,97 @@
+{
+ "register": "CTRL-GOV-01",
+ "controls": [
+  {
+   "id": "C-01",
+   "control": "policy-to-definition attestation for XBG-N operational deposits",
+   "owner": "definitions owner (finance policy)",
+   "evidence": "ATT-OPD-v2",
+   "valid_from": "2026-09-01",
+   "valid_to": "2027-02-28",
+   "scope": [
+    "DEF-XBGN-OPD-v2"
+   ]
+  },
+  {
+   "id": "C-02",
+   "control": "definition retriever corpus currency check",
+   "owner": "skill owner (treasury tooling lead)",
+   "evidence": "RPT-DR-0207",
+   "valid_from": "2027-02-07",
+   "valid_to": "2027-03-07",
+   "scope": [
+    "SM-DR-1.3.0"
+   ]
+  },
+  {
+   "id": "C-03",
+   "control": "quarterly entitlement review",
+   "owner": "platform entitlements owner",
+   "evidence": "ER-2027-Q1",
+   "valid_from": "2027-01-05",
+   "valid_to": "2027-03-31",
+   "scope": [
+    "PERM-XBGN-ANL-03",
+    "PERM-XBGS-ANL-02"
+   ]
+  },
+  {
+   "id": "C-04",
+   "control": "reviewer calibration certificate",
+   "owner": "training lead",
+   "evidence": "CAL-RV-3",
+   "valid_from": "2026-09-09",
+   "valid_to": "2027-03-08",
+   "scope": [
+    "RV-3"
+   ]
+  },
+  {
+   "id": "C-05",
+   "control": "example solution review",
+   "owner": "lead trainer",
+   "evidence": "ESR-2026-12",
+   "valid_from": "2026-12-15",
+   "valid_to": "2027-06-30",
+   "scope": [
+    "ES-16-03",
+    "ES-19-01"
+   ]
+  },
+  {
+   "id": "C-06",
+   "control": "certification replay after a policy change",
+   "owner": "training lead",
+   "evidence": null,
+   "valid_from": null,
+   "valid_to": null,
+   "scope": [
+    "CERT-*"
+   ]
+  },
+  {
+   "id": "C-07",
+   "control": "skill manifest approval",
+   "owner": "skill owner (treasury tooling lead)",
+   "evidence": "SMA-RT-XBGN-210",
+   "valid_from": "2026-11-01",
+   "valid_to": "2027-04-30",
+   "scope": [
+    "SM-RT-XBGN-2.1.0"
+   ]
+  },
+  {
+   "id": "C-08",
+   "control": "course content sign-off for cohort XC-3",
+   "owner": "training lead",
+   "evidence": "CSO-XC3",
+   "valid_from": "2027-02-01",
+   "valid_to": "2027-02-28",
+   "scope": [
+    "LS-12-04",
+    "LS-16-07",
+    "LS-19-03"
+   ]
+  }
+ ]
+}

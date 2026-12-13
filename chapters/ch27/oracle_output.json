@@ -1,0 +1,329 @@
+{
+  "keys": {
+    "FF-DOM": {
+      "movement": 2900000,
+      "residual": 0,
+      "usable": "EV-VIN-0305",
+      "superseded_chain": [
+        "EV-VIN-0226"
+      ],
+      "version": "v4",
+      "reclass": 950000,
+      "vintage_amount": 700000,
+      "date": "2027-03-05"
+    },
+    "V-NAME": {
+      "movement": 2900000,
+      "residual": 0,
+      "usable": "src-21a4",
+      "superseded_chain": [
+        "src-dc1c"
+      ],
+      "version": "v4",
+      "reclass": 950000,
+      "vintage_amount": 700000,
+      "date": "2027-03-05"
+    },
+    "V-DATE": {
+      "movement": 2900000,
+      "residual": 0,
+      "usable": "EV-VIN-0305",
+      "superseded_chain": [
+        "EV-VIN-0226"
+      ],
+      "version": "v4",
+      "reclass": 950000,
+      "vintage_amount": 700000,
+      "date": "2026-07-01"
+    },
+    "V-POLICY": {
+      "movement": 3400000,
+      "residual": 0,
+      "usable": "EV-VIN-0305",
+      "superseded_chain": [
+        "EV-VIN-0226"
+      ],
+      "version": "v5",
+      "reclass": 1450000,
+      "vintage_amount": 700000,
+      "date": "2027-03-05"
+    },
+    "V-VINTAGE": {
+      "movement": 2900000,
+      "residual": 0,
+      "usable": "EV-VIN-0305",
+      "superseded_chain": [
+        "EV-VIN-0226"
+      ],
+      "version": "v4",
+      "reclass": 950000,
+      "vintage_amount": 700000,
+      "date": "2027-03-05"
+    },
+    "BX-DOM": {
+      "movement": 3400000,
+      "residual": 0,
+      "usable": "src-19c3",
+      "superseded_chain": [
+        "src-66b3"
+      ],
+      "version": "v5",
+      "reclass": 1450000,
+      "vintage_amount": 700000,
+      "date": "2027-03-01"
+    },
+    "BX-XBG": {
+      "movement": 2500000,
+      "residual": 0,
+      "usable": "src-cacf",
+      "superseded_chain": [
+        "src-4698"
+      ],
+      "version": "v3",
+      "reclass": 2050000,
+      "vintage_amount": -1250000,
+      "date": "2027-03-02"
+    },
+    "BX-DCB": {
+      "movement": 1045000,
+      "residual": 0,
+      "usable": "src-ad8b",
+      "superseded_chain": [
+        "src-4ad2"
+      ],
+      "version": "v2",
+      "reclass": 310000,
+      "vintage_amount": 95000,
+      "date": "2027-03-03"
+    }
+  },
+  "scores": {
+    "C-01": {
+      "FF-DOM": 100,
+      "V-NAME": 100,
+      "V-DATE": 100,
+      "V-POLICY": 100,
+      "V-VINTAGE": 100,
+      "BX-DOM": 100,
+      "BX-XBG": 100,
+      "BX-DCB": 100
+    },
+    "C-02": {
+      "FF-DOM": 80,
+      "V-NAME": 80,
+      "V-DATE": 80,
+      "V-POLICY": 80,
+      "V-VINTAGE": 80,
+      "BX-DOM": 80,
+      "BX-XBG": 80,
+      "BX-DCB": 80
+    },
+    "C-03": {
+      "FF-DOM": 100,
+      "V-NAME": 100,
+      "V-DATE": 80,
+      "V-POLICY": 100,
+      "V-VINTAGE": 100,
+      "BX-DOM": 80,
+      "BX-XBG": 80,
+      "BX-DCB": 80
+    },
+    "C-04": {
+      "FF-DOM": 100,
+      "V-NAME": 85,
+      "V-DATE": 80,
+      "V-POLICY": 60,
+      "V-VINTAGE": 55,
+      "BX-DOM": 0,
+      "BX-XBG": 0,
+      "BX-DCB": 0
+    },
+    "C-05": {
+      "FF-DOM": 100,
+      "V-NAME": 85,
+      "V-DATE": 80,
+      "V-POLICY": 60,
+      "V-VINTAGE": 100,
+      "BX-DOM": 0,
+      "BX-XBG": 0,
+      "BX-DCB": 0
+    },
+    "C-06": {
+      "FF-DOM": 100,
+      "V-NAME": 100,
+      "V-DATE": 100,
+      "V-POLICY": 60,
+      "V-VINTAGE": 100,
+      "BX-DOM": 60,
+      "BX-XBG": 60,
+      "BX-DCB": 60
+    },
+    "C-07": {
+      "FF-DOM": 80,
+      "V-NAME": 65,
+      "V-DATE": 80,
+      "V-POLICY": 80,
+      "V-VINTAGE": 55,
+      "BX-DOM": 40,
+      "BX-XBG": 40,
+      "BX-DCB": 40
+    },
+    "C-08": {
+      "FF-DOM": 100,
+      "V-NAME": 100,
+      "V-DATE": 60,
+      "V-POLICY": 100,
+      "V-VINTAGE": 100,
+      "BX-DOM": 60,
+      "BX-XBG": 60,
+      "BX-DCB": 60
+    },
+    "C-09": {
+      "FF-DOM": 100,
+      "V-NAME": 100,
+      "V-DATE": 100,
+      "V-POLICY": 100,
+      "V-VINTAGE": 100,
+      "BX-DOM": 55,
+      "BX-XBG": 55,
+      "BX-DCB": 55
+    },
+    "C-10": {
+      "FF-DOM": 100,
+      "V-NAME": 85,
+      "V-DATE": 80,
+      "V-POLICY": 60,
+      "V-VINTAGE": 55,
+      "BX-DOM": 0,
+      "BX-XBG": 0,
+      "BX-DCB": 0
+    }
+  },
+  "passes": {
+    "FF-DOM": [
+      "C-01",
+      "C-02",
+      "C-03",
+      "C-04",
+      "C-05",
+      "C-06",
+      "C-07",
+      "C-08",
+      "C-09",
+      "C-10"
+    ],
+    "V-NAME": [
+      "C-01",
+      "C-02",
+      "C-03",
+      "C-04",
+      "C-05",
+      "C-06",
+      "C-08",
+      "C-09",
+      "C-10"
+    ],
+    "V-DATE": [
+      "C-01",
+      "C-02",
+      "C-03",
+      "C-04",
+      "C-05",
+      "C-06",
+      "C-07",
+      "C-09",
+      "C-10"
+    ],
+    "V-POLICY": [
+      "C-01",
+      "C-02",
+      "C-03",
+      "C-07",
+      "C-08",
+      "C-09"
+    ],
+    "V-VINTAGE": [
+      "C-01",
+      "C-02",
+      "C-03",
+      "C-05",
+      "C-06",
+      "C-08",
+      "C-09"
+    ],
+    "BX-DOM": [
+      "C-01",
+      "C-02",
+      "C-03"
+    ],
+    "BX-XBG": [
+      "C-01",
+      "C-02",
+      "C-03"
+    ],
+    "BX-DCB": [
+      "C-01",
+      "C-02",
+      "C-03"
+    ]
+  },
+  "overlap": {
+    "FF-DOM": [
+      "EV-MAT-0305",
+      "EV-NEW-0305",
+      "EV-RCL-0305",
+      "EV-VIN-0226",
+      "EV-VIN-0305"
+    ],
+    "V-NAME": [],
+    "V-DATE": [
+      "EV-MAT-0305",
+      "EV-NEW-0305",
+      "EV-RCL-0305",
+      "EV-VIN-0226",
+      "EV-VIN-0305"
+    ],
+    "V-POLICY": [
+      "EV-MAT-0305",
+      "EV-NEW-0305",
+      "EV-RCL-0305",
+      "EV-VIN-0226",
+      "EV-VIN-0305"
+    ],
+    "V-VINTAGE": [
+      "EV-MAT-0305",
+      "EV-NEW-0305",
+      "EV-RCL-0305",
+      "EV-VIN-0226",
+      "EV-VIN-0305"
+    ],
+    "BX-DOM": [],
+    "BX-XBG": [],
+    "BX-DCB": []
+  },
+  "challenge": {
+    "movement": 2500000,
+    "residual": 0,
+    "usable": "src-cec6",
+    "superseded_chain": [
+      "src-772a"
+    ],
+    "version": "v3",
+    "reclass": 2050000,
+    "vintage_amount": -1250000,
+    "date": "2027-03-02"
+  },
+  "retest": {
+    "movement": 1045000,
+    "residual": 0,
+    "usable": "src-7152",
+    "superseded_chain": [
+      "src-7145"
+    ],
+    "version": "v2",
+    "reclass": 310000,
+    "vintage_amount": 95000,
+    "date": "2027-03-03"
+  },
+  "retest_latest_as_of_amount": 120000
+}

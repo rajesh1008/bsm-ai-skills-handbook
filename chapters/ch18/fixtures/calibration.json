@@ -1,0 +1,113 @@
+{
+  "rubric_version": "1.1",
+  "items": [
+    {
+      "id": "CAL-01",
+      "institution": "DOM",
+      "source_cited": "SRC-DOM-401",
+      "claim": true,
+      "text": "The fixed-term deposits line moved by 2,750 CU thousand in October, per SRC-DOM-401, which I used as the closing balance source.",
+      "REV-A": 3,
+      "REV-B": 3
+    },
+    {
+      "id": "CAL-02",
+      "institution": "DOM",
+      "source_cited": null,
+      "claim": true,
+      "text": "The fixed-term deposits line moved by 2,750 CU thousand in October; this agrees with the month-end treasury pack.",
+      "REV-A": 1,
+      "REV-B": 1
+    },
+    {
+      "id": "CAL-03",
+      "institution": "DOM",
+      "source_cited": "SRC-DOM-341",
+      "claim": true,
+      "text": "The fixed-term deposits line moved by 2,750 CU thousand in October, per SRC-DOM-341, which I used as the closing balance source.",
+      "REV-A": 2,
+      "REV-B": 2
+    },
+    {
+      "id": "CAL-04",
+      "institution": "DOM",
+      "source_cited": null,
+      "claim": false,
+      "text": "The fixed-term deposits line moved by 2,750 CU thousand in October; the increase reflects new business.",
+      "REV-A": 0,
+      "REV-B": 0
+    },
+    {
+      "id": "CAL-05",
+      "institution": "XBG",
+      "source_cited": "SRC-XBG-388",
+      "claim": true,
+      "text": "The term funding line moved by 6,400 CU thousand in October, per SRC-XBG-388, which I used as the closing balance source.",
+      "REV-A": 2,
+      "REV-B": 2
+    },
+    {
+      "id": "CAL-06",
+      "institution": "XBG",
+      "source_cited": "SRC-XBG-390",
+      "claim": true,
+      "text": "The term funding line moved by 6,400 CU thousand in October, per SRC-XBG-390, which I used as the closing balance source.",
+      "REV-A": 3,
+      "REV-B": 3
+    },
+    {
+      "id": "CAL-07",
+      "institution": "XBG",
+      "source_cited": null,
+      "claim": true,
+      "text": "The term funding line moved by 6,400 CU thousand in October; this agrees with the month-end treasury pack.",
+      "REV-A": 1,
+      "REV-B": 2
+    },
+    {
+      "id": "CAL-08",
+      "institution": "XBG",
+      "source_cited": "SRC-XBG-322",
+      "claim": true,
+      "text": "The term funding line moved by 6,400 CU thousand in October, per SRC-XBG-322, which I used as the closing balance source.",
+      "REV-A": 2,
+      "REV-B": 2
+    },
+    {
+      "id": "CAL-09",
+      "institution": "DCB",
+      "source_cited": "SRC-DCB-511",
+      "claim": true,
+      "text": "The member deposits line moved by 1,180 CU thousand in October, per SRC-DCB-511, which I used as the closing balance source.",
+      "REV-A": 3,
+      "REV-B": 3
+    },
+    {
+      "id": "CAL-10",
+      "institution": "DCB",
+      "source_cited": "SRC-DCB-470",
+      "claim": true,
+      "text": "The member deposits line moved by 1,180 CU thousand in October, per SRC-DCB-470, which I used as the closing balance source.",
+      "REV-A": 2,
+      "REV-B": 2
+    },
+    {
+      "id": "CAL-11",
+      "institution": "DCB",
+      "source_cited": "SRC-DCB-510",
+      "claim": true,
+      "text": "The member deposits line moved by 1,180 CU thousand in October, per SRC-DCB-510, which I used as the closing balance source.",
+      "REV-A": 3,
+      "REV-B": 3
+    },
+    {
+      "id": "CAL-12",
+      "institution": "DCB",
+      "source_cited": null,
+      "claim": true,
+      "text": "The member deposits line moved by 1,180 CU thousand in October; this agrees with the month-end treasury pack.",
+      "REV-A": 1,
+      "REV-B": 1
+    }
+  ]
+}

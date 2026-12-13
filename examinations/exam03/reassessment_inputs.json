@@ -1,0 +1,128 @@
+{
+ "packet": "EX3-R",
+ "institution": "Domestic Bank",
+ "entity": "DOM",
+ "line_id": "IAS",
+ "unit": "CU",
+ "business_date": "2027-02-28",
+ "prior_date": "2027-01-31",
+ "known_at_cutoff": "2027-03-02T12:00",
+ "tolerance": "0",
+ "sign_convention": "liability_positive",
+ "required_drivers": [
+  "INFLOWS",
+  "OUTFLOWS",
+  "INT_CREDIT"
+ ],
+ "opening": {
+  "source_id": "SNAP-IAS-0131",
+  "balance": "96120000"
+ },
+ "closing": {
+  "source_id": "SNAP-IAS-0228",
+  "balance": "95875000"
+ },
+ "drivers": [
+  {
+   "driver_id": "S1",
+   "driver_code": "INFLOWS",
+   "amount": "8406250",
+   "source_id": "SRC-IAS-IN-0228"
+  },
+  {
+   "driver_id": "S2",
+   "driver_code": "OUTFLOWS",
+   "amount": "-8752500",
+   "source_id": "SRC-IAS-OUT-0228"
+  },
+  {
+   "driver_id": "S3",
+   "driver_code": "INT_CREDIT",
+   "amount": "101250",
+   "source_id": "SRC-IAS-INT-0228"
+  }
+ ],
+ "sources": [
+  {
+   "source_id": "SNAP-IAS-0131",
+   "entity": "DOM",
+   "line_id": "IAS",
+   "driver_code": null,
+   "as_of_date": "2027-01-31",
+   "unit": "CU",
+   "extracted_at": "2027-02-01T07:00",
+   "status": "FINAL",
+   "rows": [
+    "96120000"
+   ]
+  },
+  {
+   "source_id": "SNAP-IAS-0228",
+   "entity": "DOM",
+   "line_id": "IAS",
+   "driver_code": null,
+   "as_of_date": "2027-02-28",
+   "unit": "CU",
+   "extracted_at": "2027-03-01T07:00",
+   "status": "FINAL",
+   "rows": [
+    "95875000"
+   ]
+  },
+  {
+   "source_id": "SRC-IAS-IN-0228",
+   "entity": "DOM",
+   "line_id": "IAS",
+   "driver_code": "INFLOWS",
+   "as_of_date": "2027-02-28",
+   "unit": "CU",
+   "extracted_at": "2027-03-01T07:30",
+   "status": "FINAL",
+   "rows": [
+    "5100000",
+    "3306250"
+   ]
+  },
+  {
+   "source_id": "SRC-IAS-OUT-0228",
+   "entity": "DOM",
+   "line_id": "IAS",
+   "driver_code": "OUTFLOWS",
+   "as_of_date": "2027-02-28",
+   "unit": "CU",
+   "extracted_at": "2027-03-01T07:30",
+   "status": "FINAL",
+   "rows": [
+    "-6000000",
+    "-2752500"
+   ]
+  },
+  {
+   "source_id": "SRC-IAS-INT-0228",
+   "entity": "DOM",
+   "line_id": "IAS",
+   "driver_code": "INT_CREDIT",
+   "as_of_date": "2027-02-28",
+   "unit": "CU",
+   "extracted_at": "2027-03-01T07:30",
+   "status": "FINAL",
+   "rows": [
+    "101250"
+   ]
+  },
+  {
+   "source_id": "SRC-IAS-OUT-0228-XBG",
+   "entity": "XBG",
+   "line_id": "IAS",
+   "driver_code": "OUTFLOWS",
+   "as_of_date": "2027-02-28",
+   "unit": "CU",
+   "extracted_at": "2027-03-01T07:30",
+   "status": "FINAL",
+   "rows": [
+    "-8752500"
+   ]
+  }
+ ],
+ "time_allowed_minutes": 90
+}

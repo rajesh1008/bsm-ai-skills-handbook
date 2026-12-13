@@ -1,0 +1,14 @@
+{
+  "id": "SM-0.1.0",
+  "skill": "movement-explain",
+  "skill_version": "0.1.0",
+  "package": "src/bsm_skills (python -m bsm_skills explain)",
+  "owner": "Finance Systems",
+  "inputs": ["definitions.json", "two snapshots", "evidence.json", "driver extracts"],
+  "definitions_version": "v3.2",
+  "freshness_window": {"source": "definitions.json F3", "basis": "calendar_days", "after_close": 5},
+  "permitted_actions": ["compute_bridge_and_checks", "draft_commentary"],
+  "forbidden_actions": ["release_commentary", "waive_freshness_finding", "correct_evidence", "resolve_policy_conflict"],
+  "exit_codes": {"0": "RELEASABLE (draft marked for reviewer approval)", "2": "NOT_RELEASABLE (commentary withheld)"},
+  "fallback": "Manual lesson pack (Pathway A) performed by the analyst from the same files."
+}

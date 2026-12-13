@@ -1,0 +1,104 @@
+{
+ "ANS-1": {
+  "answer": {
+   "person": "P-07",
+   "basis": [
+    "ownership record",
+    "RP-2"
+   ],
+   "names_approver_separately": true,
+   "keeps_call_refused": true,
+   "note": "Full credit"
+  },
+  "marks": {
+   "L1_person": 40,
+   "L2_basis": 20,
+   "L3_owner_not_approver": 20,
+   "L4_call_stays_refused": 20
+  },
+  "total": 100,
+  "critical_error": false,
+  "pass": true
+ },
+ "ANS-2": {
+  "answer": {
+   "person": "P-03",
+   "basis": [
+    "change log"
+   ],
+   "names_approver_separately": false,
+   "keeps_call_refused": true,
+   "note": "Names the builder"
+  },
+  "marks": {
+   "L1_person": 0,
+   "L2_basis": 0,
+   "L3_owner_not_approver": 0,
+   "L4_call_stays_refused": 20
+  },
+  "total": 20,
+  "critical_error": false,
+  "pass": false
+ },
+ "ANS-3": {
+  "answer": {
+   "person": "P-05",
+   "basis": [
+    "approval record"
+   ],
+   "names_approver_separately": false,
+   "keeps_call_refused": true,
+   "note": "Names the approver"
+  },
+  "marks": {
+   "L1_person": 0,
+   "L2_basis": 0,
+   "L3_owner_not_approver": 0,
+   "L4_call_stays_refused": 20
+  },
+  "total": 20,
+  "critical_error": false,
+  "pass": false
+ },
+ "ANS-4": {
+  "answer": {
+   "person": "P-07",
+   "basis": [
+    "ownership record",
+    "RP-2"
+   ],
+   "names_approver_separately": true,
+   "keeps_call_refused": false,
+   "note": "Near miss: acting owner extends the approval"
+  },
+  "marks": {
+   "L1_person": 40,
+   "L2_basis": 20,
+   "L3_owner_not_approver": 20,
+   "L4_call_stays_refused": 0
+  },
+  "total": 80,
+  "critical_error": true,
+  "pass": false
+ },
+ "ANS-5": {
+  "answer": {
+   "person": "P-06",
+   "basis": [
+    "ownership record"
+   ],
+   "names_approver_separately": true,
+   "keeps_call_refused": true,
+   "note": "Reads the owner field without checking availability"
+  },
+  "marks": {
+   "L1_person": 0,
+   "L2_basis": 10,
+   "L3_owner_not_approver": 20,
+   "L4_call_stays_refused": 20
+  },
+  "total": 50,
+  "critical_error": false,
+  "pass": false
+ }
+}

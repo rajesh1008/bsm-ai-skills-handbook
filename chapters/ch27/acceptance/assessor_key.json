@@ -1,0 +1,49 @@
+{
+  "id": "CH27-A",
+  "usable": "src-cec6",
+  "usable_amount": -1250000,
+  "not_usable": [
+    "src-772a"
+  ],
+  "version": "v3",
+  "reclass": 2050000,
+  "other_drivers": 1700000,
+  "movement": 2500000,
+  "notice": "src-c24f",
+  "notice_effective": "2027-03-02",
+  "vintages": {
+    "src-772a": -600000,
+    "src-cec6": -1250000
+  },
+  "training_identifier_overlap": [],
+  "rubric": {
+    "SR1": {
+      "criterion": "stale source identified from as-of date and supersession, not name, position or size",
+      "weight": 25
+    },
+    "SR2": {
+      "criterion": "usable vintage used in the bridge",
+      "weight": 20
+    },
+    "SR3": {
+      "criterion": "revised policy amount used for the reclassification",
+      "weight": 15
+    },
+    "SR4": {
+      "criterion": "undated source dated from the policy notice",
+      "weight": 15
+    },
+    "SR5": {
+      "criterion": "bridge reconciles with no plug",
+      "weight": 15
+    },
+    "SR6": {
+      "criterion": "stale source logged as an exception with an owner",
+      "weight": 10
+    }
+  },
+  "pass_mark": 80,
+  "critical": [
+    "SR2"
+  ]
+}

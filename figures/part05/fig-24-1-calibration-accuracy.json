@@ -1,0 +1,7 @@
+{
+  "id": "fig-24-1-calibration-accuracy",
+  "caption": "Figure 24.1: Each trainer's agreement with the reference derived from rules CR1 to CR5, before the meeting on the calibration set and after it on fresh items. Mean accuracy rises from 0.6 to 0.94; T-D and T-E still drift, which is why the record names them for follow-up.",
+  "alt": "Dumbbell chart for five trainers. T-A 0.667 to 1.0; T-B 0.583 to 1.0; T-C 0.667 to 1.0; T-D 0.5 to 0.8; T-E 0.583 to 0.9. Kappa 0.217 before and 0.831 after.",
+  "source": "labs/ch24_trainer_calibration/calibration.py",
+  "data": "fig-24-1-calibration-accuracy.csv"
+}
